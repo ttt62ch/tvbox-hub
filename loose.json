@@ -58,6 +58,12 @@
    "api": "https://360zy.com/api.php/provide/vod/"
   },
   {
+   "key": "cms_tyyszyapi.com",
+   "name": "天涯资源（备用）",
+   "type": 1,
+   "api": "https://tyyszyapi.com/api.php/provide/vod"
+  },
+  {
    "key": "cms_caiji.diyizy.net",
    "name": "第一┃资源",
    "type": 1,
@@ -251,19 +257,13 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_iqiyizyapi.com",
-   "name": "爱奇艺",
-   "type": 1,
-   "api": "https://iqiyizyapi.com/api.php/provide/vod"
-  },
-  {
    "key": "cms_360zyzz.com",
    "name": "360|CJ",
    "type": 0,
    "api": "https://360zyzz.com/api.php/provide/vod"
   },
   {
-   "key": "cms_tyyszyapi.com",
+   "key": "cms_tyyszyapi.com_2",
    "name": "天涯资源",
    "type": 1,
    "api": "https://tyyszyapi.com/api.php/provide/vod/at/?ac=list"
@@ -388,14 +388,6 @@
    "api": "https://bycj.rytvapi.com/api.php/provide/vod"
   },
   {
-   "key": "cms_api.wujinapi.me_3",
-   "name": "🎉无尽|采集",
-   "type": 1,
-   "api": "https://api.wujinapi.me/api.php/provide/vod/from/wjm3u8/",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
    "key": "cms_api.okzyw.net",
    "name": "🎉OK|采集",
    "type": 1,
@@ -503,12 +495,6 @@
    "api": "https://ty.tyyszy5.com/api.php/provide/vod/"
   },
   {
-   "key": "cms_www.iqiyizyapi.com",
-   "name": "iQIYI｜采集",
-   "type": 1,
-   "api": "https://www.iqiyizyapi.com/api.php/provide/vod/?ac=list"
-  },
-  {
    "key": "cms_yayazy2.com",
    "name": "丫丫｜采集",
    "type": 1,
@@ -543,12 +529,6 @@
    "name": "建安影视",
    "type": 1,
    "api": "http://154.219.117.232:9981/jacloudapi.php/provide/vod/?ac=list"
-  },
-  {
-   "key": "cms_api.okzyw.net_2",
-   "name": "OK影视",
-   "type": 1,
-   "api": "https://api.okzyw.net/api.php/provide/vod/from/okm3u8/at/json"
   },
   {
    "key": "cms_cmsyun2.qijiyun.vip",
