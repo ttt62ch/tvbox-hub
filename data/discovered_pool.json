@@ -1,0 +1,182 @@
+[
+ {
+  "url": "https://gitlab.com/lzsystem-group/tvbox/-/raw/main/common.json",
+  "host": "gitlab",
+  "repo": "lzsystem-group/tvbox",
+  "path": "common.json",
+  "kind": "MULTI",
+  "children": 15,
+  "sites": 0,
+  "label": "tvbox/15"
+ },
+ {
+  "url": "https://gitlab.com/noimank/tvbox/-/raw/main/tvboxmuti.json",
+  "host": "gitlab",
+  "repo": "noimank/tvbox",
+  "path": "tvboxmuti.json",
+  "kind": "MULTI",
+  "children": 15,
+  "sites": 0,
+  "label": "tvbox/15"
+ },
+ {
+  "url": "https://gitlab.com/WWOIVES/tvbox-t/-/raw/master/0707.json",
+  "host": "gitlab",
+  "repo": "WWOIVES/tvbox-t",
+  "path": "0707.json",
+  "kind": "MULTI",
+  "children": 6,
+  "sites": 0,
+  "label": "tvbox-t/6"
+ },
+ {
+  "url": "https://gitlab.com/WWOIVES/tvbox-t/-/raw/master/0825.json",
+  "host": "gitlab",
+  "repo": "WWOIVES/tvbox-t",
+  "path": "0825.json",
+  "kind": "SINGLE",
+  "children": 0,
+  "sites": 135,
+  "label": "tvbox-t 135站"
+ },
+ {
+  "url": "https://gitlab.com/WWOIVES/tvbox-t/-/raw/master/0821.json",
+  "host": "gitlab",
+  "repo": "WWOIVES/tvbox-t",
+  "path": "0821.json",
+  "kind": "SINGLE",
+  "children": 0,
+  "sites": 86,
+  "label": "tvbox-t 86站"
+ },
+ {
+  "url": "https://gitlab.com/he7lam/yingshitv/-/raw/main/yingshitv.json",
+  "host": "gitlab",
+  "repo": "he7lam/yingshitv",
+  "path": "yingshitv.json",
+  "kind": "SINGLE",
+  "children": 0,
+  "sites": 78,
+  "label": "yingshitv 78站"
+ },
+ {
+  "url": "https://gitlab.com/noimank/tvbox/-/raw/main/tvbox1.json",
+  "host": "gitlab",
+  "repo": "noimank/tvbox",
+  "path": "tvbox1.json",
+  "kind": "SINGLE",
+  "children": 0,
+  "sites": 64,
+  "label": "tvbox 64站"
+ },
+ {
+  "url": "https://gitlab.com/jixiejishu/tvboxmarket/-/raw/main/tvboxqq/fty/apizb.json",
+  "host": "gitlab",
+  "repo": "jixiejishu/tvboxmarket",
+  "path": "tvboxqq/fty/apizb.json",
+  "kind": "SINGLE",
+  "children": 0,
+  "sites": 61,
+  "label": "tvboxmarket 61站"
+ },
+ {
+  "url": "https://gitlab.com/jixiejishu/tvboxmarket/-/raw/main/tvboxqq/feimao/apizb.json",
+  "host": "gitlab",
+  "repo": "jixiejishu/tvboxmarket",
+  "path": "tvboxqq/feimao/apizb.json",
+  "kind": "SINGLE",
+  "children": 0,
+  "sites": 57,
+  "label": "tvboxmarket 57站"
+ },
+ {
+  "url": "https://gitlab.com/WWOIVES/tvbox-t/-/raw/master/0826.json",
+  "host": "gitlab",
+  "repo": "WWOIVES/tvbox-t",
+  "path": "0826.json",
+  "kind": "SINGLE",
+  "children": 0,
+  "sites": 54,
+  "label": "tvbox-t 54站"
+ },
+ {
+  "url": "https://gitlab.com/gao777520/tvbox-config/-/raw/main/jhkx-full.json",
+  "host": "gitlab",
+  "repo": "gao777520/tvbox-config",
+  "path": "jhkx-full.json",
+  "kind": "SINGLE",
+  "children": 0,
+  "sites": 52,
+  "label": "tvbox-config 52站"
+ },
+ {
+  "url": "https://gitlab.com/gao777520/tvbox-config/-/raw/main/tvbox.json",
+  "host": "gitlab",
+  "repo": "gao777520/tvbox-config",
+  "path": "tvbox.json",
+  "kind": "SINGLE",
+  "children": 0,
+  "sites": 52,
+  "label": "tvbox-config 52站"
+ },
+ {
+  "url": "https://gitlab.com/jixiejishu/tvboxmarket/-/raw/main/tvboxqq/fty/api.json",
+  "host": "gitlab",
+  "repo": "jixiejishu/tvboxmarket",
+  "path": "tvboxqq/fty/api.json",
+  "kind": "SINGLE",
+  "children": 0,
+  "sites": 47,
+  "label": "tvboxmarket 47站"
+ },
+ {
+  "url": "https://gitlab.com/jixiejishu/tvboxmarket/-/raw/main/tvboxqq/feimao/api.json",
+  "host": "gitlab",
+  "repo": "jixiejishu/tvboxmarket",
+  "path": "tvboxqq/feimao/api.json",
+  "kind": "SINGLE",
+  "children": 0,
+  "sites": 43,
+  "label": "tvboxmarket 43站"
+ },
+ {
+  "url": "https://gitlab.com/test7652843/tvbox/-/raw/main/D%E4%BD%AC/api.json",
+  "host": "gitlab",
+  "repo": "test7652843/tvbox",
+  "path": "D%E4%BD%AC/api.json",
+  "kind": "SINGLE",
+  "children": 0,
+  "sites": 37,
+  "label": "tvbox 37站"
+ },
+ {
+  "url": "https://gitlab.com/WWOIVES/tvbox-t/-/raw/master/0827.json",
+  "host": "gitlab",
+  "repo": "WWOIVES/tvbox-t",
+  "path": "0827.json",
+  "kind": "SINGLE",
+  "children": 0,
+  "sites": 33,
+  "label": "tvbox-t 33站"
+ },
+ {
+  "url": "https://gitlab.com/KdsTory/tvbox-config/-/raw/main/tvbox.json",
+  "host": "gitlab",
+  "repo": "KdsTory/tvbox-config",
+  "path": "tvbox.json",
+  "kind": "SINGLE",
+  "children": 0,
+  "sites": 23,
+  "label": "tvbox-config 23站"
+ },
+ {
+  "url": "https://gitlab.com/jokeshik/tvbox/-/raw/main/ysc/simple.json",
+  "host": "gitlab",
+  "repo": "jokeshik/tvbox",
+  "path": "ysc/simple.json",
+  "kind": "SINGLE",
+  "children": 0,
+  "sites": 5,
+  "label": "tvbox 5站"
+ }
+]

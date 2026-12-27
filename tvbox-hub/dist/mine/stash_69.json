@@ -1,0 +1,34 @@
+{
+ "spider": "https://jihulab.com/clear1/yingmi/-/raw/main/jar/fan.jar",
+ "sites": [
+  {
+   "key": "csp_XBPQ",
+   "name": "动漫巴士1",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "https://www.yingm.cc/dm/json/Dm84.json"
+  },
+  {
+   "key": "csp_XPath",
+   "name": "动漫┃直链",
+   "type": 3,
+   "api": "csp_XPath",
+   "ext": "https://www.yingm.cc/dm/json/动漫直链.json"
+  },
+  {
+   "key": "csp_XBPQ_2",
+   "name": "去看动漫",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "https://www.yingm.cc/dm/json/去看吧.json"
+  },
+  {
+   "key": "csp_XBPQ_3",
+   "name": "维奇动漫",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "https://www.yingm.cc/dm/json/维奇.json"
+  }
+ ],
+ "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"
+}

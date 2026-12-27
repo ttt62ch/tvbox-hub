@@ -1,0 +1,47 @@
+{
+  "id": "ev_27dcd46d1fcfc40afc29ac1ad67cfe7d2a5f6c7b50a6645c4d6585987841d6f7",
+  "subject": {
+    "kind": "elf",
+    "sha256": "945931186a86cdecb6d38ceadaabd2e03fb18d7e84a2bf2810af343528f46ef3",
+    "name": "libnc.so"
+  },
+  "operation": "native_functions_search",
+  "params": {
+    "case_sensitive": false,
+    "limit": 20,
+    "mode": "literal",
+    "offset": 0,
+    "pattern": "registerCompiledMethods"
+  },
+  "result": {
+    "functions": 1,
+    "imports": 0,
+    "matches": [
+      {
+        "address": "0x1ee130",
+        "demangled": null,
+        "kind": "function",
+        "name": "Java_com_dex2c_shell_ShellNative_registerCompiledMethods",
+        "size": 304
+      }
+    ],
+    "total": 1
+  },
+  "summary": "1 functions and 0 imports match \"registerCompiledMethods\".",
+  "confidence": "derived",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [],
+  "coverage": {
+    "status": "complete",
+    "examined": 1,
+    "total": 1
+  },
+  "locations": [],
+  "links": []
+}

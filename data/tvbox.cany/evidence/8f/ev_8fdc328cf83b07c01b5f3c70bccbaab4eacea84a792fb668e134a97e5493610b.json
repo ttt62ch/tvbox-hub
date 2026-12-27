@@ -1,0 +1,323 @@
+{
+  "id": "ev_8fdc328cf83b07c01b5f3c70bccbaab4eacea84a792fb668e134a97e5493610b",
+  "subject": {
+    "kind": "apk",
+    "sha256": "2d6712d1004b94816eaa27a0ba18417ddede897e963e7d3b20095f31c2914d25",
+    "name": "影视仓 6.2.8-电视版-64位.apk"
+  },
+  "operation": "android_classes_find",
+  "params": {
+    "limit": 25,
+    "offset": 0,
+    "path": "D:\\PPT\\TV点播软件\\播放器\\影视仓 6.2.8-电视版-64位.apk",
+    "query": "Loader"
+  },
+  "result": {
+    "classes": [
+      {
+        "access": [],
+        "descriptor": "Landroidx/constraintlayout/motion/widget/KeyAttributes$Loader;",
+        "dex": "classes2.dex",
+        "fields": 19,
+        "methods": 3,
+        "name": "androidx.constraintlayout.motion.widget.KeyAttributes$Loader",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [],
+        "descriptor": "Landroidx/constraintlayout/motion/widget/KeyCycle$Loader;",
+        "dex": "classes2.dex",
+        "fields": 22,
+        "methods": 4,
+        "name": "androidx.constraintlayout.motion.widget.KeyCycle$Loader",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [],
+        "descriptor": "Landroidx/constraintlayout/motion/widget/KeyPosition$Loader;",
+        "dex": "classes2.dex",
+        "fields": 13,
+        "methods": 4,
+        "name": "androidx.constraintlayout.motion.widget.KeyPosition$Loader",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [],
+        "descriptor": "Landroidx/constraintlayout/motion/widget/KeyTimeCycle$Loader;",
+        "dex": "classes2.dex",
+        "fields": 20,
+        "methods": 3,
+        "name": "androidx.constraintlayout.motion.widget.KeyTimeCycle$Loader",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [],
+        "descriptor": "Landroidx/constraintlayout/motion/widget/KeyTrigger$Loader;",
+        "dex": "classes2.dex",
+        "fields": 14,
+        "methods": 3,
+        "name": "androidx.constraintlayout.motion.widget.KeyTrigger$Loader",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [
+          "public",
+          "interface",
+          "abstract"
+        ],
+        "descriptor": "Landroidx/emoji2/text/EmojiCompat$MetadataRepoLoader;",
+        "dex": "classes2.dex",
+        "fields": 0,
+        "methods": 1,
+        "name": "androidx.emoji2.text.EmojiCompat$MetadataRepoLoader",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [
+          "public",
+          "abstract"
+        ],
+        "descriptor": "Landroidx/emoji2/text/EmojiCompat$MetadataRepoLoaderCallback;",
+        "dex": "classes2.dex",
+        "fields": 0,
+        "methods": 3,
+        "name": "androidx.emoji2.text.EmojiCompat$MetadataRepoLoaderCallback",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [],
+        "descriptor": "Landroidx/emoji2/text/EmojiCompatInitializer$BackgroundDefaultLoader;",
+        "dex": "classes2.dex",
+        "fields": 1,
+        "methods": 5,
+        "name": "androidx.emoji2.text.EmojiCompatInitializer$BackgroundDefaultLoader",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [],
+        "descriptor": "Landroidx/emoji2/text/EmojiCompatInitializer$BackgroundDefaultLoader$1;",
+        "dex": "classes2.dex",
+        "fields": 3,
+        "methods": 3,
+        "name": "androidx.emoji2.text.EmojiCompatInitializer$BackgroundDefaultLoader$1",
+        "superclass": "androidx.emoji2.text.EmojiCompat$MetadataRepoLoaderCallback"
+      },
+      {
+        "access": [],
+        "descriptor": "Landroidx/emoji2/text/FontRequestEmojiCompatConfig$FontRequestMetadataLoader;",
+        "dex": "classes2.dex",
+        "fields": 12,
+        "methods": 9,
+        "name": "androidx.emoji2.text.FontRequestEmojiCompatConfig$FontRequestMetadataLoader",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [],
+        "descriptor": "Landroidx/emoji2/text/FontRequestEmojiCompatConfig$FontRequestMetadataLoader$1;",
+        "dex": "classes2.dex",
+        "fields": 1,
+        "methods": 2,
+        "name": "androidx.emoji2.text.FontRequestEmojiCompatConfig$FontRequestMetadataLoader$1",
+        "superclass": "android.database.ContentObserver"
+      },
+      {
+        "access": [
+          "public",
+          "final"
+        ],
+        "descriptor": "Landroidx/loader/R;",
+        "dex": "classes2.dex",
+        "fields": 0,
+        "methods": 1,
+        "name": "androidx.loader.R",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [
+          "public",
+          "final"
+        ],
+        "descriptor": "Landroidx/loader/R$attr;",
+        "dex": "classes2.dex",
+        "fields": 12,
+        "methods": 1,
+        "name": "androidx.loader.R$attr",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [
+          "public",
+          "final"
+        ],
+        "descriptor": "Landroidx/loader/R$color;",
+        "dex": "classes2.dex",
+        "fields": 4,
+        "methods": 1,
+        "name": "androidx.loader.R$color",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [
+          "public",
+          "final"
+        ],
+        "descriptor": "Landroidx/loader/R$dimen;",
+        "dex": "classes2.dex",
+        "fields": 22,
+        "methods": 1,
+        "name": "androidx.loader.R$dimen",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [
+          "public",
+          "final"
+        ],
+        "descriptor": "Landroidx/loader/R$drawable;",
+        "dex": "classes2.dex",
+        "fields": 12,
+        "methods": 1,
+        "name": "androidx.loader.R$drawable",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [
+          "public",
+          "final"
+        ],
+        "descriptor": "Landroidx/loader/R$id;",
+        "dex": "classes2.dex",
+        "fields": 28,
+        "methods": 1,
+        "name": "androidx.loader.R$id",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [
+          "public",
+          "final"
+        ],
+        "descriptor": "Landroidx/loader/R$integer;",
+        "dex": "classes2.dex",
+        "fields": 1,
+        "methods": 1,
+        "name": "androidx.loader.R$integer",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [
+          "public",
+          "final"
+        ],
+        "descriptor": "Landroidx/loader/R$layout;",
+        "dex": "classes2.dex",
+        "fields": 6,
+        "methods": 1,
+        "name": "androidx.loader.R$layout",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [
+          "public",
+          "final"
+        ],
+        "descriptor": "Landroidx/loader/R$string;",
+        "dex": "classes2.dex",
+        "fields": 1,
+        "methods": 1,
+        "name": "androidx.loader.R$string",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [
+          "public",
+          "final"
+        ],
+        "descriptor": "Landroidx/loader/R$style;",
+        "dex": "classes2.dex",
+        "fields": 7,
+        "methods": 1,
+        "name": "androidx.loader.R$style",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [
+          "public",
+          "final"
+        ],
+        "descriptor": "Landroidx/loader/R$styleable;",
+        "dex": "classes2.dex",
+        "fields": 41,
+        "methods": 2,
+        "name": "androidx.loader.R$styleable",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [
+          "public",
+          "abstract"
+        ],
+        "descriptor": "Landroidx/loader/app/LoaderManager;",
+        "dex": "classes2.dex",
+        "fields": 0,
+        "methods": 10,
+        "name": "androidx.loader.app.LoaderManager",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [
+          "public",
+          "interface",
+          "abstract"
+        ],
+        "descriptor": "Landroidx/loader/app/LoaderManager$LoaderCallbacks;",
+        "dex": "classes2.dex",
+        "fields": 0,
+        "methods": 3,
+        "name": "androidx.loader.app.LoaderManager$LoaderCallbacks",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [],
+        "descriptor": "Landroidx/loader/app/LoaderManagerImpl;",
+        "dex": "classes2.dex",
+        "fields": 4,
+        "methods": 10,
+        "name": "androidx.loader.app.LoaderManagerImpl",
+        "superclass": "androidx.loader.app.LoaderManager"
+      }
+    ],
+    "classes_total": 17871,
+    "dex_files": [
+      "classes.dex",
+      "classes2.dex",
+      "classes3.dex",
+      "classes4.dex"
+    ],
+    "matches": 155,
+    "query": "Loader"
+  },
+  "summary": "155 of 17871 classes match \"Loader\" in 4 DEX file(s); showing 25.",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [],
+  "coverage": {
+    "status": "partial",
+    "examined": 25,
+    "total": 155,
+    "next_offset": 25
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "D:\\PPT\\TV点播软件\\播放器\\影视仓 6.2.8-电视版-64位.apk"
+    }
+  ],
+  "links": []
+}

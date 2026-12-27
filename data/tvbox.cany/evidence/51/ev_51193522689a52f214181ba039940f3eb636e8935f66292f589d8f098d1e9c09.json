@@ -1,0 +1,174 @@
+{
+  "id": "ev_51193522689a52f214181ba039940f3eb636e8935f66292f589d8f098d1e9c09",
+  "subject": {
+    "kind": "apk",
+    "sha256": "2d6712d1004b94816eaa27a0ba18417ddede897e963e7d3b20095f31c2914d25",
+    "name": "影视仓 6.2.8-电视版-64位.apk"
+  },
+  "operation": "android_class_show",
+  "params": {
+    "class_name": "com.dex2c.shell.ShellNative",
+    "path": "D:\\PPT\\TV点播软件\\播放器\\影视仓 6.2.8-电视版-64位.apk"
+  },
+  "result": {
+    "access": [
+      "public",
+      "final"
+    ],
+    "annotations": [],
+    "descriptor": "Lcom/dex2c/shell/ShellNative;",
+    "dex": "classes.dex",
+    "fields": [],
+    "interfaces": [],
+    "methods": [
+      {
+        "access": [
+          "private",
+          "constructor"
+        ],
+        "code_units": 4,
+        "kind": "direct",
+        "name": "<init>",
+        "overload_index": 0,
+        "reference": "Lcom/dex2c/shell/ShellNative;-><init>()V",
+        "registers": 1,
+        "signature": "private void <init>()",
+        "try_blocks": 0
+      },
+      {
+        "access": [
+          "public",
+          "static",
+          "native"
+        ],
+        "code_units": null,
+        "kind": "direct",
+        "name": "cacheFileName",
+        "overload_index": 0,
+        "reference": "Lcom/dex2c/shell/ShellNative;->cacheFileName()Ljava/lang/String;",
+        "registers": null,
+        "signature": "public static native java.lang.String cacheFileName()",
+        "try_blocks": null
+      },
+      {
+        "access": [
+          "public",
+          "static",
+          "native"
+        ],
+        "code_units": null,
+        "kind": "direct",
+        "name": "decryptPayload",
+        "overload_index": 0,
+        "reference": "Lcom/dex2c/shell/ShellNative;->decryptPayload(Landroid/content/Context;[B)[B",
+        "registers": null,
+        "signature": "public static native byte[] decryptPayload(android.content.Context, byte[])",
+        "try_blocks": null
+      },
+      {
+        "access": [
+          "public",
+          "static",
+          "native"
+        ],
+        "code_units": null,
+        "kind": "direct",
+        "name": "decryptPayloadToFile",
+        "overload_index": 0,
+        "reference": "Lcom/dex2c/shell/ShellNative;->decryptPayloadToFile(Landroid/content/Context;Ljava/lang/String;)Z",
+        "registers": null,
+        "signature": "public static native boolean decryptPayloadToFile(android.content.Context, java.lang.String)",
+        "try_blocks": null
+      },
+      {
+        "access": [
+          "public",
+          "static",
+          "native"
+        ],
+        "code_units": null,
+        "kind": "direct",
+        "name": "payloadAsset",
+        "overload_index": 0,
+        "reference": "Lcom/dex2c/shell/ShellNative;->payloadAsset()Ljava/lang/String;",
+        "registers": null,
+        "signature": "public static native java.lang.String payloadAsset()",
+        "try_blocks": null
+      },
+      {
+        "access": [
+          "public",
+          "static",
+          "native"
+        ],
+        "code_units": null,
+        "kind": "direct",
+        "name": "realApplication",
+        "overload_index": 0,
+        "reference": "Lcom/dex2c/shell/ShellNative;->realApplication()Ljava/lang/String;",
+        "registers": null,
+        "signature": "public static native java.lang.String realApplication()",
+        "try_blocks": null
+      },
+      {
+        "access": [
+          "public",
+          "static",
+          "native"
+        ],
+        "code_units": null,
+        "kind": "direct",
+        "name": "registerCompiledMethods",
+        "overload_index": 0,
+        "reference": "Lcom/dex2c/shell/ShellNative;->registerCompiledMethods(Ljava/lang/ClassLoader;)V",
+        "registers": null,
+        "signature": "public static native void registerCompiledMethods(java.lang.ClassLoader)",
+        "try_blocks": null
+      },
+      {
+        "access": [
+          "public",
+          "static",
+          "native"
+        ],
+        "code_units": null,
+        "kind": "direct",
+        "name": "workDirName",
+        "overload_index": 0,
+        "reference": "Lcom/dex2c/shell/ShellNative;->workDirName()Ljava/lang/String;",
+        "registers": null,
+        "signature": "public static native java.lang.String workDirName()",
+        "try_blocks": null
+      }
+    ],
+    "name": "com.dex2c.shell.ShellNative",
+    "source_file": "ShellNative.java",
+    "superclass": "Ljava/lang/Object;"
+  },
+  "summary": "com.dex2c.shell.ShellNative (classes.dex) extends java.lang.Object: 0 fields, 8 methods, from ShellNative.java.",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [],
+  "coverage": {
+    "status": "complete",
+    "examined": 1,
+    "total": 1
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "D:\\PPT\\TV点播软件\\播放器\\影视仓 6.2.8-电视版-64位.apk"
+    },
+    {
+      "kind": "class",
+      "value": "Lcom/dex2c/shell/ShellNative;"
+    }
+  ],
+  "links": []
+}

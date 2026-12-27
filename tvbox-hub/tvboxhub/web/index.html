@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TVBox 数据源工坊</title>
+<style>
+:root{--bg:#0d1117;--bg2:#151b23;--bg3:#1c242e;--ln:#26303c;--tx:#e6edf3;--dim:#8b98a5;
+--ok:#3fb950;--warn:#d29922;--bad:#f85149;--acc:#2f81f7;--acc2:#1f6feb}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:14px/1.6 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+header{display:flex;align-items:center;gap:14px;padding:10px 16px;background:var(--bg2);border-bottom:1px solid var(--ln);position:sticky;top:0;z-index:20;flex-wrap:wrap}
+h1{font-size:16px;margin:0;font-weight:600;letter-spacing:.5px}
+h1 small{color:var(--dim);font-weight:400;font-size:12px;margin-left:8px}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav button{background:transparent;border:1px solid transparent;color:var(--dim);padding:5px 11px;border-radius:7px;cursor:pointer;font-size:13px}
+nav button:hover{background:var(--bg3);color:var(--tx)}
+nav button.on{background:var(--acc2);color:#fff;border-color:var(--acc)}
+.sp{flex:1}
+.bar{display:flex;gap:8px;align-items:center}
+button.act{background:var(--bg3);border:1px solid var(--ln);color:var(--tx);padding:6px 12px;border-radius:7px;cursor:pointer;font-size:13px}
+button.act:hover{border-color:var(--acc);color:#fff}
+button.act.primary{background:var(--acc2);border-color:var(--acc);color:#fff}
+button.act:disabled{opacity:.45;cursor:not-allowed}
+main{padding:16px;max-width:1400px;margin:0 auto}
+.grid{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));margin-bottom:14px}
+.card{background:var(--bg2);border:1px solid var(--ln);border-radius:10px;padding:11px 13px}
+.card b{display:block;color:var(--dim);font-size:12px;font-weight:500}
+.card .k{font-size:21px;font-weight:600;margin-top:3px}
+.card .s{color:var(--dim);font-size:11.5px}
+table{width:100%;border-collapse:collapse;font-size:12.5px;background:var(--bg2);border:1px solid var(--ln);border-radius:10px;overflow:hidden}
+th,td{padding:6px 9px;text-align:left;border-bottom:1px solid var(--ln);vertical-align:top}
+th{background:var(--bg3);color:var(--dim);font-weight:500;position:sticky;top:0}
+tr:hover td{background:#1a2230}
+td.mono,.mono{font-family:ui-monospace,Consolas,monospace;font-size:11.5px;word-break:break-all}
+.tag{display:inline-block;padding:1px 7px;border-radius:20px;font-size:11px;border:1px solid}
+.t-ok{color:var(--ok);border-color:#1f6f3f;background:#0f2a19}
+.t-warn{color:var(--warn);border-color:#6b5300;background:#2a2210}
+.t-bad{color:var(--bad);border-color:#7d2c28;background:#2a1414}
+.t-dim{color:var(--dim);border-color:#333c48;background:#1a212a}
+.t-acc{color:#79b8ff;border-color:#1f4b8f;background:#0e2338}
+.toolbar{display:flex;gap:8px;margin-bottom:10px;flex-wrap:wrap;align-items:center}
+input,select{background:var(--bg3);border:1px solid var(--ln);color:var(--tx);padding:6px 9px;border-radius:7px;font-size:12.5px;font-family:inherit}
+input:focus,select:focus{outline:none;border-color:var(--acc)}
+.prog{height:7px;background:var(--bg3);border-radius:5px;overflow:hidden;margin:8px 0}
+.prog i{display:block;height:100%;background:linear-gradient(90deg,#1f6feb,#3fb950);width:0;transition:width .3s}
+.steps{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0}
+.steps span{font-size:11.5px;padding:2px 8px;border-radius:6px;background:var(--bg3);color:var(--dim);border:1px solid var(--ln)}
+.steps span.done{color:var(--ok);border-color:#1f6f3f}
+.steps span.running{color:#79b8ff;border-color:var(--acc);animation:pulse 1.4s infinite}
+@keyframes pulse{50%{opacity:.55}}
+pre{background:#0a0e13;border:1px solid var(--ln);border-radius:9px;padding:10px;font-size:11.5px;line-height:1.55;
+font-family:ui-monospace,Consolas,monospace;overflow:auto;max-height:340px;margin:0;white-space:pre-wrap;word-break:break-all}
+.hint{color:var(--dim);font-size:12px;margin:6px 0 12px}
+.row2{display:grid;grid-template-columns:1.2fr .8fr;gap:12px}
+@media(max-width:900px){.row2{grid-template-columns:1fr}}
+.sec{display:none}
+.sec.on{display:block}
+label.f{display:flex;align-items:center;gap:8px;margin:7px 0;font-size:13px}
+label.f span.n{width:132px;color:var(--dim);flex:none}
+label.f input[type=text],label.f input[type=number],label.f input[type=time]{flex:1;max-width:340px}
+.toast{position:fixed;right:16px;bottom:16px;background:var(--bg3);border:1px solid var(--acc);padding:10px 14px;border-radius:9px;
+font-size:13px;opacity:0;transform:translateY(8px);transition:.25s;z-index:99;max-width:420px}
+.toast.on{opacity:1;transform:none}
+.modal{position:fixed;inset:0;background:#000a;display:none;align-items:center;justify-content:center;z-index:80;padding:20px}
+.modal.on{display:flex}
+.modal .box{background:var(--bg2);border:1px solid var(--ln);border-radius:12px;max-width:900px;width:100%;max-height:86vh;display:flex;flex-direction:column}
+.modal .hd{padding:11px 14px;border-bottom:1px solid var(--ln);display:flex;align-items:center;gap:10px}
+.modal .bd{padding:12px 14px;overflow:auto}
+.modal .ft{padding:10px 14px;border-top:1px solid var(--ln);display:flex;gap:8px;justify-content:flex-end}
+a.dl{color:#79b8ff;text-decoration:none}
+a.dl:hover{text-decoration:underline}
+.kv{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.kv div{background:var(--bg3);border:1px solid var(--ln);border-radius:7px;padding:4px 10px;font-size:12px;color:var(--dim)}
+.kv div b{color:var(--tx);font-weight:600}
+</style>
+</head>
+<body>
+<header>
+  <h1>TVBox 数据源工坊<small>采集 · 探活 · 修复 · 自建仓</small></h1>
+  <nav>
+    <button data-t="ov" class="on">总览</button>
+    <button data-t="src">数据源</button>
+    <button data-t="chd">子仓</button>
+    <button data-t="site">站点库</button>
+    <button data-t="exp">自建仓</button>
+    <button data-t="log">日志</button>
+    <button data-t="set">设置</button>
+  </nav>
+  <div class="sp"></div>
+  <div class="bar">
+    <button class="act primary" id="btnDaily">▶ 跑全流程</button>
+    <button class="act" id="btnIngest">采集</button>
+    <button class="act" id="btnProbe">探活</button>
+    <button class="act" id="btnVerify">验证</button>
+    <button class="act" id="btnRepair">修死链</button>
+    <button class="act" id="btnExport">生成仓</button>
+  </div>
+</header>
+
+<main>
+  <!-- 总览 -->
+  <section class="sec on" id="sec-ov">
+    <div class="grid" id="kpi"></div>
+    <div class="row2">
+      <div class="card">
+        <b>当前任务</b>
+        <div id="taskBox"><span class="hint">空闲。点右上角「跑全流程」或单独跑某一步。</span></div>
+      </div>
+      <div class="card">
+        <b>状态分布</b>
+        <div id="dist" class="hint">—</div>
+      </div>
+    </div>
+    <div class="card" style="margin-top:12px">
+      <b>最近日志</b>
+      <pre id="ovLog" style="margin-top:8px">加载中…</pre>
+    </div>
+  </section>
+
+  <!-- 数据源 -->
+  <section class="sec" id="sec-src">
+    <div class="toolbar">
+      <input id="srcQ" placeholder="按名称/地址过滤" style="width:280px">
+      <button class="act" id="srcGo">查询</button>
+      <span class="hint" id="srcCnt"></span>
+    </div>
+    <table><thead><tr><th>#</th><th>名称</th><th>格式</th><th>家族</th><th>子仓</th><th>活</th><th>地址</th><th>入库时间</th></tr></thead>
+    <tbody id="srcBody"></tbody></table>
+  </section>
+
+  <!-- 子仓 -->
+  <section class="sec" id="sec-chd">
+    <div class="toolbar">
+      <input id="chdQ" placeholder="按仓名/地址过滤" style="width:260px">
+      <select id="chdSt"><option value="">全部状态</option><option>ACTIVE</option><option>DEAD</option><option>UNKNOWN</option><option>ARCHIVED</option></select>
+      <button class="act" id="chdGo">查询</button>
+      <span class="hint" id="chdCnt"></span>
+    </div>
+    <table><thead><tr><th>#</th><th>仓名</th><th>状态</th><th>站点</th><th>连续OK/失败</th><th>延迟</th><th>所属入口</th><th>地址</th><th>最近复检</th></tr></thead>
+    <tbody id="chdBody"></tbody></table>
+  </section>
+
+  <!-- 站点库 -->
+  <section class="sec" id="sec-site">
+    <div class="toolbar">
+      <input id="siteQ" placeholder="按名称/api 过滤" style="width:240px">
+      <select id="siteEng"><option value="">全部引擎</option><option>jar</option><option>js</option><option>py</option><option>cms</option><option>http</option><option>live</option></select>
+      <select id="siteVd"><option value="">全部判定</option><option>OK</option><option>WARN</option><option>FAIL</option><option>DEAD</option><option>UNKNOWN</option></select>
+      <button class="act" id="siteGo">查询</button>
+      <span class="hint" id="siteCnt"></span>
+    </div>
+    <table><thead><tr><th>#</th><th>名称</th><th>引擎</th><th>判定</th><th>type</th><th>api</th><th>ext</th><th>载体</th></tr></thead>
+    <tbody id="siteBody"></tbody></table>
+  </section>
+
+  <!-- 自建仓 -->
+  <section class="sec" id="sec-exp">
+    <div class="toolbar">
+      <button class="act primary" id="btnBuild">重新生成</button>
+      <label class="f" style="margin:0"><span class="n" style="width:auto">每份站数</span><input type="number" id="shard" value="200" style="width:90px"></label>
+      <label class="f" style="margin:0"><input type="checkbox" id="full"> 全量（不切分）</label>
+      <span class="hint" id="expHint"></span>
+    </div>
+    <div class="card" style="margin-bottom:12px">
+      <b>产物目录</b><div class="mono" id="expDir" style="margin-top:4px">—</div>
+      <div class="kv" id="expKv"></div>
+      <div class="hint">上线三步：① 在设置里填「公网基址 public_base」（如 GitHub Pages 地址），或由 GitHub Actions 自动注入；② 把 dist\mine 挂到该地址；③ 电视里填 multi.json 的地址。云端每月自动更新见仓库 .github\workflows\recheck.yml。</div>
+    </div>
+    <table><thead><tr><th>文件</th><th>站点数</th><th>大小</th><th>操作</th></tr></thead><tbody id="expBody"></tbody></table>
+  </section>
+
+  <!-- 日志 -->
+  <section class="sec" id="sec-log">
+    <div class="toolbar"><button class="act" id="logGo">刷新</button><span class="hint">logs\hub-YYYY-MM-DD.log</span></div>
+    <pre id="logBox" style="max-height:70vh">—</pre>
+  </section>
+
+  <!-- 设置 -->
+  <section class="sec" id="sec-set">
+    <div class="card">
+      <b>运行参数</b>
+      <label class="f"><span class="n">每日执行时间</span><input type="time" id="s_daily"></label>
+      <label class="f"><span class="n">并发数</span><input type="number" id="s_conc" min="4" max="128"></label>
+      <label class="f"><span class="n">超时(秒)</span><input type="number" id="s_timeout" min="3" max="60"></label>
+      <label class="f"><span class="n">每份站数上限</span><input type="number" id="s_shard" min="50" max="1000"></label>
+      <label class="f"><span class="n">最多输出份数（0=不限）</span><input type="number" id="s_files" min="0" max="400"></label>
+      <label class="f"><span class="n">公网基址 public_base</span><input type="text" id="s_public" placeholder="https://user.github.io/repo/"></label>
+      <label class="f"><span class="n">自动修复死链</span><input type="checkbox" id="s_repair"></label>
+      <label class="f"><span class="n">死仓自动归档（连续 N 轮 DEAD 后不再探活/导出）</span><input type="checkbox" id="s_deadarc"></label>
+      <label class="f"><span class="n">归档阈值 N 轮</span><input type="number" id="s_deadrounds" min="2" max="20"></label>
+      <label class="f"><span class="n">深挖入口（把活跃多仓再当下层入口抓）</span><input type="checkbox" id="s_deep"></label>
+      <label class="f"><span class="n">每日全量导出</span><input type="checkbox" id="s_full"></label>
+      <label class="f"><span class="n">界面端口</span><input type="number" id="s_port"></label>
+      <label class="f"><span class="n">数据库</span><input type="text" id="s_db" readonly></label>
+    </div>
+    <div class="card" style="margin-top:12px">
+      <b>采集入口清单（每行 <span class="mono">地址|名称</span>）</b>
+      <textarea id="s_cand" style="width:100%;height:260px;margin-top:8px;background:var(--bg3);border:1px solid var(--ln);color:var(--tx);border-radius:8px;padding:10px;font:12px ui-monospace,Consolas,monospace"></textarea>
+    </div>
+    <div class="toolbar" style="margin-top:12px"><button class="act primary" id="btnSave">保存设置</button><button class="act" id="btnUnarchive">恢复全部归档</button><span class="hint">保存后立即生效；每日时间改动下个自然日生效。</span></div>
+  </section>
+</main>
+
+<div class="toast" id="toast"></div>
+<div class="modal" id="modal"><div class="box">
+  <div class="hd"><b id="mTitle">预览</b><div class="sp" style="flex:1"></div><button class="act" id="mClose">关闭</button></div>
+  <div class="bd"><div class="kv" id="mKv"></div><pre id="mBody"></pre></div>
+  <div class="ft"><a class="dl" id="mDl" href="#" target="_blank">下载该文件</a></div>
+</div></div>
+
+<script>
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+let curTab='ov', timer=null;
+
+function toast(s,ms){const t=$('#toast');t.textContent=s;t.classList.add('on');clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove('on'),ms||2600);}
+async function api(p,opt){const r=await fetch(p,opt);const j=await r.json().catch(()=>({ok:false,error:'bad json'}));if(!j.ok&&j.error)toast(j.error);return j;}
+const fmt=n=>(n==null?'—':Number(n).toLocaleString());
+
+$$('nav button').forEach(b=>b.onclick=()=>{
+  curTab=b.dataset.t;
+  $$('nav button').forEach(x=>x.classList.toggle('on',x===b));
+  $$('.sec').forEach(s=>s.classList.toggle('on',s.id==='sec-'+curTab));
+  if(curTab==='src')loadSrc(); if(curTab==='chd')loadChd(); if(curTab==='site')loadSite();
+  if(curTab==='exp')loadExp(); if(curTab==='log')loadLog(); if(curTab==='set')fillSet();
+});
+
+function tag(v){
+  const m={ACTIVE:'t-ok',OK:'t-ok',WARN:'t-warn',DEGRADED:'t-warn',DEAD:'t-bad',FAIL:'t-bad',UNKNOWN:'t-dim'};
+  return `<span class="tag ${m[v]||'t-dim'}">${v||'—'}</span>`;
+}
+
+async function loadOv(){
+  const j=await api('/api/overview'); if(!j.ok)return;
+  const s=j.stats;
+  $('#kpi').innerHTML=[
+    ['入口 source',s.source,`家族 ${Object.keys(s.source_family||{}).length} 类`],
+    ['子仓 child',s.child,`ACTIVE ${fmt(s.child_active)} · DEAD ${fmt(s.child_dead)} · 归档 ${fmt(s.child_archived)} · UNKNOWN ${fmt(s.child_unknown)}`],
+    ['站点 site',s.site,`关联 ${fmt(s.link)} 条`],
+    ['校验通过',s.site_ok,'载体法（jar可下载+类存在）'],
+    ['cms 活站',s.cms_active,'直接返回 JSON 列表'],
+    ['复检记录',s.checks,s.last_check||'—'],
+  ].map(([a,b,c])=>`<div class="card"><b>${a}</b><div class="k">${fmt(b)}</div><div class="s">${c||''}</div></div>`).join('');
+  const eng=s.engine||{}, vd=s.verdict||{};
+  $('#dist').innerHTML='<div class="kv">'+Object.entries(eng).map(([k,v])=>`<div>${k} <b>${fmt(v)}</b></div>`).join('')
+    +'</div><div class="kv">'+Object.entries(vd).map(([k,v])=>`<div>${k} <b>${fmt(v)}</b></div>`).join('')+'</div>';
+  renderTask(j.task);
+  if(j.interrupted) toast(j.interrupted,5000);
+}
+
+function renderTask(t){
+  const box=$('#taskBox');
+  if(!t){box.innerHTML='<span class="hint">空闲。</span>';return;}
+  const pct=t.total?Math.round(t.done*100/t.total):(t.state==='running'?8:(t.state==='done'?100:100));
+  const steps=(t.steps||[]).map(s=>`<span class="${s.state}">${s.name}</span>`).join('');
+  box.innerHTML=`
+    <div class="kv"><div>${t.title} <b>${t.state==='running'?'运行中':t.state==='done'?'完成':'失败'}</b></div><div>开始 ${t.started}</div>${t.finished?`<div>结束 ${t.finished}</div>`:''}</div>
+    <div class="prog"><i style="width:${pct}%"></i></div>
+    <div class="hint">${t.msg||''}${t.total?` （${t.done}/${t.total}）`:''}</div>
+    <div class="steps">${steps}</div>
+    ${t.error?`<div class="tag t-bad">${t.error}</div>`:''}
+    <pre style="max-height:190px">${(t.logs||[]).slice(-12).join('\n')||'…'}</pre>`;
+  if(t.state==='running'){ if(!timer) timer=setTimeout(()=>{timer=null;loadOv();},1400); }
+  else setBtns(false);
+}
+function setBtns(dis){$$('header .act').forEach(b=>b.disabled=dis);}
+
+async function run(kind){
+  const j=await api('/api/run',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({kind})});
+  if(j.ok){toast('已开始：'+kind);setBtns(true);loadOv();}else{toast(j.error||'启动失败');}
+}
+$('#btnDaily').onclick=()=>run('daily');
+$('#btnIngest').onclick=()=>run('ingest');
+$('#btnProbe').onclick=()=>run('probe');
+$('#btnVerify').onclick=()=>run('verify');
+$('#btnRepair').onclick=()=>run('repair');
+$('#btnExport').onclick=()=>run('export');
+
+// 数据源
+async function loadSrc(){
+  const q=encodeURIComponent($('#srcQ').value.trim());
+  const j=await api('/api/sources?limit=300&q='+q); if(!j.ok)return;
+  $('#srcCnt').textContent=`${j.rows.length} 条`;
+  $('#srcBody').innerHTML=j.rows.map((r,i)=>`<tr>
+    <td>${r.id}</td><td>${r.label||''}</td><td><span class="tag t-acc">${r.fmt||''}</span></td>
+    <td>${r.family||''}</td><td>${r.child_n}</td><td>${r.child_ok}</td>
+    <td class="mono">${r.url}</td><td class="mono">${r.created_at||''}</td></tr>`).join('');
+}
+$('#srcGo').onclick=loadSrc; $('#srcQ').onkeydown=e=>{if(e.key==='Enter')loadSrc();};
+
+// 子仓
+async function loadChd(){
+  const q=encodeURIComponent($('#chdQ').value.trim()), st=$('#chdSt').value;
+  const j=await api(`/api/children?limit=400&q=${q}&status=${st}`); if(!j.ok)return;
+  $('#chdCnt').textContent=`${j.rows.length} 条`;
+  $('#chdBody').innerHTML=j.rows.map(r=>`<tr>
+    <td>${r.id}</td><td>${r.name||''}</td><td>${tag(r.status)}</td><td>${r.sites_n||0}</td>
+    <td class="mono">${r.ok_streak||0} / ${r.fail_streak||0}</td><td>${r.latency_ms||'—'}</td>
+    <td>${r.label||''}</td><td class="mono">${r.url}</td><td class="mono">${r.last_check||'—'}</td></tr>`).join('');
+}
+$('#chdGo').onclick=loadChd; $('#chdSt').onchange=loadChd;
+$('#chdQ').onkeydown=e=>{if(e.key==='Enter')loadChd();};
+
+// 站点
+async function loadSite(){
+  const q=encodeURIComponent($('#siteQ').value.trim()), e=$('#siteEng').value, v=$('#siteVd').value;
+  const j=await api(`/api/sites?limit=400&q=${q}&engine=${e}&verdict=${v}`); if(!j.ok)return;
+  $('#siteCnt').textContent=`${j.rows.length} 条`;
+  $('#siteBody').innerHTML=j.rows.map(r=>`<tr>
+    <td>${r.id}</td><td>${r.name||''}</td><td><span class="tag t-dim">${r.engine}</span></td>
+    <td>${tag(r.verdict||'UNKNOWN')}</td><td>${r.type}</td>
+    <td class="mono">${(r.api||'').slice(0,80)}</td><td class="mono">${(r.ext||'').slice(0,50)}</td>
+    <td class="mono">${(r.carrier||'').slice(0,42)}</td></tr>`).join('');
+}
+$('#siteGo').onclick=loadSite; $('#siteEng').onchange=loadSite; $('#siteVd').onchange=loadSite;
+$('#siteQ').onkeydown=e=>{if(e.key==='Enter')loadSite();};
+
+// 自建仓
+async function loadExp(){
+  const j=await api('/api/files'); if(!j.ok)return;
+  $('#expDir').textContent=j.dir;
+  const idx=j.index||{};
+  $('#expKv').innerHTML=`<div>生成时间 <b>${idx.generated_at||'—'}</b></div><div>单仓文件 <b>${(idx.files||[]).length}</b></div>
+    <div>站点合计 <b>${fmt(idx.total_sites||0)}</b></div><div>切分 <b>${idx.shard||200}/份</b></div>`;
+  $('#shard').value=idx.shard||200; $('#full').checked=!!idx.full;
+  $('#expBody').innerHTML=j.files.map(f=>`<tr>
+    <td class="mono">${f.name}</td><td>${(idx.files||[]).find(x=>x.file===f.name)?.sites??'—'}</td>
+    <td>${(f.size/1024).toFixed(1)} KB</td>
+    <td><a class="dl" href="/api/file?name=${encodeURIComponent(f.name)}" target="_blank">下载</a>
+      &nbsp;<a class="dl" href="#" onclick="prev('${f.name}');return false;">预览</a></td></tr>`).join('');
+}
+$('#btnBuild').onclick=async()=>{
+  const shard=Number($('#shard').value||200), full=$('#full').checked;
+  const j=await api('/api/run',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({kind:'export'})});
+  if(j.ok){toast(`已开始生成（${full?'全量':'切分 '+shard}）`);setBtns(true);setTimeout(()=>{loadExp();loadOv();},2500);}
+};
+async function prev(name){
+  const j=await api('/api/preview?name='+encodeURIComponent(name)); if(!j.ok)return;
+  $('#mTitle').textContent=name;
+  $('#mDl').href='/api/file?name='+encodeURIComponent(name);
+  $('#mKv').innerHTML=`<div>站点 <b>${j.count||(j.urls||[]).length}</b></div>${j.spider?`<div>spider <b class="mono">${j.spider}</b></div>`:''}`;
+  $('#mBody').textContent=JSON.stringify(j.urls?{urls:j.urls.slice(0,20)}:{spider:j.spider,sites:j.sites},null,1);
+  $('#modal').classList.add('on');
+}
+$('#mClose').onclick=()=>$('#modal').classList.remove('on');
+
+// 日志
+async function loadLog(){
+  const j=await api('/api/logs?limit=400'); if(!j.ok)return;
+  $('#logBox').textContent=(j.lines||[]).join('\n')||'（还没有日志）';
+  $('#logBox').scrollTop=$('#logBox').scrollHeight;
+}
+$('#logGo').onclick=loadLog;
+
+// 设置
+async function fillSet(){
+  const j=await api('/api/settings'); if(!j.ok)return;
+  const s=j.settings;
+  $('#s_daily').value=s.daily_time; $('#s_conc').value=s.conc; $('#s_timeout').value=s.timeout;
+  $('#s_shard').value=s.shard; $('#s_files').value=s.max_files; $('#s_public').value=s.public_base||''; $('#s_repair').checked=!!s.repair;
+  $('#s_full').checked=!!s.full_export; $('#s_port').value=s.port; $('#s_db').value=s.db;
+  $('#s_deadarc').checked=s.dead_archive!==false; $('#s_deadrounds').value=s.dead_rounds||5;
+  $('#s_deep').checked=s.deep_ingest!==false;
+  $('#s_cand').value=(s.candidates||[]).join('\n');
+}
+$('#btnUnarchive').onclick=async()=>{
+  const j=await api('/api/run',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({kind:'unarchive'})});
+  if(j.ok){toast('已恢复 '+j.restored+' 个归档仓');loadOv();}
+};
+$('#btnSave').onclick=async()=>{
+  const body={
+    daily_time:$('#s_daily').value||'12:10',
+    conc:Number($('#s_conc').value||32), timeout:Number($('#s_timeout').value||12),
+    shard:Number($('#s_shard').value||200), max_files:Number($('#s_files').value||0),
+    public_base:$('#s_public').value.trim(),
+    repair:$('#s_repair').checked, full_export:$('#s_full').checked,
+    dead_archive:$('#s_deadarc').checked, dead_rounds:Number($('#s_deadrounds').value||5),
+    deep_ingest:$('#s_deep').checked,
+    port:Number($('#s_port').value||8809),
+    candidates:$('#s_cand').value.split('\n').map(x=>x.trim()).filter(Boolean),
+  };
+  const j=await api('/api/settings',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});
+  if(j.ok) toast('已保存');
+};
+
+loadOv(); setInterval(()=>{ if(curTab==='ov') loadOv(); },5000);
+</script>
+</body>
+</html>

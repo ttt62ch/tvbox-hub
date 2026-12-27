@@ -1,0 +1,29 @@
+{
+ "spider": "img+https://ncstatic-file.clewm.net/rsrc/2026/1224/23/1fe47d7844b64189bbf88ccaf3cc2254.png",
+ "sites": [
+  {
+   "key": "csp_PanWebShare",
+   "name": "仅限测试用",
+   "type": 3,
+   "api": "csp_PanWebShare",
+   "ext": "{\"site\": [\"https://ogkk.nxog.eu.org\"]}"
+  },
+  {
+   "key": "csp_PanWebShare_2",
+   "name": "谨防上当受骗",
+   "type": 3,
+   "api": "csp_PanWebShare",
+   "ext": "{\"site\": [\"https://woog.nxog.eu.org\"]}"
+  },
+  {
+   "key": "csp_Market",
+   "name": "🛒本地包更新",
+   "type": 3,
+   "api": "csp_Market",
+   "ext": "https://xn--tkh-mf3g9f.v.nxog.top/zm/sd?b=欧歌tkh",
+   "searchable": 0,
+   "quickSearch": 0
+  }
+ ],
+ "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"
+}

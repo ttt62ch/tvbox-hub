@@ -1,0 +1,1076 @@
+{
+  "id": "ev_0dbd9b1304e41651018b05033a4208699d51aad9cc779e02fd251698d46c94de",
+  "subject": {
+    "kind": "apk",
+    "sha256": "2d6712d1004b94816eaa27a0ba18417ddede897e963e7d3b20095f31c2914d25",
+    "name": "影视仓 6.2.8-电视版-64位.apk"
+  },
+  "operation": "android_package_show",
+  "params": {
+    "include_manifest_xml": true,
+    "path": "D:\\PPT\\TV点播软件\\播放器\\影视仓 6.2.8-电视版-64位.apk"
+  },
+  "result": {
+    "assets": 71,
+    "dex": [
+      {
+        "bytes": 10380,
+        "checksum_ok": true,
+        "classes": 8,
+        "fields": 6,
+        "methods": 98,
+        "name": "classes.dex",
+        "sha256": "3d059141743d0a502a00eeb2fc97e06a7f494257c5ab53f4e8cce7e97eb60a73",
+        "strings": 196,
+        "version": "035"
+      },
+      {
+        "bytes": 9528124,
+        "checksum_ok": true,
+        "classes": 7248,
+        "fields": 37493,
+        "methods": 65478,
+        "name": "classes2.dex",
+        "sha256": "2a71c16da1010bd40d85c96cb2741ee8cd8e078ae89e24a1422c2de6187c9048",
+        "strings": 62517,
+        "version": "035"
+      },
+      {
+        "bytes": 7393288,
+        "checksum_ok": true,
+        "classes": 6096,
+        "fields": 39624,
+        "methods": 47217,
+        "name": "classes3.dex",
+        "sha256": "3868cfb7b5520da9c7738618500f74f88f20e7dd985489f69e9e7fa5a789cdac",
+        "strings": 49531,
+        "version": "035"
+      },
+      {
+        "bytes": 4881640,
+        "checksum_ok": true,
+        "classes": 4519,
+        "fields": 24568,
+        "methods": 31382,
+        "name": "classes4.dex",
+        "sha256": "41fb6b7bb17d1e3c4bb154fea8d7a258de8606a59ad97f6f5c230175ecbf3c9a",
+        "strings": 31619,
+        "version": "035"
+      }
+    ],
+    "entries": 1770,
+    "has_resources_arsc": true,
+    "manifest": {
+      "application": {
+        "allow_backup": true,
+        "debuggable": null,
+        "enabled": null,
+        "extract_native_libs": true,
+        "label": "影视仓",
+        "name": "com.github.tvbox.osc.shel.app",
+        "network_security_config": "@0x7f140001",
+        "permission": null,
+        "test_only": null,
+        "uses_cleartext_traffic": null
+      },
+      "components": [
+        {
+          "authorities": null,
+          "enabled": true,
+          "exported": true,
+          "exported_attribute": true,
+          "intent_filters": [
+            {
+              "actions": [
+                "android.intent.action.MAIN"
+              ],
+              "categories": [
+                "android.intent.category.LAUNCHER",
+                "android.intent.category.LEANBACK_LAUNCHER"
+              ],
+              "data": []
+            }
+          ],
+          "kind": "activity",
+          "name": "com.github.tvbox.osc.ui.activity.HomeActivity",
+          "permission": null,
+          "read_permission": null,
+          "write_permission": null
+        },
+        {
+          "authorities": null,
+          "enabled": null,
+          "exported": false,
+          "exported_attribute": null,
+          "intent_filters": [],
+          "kind": "activity",
+          "name": "com.github.tvbox.osc.ui.activity.LivePlayActivity",
+          "permission": null,
+          "read_permission": null,
+          "write_permission": null
+        },
+        {
+          "authorities": null,
+          "enabled": null,
+          "exported": false,
+          "exported_attribute": null,
+          "intent_filters": [],
+          "kind": "activity",
+          "name": "com.github.tvbox.osc.ui.activity.DetailActivity",
+          "permission": null,
+          "read_permission": null,
+          "write_permission": null
+        },
+        {
+          "authorities": null,
+          "enabled": null,
+          "exported": false,
+          "exported_attribute": null,
+          "intent_filters": [],
+          "kind": "activity",
+          "name": "com.github.tvbox.osc.ui.activity.PushDetailActivity",
+          "permission": null,
+          "read_permission": null,
+          "write_permission": null
+        },
+        {
+          "authorities": null,
+          "enabled": null,
+          "exported": false,
+          "exported_attribute": null,
+          "intent_filters": [],
+          "kind": "activity",
+          "name": "com.github.tvbox.osc.ui.activity.PlayActivity",
+          "permission": null,
+          "read_permission": null,
+          "write_permission": null
+        },
+        {
+          "authorities": null,
+          "enabled": null,
+          "exported": false,
+          "exported_attribute": null,
+          "intent_filters": [],
+          "kind": "activity",
+          "name": "com.github.tvbox.osc.ui.activity.PushActivity",
+          "permission": null,
+          "read_permission": null,
+          "write_permission": null
+        },
+        {
+          "authorities": null,
+          "enabled": null,
+          "exported": false,
+          "exported_attribute": null,
+          "intent_filters": [],
+          "kind": "activity",
+          "name": "com.github.tvbox.osc.ui.activity.SearchActivity",
+          "permission": null,
+          "read_permission": null,
+          "write_permission": null
+        },
+        {
+          "authorities": null,
+          "enabled": null,
+          "exported": false,
+          "exported_attribute": null,
+          "intent_filters": [],
+          "kind": "activity",
+          "name": "com.github.tvbox.osc.ui.activity.FastSearchActivity",
+          "permission": null,
+          "read_permission": null,
+          "write_permission": null
+        },
+        {
+          "authorities": null,
+          "enabled": null,
+          "exported": false,
+          "exported_attribute": null,
+          "intent_filters": [],
+          "kind": "activity",
+          "name": "com.github.tvbox.osc.ui.activity.SettingActivity",
+          "permission": null,
+          "read_permission": null,
+          "write_permission": null
+        },
+        {
+          "authorities": null,
+          "enabled": null,
+          "exported": false,
+          "exported_attribute": null,
+          "intent_filters": [],
+          "kind": "activity",
+          "name": "com.github.tvbox.osc.ui.activity.HistoryActivity",
+          "permission": null,
+          "read_permission": null,
+          "write_permission": null
+        },
+        {
+          "authorities": null,
+          "enabled": null,
+          "exported": false,
+          "exported_attribute": null,
+          "intent_filters": [],
+          "kind": "activity",
+          "name": "com.github.tvbox.osc.ui.activity.CollectActivity",
+          "permission": null,
+          "read_permission": null,
+          "write_permission": null
+        },
+        {
+          "authorities": null,
+          "enabled": null,
+          "exported": false,
+          "exported_attribute": null,
+          "intent_filters": [],
+          "kind": "activity",
+          "name": "com.github.tvbox.osc.ui.activity.DriveActivity",
+          "permission": null,
+          "read_permission": null,
+          "write_permission": null
+        },
+        {
+          "authorities": null,
+          "enabled": null,
+          "exported": false,
+          "exported_attribute": null,
+          "intent_filters": [],
+          "kind": "activity",
+          "name": "com.github.tvbox.osc.ui.activity.BackUpActivity",
+          "permission": null,
+          "read_permission": null,
+          "write_permission": null
+        },
+        {
+          "authorities": null,
+          "enabled": null,
+          "exported": false,
+          "exported_attribute": null,
+          "intent_filters": [],
+          "kind": "activity",
+          "name": "com.github.CrashActivity",
+          "permission": null,
+          "read_permission": null,
+          "write_permission": null
+        },
+        {
+          "authorities": null,
+          "enabled": null,
+          "exported": false,
+          "exported_attribute": null,
+          "intent_filters": [],
+          "kind": "activity",
+          "name": "com.github.tvbox.osc.ui.activity.H5Activity",
+          "permission": null,
+          "read_permission": null,
+          "write_permission": null
+        },
+        {
+          "authorities": null,
+          "enabled": null,
+          "exported": false,
+          "exported_attribute": null,
+          "intent_filters": [],
+          "kind": "activity",
+          "name": "com.github.tvbox.osc.ui.activity.NetDiscDownloadActivity",
+          "permission": null,
+          "read_permission": null,
+          "write_permission": null
+        },
+        {
+          "authorities": null,
+          "enabled": null,
+          "exported": false,
+          "exported_attribute": false,
+          "intent_filters": [
+            {
+              "actions": [
+                "com.geniusgithub.start.engine",
+                "com.geniusgithub.restart.engine"
+              ],
+              "categories": [],
+              "data": []
+            }
+          ],
+          "kind": "service",
+          "name": "com.pngcui.skyworth.dlna.service.MediaRenderService",
+          "permission": null,
+          "read_permission": null,
+          "write_permission": null
+        },
+        {
+          "authorities": null,
+          "enabled": null,
+          "exported": true,
+          "exported_attribute": true,
+          "intent_filters": [
+            {
+              "actions": [
+                "android.content.movie.search.Action"
+              ],
+              "categories": [],
+              "data": []
+            }
+          ],
+          "kind": "receiver",
+          "name": "com.github.tvbox.osc.receiver.SearchReceiver",
+          "permission": null,
+          "read_permission": null,
+          "write_permission": null
+        },
+        {
+          "authorities": null,
+          "enabled": null,
+          "exported": true,
+          "exported_attribute": true,
+          "intent_filters": [
+            {
+              "actions": [
+                "android.intent.action.BOOT_COMPLETED"
+              ],
+              "categories": [],
+              "data": []
+            }
+          ],
+          "kind": "receiver",
+          "name": "com.github.tvbox.osc.receiver.BootCompleteReceiver",
+          "permission": null,
+          "read_permission": null,
+          "write_permission": null
+        },
+        {
+          "authorities": null,
+          "enabled": null,
+          "exported": true,
+          "exported_attribute": true,
+          "intent_filters": [
+            {
+              "actions": [
+                "android.content.movie.custom.web.Action"
+              ],
+              "categories": [],
+              "data": []
+            }
+          ],
+          "kind": "receiver",
+          "name": "com.github.tvbox.osc.receiver.CustomWebReceiver",
+          "permission": null,
+          "read_permission": null,
+          "write_permission": null
+        },
+        {
+          "authorities": "com.huawei.himovceie.fileprovider",
+          "enabled": null,
+          "exported": false,
+          "exported_attribute": false,
+          "intent_filters": [],
+          "kind": "provider",
+          "name": "androidx.core.content.FileProvider",
+          "permission": null,
+          "read_permission": null,
+          "write_permission": null
+        },
+        {
+          "authorities": null,
+          "enabled": null,
+          "exported": false,
+          "exported_attribute": false,
+          "intent_filters": [],
+          "kind": "service",
+          "name": "com.forcetech.service.P2PService",
+          "permission": null,
+          "read_permission": null,
+          "write_permission": null
+        },
+        {
+          "authorities": null,
+          "enabled": null,
+          "exported": false,
+          "exported_attribute": false,
+          "intent_filters": [],
+          "kind": "service",
+          "name": "com.forcetech.service.P3PService",
+          "permission": null,
+          "read_permission": null,
+          "write_permission": null
+        },
+        {
+          "authorities": null,
+          "enabled": null,
+          "exported": false,
+          "exported_attribute": false,
+          "intent_filters": [],
+          "kind": "service",
+          "name": "com.forcetech.service.P4PService",
+          "permission": null,
+          "read_permission": null,
+          "write_permission": null
+        },
+        {
+          "authorities": null,
+          "enabled": null,
+          "exported": false,
+          "exported_attribute": false,
+          "intent_filters": [],
+          "kind": "service",
+          "name": "com.forcetech.service.P5PService",
+          "permission": null,
+          "read_permission": null,
+          "write_permission": null
+        },
+        {
+          "authorities": null,
+          "enabled": null,
+          "exported": false,
+          "exported_attribute": false,
+          "intent_filters": [],
+          "kind": "service",
+          "name": "com.forcetech.service.P6PService",
+          "permission": null,
+          "read_permission": null,
+          "write_permission": null
+        },
+        {
+          "authorities": null,
+          "enabled": null,
+          "exported": false,
+          "exported_attribute": false,
+          "intent_filters": [],
+          "kind": "service",
+          "name": "com.forcetech.service.P7PService",
+          "permission": null,
+          "read_permission": null,
+          "write_permission": null
+        },
+        {
+          "authorities": null,
+          "enabled": null,
+          "exported": false,
+          "exported_attribute": false,
+          "intent_filters": [],
+          "kind": "service",
+          "name": "com.forcetech.service.P8PService",
+          "permission": null,
+          "read_permission": null,
+          "write_permission": null
+        },
+        {
+          "authorities": null,
+          "enabled": null,
+          "exported": false,
+          "exported_attribute": false,
+          "intent_filters": [],
+          "kind": "service",
+          "name": "com.forcetech.service.P9PService",
+          "permission": null,
+          "read_permission": null,
+          "write_permission": null
+        },
+        {
+          "authorities": null,
+          "enabled": null,
+          "exported": false,
+          "exported_attribute": false,
+          "intent_filters": [],
+          "kind": "service",
+          "name": "com.gsoft.mitv.MainActivity",
+          "permission": null,
+          "read_permission": null,
+          "write_permission": null
+        },
+        {
+          "authorities": null,
+          "enabled": null,
+          "exported": false,
+          "exported_attribute": false,
+          "intent_filters": [],
+          "kind": "activity",
+          "name": "com.blankj.utilcode.util.UtilsTransActivity4MainProcess",
+          "permission": null,
+          "read_permission": null,
+          "write_permission": null
+        },
+        {
+          "authorities": null,
+          "enabled": null,
+          "exported": false,
+          "exported_attribute": false,
+          "intent_filters": [],
+          "kind": "activity",
+          "name": "com.blankj.utilcode.util.UtilsTransActivity",
+          "permission": null,
+          "read_permission": null,
+          "write_permission": null
+        },
+        {
+          "authorities": "com.huawei.himovceie.utilcode.fileprovider",
+          "enabled": null,
+          "exported": false,
+          "exported_attribute": false,
+          "intent_filters": [],
+          "kind": "provider",
+          "name": "com.blankj.utilcode.util.UtilsFileProvider",
+          "permission": null,
+          "read_permission": null,
+          "write_permission": null
+        },
+        {
+          "authorities": null,
+          "enabled": null,
+          "exported": false,
+          "exported_attribute": false,
+          "intent_filters": [
+            {
+              "actions": [
+                "com.huawei.himovceie.messenger"
+              ],
+              "categories": [],
+              "data": []
+            }
+          ],
+          "kind": "service",
+          "name": "com.blankj.utilcode.util.MessengerUtils$ServerService",
+          "permission": null,
+          "read_permission": null,
+          "write_permission": null
+        },
+        {
+          "authorities": "com.huawei.himovceie.androidx-startup",
+          "enabled": null,
+          "exported": false,
+          "exported_attribute": false,
+          "intent_filters": [],
+          "kind": "provider",
+          "name": "androidx.startup.InitializationProvider",
+          "permission": null,
+          "read_permission": null,
+          "write_permission": null
+        },
+        {
+          "authorities": null,
+          "enabled": null,
+          "exported": false,
+          "exported_attribute": false,
+          "intent_filters": [],
+          "kind": "service",
+          "name": "androidx.room.MultiInstanceInvalidationService",
+          "permission": null,
+          "read_permission": null,
+          "write_permission": null
+        },
+        {
+          "authorities": null,
+          "enabled": true,
+          "exported": true,
+          "exported_attribute": true,
+          "intent_filters": [
+            {
+              "actions": [
+                "androidx.profileinstaller.action.INSTALL_PROFILE"
+              ],
+              "categories": [],
+              "data": []
+            },
+            {
+              "actions": [
+                "androidx.profileinstaller.action.SKIP_FILE"
+              ],
+              "categories": [],
+              "data": []
+            },
+            {
+              "actions": [
+                "androidx.profileinstaller.action.SAVE_PROFILE"
+              ],
+              "categories": [],
+              "data": []
+            },
+            {
+              "actions": [
+                "androidx.profileinstaller.action.BENCHMARK_OPERATION"
+              ],
+              "categories": [],
+              "data": []
+            }
+          ],
+          "kind": "receiver",
+          "name": "androidx.profileinstaller.ProfileInstallReceiver",
+          "permission": "android.permission.DUMP",
+          "read_permission": null,
+          "write_permission": null
+        },
+        {
+          "authorities": "com.huawei.himovceie.autosize-init-provider",
+          "enabled": null,
+          "exported": false,
+          "exported_attribute": false,
+          "intent_filters": [],
+          "kind": "provider",
+          "name": "me.jessyan.autosize.InitProvider",
+          "permission": null,
+          "read_permission": null,
+          "write_permission": null
+        },
+        {
+          "authorities": null,
+          "enabled": null,
+          "exported": false,
+          "exported_attribute": false,
+          "intent_filters": [],
+          "kind": "service",
+          "name": "com.tvbus.engine.TVService",
+          "permission": null,
+          "read_permission": null,
+          "write_permission": null
+        },
+        {
+          "authorities": "com.github.razerdp.com.huawei.himovceie.BasePopupInitializer",
+          "enabled": null,
+          "exported": false,
+          "exported_attribute": false,
+          "intent_filters": [],
+          "kind": "provider",
+          "name": "razerdp.basepopup.BasePopupInitializer",
+          "permission": null,
+          "read_permission": null,
+          "write_permission": null
+        },
+        {
+          "authorities": null,
+          "enabled": null,
+          "exported": false,
+          "exported_attribute": null,
+          "intent_filters": [],
+          "kind": "activity",
+          "name": "com.obsez.android.lib.filechooser.permissions.PermissionActivity",
+          "permission": null,
+          "read_permission": null,
+          "write_permission": null
+        }
+      ],
+      "declared_permissions": [
+        {
+          "name": "com.huawei.himovceie.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+          "protection_level": "0x2"
+        }
+      ],
+      "max_sdk": null,
+      "min_sdk": "23",
+      "package": "com.huawei.himovceie",
+      "target_sdk": "28",
+      "uses_features": [
+        "android.software.leanback",
+        "android.hardware.touchscreen"
+      ],
+      "uses_libraries": [
+        "org.apache.http.legacy"
+      ],
+      "uses_permissions": [
+        "android.permission.INTERNET",
+        "android.permission.ACCESS_NETWORK_STATE",
+        "android.permission.ACCESS_WIFI_STATE",
+        "android.permission.CHANGE_WIFI_MULTICAST_STATE",
+        "android.permission.KILL_BACKGROUND_PROCESSES",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.READ_MEDIA_IMAGES",
+        "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+        "android.permission.READ_MEDIA_VIDEO",
+        "android.permission.MANAGE_EXTERNAL_STORAGE",
+        "android.permission.READ_MEDIA_AUDIO",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.REQUEST_INSTALL_PACKAGES",
+        "android.permission.SYSTEM_ALERT_WINDOW",
+        "android.permission.SYSTEM_OVERLAY_WINDOW",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.FOREGROUND_SERVICE",
+        "android.permission.READ_PHONE_STATE",
+        "android.permission.WAKE_LOCK",
+        "android.permission.GET_TASKS",
+        "com.huawei.himovceie.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+        "android.permission.MOUNT_UNMOUNT_FILESYSTEMS"
+      ],
+      "version_code": "194",
+      "version_name": "6.2.8"
+    },
+    "manifest_xml": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<manifest xmlns:android=\"http://schemas.android.com/apk/res/android\" xmlns:uses-libraryandroid=\"http://schemas.android.com/apk/res-auto\" android:versionCode=\"194\" android:versionName=\"6.2.8\" android:targetSandboxVersion=\"1\" android:compileSdkVersion=\"35\" android:compileSdkVersionCodename=\"15\" package=\"com.huawei.himovceie\" platformBuildVersionCode=\"35\" platformBuildVersionName=\"15\">\n  <uses-sdk android:minSdkVersion=\"23\" android:targetSdkVersion=\"28\">\n  </uses-sdk>\n  <uses-feature android:name=\"android.software.leanback\" android:required=\"false\">\n  </uses-feature>\n  <uses-feature android:name=\"android.hardware.touchscreen\" android:required=\"false\">\n  </uses-feature>\n  <uses-permission android:name=\"android.permission.INTERNET\">\n  </uses-permission>\n  <uses-permission android:name=\"android.permission.ACCESS_NETWORK_STATE\">\n  </uses-permission>\n  <uses-permission android:name=\"android.permission.ACCESS_WIFI_STATE\">\n  </uses-permission>\n  <uses-permission android:name=\"android.permission.CHANGE_WIFI_MULTICAST_STATE\">\n  </uses-permission>\n  <uses-permission android:name=\"android.permission.KILL_BACKGROUND_PROCESSES\">\n  </uses-permission>\n  <uses-permission android:name=\"android.permission.READ_EXTERNAL_STORAGE\">\n  </uses-permission>\n  <uses-permission android:name=\"android.permission.READ_MEDIA_IMAGES\">\n  </uses-permission>\n  <uses-permission android:name=\"android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK\">\n  </uses-permission>\n  <uses-permission android:name=\"android.permission.READ_MEDIA_VIDEO\">\n  </uses-permission>\n  <uses-permission android:name=\"android.permission.MANAGE_EXTERNAL_STORAGE\">\n  </uses-permission>\n  <uses-permission android:name=\"android.permission.READ_MEDIA_AUDIO\">\n  </uses-permission>\n  <uses-permission android:name=\"android.permission.WRITE_EXTERNAL_STORAGE\">\n  </uses-permission>\n  <uses-permission android:name=\"android.permission.ACCESS_FINE_LOCATION\">\n  </uses-permission>\n  <uses-permission android:name=\"android.permission.REQUEST_INSTALL_PACKAGES\">\n  </uses-permission>\n  <uses-permission android:name=\"android.permission.SYSTEM_ALERT_WINDOW\">\n  </uses-permission>\n  <uses-permission android:name=\"android.permission.SYSTEM_OVERLAY_WINDOW\">\n  </uses-permission>\n  <uses-permission android:name=\"android.permission.RECORD_AUDIO\">\n  </uses-permission>\n  <uses-permission android:name=\"android.permission.FOREGROUND_SERVICE\">\n  </uses-permission>\n  <uses-permission android:name=\"android.permission.READ_PHONE_STATE\">\n  </uses-permission>\n  <uses-permission android:name=\"android.permission.WAKE_LOCK\">\n  </uses-permission>\n  <uses-permission android:name=\"android.permission.GET_TASKS\">\n  </uses-permission>\n  <queries>\n    <intent>\n      <action android:name=\"android.intent.action.MAIN\">\n      </action>\n    </intent>\n    <intent>\n      <action android:name=\"android.intent.action.VIEW\">\n      </action>\n    </intent>\n  </queries>\n  <permission android:name=\"com.huawei.himovceie.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION\" android:protectionLevel=\"0x2\">\n  </permission>\n  <uses-permission android:name=\"com.huawei.himovceie.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION\">\n  </uses-permission>\n  <uses-permission android:name=\"android.permission.MOUNT_UNMOUNT_FILESYSTEMS\">\n  </uses-permission>\n  <application android:theme=\"@0x7f12000d\" android:label=\"影视仓\" android:icon=\"@0x7f080079\" android:name=\"com.github.tvbox.osc.shel.app\" android:configChanges=\"0x4a0\" android:allowBackup=\"true\" android:hardwareAccelerated=\"true\" android:largeHeap=\"true\" android:supportsRtl=\"true\" android:banner=\"@0x7f080078\" android:extractNativeLibs=\"true\" android:networkSecurityConfig=\"@0x7f140001\" android:appComponentFactory=\"androidx.core.app.CoreComponentFactory\" android:requestLegacyExternalStorage=\"true\">\n    <activity android:name=\"com.github.tvbox.osc.ui.activity.HomeActivity\" android:enabled=\"true\" android:exported=\"true\" android:launchMode=\"1\" android:screenOrientation=\"6\">\n      <intent-filter>\n        <action android:name=\"android.intent.action.MAIN\">\n        </action>\n        <category android:name=\"android.intent.category.LAUNCHER\">\n        </category>\n        <category android:name=\"android.intent.category.LEANBACK_LAUNCHER\">\n        </category>\n      </intent-filter>\n    </activity>\n    <activity android:name=\"com.github.tvbox.osc.ui.activity.LivePlayActivity\" android:launchMode=\"2\" android:screenOrientation=\"6\">\n    </activity>\n    <activity android:name=\"com.github.tvbox.osc.ui.activity.DetailActivity\" android:launchMode=\"2\" android:screenOrientation=\"6\" android:configChanges=\"0x480\">\n    </activity>\n    <activity android:name=\"com.github.tvbox.osc.ui.activity.PushDetailActivity\" android:screenOrientation=\"6\" android:configChanges=\"0x480\">\n    </activity>\n    <activity android:name=\"com.github.tvbox.osc.ui.activity.PlayActivity\" android:launchMode=\"2\" android:screenOrientation=\"6\" android:configChanges=\"0x480\">\n    </activity>\n    <activity android:name=\"com.github.tvbox.osc.ui.activity.PushActivity\" android:screenOrientation=\"6\">\n    </activity>\n    <activity android:name=\"com.github.tvbox.osc.ui.activity.SearchActivity\" android:launchMode=\"2\" android:screenOrientation=\"6\">\n    </activity>\n    <activity android:name=\"com.github.tvbox.osc.ui.activity.FastSearchActivity\" android:launchMode=\"2\" android:screenOrientation=\"6\">\n    </activity>\n    <activity android:name=\"com.github.tvbox.osc.ui.activity.SettingActivity\" android:screenOrientation=\"6\">\n    </activity>\n    <activity android:name=\"com.github.tvbox.osc.ui.activity.HistoryActivity\" android:screenOrientation=\"6\">\n    </activity>\n    <activity android:name=\"com.github.tvbox.osc.ui.activity.CollectActivity\" android:screenOrientation=\"6\">\n    </activity>\n    <activity android:name=\"com.github.tvbox.osc.ui.activity.DriveActivity\" android:screenOrientation=\"6\" android:windowSoftInputMode=\"0x20\">\n    </activity>\n    <activity android:name=\"com.github.tvbox.osc.ui.activity.BackUpActivity\" android:screenOrientation=\"6\" android:windowSoftInputMode=\"0x20\">\n    </activity>\n    <activity android:name=\"com.github.CrashActivity\">\n    </activity>\n    <activity android:name=\"com.github.tvbox.osc.ui.activity.H5Activity\" android:screenOrientation=\"1\" android:configChanges=\"0x4a0\">\n    </activity>\n    <activity android:name=\"com.github.tvbox.osc.ui.activity.NetDiscDownloadActivity\" android:screenOrientation=\"0\">\n    </activity>\n    <service android:name=\"com.pngcui.skyworth.dlna.service.MediaRenderService\" android:exported=\"false\" android:foregroundServiceType=\"0x2\">\n      <intent-filter>\n        <action android:name=\"com.geniusgithub.start.engine\">\n        </action>\n        <action android:name=\"com.geniusgithub.restart.engine\">\n        </action>\n      </intent-filter>\n    </service>\n    <uses-library android:name=\"org.apache.http.legacy\" android:required=\"false\">\n    </uses-library>\n    <receiver android:name=\"com.github.tvbox.osc.receiver.SearchReceiver\" android:exported=\"true\">\n      <intent-filter>\n        <action android:name=\"android.content.movie.search.Action\">\n        </action>\n      </intent-filter>\n    </receiver>\n    <receiver android:name=\"com.github.tvbox.osc.receiver.BootCompleteReceiver\" android:exported=\"true\">\n      <intent-filter>\n        <action android:name=\"android.intent.action.BOOT_COMPLETED\">\n        </action>\n      </intent-filter>\n    </receiver>\n    <receiver android:name=\"com.github.tvbox.osc.receiver.CustomWebReceiver\" android:exported=\"true\">\n      <intent-filter>\n        <action android:name=\"android.content.movie.custom.web.Action\">\n        </action>\n      </intent-filter>\n    </receiver>\n    <provider android:name=\"androidx.core.content.FileProvider\" android:exported=\"false\" android:authorities=\"com.huawei.himovceie.fileprovider\" android:grantUriPermissions=\"true\">\n      <meta-data android:name=\"android.support.FILE_PROVIDER_PATHS\" android:resource=\"@0x7f140000\">\n      </meta-data>\n    </provider>\n    <meta-data android:name=\"design_width_in_dp\" android:value=\"1280\">\n    </meta-data>\n    <meta-data android:name=\"design_height_in_dp\" android:value=\"720\">\n    </meta-data>\n    <meta-data android:name=\"xwalk_enable_download_mode\" android:value=\"enable\">\n    </meta-data>\n    <meta-data android:name=\"xwalk_verify\" android:value=\"disable\">\n    </meta-data>\n    <service android:name=\"com.forcetech.service.P2PService\" android:exported=\"false\">\n    </service>\n    <service android:name=\"com.forcetech.service.P3PService\" android:exported=\"false\">\n    </service>\n    <service android:name=\"com.forcetech.service.P4PService\" android:exported=\"false\">\n    </service>\n    <service android:name=\"com.forcetech.service.P5PService\" android:exported=\"false\">\n    </service>\n    <service android:name=\"com.forcetech.service.P6PService\" android:exported=\"false\">\n    </service>\n    <service android:name=\"com.forcetech.service.P7PService\" android:exported=\"false\">\n    </service>\n    <service android:name=\"com.forcetech.service.P8PService\" android:exported=\"false\">\n    </service>\n    <service android:name=\"com.forcetech.service.P9PService\" android:exported=\"false\">\n    </service>\n    <service android:name=\"com.gsoft.mitv.MainActivity\" android:exported=\"false\">\n    </service>\n    <activity android:theme=\"@0x7f120000\" android:name=\"com.blankj.utilcode.util.UtilsTransActivity4MainProcess\" android:exported=\"false\" android:configChanges=\"0x4a0\" android:windowSoftInputMode=\"0x3\">\n    </activity>\n    <activity android:theme=\"@0x7f120000\" android:name=\"com.blankj.utilcode.util.UtilsTransActivity\" android:exported=\"false\" android:multiprocess=\"true\" android:configChanges=\"0x4a0\" android:windowSoftInputMode=\"0x3\">\n    </activity>\n    <provider android:name=\"com.blankj.utilcode.util.UtilsFileProvider\" android:exported=\"false\" android:authorities=\"com.huawei.himovceie.utilcode.fileprovider\" android:grantUriPermissions=\"true\">\n      <meta-data android:name=\"android.support.FILE_PROVIDER_PATHS\" android:resource=\"@0x7f140002\">\n      </meta-data>\n    </provider>\n    <service android:name=\"com.blankj.utilcode.util.MessengerUtils$ServerService\" android:exported=\"false\">\n      <intent-filter>\n        <action android:name=\"com.huawei.himovceie.messenger\">\n        </action>\n      </intent-filter>\n    </service>\n    <meta-data android:name=\"com.bumptech.glide.integration.okhttp3.OkHttpGlideModule\" android:value=\"GlideModule\">\n    </meta-data>\n    <provider android:name=\"androidx.startup.InitializationProvider\" android:exported=\"false\" android:authorities=\"com.huawei.himovceie.androidx-startup\">\n      <meta-data android:name=\"androidx.emoji2.text.EmojiCompatInitializer\" android:value=\"androidx.startup\">\n      </meta-data>\n      <meta-data android:name=\"androidx.lifecycle.ProcessLifecycleInitializer\" android:value=\"androidx.startup\">\n      </meta-data>\n      <meta-data android:name=\"androidx.profileinstaller.ProfileInstallerInitializer\" android:value=\"androidx.startup\">\n      </meta-data>\n    </provider>\n    <service android:name=\"androidx.room.MultiInstanceInvalidationService\" android:exported=\"false\" android:directBootAware=\"true\">\n    </service>\n    <receiver android:name=\"androidx.profileinstaller.ProfileInstallReceiver\" android:permission=\"android.permission.DUMP\" android:enabled=\"true\" android:exported=\"true\" android:directBootAware=\"false\">\n      <intent-filter>\n        <action android:name=\"androidx.profileinstaller.action.INSTALL_PROFILE\">\n        </action>\n      </intent-filter>\n      <intent-filter>\n        <action android:name=\"androidx.profileinstaller.action.SKIP_FILE\">\n        </action>\n      </intent-filter>\n      <intent-filter>\n        <action android:name=\"androidx.profileinstaller.action.SAVE_PROFILE\">\n        </action>\n      </intent-filter>\n      <intent-filter>\n        <action android:name=\"androidx.profileinstaller.action.BENCHMARK_OPERATION\">\n        </action>\n      </intent-filter>\n    </receiver>\n    <provider android:name=\"me.jessyan.autosize.InitProvider\" android:exported=\"false\" android:multiprocess=\"true\" android:authorities=\"com.huawei.himovceie.autosize-init-provider\">\n    </provider>\n    <service android:name=\"com.tvbus.engine.TVService\" android:exported=\"false\">\n    </service>\n    <provider android:name=\"razerdp.basepopup.BasePopupInitializer\" android:exported=\"false\" android:multiprocess=\"true\" android:authorities=\"com.github.razerdp.com.huawei.himovceie.BasePopupInitializer\">\n    </provider>\n    <activity android:theme=\"@0x7f1202a9\" android:label=\"\" android:name=\"com.obsez.android.lib.filechooser.permissions.PermissionActivity\">\n    </activity>\n  </application>\n</manifest>\n",
+    "max_sdk": null,
+    "min_sdk": "23",
+    "native_libraries": {
+      "arm64-v8a": [
+        {
+          "bytes": 5288528,
+          "compression": "deflate",
+          "name": "libjp.so"
+        },
+        {
+          "bytes": 683984,
+          "compression": "deflate",
+          "name": "libavutil.so"
+        },
+        {
+          "bytes": 5607344,
+          "compression": "deflate",
+          "name": "libxl_thunder_sdk.so"
+        },
+        {
+          "bytes": 149472,
+          "compression": "deflate",
+          "name": "libchaquopy_java.so"
+        },
+        {
+          "bytes": 2155088,
+          "compression": "deflate",
+          "name": "libav3a_binaural_render.so"
+        },
+        {
+          "bytes": 2537368,
+          "compression": "deflate",
+          "name": "libnc.so"
+        },
+        {
+          "bytes": 1327232,
+          "compression": "deflate",
+          "name": "libquickjs-android-wrapper.so"
+        },
+        {
+          "bytes": 422536,
+          "compression": "deflate",
+          "name": "libplayer.so"
+        },
+        {
+          "bytes": 1011840,
+          "compression": "deflate",
+          "name": "libsqlite3_chaquopy.so"
+        },
+        {
+          "bytes": 335472,
+          "compression": "deflate",
+          "name": "libAVS3AudioDec.so"
+        },
+        {
+          "bytes": 199272,
+          "compression": "deflate",
+          "name": "libBugly_Native.so"
+        },
+        {
+          "bytes": 533304,
+          "compression": "deflate",
+          "name": "libssl_chaquopy.so"
+        },
+        {
+          "bytes": 1093432,
+          "compression": "deflate",
+          "name": "libdav1dJNI.so"
+        },
+        {
+          "bytes": 92072,
+          "compression": "deflate",
+          "name": "librtmp-jni.so"
+        },
+        {
+          "bytes": 397760,
+          "compression": "deflate",
+          "name": "libgit-platinum.so"
+        },
+        {
+          "bytes": 4128,
+          "compression": "deflate",
+          "name": "libijk_play_.so"
+        },
+        {
+          "bytes": 524736,
+          "compression": "deflate",
+          "name": "libyuv.so"
+        },
+        {
+          "bytes": 12585416,
+          "compression": "deflate",
+          "name": "libijkffmpeg.so"
+        },
+        {
+          "bytes": 837976,
+          "compression": "deflate",
+          "name": "libxl_stat.so"
+        },
+        {
+          "bytes": 4879176,
+          "compression": "deflate",
+          "name": "libcronet.101.0.4951.41.so"
+        },
+        {
+          "bytes": 1026616,
+          "compression": "deflate",
+          "name": "libc++_shared.so"
+        },
+        {
+          "bytes": 2926776,
+          "compression": "deflate",
+          "name": "libpython3.8.so"
+        },
+        {
+          "bytes": 519896,
+          "compression": "deflate",
+          "name": "libswscale.so"
+        },
+        {
+          "bytes": 481352,
+          "compression": "deflate",
+          "name": "libijksdl.so"
+        },
+        {
+          "bytes": 1462200,
+          "compression": "deflate",
+          "name": "libffmpegJNI.so"
+        },
+        {
+          "bytes": 2179544,
+          "compression": "deflate",
+          "name": "libcrypto_chaquopy.so"
+        },
+        {
+          "bytes": 267928,
+          "compression": "deflate",
+          "name": "libconceal.so"
+        },
+        {
+          "bytes": 2562104,
+          "compression": "deflate",
+          "name": "libSennheiserAmbeoDecoder.so"
+        },
+        {
+          "bytes": 91984,
+          "compression": "deflate",
+          "name": "libswresample.so"
+        },
+        {
+          "bytes": 239848,
+          "compression": "deflate",
+          "name": "libumeng-spy.so"
+        },
+        {
+          "bytes": 9693768,
+          "compression": "deflate",
+          "name": "libavcodec.so"
+        },
+        {
+          "bytes": 7112,
+          "compression": "deflate",
+          "name": "libdatastore_shared_counter.so"
+        }
+      ]
+    },
+    "package": "com.huawei.himovceie",
+    "res_files": 1559,
+    "signing": {
+      "schemes": [
+        "v1",
+        "v2",
+        "v3"
+      ],
+      "signing_block": {
+        "entries": [
+          {
+            "id": "0x7109871a",
+            "name": "signature scheme v2",
+            "size": 1391
+          },
+          {
+            "id": "0xf05368c0",
+            "name": "signature scheme v3",
+            "size": 1391
+          },
+          {
+            "id": "0x42726577",
+            "name": "verity padding",
+            "size": 1246
+          }
+        ],
+        "offset": 49651712,
+        "signers": [
+          {
+            "certificates": [
+              {
+                "bytes": 733,
+                "issuer": "C=CN, CN=TVBOX",
+                "not_after": "470905025414Z",
+                "not_before": "220911025414Z",
+                "notes": [],
+                "public_key_algorithm": "rsaEncryption",
+                "serial": "4072e1e7",
+                "sha256": "e9b045f9412f2cd61322a1a1c59ebffefafcfc23987a8181275a900be71ee0ef",
+                "signature_algorithm": "sha256WithRSAEncryption",
+                "subject": "C=CN, CN=TVBOX",
+                "version": 3
+              }
+            ],
+            "digests": [
+              {
+                "algorithm": "0x0103",
+                "algorithm_name": "RSASSA-PKCS1-v1_5 with SHA2-256",
+                "digest": "de2b32108a3de85e189dfb1dbc75bcc47d74f05cdc28750713c54dbfcf335867"
+              }
+            ],
+            "max_sdk": null,
+            "min_sdk": null,
+            "public_key_bytes": 294,
+            "scheme": "v2",
+            "signature_algorithms": [
+              "RSASSA-PKCS1-v1_5 with SHA2-256 (0x0103)"
+            ],
+            "verification": {
+              "algorithm": "RSASSA-PKCS1-v1_5 with SHA2-256",
+              "certificate_sha256": "e9b045f9412f2cd61322a1a1c59ebffefafcfc23987a8181275a900be71ee0ef",
+              "digest_matches": true,
+              "max_sdk": null,
+              "min_sdk": null,
+              "notes": [
+                "the APK signer has incomplete required fields"
+              ],
+              "public_key_matches_certificate": true,
+              "scheme": "v2",
+              "signature_valid": {
+                "status": "valid"
+              },
+              "verified": false
+            }
+          },
+          {
+            "certificates": [
+              {
+                "bytes": 733,
+                "issuer": "C=CN, CN=TVBOX",
+                "not_after": "470905025414Z",
+                "not_before": "220911025414Z",
+                "notes": [],
+                "public_key_algorithm": "rsaEncryption",
+                "serial": "4072e1e7",
+                "sha256": "e9b045f9412f2cd61322a1a1c59ebffefafcfc23987a8181275a900be71ee0ef",
+                "signature_algorithm": "sha256WithRSAEncryption",
+                "subject": "C=CN, CN=TVBOX",
+                "version": 3
+              }
+            ],
+            "digests": [
+              {
+                "algorithm": "0x0103",
+                "algorithm_name": "RSASSA-PKCS1-v1_5 with SHA2-256",
+                "digest": "de2b32108a3de85e189dfb1dbc75bcc47d74f05cdc28750713c54dbfcf335867"
+              }
+            ],
+            "max_sdk": 2147483647,
+            "min_sdk": 24,
+            "public_key_bytes": 294,
+            "scheme": "v3",
+            "signature_algorithms": [
+              "RSASSA-PKCS1-v1_5 with SHA2-256 (0x0103)"
+            ],
+            "verification": {
+              "algorithm": "RSASSA-PKCS1-v1_5 with SHA2-256",
+              "certificate_sha256": "e9b045f9412f2cd61322a1a1c59ebffefafcfc23987a8181275a900be71ee0ef",
+              "digest_matches": true,
+              "max_sdk": 2147483647,
+              "min_sdk": 24,
+              "notes": [],
+              "public_key_matches_certificate": true,
+              "scheme": "v3",
+              "signature_valid": {
+                "status": "valid"
+              },
+              "verified": true
+            }
+          }
+        ],
+        "size": 4088
+      },
+      "v1": [
+        {
+          "bytes": 1133,
+          "certificates": [
+            {
+              "bytes": 733,
+              "issuer": "C=CN, CN=TVBOX",
+              "not_after": "470905025414Z",
+              "not_before": "220911025414Z",
+              "notes": [],
+              "public_key_algorithm": "rsaEncryption",
+              "serial": "4072e1e7",
+              "sha256": "e9b045f9412f2cd61322a1a1c59ebffefafcfc23987a8181275a900be71ee0ef",
+              "signature_algorithm": "sha256WithRSAEncryption",
+              "subject": "C=CN, CN=TVBOX",
+              "version": 3
+            }
+          ],
+          "file": "META-INF/TVBOX.RSA",
+          "integrity": {
+            "files_listed": 1767,
+            "files_matched": 1767,
+            "files_mismatched": 0,
+            "files_unchecked": 0,
+            "manifest_digest_matches": true,
+            "mismatched_names": [],
+            "notes": []
+          },
+          "pkcs7": {
+            "certificate_sha256": "e9b045f9412f2cd61322a1a1c59ebffefafcfc23987a8181275a900be71ee0ef",
+            "chain": {
+              "fully_linked": true,
+              "links": [
+                {
+                  "issuer": "C=CN, CN=TVBOX",
+                  "self_signed": true,
+                  "sha256": "e9b045f9412f2cd61322a1a1c59ebffefafcfc23987a8181275a900be71ee0ef",
+                  "signature_verified": {
+                    "status": "valid"
+                  },
+                  "subject": "C=CN, CN=TVBOX"
+                }
+              ],
+              "notes": [
+                "chain not verified to a trusted root: the top certificate is self-signed but not a bundled Apple root"
+              ],
+              "root_sha256": "e9b045f9412f2cd61322a1a1c59ebffefafcfc23987a8181275a900be71ee0ef",
+              "root_subject": "C=CN, CN=TVBOX",
+              "trusted_root": null
+            },
+            "notes": [],
+            "signature_valid": {
+              "status": "valid"
+            },
+            "signer_subject": "C=CN, CN=TVBOX"
+          },
+          "signature_file": "META-INF/TVBOX.SF"
+        }
+      ]
+    },
+    "target_sdk": "28",
+    "version_code": "194",
+    "version_name": "6.2.8",
+    "warnings": []
+  },
+  "summary": "com.huawei.himovceie (影视仓 6.2.8-电视版-64位.apk, version 6.2.8, SDK 23–28): 23 permissions, 41 components (5 exported), 4 DEX file(s), native code for arm64-v8a; signed with scheme v1, v2, v3 (cryptographically VERIFIED).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "verification_scope",
+      "message": "Signatures ARE verified cryptographically here (v2/v3 signature over the signed data plus a recomputed APK content digest; v1 PKCS#7 over the .SF plus MANIFEST.MF per-file digests). NOT checked: certificate revocation, v3 key-rotation lineage/proof-of-rotation, rollback protection, source-stamp, and whether the signing certificate is one you trust (the certificate SHA-256 fingerprint is reported so you can compare it yourself)."
+    }
+  ],
+  "coverage": {
+    "status": "complete"
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "D:\\PPT\\TV点播软件\\播放器\\影视仓 6.2.8-电视版-64位.apk"
+    }
+  ],
+  "links": []
+}

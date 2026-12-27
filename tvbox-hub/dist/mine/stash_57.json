@@ -1,0 +1,58 @@
+{
+ "spider": "img+https://img2.gelonghui.com/library/eadaa-7cea026a-878c-484b-8904-3e1d87a69041.png",
+ "sites": [
+  {
+   "key": "csp_Jianpian",
+   "name": "🎬┃荐片┃影视",
+   "type": 3,
+   "api": "csp_Jianpian",
+   "ext": "https://ev2089.zxbwv.com",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Czsapp",
+   "name": "🏭┃厂长┃影视",
+   "type": 3,
+   "api": "csp_Czsapp",
+   "ext": "https://www.czzymovie.com/"
+  },
+  {
+   "key": "csp_Bili",
+   "name": "🅱┃️哔哩┃合集",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "{\"json\": \"./bili.json\", \"cookie\": \"\"}",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Bili_2",
+   "name": "🎧┃明星┃MV",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "{\"json\": \"https://img2.gelonghui.com/library/2b4eb-8fb08a6b-f9f1-48d8-816a-1bc712a85fefnull\", \"cookie\": \"\"}",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_MiSou",
+   "name": "🌖┃米搜┃网盘",
+   "type": 3,
+   "api": "csp_MiSou",
+   "ext": "http://127.0.0.1:9978/file/fatcat/kk.txt",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Push",
+   "name": "QQ频道：肥猫宝贝",
+   "type": 3,
+   "api": "csp_Push",
+   "ext": ".json/txt/ken.txt",
+   "searchable": 0,
+   "quickSearch": 0
+  }
+ ],
+ "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"
+}

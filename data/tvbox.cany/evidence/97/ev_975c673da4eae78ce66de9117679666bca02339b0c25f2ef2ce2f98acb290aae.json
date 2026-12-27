@@ -1,0 +1,61 @@
+{
+  "id": "ev_975c673da4eae78ce66de9117679666bca02339b0c25f2ef2ce2f98acb290aae",
+  "subject": {
+    "kind": "apk",
+    "sha256": "2d6712d1004b94816eaa27a0ba18417ddede897e963e7d3b20095f31c2914d25",
+    "name": "影视仓 6.2.8-电视版-64位.apk"
+  },
+  "operation": "android_classes_find",
+  "params": {
+    "limit": 25,
+    "offset": 0,
+    "path": "D:\\PPT\\TV点播软件\\播放器\\影视仓 6.2.8-电视版-64位.apk",
+    "query": "Spider"
+  },
+  "result": {
+    "classes": [
+      {
+        "access": [
+          "public"
+        ],
+        "descriptor": "Lcom/undcover/freedom/pyramid/Spider;",
+        "dex": "classes4.dex",
+        "fields": 4,
+        "methods": 18,
+        "name": "com.undcover.freedom.pyramid.Spider",
+        "superclass": "com.github.catvod.crawler.Spider"
+      }
+    ],
+    "classes_total": 17871,
+    "dex_files": [
+      "classes.dex",
+      "classes2.dex",
+      "classes3.dex",
+      "classes4.dex"
+    ],
+    "matches": 1,
+    "query": "Spider"
+  },
+  "summary": "1 of 17871 classes match \"Spider\" in 4 DEX file(s); showing 1.",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [],
+  "coverage": {
+    "status": "complete",
+    "examined": 1,
+    "total": 1
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "D:\\PPT\\TV点播软件\\播放器\\影视仓 6.2.8-电视版-64位.apk"
+    }
+  ],
+  "links": []
+}

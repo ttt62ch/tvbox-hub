@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TVBox / 影视仓 多仓数据源实地测绘 · 2026-12-27</title>
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Sans+SC:wght@300;400;500;700;900&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+  :root{
+    --bg:#080b10; --bg2:#0d131b; --panel:#101922; --panel2:#141f2a;
+    --line:#1e2c3a; --line2:#2a3d4f;
+    --txt:#e6eef5; --dim:#8ba0b4; --dim2:#5f7387;
+    --cy:#3ce0c4; --am:#ffb45c; --rd:#ff6b6b; --vi:#a78bfa; --bl:#5aa9ff;
+    --mono:'JetBrains Mono',ui-monospace,SFMono-Regular,Consolas,monospace;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:
+      radial-gradient(1200px 600px at 12% -10%,rgba(60,224,196,.10),transparent 60%),
+      radial-gradient(900px 500px at 92% 0%,rgba(90,169,255,.09),transparent 60%),
+      var(--bg);
+    color:var(--txt);
+    font-family:'Noto Sans SC',-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;
+    font-weight:400;line-height:1.75;-webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--cy);text-decoration:none}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 22px 90px}
+
+  /* ======= 头部 ======= */
+  header{padding:64px 0 34px;border-bottom:1px solid var(--line)}
+  .kicker{font-family:var(--mono);font-size:12px;letter-spacing:.22em;color:var(--cy);text-transform:uppercase}
+  h1{font-size:clamp(28px,4.4vw,46px);line-height:1.2;margin:14px 0 10px;font-weight:900;letter-spacing:-.01em}
+  h1 em{font-style:normal;background:linear-gradient(92deg,var(--cy),var(--bl));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .sub{color:var(--dim);max-width:760px;font-size:15.5px}
+  .metaline{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+  .tag{font-family:var(--mono);font-size:11.5px;color:var(--dim);border:1px solid var(--line2);border-radius:999px;padding:5px 12px;background:rgba(255,255,255,.02)}
+
+  /* ======= 关键数字 ======= */
+  .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(168px,1fr));gap:12px;margin:34px 0 8px}
+  .kpi{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:14px;padding:16px 16px 14px;position:relative;overflow:hidden}
+  .kpi:before{content:'';position:absolute;inset:0 auto 0 0;width:2px;background:var(--cy);opacity:.7}
+  .kpi .n{font-family:var(--mono);font-size:29px;font-weight:600;letter-spacing:-.02em;line-height:1.1}
+  .kpi .n small{font-size:13px;color:var(--dim2);font-family:'Noto Sans SC';font-weight:400;margin-left:3px}
+  .kpi .l{font-size:12px;color:var(--dim);margin-top:6px}
+  .kpi.am:before{background:var(--am)} .kpi.am .n{color:var(--am)}
+  .kpi.rd:before{background:var(--rd)} .kpi.rd .n{color:var(--rd)}
+  .kpi.bl:before{background:var(--bl)} .kpi.bl .n{color:var(--bl)}
+  .kpi.cy .n{color:var(--cy)}
+
+  /* ======= 导航 ======= */
+  nav{position:sticky;top:0;z-index:20;background:rgba(8,11,16,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);margin:0 -22px;padding:0 22px}
+  nav .in{max-width:1180px;margin:0 auto;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+  nav .in::-webkit-scrollbar{display:none}
+  nav a{font-size:13px;color:var(--dim);padding:13px 11px;white-space:nowrap;border-bottom:2px solid transparent}
+  nav a:hover{color:var(--txt);border-bottom-color:var(--line2)}
+
+  /* ======= 区块 ======= */
+  section{padding:52px 0 6px;border-bottom:1px dashed var(--line)}
+  section:last-of-type{border-bottom:0}
+  .sec-h{display:flex;align-items:baseline;gap:12px;margin-bottom:6px}
+  .sec-n{font-family:var(--mono);font-size:12px;color:var(--dim2);border:1px solid var(--line2);border-radius:6px;padding:2px 7px}
+  h2{font-size:24px;margin:0;font-weight:700;letter-spacing:-.01em}
+  .sec-d{color:var(--dim);font-size:14.5px;margin:8px 0 24px;max-width:860px}
+  h3{font-size:16px;margin:30px 0 10px;font-weight:700;color:#cfe0ee}
+  p{margin:10px 0;font-size:14.8px;color:#c3d3e0}
+  p.lead{font-size:15.4px;color:var(--txt)}
+  strong{color:#fff;font-weight:600}
+  code{font-family:var(--mono);font-size:12.6px;background:rgba(90,169,255,.10);border:1px solid rgba(90,169,255,.18);color:#b8d6ff;padding:1px 5px;border-radius:5px;word-break:break-all}
+  pre{background:#070a0e;border:1px solid var(--line);border-radius:12px;padding:15px 17px;overflow:auto;margin:14px 0;position:relative}
+  pre code{background:none;border:0;color:#9fb6c9;padding:0;font-size:12.4px;line-height:1.72;display:block;white-space:pre}
+  pre .k{color:var(--cy)} pre .s{color:#e3c58a} pre .c{color:#4d6172}
+  .cap{font-family:var(--mono);font-size:11px;color:var(--dim2);margin:-6px 0 16px}
+
+  /* ======= 表格 ======= */
+  .tw{overflow-x:auto;border:1px solid var(--line);border-radius:12px;margin:16px 0}
+  table{width:100%;border-collapse:collapse;font-size:13.4px;min-width:620px}
+  th{background:#0c141c;color:var(--dim);font-weight:500;text-align:left;padding:10px 13px;border-bottom:1px solid var(--line);white-space:nowrap;font-size:12.5px}
+  td{padding:10px 13px;border-bottom:1px solid rgba(30,44,58,.6);vertical-align:top}
+  tr:last-child td{border-bottom:0}
+  tbody tr:hover{background:rgba(60,224,196,.035)}
+  td.mono,th.mono{font-family:var(--mono);font-size:12.2px}
+  .num{font-family:var(--mono);text-align:right;color:#dbe9f4}
+  .dimtd{color:var(--dim2);font-size:12.4px}
+
+  /* ======= 条形 ======= */
+  .bar-row{display:grid;grid-template-columns:190px 1fr 74px;gap:12px;align-items:center;margin:7px 0;font-size:13.2px}
+  .bar-row .lb{color:#c3d3e0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .bar-track{background:#0c141c;border-radius:6px;height:20px;overflow:hidden;border:1px solid rgba(30,44,58,.7)}
+  .bar-fill{height:100%;border-radius:5px 0 0 5px;background:linear-gradient(90deg,rgba(60,224,196,.85),rgba(60,224,196,.45));transition:width .6s cubic-bezier(.2,.8,.2,1)}
+  .bar-fill.am{background:linear-gradient(90deg,rgba(255,180,92,.9),rgba(255,180,92,.4))}
+  .bar-fill.rd{background:linear-gradient(90deg,rgba(255,107,107,.85),rgba(255,107,107,.35))}
+  .bar-fill.bl{background:linear-gradient(90deg,rgba(90,169,255,.85),rgba(90,169,255,.35))}
+  .bar-fill.vi{background:linear-gradient(90deg,rgba(167,139,250,.85),rgba(167,139,250,.35))}
+  .bar-row .v{font-family:var(--mono);text-align:right;font-size:12.4px;color:var(--dim)}
+
+  /* ======= 引擎环 ======= */
+  .donut-wrap{display:flex;gap:34px;align-items:center;flex-wrap:wrap;margin:20px 0 6px}
+  .donut{width:196px;height:196px;border-radius:50%;flex:0 0 auto;position:relative;
+    background:conic-gradient(var(--cy) 0 55.3%,var(--bl) 55.3% 84.7%,var(--am) 84.7% 93.3%,var(--vi) 93.3% 97.1%,#7d8fa0 97.1% 100%);
+    box-shadow:0 0 40px rgba(60,224,196,.10) inset}
+  .donut-in{position:absolute;inset:36px;border-radius:50%;background:#0a1017;border:1px solid var(--line);
+    display:grid;place-content:center;text-align:center}
+  .donut-in b{font-family:var(--mono);font-size:23px;display:block;line-height:1.15;color:var(--cy)}
+  .donut-in span{font-size:11px;color:var(--dim);letter-spacing:.04em}
+  .legend{display:grid;gap:9px;font-size:13.4px;min-width:270px}
+  .legend div{display:flex;align-items:center;gap:9px}
+  .dot{width:10px;height:10px;border-radius:3px;flex:0 0 auto}
+  .legend .n{font-family:var(--mono);color:var(--dim);margin-left:auto;font-size:12.4px}
+
+  /* ======= 案例卡 ======= */
+  .cases{display:grid;grid-template-columns:repeat(auto-fit,minmax(330px,1fr));gap:14px;margin:18px 0 8px}
+  .case{background:linear-gradient(180deg,var(--panel2),#0d151d);border:1px solid var(--line);border-radius:14px;padding:17px 18px}
+  .case .h{display:flex;align-items:center;gap:9px;margin-bottom:6px}
+  .case .h b{font-size:14.5px}
+  .case .badge{font-family:var(--mono);font-size:10.5px;padding:2px 7px;border-radius:5px;border:1px solid;letter-spacing:.04em}
+  .b-rd{color:var(--rd);border-color:rgba(255,107,107,.4);background:rgba(255,107,107,.08)}
+  .b-am{color:var(--am);border-color:rgba(255,180,92,.4);background:rgba(255,180,92,.08)}
+  .b-cy{color:var(--cy);border-color:rgba(60,224,196,.4);background:rgba(60,224,196,.08)}
+  .b-bl{color:var(--bl);border-color:rgba(90,169,255,.4);background:rgba(90,169,255,.08)}
+  .case p{font-size:13.3px;margin:6px 0;color:#b3c5d4}
+  .case pre{margin:9px 0 0;padding:10px 12px}
+  .case pre code{font-size:11.4px}
+
+  /* ======= 交互表 ======= */
+  .ctrl{display:flex;flex-wrap:wrap;gap:9px;align-items:center;margin:16px 0 12px}
+  .ctrl input{background:#0b1218;border:1px solid var(--line2);color:var(--txt);border-radius:9px;padding:9px 13px;font-size:13px;min-width:230px;font-family:inherit;outline:none}
+  .ctrl input:focus{border-color:var(--cy)}
+  .chip{font-size:12px;border:1px solid var(--line2);background:#0b1218;color:var(--dim);border-radius:999px;padding:6px 13px;cursor:pointer;font-family:var(--mono)}
+  .chip.on{color:#06120f;background:var(--cy);border-color:var(--cy);font-weight:600}
+  .row-badge{font-family:var(--mono);font-size:10.5px;padding:2px 6px;border-radius:4px;border:1px solid var(--line2);color:var(--dim);white-space:nowrap}
+  .rb-single{color:var(--cy);border-color:rgba(60,224,196,.35);background:rgba(60,224,196,.07)}
+  .rb-multi{color:var(--bl);border-color:rgba(90,169,255,.35);background:rgba(90,169,255,.07)}
+  .rb-store{color:var(--vi);border-color:rgba(167,139,250,.35);background:rgba(167,139,250,.07)}
+  .rb-html{color:var(--am);border-color:rgba(255,180,92,.35);background:rgba(255,180,92,.07)}
+  .rb-fail{color:var(--rd);border-color:rgba(255,107,107,.35);background:rgba(255,107,107,.07)}
+  .rb-text{color:#c9d6e2;border-color:var(--line2)}
+  .u-cell{font-family:var(--mono);font-size:11.4px;color:#8fa8bd;word-break:break-all;max-width:420px}
+  .cp{font-size:11px;border:1px solid var(--line2);background:#0b1218;color:var(--dim);border-radius:6px;padding:3px 8px;cursor:pointer;font-family:var(--mono)}
+  .cp:hover{color:var(--cy);border-color:var(--cy)}
+  .cnt{font-family:var(--mono);font-size:12px;color:var(--dim2);margin-left:auto}
+
+  /* ======= 结论 ======= */
+  .notes{display:grid;gap:12px;margin:18px 0}
+  .note{display:flex;gap:13px;background:linear-gradient(180deg,var(--panel2),#0d151d);border:1px solid var(--line);border-left:3px solid var(--cy);border-radius:10px;padding:15px 17px}
+  .note.warn{border-left-color:var(--am)}
+  .note.crit{border-left-color:var(--rd)}
+  .note .i{font-family:var(--mono);font-size:12px;color:var(--dim2);flex:0 0 26px;padding-top:2px}
+  .note b{display:block;margin-bottom:3px;font-size:14.4px}
+  .note p{margin:0;font-size:13.6px;color:#b3c5d4}
+  footer{margin-top:56px;padding-top:22px;border-top:1px solid var(--line);color:var(--dim2);font-size:12.4px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  @media(max-width:640px){
+    .bar-row{grid-template-columns:120px 1fr 58px;font-size:12.4px}
+    header{padding:40px 0 26px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="kicker">Field Survey · TVBox / Filmus Ecosystem</div>
+  <h1>多仓数据源<em>实地测绘</em><br>10 个入口、191 条子仓、10975 条站点的真实画像</h1>
+  <p class="sub">不是罗列地址，而是把网上能找到的影视仓（TVBox 系）多仓入口全部拉下来拆开：谁还活着、子仓死在哪、站点用什么引擎、重复率有多高、哪些响应是伪装。所有数字都是本次现场实测，不是引用。</p>
+  <div class="metaline">
+    <span class="tag">采样 2026-12-27</span>
+    <span class="tag">UA okhttp/3.15</span>
+    <span class="tag">结构 + HTTP 双判定</span>
+    <span class="tag">去重口径 api|ext</span>
+    <span class="tag">样本 214 声明 / 191 唯一</span>
+  </div>
+</header>
+
+<div class="kpis">
+  <div class="kpi cy"><div class="n" id="k1">—</div><div class="l">结构可用的子仓<br>（含单仓/多仓/仓库集）</div></div>
+  <div class="kpi bl"><div class="n" id="k2">—</div><div class="l">可直接解析的单仓<br>成功解析出 sites 数组</div></div>
+  <div class="kpi"><div class="n" id="k3">—</div><div class="l">站点条目总数<br>83 个单仓累加</div></div>
+  <div class="kpi am"><div class="n" id="k4">—</div><div class="l">去重后唯一条目<br>按 api|ext 指纹</div></div>
+  <div class="kpi rd"><div class="n" id="k5">—<small>%</small></div><div class="l">冗余率<br>多仓的最大特征</div></div>
+  <div class="kpi"><div class="n" id="k6">—</div><div class="l">不同 CMS 采集域名<br>175 个 host 里的头部</div></div>
+</div>
+
+<nav><div class="in">
+  <a href="#method">方法</a>
+  <a href="#format">三种格式</a>
+  <a href="#parents">入口存活</a>
+  <a href="#children">子仓清单</a>
+  <a href="#engine">引擎分布</a>
+  <a href="#dedup">重复度</a>
+  <a href="#content">内容构成</a>
+  <a href="#hosts">宿主镜像</a>
+  <a href="#cases">异常解剖</a>
+  <a href="#end">结论</a>
+</div></nav>
+
+<!-- ================= 1 方法 ================= -->
+<section id="method">
+  <div class="sec-h"><span class="sec-n">01</span><h2>怎么测的：四个必须坚持的口径</h2></div>
+  <p class="sec-d">多仓测活最容易误判。<code>curl -I</code> 看 200 就归档，会把一大半"返回落地页/跳转壳/图片"的源当成好源；反过来，只接受 <code>application/json</code> 又会把大量真源判死。本次采用四条硬口径。</p>
+
+  <h3>① HTTP 状态只做初筛，结构判定才算活</h3>
+  <p>每条都按"能否解析出 <code>sites[]</code> / <code>urls[]</code> / <code>storeHouse[]</code>"作二级判定。实测里 <strong>9 条返回 200 但内容是 HTML 落地页或 JS 跳转壳</strong>，1 条返回的是裸 CMS 接口 JSON，都不算可用配置。</p>
+
+  <h3>② 响应可能是字节流，必须先取 byte[] 再 UTF8 解码</h3>
+  <p>这是最反直觉的一条。大量服务器把 JSON 以 <code>text/plain</code>、<code>application/octet-stream</code> 甚至图片类型返回。用"直接取字符串"的方式读，拿到的是空格分隔的字节码：</p>
+  <pre><code><span class="c">// 错误读法拿到的内容（56jm 的 cangkuVIP4）</span>
+123 10 32 32 34 117 114 108 115 34 58 32 91 13 10 32 32 32 32 123 1
+<span class="c">// 按 UTF8 重新解码后才是真身</span>
+{
+  <span class="k">"urls"</span>: [
+    {</code></pre>
+  <p class="cap">字节序列 <code>123 10 32 32 34 117 114 108 115 34 58 32 91</code> 就是 <code>{ \n "urls": [</code>。凡是不做这一步的探测器，都会把一批可用多仓判成 TEXT/垃圾。</p>
+
+  <h3>③ 去重指纹用 <code>api|ext</code>，不用名称</h3>
+  <p>站点名是营销位，同一个源在不同仓里叫"高天流云""✅高天流云""🐹高天流云"，改名不改内容。真正标识一个站点身份的是 <code>api</code>（引擎+类名/脚本地址）加 <code>ext</code>（初始化参数）。以此去重，10967 条有效条目只剩 4433 条。</p>
+
+  <h3>④ UA 用 okhttp，不用浏览器 UA</h3>
+  <p>影视仓本身就是 okhttp 客户端，部分源对 UA 分流：浏览器 UA 返回落地页，okhttp 返回真配置（社区里"宝盒接口"就是典型）。用错 UA，结论会整体偏悲观。</p>
+</section>
+
+<!-- ================= 2 格式 ================= -->
+<section id="format">
+  <div class="sec-h"><span class="sec-n">02</span><h2>三种多仓写法，实测都在用</h2></div>
+  <p class="sec-d">网上教程通常只讲 <code>urls</code>，但影视仓实际吃三种：<code>urls</code> 数组、<code>storeHouse</code> 数组、以及"外壳是 txt/bmp 后缀的裸 JSON"。三者的差别不在语义，而在客户端兼容度。</p>
+
+  <h3>2.1 <code>urls[]</code>：最通用（TVBox / 影视仓 / 蜂蜜 / OK影视 全认）</h3>
+  <pre><code><span class="c">// noimank/tvbox 多仓（jsDelivr），15 条子仓</span>
+{
+  <span class="k">"urls"</span>: [
+    { <span class="k">"url"</span>: <span class="s">"https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/yw.json"</span>, <span class="k">"name"</span>: <span class="s">"🚀1-心魔在线"</span> },
+    { <span class="k">"url"</span>: <span class="s">"http://www.饭太硬.cc/tv"</span>, <span class="k">"name"</span>: <span class="s">"🚀2-饭太硬推荐"</span> },
+    { <span class="k">"url"</span>: <span class="s">"https://gitlab.com/noimank/tvbox/-/raw/main/tvbox1.json"</span>, <span class="k">"name"</span>: <span class="s">"🚀15-健康家用"</span> }
+  ]
+}</code></pre>
+
+  <h3>2.2 <code>storeHouse[]</code>：影视仓专属写法，键名不同</h3>
+  <pre><code><span class="c">// jihulab duomv fast.json 全文 —— 注意键是 sourceName / sourceUrl</span>
+{
+  <span class="k">"storeHouse"</span>: [
+    { <span class="k">"sourceName"</span>: <span class="s">"💚多多优选仓🍭软件接口🍭"</span>, <span class="k">"sourceUrl"</span>: <span class="s">"https://jihulab.com/duomv/apps/-/raw/main/a.txt"</span> },
+    { <span class="k">"sourceName"</span>: <span class="s">"❤️多多聚合仓🍭严禁贩卖🍭"</span>, <span class="k">"sourceUrl"</span>: <span class="s">"https://jihulab.com/duomv/apps/-/raw/main/c.txt"</span> }
+  ]
+}</code></pre>
+  <p>同一个服务商同时提供 <code>urls</code> 版和 <code>storeHouse</code> 版，就是为了同时喂饱 TVBox 和影视仓两套客户端。写解析器时必须两种键名都认，<code>url</code>/<code>sourceUrl</code>、<code>name</code>/<code>sourceName</code> 各取其一。</p>
+
+  <h3>2.3 裸 JSON 藏在 .txt / .bmp / 无后缀里</h3>
+  <pre><code><span class="c">// raw.githubusercontent.com/txtvv/txtv/main/daku.txt —— 后缀是 txt，内容是 JSON</span>
+{ <span class="k">"urls"</span>: [{ <span class="k">"url"</span>: <span class="s">"http://tv.ttvv.world/tv.json"</span>, <span class="k">"name"</span>: <span class="s">"公众号[新奇广告]回复666获取接口"</span> }, …]}</code></pre>
+  <p>后缀不可信：<code>.txt</code>、<code>.bmp</code>、<code>.json</code>、<code>.php?b=xx</code>、完全无后缀都可能返回同一份 JSON。判断格式只能看首字节，不能看 Content-Type，更不能看后缀。</p>
+</section>
+
+<!-- ================= 3 父仓 ================= -->
+<section id="parents">
+  <div class="sec-h"><span class="sec-n">03</span><h2>10 个入口的存活画像：维护质量差 20 倍</h2></div>
+  <p class="sec-d">同样叫"多仓"，从 94 条声明里活 72 条，到 13 条声明里活 0 条，都存在。差距不来自网络，来自有没有人真的定期复检。</p>
+  <div id="parentTable"></div>
+  <div id="parentBars" style="margin-top:22px"></div>
+  <p class="cap">结构存活 = 返回内容能解析出 sites/urls/storeHouse；单仓 = 真解析出站点表的；站点数为该仓下所有单仓的 sites 累加（含重复）。</p>
+</section>
+
+<!-- ================= 4 子仓清单 ================= -->
+<section id="children">
+  <div class="sec-h"><span class="sec-n">04</span><h2>191 条子仓全清单（可搜索 / 筛选 / 单条复制）</h2></div>
+  <p class="sec-d">全部 214 条声明按 URL 去重后剩 191 条，以下是逐条实测结果。点状态可筛，右侧按钮复制原始地址。这份表本身就是可用的"源体检台账"。</p>
+  <div class="ctrl">
+    <input id="q" placeholder="搜索名称或 URL，如 liucn / 高天流云 / jihulab">
+    <button class="chip on" data-k="ALL">全部 <span id="c-all"></span></button>
+    <button class="chip" data-k="SINGLE">单仓</button>
+    <button class="chip" data-k="MULTI">多仓</button>
+    <button class="chip" data-k="STOREHOUSE">仓库集</button>
+    <button class="chip" data-k="BAD">异常</button>
+    <span class="cnt" id="cnt"></span>
+  </div>
+  <div class="tw" style="max-height:620px;overflow:auto">
+    <table>
+      <thead><tr><th style="width:82px">状态</th><th>名称</th><th class="num" style="width:70px">站点</th><th>地址</th><th style="width:56px"></th></tr></thead>
+      <tbody id="tbody"></tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ================= 5 引擎 ================= -->
+<section id="engine">
+  <div class="sec-h"><span class="sec-n">05</span><h2>10975 条站点，只有 8.6% 是"能直接写的接口"</h2></div>
+  <p class="sec-d">这是本次最重要的结论：如果把多仓当成"API 目录"，会严重低估它的复杂度。真实构成里，纯 HTTP 采集接口不到一成，剩下九成都要靠客户端内置引擎去执行代码。</p>
+  <div class="donut-wrap">
+    <div class="donut"><div class="donut-in"><b>88.5%</b><span>需执行代码</span></div></div>
+    <div class="legend">
+      <div><span class="dot" style="background:var(--cy)"></span>jar / csp_ 类（Java·Dex）<span class="n">6069 · 55.3%</span></div>
+      <div><span class="dot" style="background:var(--bl)"></span>drpy JS 规则（.js/.mjs）<span class="n">3228 · 29.4%</span></div>
+      <div><span class="dot" style="background:var(--am)"></span>苹果CMS 直连<br><span class="n">946 · 8.6%</span></div>
+      <div><span class="dot" style="background:var(--vi)"></span>Python 引擎（.py / py:）<span class="n">416 · 3.8%</span></div>
+      <div><span class="dot" style="background:#7d8fa0"></span>其他 http / 自研引擎 / 空<span class="n">316 · 2.9%</span></div>
+    </div>
+  </div>
+  <p>换成人话：<strong>要完整吃下一个多仓，需要同时具备 Java/Dex 加载、QuickJS 或 Node 跑 JS 规则、以及 Python 运行时三种能力</strong>；只管 CMS 直连的话，10975 条里只能拿到 946 条（8.6%），但它们恰好是最稳定、最无需逆向的那批。</p>
+  <h3>站点身份的四种写法（<code>api</code> 字段就是路由表）</h3>
+  <div class="tw"><table>
+    <thead><tr><th>api 形态</th><th>实测条数</th><th>含义</th><th>自研客户端可做性</th></tr></thead>
+    <tbody>
+      <tr><td class="mono">csp_XXX</td><td class="num">6069</td><td>jar 里的 Java 类，随 <code>spider</code> 字段下发</td><td class="dimtd">不可，需 DexClassLoader + 一整套 bean 兼容层</td></tr>
+      <tr><td class="mono">./lib/drpy2.min.js + ext</td><td class="num">3228</td><td>drpy 规则，<code>ext</code> 指向规则文件</td><td class="dimtd">可，找现成 QuickJS/Node 壳</td></tr>
+      <tr><td class="mono">https://…/api.php/provide/vod</td><td class="num">946</td><td>苹果CMS 采集接口，纯 JSON/XML</td><td class="dimtd">最容易，三件套即可</td></tr>
+      <tr><td class="mono">xxx.py / py:</td><td class="num">416</td><td>Python 爬虫（Chaquopy）</td><td class="dimtd">可，需 CPython 运行时</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<!-- ================= 6 重复 ================= -->
+<section id="dedup">
+  <div class="sec-h"><span class="sec-n">06</span><h2>冗余率 59.6%：多仓的本质是"同一批站被反复装箱"</h2></div>
+  <p class="sec-d">10967 条有效站点条目，按 <code>api|ext</code> 去重后只剩 4433 条唯一身份。<strong>超过一半是重复。</strong>这解释了为什么"多个仓叠加"并不等于"更多片源"。</p>
+  <div id="funnel" style="margin:18px 0 6px"></div>
+  <h3>跨仓高频站点名（同一个源被多少配置收录）</h3>
+  <div id="nameTable"></div>
+  <p class="cap">"推送"出现 16 次，因为它是某个 jar 内置的通用站；"高天流云"系 298 站的配置在样本里出现 4 份完全相同的拷贝；"精选单仓"1276 站出现 2 次（原件 + jsDelivr 镜像）。此外 175 个 CMS 域名里，没有任何一个被超过 30 个配置同时引用——采集站本身是高度分散的。</p>
+</section>
+
+<!-- ================= 7 内容 ================= -->
+<section id="content">
+  <div class="sec-h"><span class="sec-n">07</span><h2>4433 条唯一站点到底在放什么</h2></div>
+  <p class="sec-d">按站点名关键词打标（一条可命中多个标签，故不求和）。只从名字判断有误差，但足够看清结构性事实：网盘分享是第一大类，纯影视站所占比例并没有想象中高。</p>
+  <div id="buckets"></div>
+  <p class="cap">2596 条（58.6%）没有命中任何标签，基本是普通影视站（XX影视/XX影院/XX剧场）与看不出内容的中性名。</p>
+  <p><strong>对做软件的启示：</strong>如果一个源走"网盘分享链路"（夸克/阿里/115/UC/PikPak），它拿到的不是 m3u8 而是分享页链接，必须再经解析引擎转直链，链路脆、频率限制多；只做影视直链站，可以砍掉这 567 条带来的全部复杂度。</p>
+</section>
+
+<!-- ================= 8 宿主 ================= -->
+<section id="hosts">
+  <div class="sec-h"><span class="sec-n">08</span><h2>宿主与镜像：生态的基础设施长什么样</h2></div>
+  <p class="sec-d">两个观察：CMS 采集站域名极度分散（175 个 host，头部也就 30 次）；而 jar/规则这些"代码资产"高度集中在极狐 GitLab、Gitee raw、以及几个自建 CDN 上。</p>
+  <h3>CMS 采集域名 TOP（被多少配置引用）</h3>
+  <div id="cmsBars"></div>
+  <h3>jar / 规则托管 TOP</h3>
+  <div id="jarBars"></div>
+  <p class="cap">jar 托管里 68 次落在 jihulab.com、51 次落在 raw.giteeusercontent.com —— 说明国内生态把"代码分发"压在极狐和 Gitee 上，而不是各自建站。这也意味着这两个平台的风控（403/423）会直接决定一批源的生死，见下一节。</p>
+</section>
+
+<!-- ================= 9 案例 ================= -->
+<section id="cases">
+  <div class="sec-h"><span class="sec-n">09</span><h2>七种"看起来能用其实不能用"的响应</h2></div>
+  <p class="sec-d">这部分是实测里最有价值的副产品：每一条都是真实抓到的报文，可以直接当解析器的测试用例。</p>
+  <div class="cases">
+
+    <div class="case">
+      <div class="h"><b>JS 跳转壳</b><span class="badge b-am">200 · 114 B</span></div>
+      <p>agit.ai 上 4 个子仓（ddx、butterfly、xiaohu、Yoursmile7）全部返回同一段 114 字节跳转脚本，被引到 <code>/lander</code> 广告落地页。HTTP 200，任何只看状态码的检查都会判活。</p>
+      <pre><code>&lt;!DOCTYPE html&gt;&lt;html&gt;&lt;head&gt;&lt;script&gt;
+window.onload=function(){
+  window.location.href=<span class="s">"/lander"</span>}
+&lt;/script&gt;&lt;/head&gt;&lt;/html&gt;</code></pre>
+    </div>
+
+    <div class="case">
+      <div class="h"><b>图片伪装</b><span class="badge b-rd">200 · image</span></div>
+      <p>饭太硬 <code>/tv</code> 的 .cc 与 .net 两个域名，返回的是真实 JPEG 字节流（<code>FF D8 FF E0 00 10 JFIF</code>），约 20 KB，不是 JSON。这也解释了社区里那些 <code>xxx.bmp</code> 结尾的"接口地址"——用图片后缀绕过某些中间层过滤，客户端靠取字节再当 JSON 解。</p>
+      <pre><code>255 216 255 224 0 16 74 70 73 70
+0 1 1 0 0 1 0 1 0 0 255 219 …</code></pre>
+    </div>
+
+    <div class="case">
+      <div class="h"><b>字节流型 JSON</b><span class="badge b-cy">可救</span></div>
+      <p>56jm 的 cangkuVIP* 子仓、<code>124.223.214.31:16/8888</code> 等，Content-Type 不标准，字符串读法得到空格分隔字节，字节读法就是完整 <code>{"urls":[…]}</code>。本次共 32 条落入这一类，全部按字节重读后救回。</p>
+    </div>
+
+    <div class="case">
+      <div class="h"><b>裸 CMS 接口混入多仓</b><span class="badge b-bl">JSON_OTHER</span></div>
+      <p><code>xkykmovie.com/api/maccms</code> 被当作多仓子仓列在 noimank 仓里，实际返回的是苹果CMS 响应（<code>code / list / class / filters</code>）。这种地址既可能是"多仓入口"，也可能是"采集接口"，客户端要按顶层键判断，不能看后缀。</p>
+      <pre><code>{<span class="k">"code"</span>:1,<span class="k">"msg"</span>:<span class="s">"数据列表"</span>,
+ <span class="k">"list"</span>:[…],<span class="k">"class"</span>:[…],<span class="k">"filters"</span>{…}}</code></pre>
+    </div>
+
+    <div class="case">
+      <div class="h"><b>平台风控：403 / 423 / 401</b><span class="badge b-rd">硬死</span></div>
+      <p><code>gitlab.com/ygbh1/666/…/ygbh.json</code> 返回 <strong>403</strong>；Gitee 的 <code>hyxuan_admin/xnf</code> 返回 <strong>423 Locked</strong>（仓库被锁）；<code>cn.kstore.space</code> 下载链接返回 <strong>401</strong>。这类不是"哪天又活了"，是账号层面的封禁，只能换宿主。</p>
+    </div>
+
+    <div class="case">
+      <div class="h"><b>引流占位：一条地址重复三次</b><span class="badge b-am">内容为空</span></div>
+      <p>txtvv 的 <code>daku.txt</code> 与 <code>cang.json</code> 内容相同：同一条"公众号[新奇广告]回复666获取接口"被复制三遍，全部指向同一个 <code>tv.json</code>。多仓里这类"占位子仓"很常见，去重之前看着很丰满，去重之后是零。</p>
+    </div>
+
+    <div class="case">
+      <div class="h"><b>DNS 已失效</b><span class="badge b-rd">17 条</span></div>
+      <p>失败原因里最多的一类是域名解析不到（<code>不知道这样的主机</code>，17 条），其次 404（13 条）、超时（11 条）、连接被拒（2 条）。域名漂移是多仓最普遍的死亡方式——所以头部多仓会把同一个仓挂 3 个域名（欧歌系同时挂 <code>nxog.top</code> / <code>nxog.eu.org</code> / 中文域名）。</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= 10 结论 ================= -->
+<section id="end">
+  <div class="sec-h"><span class="sec-n">10</span><h2>这次测绘得到的六个结论</h2></div>
+  <div class="notes">
+    <div class="note"><div class="i">01</div><div><b>多仓的实际存活率不到一半，且与"维护强度"强相关</b><p>191 条唯一子仓里 90 条结构可用（47.1%）。存活率最高的是个人每天复检的 <code>line2026.json</code>（94 声明活 72，76.6%），最低的是挂在极狐上无人管的宝盒系（13 声明活 0）。开源托管 ≠ 可用。</p></div></div>
+    <div class="note warn"><div class="i">02</div><div><b>"叠加多仓"不会带来对应比例的片源</b><p>10975 条条目去重后 4433 条，冗余 59.6%。想做聚合器，去重和测活比"多加几个仓"重要一个数量级。</p></div></div>
+    <div class="note warn"><div class="i">03</div><div><b>数据源的真实形态是"代码分发"，不是"接口列表"</b><p>jar 55.3% + JS 29.4% + Python 3.8% = 88.5% 需要执行代码；纯 CMS 接口只占 8.6%。所以任何"只吃 JSON"的客户端，本质只能覆盖不到十分之一。</p></div></div>
+    <div class="note"><div class="i">04</div><div><b>解析器的鲁棒性比抓取能力更决定成败</b><p>本次 191 条里，字节流误判 32 条、HTML 假活 9 条、裸接口 1 条。只要补上"取字节 + 看首字节 + 认三种顶层键 + 认四种 URL 字段名"，可用源数量立刻从 90 抬到接近真值。</p></div></div>
+    <div class="note"><div class="i">05</div><div><b>生态的基础设施高度集中，且集中点就是风险点</b><p>jar 托管 68 次在极狐、51 次在 Gitee raw；CMS 站却分散在 175 个域名上。集中处一封（403/423），成批源同时死；分散处则表现为常年 10% 的随机失效率。</p></div></div>
+    <div class="note crit"><div class="i">06</div><div><b>内容侧的真实构成决定了技术选型</b><p>4433 条唯一站点里，网盘分享 567 条、磁力 74 条、短剧 134 条，纯影视/未归类 2596 条。如果目标是"研究点播链路"，优先吃 CMS 直连那 946 条 + 影视类目标站，可以完全绕开网盘解析和 jar 加载这两块最重的工程。</p></div></div>
+  </div>
+</section>
+
+<footer>
+  <div>TVBox / 影视仓 多仓数据源实地测绘 · 采样 2026-12-27 · 样本 10 个入口 / 214 条声明 / 191 条唯一子仓 / 83 个可解析单仓</div>
+  <div style="font-family:var(--mono)">本页仅作格式与链路研究，不提供、不托管任何片源</div>
+</footer>
+
+</div>
+
+<script>
+const DATA = __DATA__;
+
+/* ---------- KPI ---------- */
+const k = DATA.key;
+const setTxt = (id, v) => { document.getElementById(id).innerHTML = v; };
+setTxt('k1', k.structural);
+setTxt('k2', k.single);
+setTxt('k3', k.sites.toLocaleString());
+setTxt('k4', k.uniqSites.toLocaleString());
+setTxt('k5', (100 - k.uniqSites / (k.sites - 8) * 100).toFixed(1) + '<small>%</small>');
+setTxt('k6', k.cmsHosts);
+document.getElementById('c-all').textContent = '(' + DATA.children.length + ')';
+
+/* ---------- 父仓表 ---------- */
+const pct = (a, b) => b ? (a / b * 100) : 0;
+let ph = `<div class="tw"><table><thead><tr>
+<th>入口</th><th>格式</th><th>托管</th>
+<th class="num">声明</th><th class="num">结构存活</th><th class="num">存活率</th><th class="num">单仓</th><th class="num">站点条目</th></tr></thead><tbody>`;
+DATA.parents.forEach(p => {
+  const r = pct(p.alive, p.declared);
+  const col = r >= 60 ? 'var(--cy)' : r >= 30 ? 'var(--am)' : 'var(--rd)';
+  ph += `<tr>
+    <td><b>${p.label}</b><div class="u-cell" style="margin-top:2px">${p.url}</div></td>
+    <td class="mono">${p.fmt}</td><td class="dimtd">${p.host}</td>
+    <td class="num">${p.declared}</td><td class="num">${p.alive}</td>
+    <td class="num" style="color:${col}">${r.toFixed(0)}%</td>
+    <td class="num">${p.single}</td><td class="num">${p.sites.toLocaleString()}</td></tr>`;
+});
+ph += '</tbody></table></div>';
+document.getElementById('parentTable').innerHTML = ph;
+
+/* ---------- 父仓条形 ---------- */
+let pb = '';
+DATA.parents.forEach(p => {
+  const r = pct(p.alive, p.declared);
+  pb += `<div class="bar-row"><div class="lb">${p.label}</div>
+    <div class="bar-track"><div class="bar-fill" style="width:${Math.max(r, 1.5)}%"></div></div>
+    <div class="v">${p.alive}/${p.declared}</div></div>`;
+});
+document.getElementById('parentBars').innerHTML = pb;
+
+/* ---------- 漏斗 ---------- */
+const fu = [
+  ['声明子仓', k.declared, 'var(--dim2)'],
+  ['按 URL 去重', k.unique, 'var(--bl)'],
+  ['结构可用', k.structural, 'var(--cy)'],
+  ['真解析出站点', k.single, 'var(--am)'],
+  ['去重后唯一站点', k.uniqSites, 'var(--rd)']
+];
+const fmax = k.sites;
+let fh = '';
+fu.forEach(([l, v, c]) => {
+  const w = l === '去重后唯一站点' ? (v / fmax * 100) : (v / k.declared * 100);
+  fh += `<div class="bar-row"><div class="lb">${l}</div>
+    <div class="bar-track"><div class="bar-fill" style="width:${Math.max(w, 1)}%;background:${c}"></div></div>
+    <div class="v">${v.toLocaleString()}</div></div>`;
+});
+fh += `<p class="cap">前四行单位是"条"，最后一行是"站点条目"，不同量纲，只作流程示意：从 214 条声明，走到 4433 条真正互不重复的站点。</p>`;
+document.getElementById('funnel').innerHTML = fh;
+
+/* ---------- 站点名重复 ---------- */
+let nt = `<div class="tw"><table><thead><tr><th>站点名（原样，含营销符号）</th><th class="num">出现配置数</th></tr></thead><tbody>`;
+DATA.topNames.forEach(t => { nt += `<tr><td>${t.h}</td><td class="num">${t.n}</td></tr>`; });
+nt += '</tbody></table></div>';
+document.getElementById('nameTable').innerHTML = nt;
+
+/* ---------- 内容构成 ---------- */
+const bmax = Math.max(...DATA.buckets.map(b => b.n));
+let bh = '';
+DATA.buckets.forEach(b => {
+  bh += `<div class="bar-row"><div class="lb">${b.bucket}</div>
+    <div class="bar-track"><div class="bar-fill bl" style="width:${b.n / bmax * 100}%"></div></div>
+    <div class="v">${b.n}</div></div>`;
+});
+document.getElementById('buckets').innerHTML = bh;
+
+/* ---------- host 条形 ---------- */
+function hostBars(list, target, cls) {
+  const m = Math.max(...list.map(x => x.n));
+  let h = '';
+  list.forEach(x => {
+    h += `<div class="bar-row"><div class="lb" title="${x.h}">${x.h}</div>
+      <div class="bar-track"><div class="bar-fill ${cls}" style="width:${x.n / m * 100}%"></div></div>
+      <div class="v">${x.n}</div></div>`;
+  });
+  document.getElementById(target).innerHTML = h;
+}
+hostBars(DATA.cmsHosts, 'cmsBars', '');
+hostBars(DATA.jarHosts, 'jarBars', 'vi');
+
+/* ---------- 子仓清单 ---------- */
+const KN = { SINGLE: ['单仓', 'rb-single'], MULTI: ['多仓', 'rb-multi'], STOREHOUSE: ['仓库集', 'rb-store'], HTML: ['假活', 'rb-html'], FAIL: ['不可达', 'rb-fail'], TEXT: ['非JSON', 'rb-text'], JSON_OTHER: ['裸接口', 'rb-html'] };
+let cur = 'ALL', qs = '';
+
+function render() {
+  const rows = DATA.children.filter(c => {
+    let ok = true;
+    if (cur === 'BAD') ok = ['FAIL', 'HTML', 'TEXT', 'JSON_OTHER'].includes(c.k);
+    else if (cur !== 'ALL') ok = c.k === cur;
+    if (ok && qs) { const s = (c.n + ' ' + c.u).toLowerCase(); ok = s.includes(qs); }
+    return ok;
+  });
+  let h = '';
+  rows.forEach((c, i) => {
+    const mn = KN[c.k] || [c.k, 'rb-text'];
+    h += `<tr>
+      <td><span class="row-badge ${mn[1]}">${mn[0]}</span></td>
+      <td>${c.n || '<span class="dimtd">—</span>'}</td>
+      <td class="num">${c.s ? c.s : '<span class="dimtd">–</span>'}</td>
+      <td class="u-cell">${c.u}</td>
+      <td><button class="cp" data-i="${i}">复制</button></td></tr>`;
+  });
+  document.getElementById('tbody').innerHTML = h || '<tr><td colspan="5" class="dimtd" style="padding:22px">没有匹配项</td></tr>';
+  document.getElementById('cnt').textContent = rows.length + ' / ' + DATA.children.length;
+}
+document.querySelectorAll('.chip').forEach(b => {
+  b.onclick = () => {
+    document.querySelectorAll('.chip').forEach(x => x.classList.remove('on'));
+    b.classList.add('on'); cur = b.dataset.k; render();
+  };
+});
+document.getElementById('q').oninput = e => { qs = e.target.value.trim().toLowerCase(); render(); };
+document.getElementById('tbody').addEventListener('click', e => {
+  if (!e.target.classList.contains('cp')) return;
+  const u = DATA.children[+e.target.dataset.i].u;
+  navigator.clipboard.writeText(u).then(() => {
+    const t = e.target.textContent; e.target.textContent = '已复制';
+    setTimeout(() => e.target.textContent = t, 1200);
+  }).catch(() => { e.target.textContent = '复制失败'; });
+});
+render();
+</script>
+</body>
+</html>

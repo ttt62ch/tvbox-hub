@@ -1,0 +1,490 @@
+[
+  {
+    "name": "[采] 电影天堂",
+    "api": "http://dyttzyw.com/api.php/provide/vod/",
+    "engine": "cms",
+    "uz_type": 0,
+    "uz_version": "",
+    "status": "ACTIVE"
+  },
+  {
+    "name": "[盘] 趣盘",
+    "api": "https://cdn.jsdelivr.net/gh/ouhaibo1980/uzVideo-extensions@main/vod/js/Pan_funletu.txt",
+    "engine": "js",
+    "uz_type": 100,
+    "uz_version": "3",
+    "status": "DEAD"
+  },
+  {
+    "name": "[直] 4k-av",
+    "api": "https://cdn.jsdelivr.net/gh/ouhaibo1980/uzVideo-extensions@main/vod/js/Zhi_4kav.js",
+    "engine": "js",
+    "uz_type": 100,
+    "uz_version": "2",
+    "status": "ACTIVE"
+  },
+  {
+    "name": "[直] 欧乐",
+    "api": "https://cdn.jsdelivr.net/gh/ouhaibo1980/uzVideo-extensions@main/vod/js/Zhi_olevod.js",
+    "engine": "js",
+    "uz_type": 100,
+    "uz_version": "3",
+    "status": "ACTIVE"
+  },
+  {
+    "name": "[直] 韩剧",
+    "api": "https://cdn.jsdelivr.net/gh/ouhaibo1980/uzVideo-extensions@main/vod/js/Zhi_hjkk.js",
+    "engine": "js",
+    "uz_type": 100,
+    "uz_version": "2",
+    "status": "ACTIVE"
+  },
+  {
+    "name": "[嗅] E-ACG",
+    "api": "https://cdn.jsdelivr.net/gh/ouhaibo1980/uzVideo-extensions@main/vod/js/Xiu_eacg.js",
+    "engine": "js",
+    "uz_type": 101,
+    "uz_version": "1",
+    "status": "ACTIVE"
+  },
+  {
+    "name": "[嗅] E-ACG2",
+    "api": "https://cdn.jsdelivr.net/gh/ouhaibo1980/uzVideo-extensions@main/vod/js/Xiu_eacg2.js",
+    "engine": "js",
+    "uz_type": 101,
+    "uz_version": "1",
+    "status": "DEAD"
+  },
+  {
+    "name": "[嗅] MX动漫",
+    "api": "https://cdn.jsdelivr.net/gh/ouhaibo1980/uzVideo-extensions@main/vod/js/Xiu_mxdm.js",
+    "engine": "js",
+    "uz_type": 101,
+    "uz_version": "1",
+    "status": "DEAD"
+  },
+  {
+    "name": "[嗅] MuteFun",
+    "api": "https://cdn.jsdelivr.net/gh/ouhaibo1980/uzVideo-extensions@main/vod/js/Xiu_MuteFun.js",
+    "engine": "js",
+    "uz_type": 101,
+    "uz_version": "1",
+    "status": "DEAD"
+  },
+  {
+    "name": "[嗅] NT动漫",
+    "api": "https://cdn.jsdelivr.net/gh/ouhaibo1980/uzVideo-extensions@main/vod/js/Xiu_ntdm.js",
+    "engine": "js",
+    "uz_type": 101,
+    "uz_version": "1",
+    "status": "DEAD"
+  },
+  {
+    "name": "[嗅] 嗷呜动漫",
+    "api": "https://cdn.jsdelivr.net/gh/ouhaibo1980/uzVideo-extensions@main/vod/js/Xiu_aowu.txt",
+    "engine": "js",
+    "uz_type": 101,
+    "uz_version": "1",
+    "status": "DEAD"
+  },
+  {
+    "name": "[嗅] 立播",
+    "api": "https://cdn.jsdelivr.net/gh/ouhaibo1980/uzVideo-extensions@main/vod/js/Xiu_libvio.js",
+    "engine": "js",
+    "uz_type": 101,
+    "uz_version": "1",
+    "status": "ACTIVE"
+  },
+  {
+    "name": "[嗅] 风车动漫",
+    "api": "https://cdn.jsdelivr.net/gh/ouhaibo1980/uzVideo-extensions@main/vod/js/Xiu_fcdm.js",
+    "engine": "js",
+    "uz_type": 101,
+    "uz_version": "1",
+    "status": "DEAD"
+  },
+  {
+    "name": "[备] 装歌",
+    "api": "https://cdn.jsdelivr.net/gh/YYDS678/uzVideo-extensions@main/vod/js/Pan_ouge.js",
+    "engine": "js",
+    "uz_type": 101,
+    "uz_version": "3",
+    "status": "ACTIVE"
+  },
+  {
+    "name": "[盘] 123社区",
+    "api": "https://cdn.jsdelivr.net/gh/ouhaibo1980/uzVideo-extensions@main/vod/js/Pan_123ypzysq.txt",
+    "engine": "js",
+    "uz_type": 101,
+    "uz_version": "1",
+    "status": "DEAD"
+  },
+  {
+    "name": "[盘] 319影社",
+    "api": "https://cdn.jsdelivr.net/gh/ouhaibo1980/uzVideo-extensions@main/vod/js/Pan_319yingshe.js",
+    "engine": "js",
+    "uz_type": 101,
+    "uz_version": "3",
+    "status": "ACTIVE"
+  },
+  {
+    "name": "[盘] 4KTop",
+    "api": "https://cdn.jsdelivr.net/gh/ouhaibo1980/uzVideo-extensions@main/vod/js/Pan_4KTop.js",
+    "engine": "js",
+    "uz_type": 101,
+    "uz_version": "3",
+    "status": "ACTIVE"
+  },
+  {
+    "name": "[盘] LibVio",
+    "api": "https://cdn.jsdelivr.net/gh/ouhaibo1980/uzVideo-extensions@main/vod/js/Pan_libvio.js",
+    "engine": "js",
+    "uz_type": 101,
+    "uz_version": "4",
+    "status": "ACTIVE"
+  },
+  {
+    "name": "[盘] PanSou",
+    "api": "https://cdn.jsdelivr.net/gh/ouhaibo1980/uzVideo-extensions@main/vod/js/Pan_pansou.txt",
+    "engine": "js",
+    "uz_type": 101,
+    "uz_version": "2",
+    "status": "DEAD"
+  },
+  {
+    "name": "[盘] TG搜",
+    "api": "https://cdn.jsdelivr.net/gh/ouhaibo1980/uzVideo-extensions@main/vod/js/Pan_tgs.js",
+    "engine": "js",
+    "uz_type": 101,
+    "uz_version": "11",
+    "status": "ACTIVE"
+  },
+  {
+    "name": "[盘] TG搜²",
+    "api": "https://cdn.jsdelivr.net/gh/ouhaibo1980/uzVideo-extensions@main/vod/js/Pan_tgs_api.js",
+    "engine": "js",
+    "uz_type": 101,
+    "uz_version": "9",
+    "status": "ACTIVE"
+  },
+  {
+    "name": "[盘] 二小",
+    "api": "https://cdn.jsdelivr.net/gh/ouhaibo1980/uzVideo-extensions@main/vod/js/Pan_erxiao.js",
+    "engine": "js",
+    "uz_type": 101,
+    "uz_version": "2",
+    "status": "ACTIVE"
+  },
+  {
+    "name": "[盘] 人人电影网",
+    "api": "https://cdn.jsdelivr.net/gh/ouhaibo1980/uzVideo-extensions@main/vod/js/Pan_renren.js",
+    "engine": "js",
+    "uz_type": 101,
+    "uz_version": "3",
+    "status": "ACTIVE"
+  },
+  {
+    "name": "[盘] 南风",
+    "api": "https://cdn.jsdelivr.net/gh/ouhaibo1980/uzVideo-extensions@main/vod/js/Pan_nanfdj.js",
+    "engine": "js",
+    "uz_type": 101,
+    "uz_version": "1",
+    "status": "ACTIVE"
+  },
+  {
+    "name": "[盘] 多多",
+    "api": "https://cdn.jsdelivr.net/gh/ouhaibo1980/uzVideo-extensions@main/vod/js/Pan_duoduo.js",
+    "engine": "js",
+    "uz_type": 101,
+    "uz_version": "3",
+    "status": "ACTIVE"
+  },
+  {
+    "name": "[盘] 奕搜",
+    "api": "https://cdn.jsdelivr.net/gh/ouhaibo1980/uzVideo-extensions@main/vod/js/Pan_yishou.js",
+    "engine": "js",
+    "uz_type": 101,
+    "uz_version": "3",
+    "status": "ACTIVE"
+  },
+  {
+    "name": "[盘] 小斑",
+    "api": "https://cdn.jsdelivr.net/gh/ouhaibo1980/uzVideo-extensions@main/vod/js/Pan_zishiying.txt",
+    "engine": "js",
+    "uz_type": 101,
+    "uz_version": "2",
+    "status": "DEAD"
+  },
+  {
+    "name": "[盘] 木偶",
+    "api": "https://cdn.jsdelivr.net/gh/ouhaibo1980/uzVideo-extensions@main/vod/js/Pan_mogg.js",
+    "engine": "js",
+    "uz_type": 101,
+    "uz_version": "6",
+    "status": "ACTIVE"
+  },
+  {
+    "name": "[盘] 欧歌",
+    "api": "https://cdn.jsdelivr.net/gh/ouhaibo1980/uzVideo-extensions@main/vod/js/Pan_ouge.js",
+    "engine": "js",
+    "uz_type": 101,
+    "uz_version": "3",
+    "status": "ACTIVE"
+  },
+  {
+    "name": "[盘] 清影",
+    "api": "https://cdn.jsdelivr.net/gh/ouhaibo1980/uzVideo-extensions@main/vod/js/Pan_qingying.js",
+    "engine": "js",
+    "uz_type": 101,
+    "uz_version": "3",
+    "status": "ACTIVE"
+  },
+  {
+    "name": "[盘] 玩偶",
+    "api": "https://cdn.jsdelivr.net/gh/ouhaibo1980/uzVideo-extensions@main/vod/js/Pan_wogg.js",
+    "engine": "js",
+    "uz_type": 101,
+    "uz_version": "3",
+    "status": "ACTIVE"
+  },
+  {
+    "name": "[盘] 盘Ta",
+    "api": "https://cdn.jsdelivr.net/gh/ouhaibo1980/uzVideo-extensions@main/vod/js/Pan_panta.txt",
+    "engine": "js",
+    "uz_type": 101,
+    "uz_version": "1",
+    "status": "DEAD"
+  },
+  {
+    "name": "[盘] 至臻",
+    "api": "https://cdn.jsdelivr.net/gh/ouhaibo1980/uzVideo-extensions@main/vod/js/Pan_zhizhen.js",
+    "engine": "js",
+    "uz_type": 101,
+    "uz_version": "4",
+    "status": "ACTIVE"
+  },
+  {
+    "name": "[盘] 虎斑",
+    "api": "https://cdn.jsdelivr.net/gh/ouhaibo1980/uzVideo-extensions@main/vod/js/Pan_huban.js",
+    "engine": "js",
+    "uz_type": 101,
+    "uz_version": "1",
+    "status": "ACTIVE"
+  },
+  {
+    "name": "[盘] 蜡笔",
+    "api": "https://cdn.jsdelivr.net/gh/ouhaibo1980/uzVideo-extensions@main/vod/js/Pan_labipan.js",
+    "engine": "js",
+    "uz_type": 101,
+    "uz_version": "5",
+    "status": "ACTIVE"
+  },
+  {
+    "name": "[盘] 闪电",
+    "api": "https://cdn.jsdelivr.net/gh/ouhaibo1980/uzVideo-extensions@main/vod/js/Pan_shandian.js",
+    "engine": "js",
+    "uz_type": 101,
+    "uz_version": "1",
+    "status": "ACTIVE"
+  },
+  {
+    "name": "[盘] 雷鲸",
+    "api": "https://cdn.jsdelivr.net/gh/ouhaibo1980/uzVideo-extensions@main/vod/js/Pan_leijing.txt",
+    "engine": "js",
+    "uz_type": 101,
+    "uz_version": "2",
+    "status": "DEAD"
+  },
+  {
+    "name": "[盘] 音海",
+    "api": "https://cdn.jsdelivr.net/gh/ouhaibo1980/uzVideo-extensions@main/vod/js/Pan_yinhai.txt",
+    "engine": "js",
+    "uz_type": 101,
+    "uz_version": "1",
+    "status": "DEAD"
+  },
+  {
+    "name": "[直] 3Q影视",
+    "api": "https://cdn.jsdelivr.net/gh/ouhaibo1980/uzVideo-extensions@main/vod/js/Zhi_3qys.txt",
+    "engine": "js",
+    "uz_type": 101,
+    "uz_version": "1",
+    "status": "DEAD"
+  },
+  {
+    "name": "[直] Alist",
+    "api": "https://cdn.jsdelivr.net/gh/ouhaibo1980/uzVideo-extensions@main/vod/js/Zhi_alist.txt",
+    "engine": "js",
+    "uz_type": 101,
+    "uz_version": "1",
+    "status": "DEAD"
+  },
+  {
+    "name": "[直] Emby",
+    "api": "https://cdn.jsdelivr.net/gh/ouhaibo1980/uzVideo-extensions@main/vod/js/Zhi_emby.txt",
+    "engine": "js",
+    "uz_type": 101,
+    "uz_version": "6",
+    "status": "DEAD"
+  },
+  {
+    "name": "[直] GD音乐台",
+    "api": "https://cdn.jsdelivr.net/gh/ouhaibo1980/uzVideo-extensions@main/vod/js/Zhi_gdstudio.txt",
+    "engine": "js",
+    "uz_type": 101,
+    "uz_version": "4",
+    "status": "DEAD"
+  },
+  {
+    "name": "[直] RRSP",
+    "api": "https://cdn.jsdelivr.net/gh/ouhaibo1980/uzVideo-extensions@main/vod/js/Zhi_rrsp.txt",
+    "engine": "js",
+    "uz_type": 101,
+    "uz_version": "2",
+    "status": "DEAD"
+  },
+  {
+    "name": "[直] iKanBot",
+    "api": "https://cdn.jsdelivr.net/gh/ouhaibo1980/uzVideo-extensions@main/vod/js/Zhi_iKanBot.txt",
+    "engine": "js",
+    "uz_type": 101,
+    "uz_version": "1",
+    "status": "DEAD"
+  },
+  {
+    "name": "[直] omofun",
+    "api": "https://cdn.jsdelivr.net/gh/ouhaibo1980/uzVideo-extensions@main/vod/js/Zhi_omofun.txt",
+    "engine": "js",
+    "uz_type": 101,
+    "uz_version": "1",
+    "status": "DEAD"
+  },
+  {
+    "name": "[直] 两个BT",
+    "api": "https://cdn.jsdelivr.net/gh/ouhaibo1980/uzVideo-extensions@main/vod/js/Zhi_bttwoo.js",
+    "engine": "js",
+    "uz_type": 101,
+    "uz_version": "3",
+    "status": "ACTIVE"
+  },
+  {
+    "name": "[直] 修罗",
+    "api": "https://cdn.jsdelivr.net/gh/ouhaibo1980/uzVideo-extensions@main/vod/js/Zhi_biliys.js",
+    "engine": "js",
+    "uz_type": 101,
+    "uz_version": "2",
+    "status": "ACTIVE"
+  },
+  {
+    "name": "[直] 在线",
+    "api": "https://cdn.jsdelivr.net/gh/ouhaibo1980/uzVideo-extensions@main/vod/js/Zhi_zxzj.txt",
+    "engine": "js",
+    "uz_type": 101,
+    "uz_version": "4",
+    "status": "DEAD"
+  },
+  {
+    "name": "[直] 奇优",
+    "api": "https://cdn.jsdelivr.net/gh/ouhaibo1980/uzVideo-extensions@main/vod/js/Zhi_qiyou.js",
+    "engine": "js",
+    "uz_type": 101,
+    "uz_version": "2",
+    "status": "ACTIVE"
+  },
+  {
+    "name": "[直] 山有木兮",
+    "api": "https://cdn.jsdelivr.net/gh/ouhaibo1980/uzVideo-extensions@main/vod/js/Zhi_symx.txt",
+    "engine": "js",
+    "uz_type": 101,
+    "uz_version": "1",
+    "status": "DEAD"
+  },
+  {
+    "name": "[直] 河马短剧",
+    "api": "https://cdn.jsdelivr.net/gh/ouhaibo1980/uzVideo-extensions@main/vod/js/Zhi_hmdj.txt",
+    "engine": "js",
+    "uz_type": 101,
+    "uz_version": "1",
+    "status": "DEAD"
+  },
+  {
+    "name": "[直] 瓜子",
+    "api": "https://cdn.jsdelivr.net/gh/ouhaibo1980/uzVideo-extensions@main/vod/js/Zhi_guazi.txt",
+    "engine": "js",
+    "uz_type": 101,
+    "uz_version": "2",
+    "status": "DEAD"
+  },
+  {
+    "name": "[直] 番茄畅听",
+    "api": "https://cdn.jsdelivr.net/gh/ouhaibo1980/uzVideo-extensions@main/vod/js/Zhi_fqct.txt",
+    "engine": "js",
+    "uz_type": 101,
+    "uz_version": "1",
+    "status": "DEAD"
+  },
+  {
+    "name": "[直] 荐片",
+    "api": "https://cdn.jsdelivr.net/gh/ouhaibo1980/uzVideo-extensions@main/vod/js/Zhi_jianpian.txt",
+    "engine": "js",
+    "uz_type": 101,
+    "uz_version": "2",
+    "status": "DEAD"
+  },
+  {
+    "name": "[直] 豆哔",
+    "api": "https://cdn.jsdelivr.net/gh/ouhaibo1980/uzVideo-extensions@main/vod/js/Zhi_doubi.txt",
+    "engine": "js",
+    "uz_type": 101,
+    "uz_version": "9",
+    "status": "DEAD"
+  },
+  {
+    "name": "[直] 酷我听书",
+    "api": "https://cdn.jsdelivr.net/gh/ouhaibo1980/uzVideo-extensions@main/vod/js/Zhi_kwts.txt",
+    "engine": "js",
+    "uz_type": 101,
+    "uz_version": "2",
+    "status": "DEAD"
+  },
+  {
+    "name": "[荐] 豆瓣",
+    "api": "https://cdn.jsdelivr.net/gh/ouhaibo1980/uzVideo-extensions@main/vod/js/Jian_douban2.txt",
+    "engine": "js",
+    "uz_type": 101,
+    "uz_version": "4",
+    "status": "DEAD"
+  },
+  {
+    "name": "[解] 金蝉",
+    "api": "https://cdn.jsdelivr.net/gh/ouhaibo1980/uzVideo-extensions@main/vod/js/Jie_cms.js",
+    "engine": "js",
+    "uz_type": 101,
+    "uz_version": "6",
+    "status": "ACTIVE"
+  },
+  {
+    "name": "[解] 金蝉",
+    "api": "https://cdn.jsdelivr.net/gh/ouhaibo1980/uzVideo-extensions@main/vod/js/Jie_cms2.js",
+    "engine": "js",
+    "uz_type": 101,
+    "uz_version": "4",
+    "status": "ACTIVE"
+  },
+  {
+    "name": "[采] 自建CMS",
+    "api": "https://cdn.jsdelivr.net/gh/ouhaibo1980/uzVideo-extensions@main/vod/js/Cai_cmsUser.js",
+    "engine": "js",
+    "uz_type": 101,
+    "uz_version": "1",
+    "status": "ACTIVE"
+  },
+  {
+    "name": "乌云影视",
+    "api": "https://cdn.jsdelivr.net/gh/ouhaibo1980/uzVideo-extensions@main/vod/js/Zhi_wooyun.js",
+    "engine": "js",
+    "uz_type": 101,
+    "uz_version": "3",
+    "status": "ACTIVE"
+  }
+]

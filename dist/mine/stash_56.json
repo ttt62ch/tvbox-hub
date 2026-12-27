@@ -1,0 +1,69 @@
+{
+ "spider": "http://ysys.lic10.cn/ys/config/jar/jar/260831.jar",
+ "sites": [
+  {
+   "key": "csp_AppSxGuard",
+   "name": "💡溢彩┃秒播",
+   "type": 3,
+   "api": "csp_AppSxGuard",
+   "ext": "rfOb1uAWbkRHp7hdxprG9un3+TfN183v1zIyaYDoDAIaLw5L8Dp8+v88LrEL3dBzrmWbdMBX0WNm7HtkQuw0AIzUurGBVyPqCKzDmbriATuukhctJlsLo8KxCw=="
+  },
+  {
+   "key": "csp_AppTTGuard",
+   "name": "👀萌米┃多线",
+   "type": 3,
+   "api": "csp_AppTTGuard",
+   "ext": "uqGL1bNENEIVq+dC1p/Y9uWjuA=="
+  },
+  {
+   "key": "csp_XiaoZhiTiao",
+   "name": "纸条弹幕┃🍭",
+   "type": 3,
+   "api": "csp_XiaoZhiTiao",
+   "ext": "{\"token\": \"http://127.0.0.1:9978/file/lxhfans/token.txt+4k|auto|fhd\", \"danmu\": true}",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_YiSo",
+   "name": "易搜弹幕┃🍭",
+   "type": 3,
+   "api": "csp_YiSo",
+   "ext": "{\"token\": \"http://127.0.0.1:9978/file/lxhfans/token.txt+4k|auto|fhd\", \"danmu\": true}",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_YsjGuard",
+   "name": "🎀异界┃动漫",
+   "type": 3,
+   "api": "csp_YsjGuard"
+  },
+  {
+   "key": "csp_BiliGuard",
+   "name": "📚少儿┃教育",
+   "type": 3,
+   "api": "csp_BiliGuard",
+   "ext": "./config/json/少儿教育.json",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_BiliGuard_2",
+   "name": "📚小学┃课堂",
+   "type": 3,
+   "api": "csp_BiliGuard",
+   "ext": "./config/js/小学课堂.json",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_BiliGuard_3",
+   "name": "📚高中┃课堂",
+   "type": 3,
+   "api": "csp_BiliGuard",
+   "ext": "./config/json/高中课堂.json",
+   "searchable": 0,
+   "quickSearch": 0
+  }
+ ],
+ "notice": "自建仓 · 站点经载体验证（jar可下载+类存在）· 2026-12-27 · 本轮有效 8 个"
+}

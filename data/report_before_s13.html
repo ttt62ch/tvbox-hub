@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TVBox / 影视仓 数据源写法规范与客户端原理（第 5 轮）</title>
+<style>
+  :root{
+    --bg:#f5f6f8; --card:#ffffff; --ink:#141a22; --ink2:#4a5566; --line:#e3e6ec;
+    --acc:#1f6feb; --acc-soft:#eaf1ff; --warn:#b45309; --warn-soft:#fff6e5;
+    --bad:#b91c1c; --bad-soft:#fdecec; --ok:#15803d; --ok-soft:#e9f7ee;
+    --code:#0f172a; --code-ink:#dbe4f0;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font:15px/1.75 -apple-system,"Segoe UI","Microsoft YaHei","PingFang SC",sans-serif;}
+  .wrap{max-width:1080px;margin:0 auto;padding:28px 20px 80px}
+  header.hero{background:linear-gradient(135deg,#101828,#1f3a6e 60%,#2563eb);color:#fff;
+    border-radius:16px;padding:30px 32px;margin-bottom:22px}
+  header.hero h1{margin:0 0 8px;font-size:26px;letter-spacing:.3px}
+  header.hero p{margin:4px 0;color:#c8d6ee;font-size:13.5px}
+  .chips{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px}
+  .chip{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.22);
+    padding:3px 10px;border-radius:999px;font-size:12px;color:#e8f0ff}
+  section{background:var(--card);border:1px solid var(--line);border-radius:14px;
+    padding:22px 24px;margin-bottom:18px}
+  h2{font-size:19px;margin:0 0 4px;letter-spacing:.2px}
+  h2 .num{color:var(--acc);font-weight:700;margin-right:8px}
+  h3{font-size:15.5px;margin:22px 0 8px;padding-left:9px;border-left:3px solid var(--acc)}
+  h4{font-size:14px;margin:16px 0 6px;color:var(--ink2)}
+  p{margin:8px 0}
+  .lede{color:var(--ink2);font-size:13.5px;margin:0 0 12px}
+  table{width:100%;border-collapse:collapse;margin:12px 0;font-size:13.5px}
+  th,td{border:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:top}
+  th{background:#f0f3f8;font-weight:600;color:#2b3546}
+  tr:nth-child(even) td{background:#fafbfd}
+  code{font-family:ui-monospace,Consolas,"Courier New",monospace;font-size:12.5px;
+    background:#eef1f6;padding:1px 5px;border-radius:4px}
+  pre{background:var(--code);color:var(--code-ink);border-radius:10px;padding:14px 16px;
+    overflow-x:auto;font-size:12.4px;line-height:1.65;margin:10px 0}
+  pre code{background:none;color:inherit;padding:0;font-size:inherit}
+  .grid{display:grid;gap:12px}
+  .g3{grid-template-columns:repeat(auto-fit,minmax(215px,1fr))}
+  .card{border:1px solid var(--line);border-radius:11px;padding:13px 15px;background:#fcfdff}
+  .card b{display:block;font-size:13.5px;margin-bottom:3px}
+  .card span{font-size:12.5px;color:var(--ink2)}
+  .kpi{font-size:23px;font-weight:700;color:var(--acc);line-height:1.2}
+  .tag{display:inline-block;font-size:11.5px;padding:1px 7px;border-radius:999px;
+    border:1px solid transparent;white-space:nowrap}
+  .t-ok{background:var(--ok-soft);color:var(--ok);border-color:#bfe3cb}
+  .t-warn{background:var(--warn-soft);color:var(--warn);border-color:#f3ddb3}
+  .t-bad{background:var(--bad-soft);color:var(--bad);border-color:#f2c4c4}
+  .t-info{background:var(--acc-soft);color:var(--acc);border-color:#c5d8ff}
+  ul,ol{margin:8px 0 8px 22px;padding:0}
+  li{margin:4px 0}
+  .callout{border-left:4px solid var(--acc);background:var(--acc-soft);padding:10px 14px;
+    border-radius:0 8px 8px 0;margin:12px 0;font-size:13.5px}
+  .callout.warn{border-color:#d97706;background:var(--warn-soft)}
+  .callout.bad{border-color:#dc2626;background:var(--bad-soft)}
+  .toc{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:6px 18px;
+    font-size:13px;margin:6px 0 0}
+  .toc a{color:#1f4fa8;text-decoration:none}
+  .toc a:hover{text-decoration:underline}
+  .small{font-size:12.5px;color:var(--ink2)}
+  .mono-s{font-family:ui-monospace,Consolas,monospace;font-size:12.2px}
+  hr{border:0;border-top:1px dashed var(--line);margin:20px 0}
+  footer{color:#7b8698;font-size:12.5px;text-align:center;padding:8px 0 0}
+  .num-col{width:88px;text-align:right;font-variant-numeric:tabular-nums}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <h1>TVBox / 影视仓 数据源：客户端原理、响应方式与最优写法</h1>
+  <p>第 5 轮 · 源码级拆解 + 本轮实抓实测 + 库内真实统计 · 生成于 2026-12-27</p>
+  <p>证据来源：TVBoxOS / FongMi / TVBox Desktop 客户端源码 + <span class="mono-s">data/tvbox.db</span>（67 源 / 340 子仓 / 5748 站点）</p>
+  <div class="chips">
+    <span class="chip">单仓 sites</span>
+    <span class="chip">多仓 urls / storeHouse</span>
+    <span class="chip">jar / js / py / cms 四引擎</span>
+    <span class="chip">图片封装 ** + base64</span>
+    <span class="chip">hex 加密</span>
+    <span class="chip">复检与避坑</span>
+  </div>
+</header>
+
+<section>
+  <h2><span class="num">0</span>结论速览</h2>
+  <p class="lede">先给能吃进嘴的结论，后面每一节都是这些结论的源码或实测依据。</p>
+  <div class="grid g3">
+    <div class="card"><b>① 只写 sites 不够，必须 key+type+api 三件套</b>
+      <span>TVBoxOS 的 <code>parseJson</code> 逐条检查这三字段，缺一个就 <code>LOG.i("echo-skip incomplete site config")</code> 静默跳过——界面上"没这个台"，日志里只有一行。</span></div>
+    <div class="card"><b>② storeHouse 是"半生态"，三大开源端都不认</b>
+      <span>TVBoxOS 全文 <code>storeHouse</code> 0 次；FongMi 只读 <code>urls</code>；TVBox Desktop 只读 <code>sites</code>。跨端唯一安全的多仓写法是 <code>{"urls":[...]}</code>。</span></div>
+    <div class="card"><b>③ 同时写 sites 和 urls = urls 被丢弃</b>
+      <span><code>if (infoJson.has("sites") || !has("urls") || !isArray) return 空</code>：只要出现 sites，这个文件就只当单仓处理。</span></div>
+    <div class="card"><b>④ 站点"真活"取决于引擎，不取决于 HTTP</b>
+      <span>库里 5748 个站点，<code>jar</code> 3085（53.7%）、<code>js</code> 1606（27.9%）、<code>cms</code> 418（7.3%）。服务端只能真测 cms，其余要靠客户端引擎。</span></div>
+    <div class="card"><b>⑤ 探测端网络本身就是变量</b>
+      <span>同一批 61 个入口，30 分钟内连跑三次：HTTP200 命中 20 → 13 → 14，全部是 GitHub raw 集体超时，源一个没死。</span></div>
+    <div class="card"><b>⑥ 图片封装是真活，不是"假活"</b>
+      <span>饭太硬 <code>/tv</code> 返回 18KB JPEG，EOI 之后追加 <code>**</code>+base64，解出 49 个站点 + <code>spider</code> 指向一张 jpg（jar 藏在图里）。</span></div>
+  </div>
+
+  <h3>目录</h3>
+  <div class="toc">
+    <a href="#s1">1 客户端原理：三端源码拆解</a>
+    <a href="#s2">2 支持矩阵：一个配置能活在哪端</a>
+    <a href="#s3">3 响应方式全景：五引擎 × 九载体</a>
+    <a href="#s4">4 本轮实抓与实测</a>
+    <a href="#s5">5 库内真实统计</a>
+    <a href="#s6">6 单仓最优写法（模板 + 真实体检）</a>
+    <a href="#s7">7 多仓最优写法（三种格式取舍）</a>
+    <a href="#s8">8 踩坑清单（写作侧 16 条）</a>
+    <a href="#s9">9 踩坑清单（检测侧 8 条）</a>
+    <a href="#s10">10 复检与自动化</a>
+    <a href="#s11">11 发布前验收清单</a>
+    <a href="#s12">12 全库汇总账本</a>
+  </div>
+</section>
+
+<section id="s1">
+  <h2><span class="num">1</span>客户端原理：三端源码拆解</h2>
+  <p class="lede">不谈"听说"，只谈代码。三份源码都在 <span class="mono-s">data/clients/</span> 里，下面每条都标了文件与行为。</p>
+
+  <h3>1.1 TVBoxOS（q215613905/TVBoxOS，Android 原生，jar 系代表）</h3>
+  <p><b>配置加载四步：</b></p>
+  <ol>
+    <li><b>取内容</b>：配置按 <code>filesDir/MD5(apiUrl)</code> 落盘缓存，命中就直接用本地副本——改远端但没"刷新"，客户端仍读旧配置。</li>
+    <li><b>裁脏字节</b>：<code>trimJsonObject()</code> 先截 <code>第一个 {</code> 到 <code>最后一个 }</code>，再交给 gson。所以 BOM、前置公告文字、尾部注释都能吃。</li>
+    <li><b>判多仓</b>：<code>parseApiCollection()</code> — 有 <code>sites</code>、或没有 <code>urls</code>、或 urls 不是数组，一律返回空 → 不走多仓。urls 元素既可以是对象（<code>name</code>/<code>url</code>，url 空则回落 <code>api</code>），也可以是纯字符串。</li>
+    <li><b>判单仓</b>：<code>parseJson()</code> — 遍历 <code>sites</code>，<b>缺 key / type / api 任一字段即跳过</b>。</li>
+  </ol>
+  <pre><code>// ApiConfig.java · parseJson（L740 起）
+for (JsonElement opt : infoJson.get("sites").getAsJsonArray()) {
+    JsonObject obj = (JsonObject) opt;
+    if (!obj.has("key") || !obj.has("type") || !obj.has("api")) {
+        LOG.i("echo-skip incomplete site config: " + obj);   // ← 静默跳过
+        continue;
+    }
+    sb.setKey(siteKey);
+    sb.setName(obj.has("name") ? ... : siteKey);              // name 缺省 = key
+    sb.setSearchable(safeJsonInt(obj, "searchable", 1));      // 默认 1
+    if (siteKey.startsWith("py_")) sb.setFilterable(1);        // py_ 前缀强制可筛选
+    ...
+}</code></pre>
+  <p><b>spider（引擎 jar）加载：</b></p>
+  <ul>
+    <li>串支持 <code>;md5;</code> 分段：<code>spider.split(";md5;")</code>，第二段是 md5 校验值；不匹配就报 <code>"md5缓存失效"</code>。</li>
+    <li>缓存落在 <code>filesDir/csp/MD5(jarUrl).jar</code>；<code>jarCache</code> 默认 <code>"true"</code>，且 <code>!isWeekAgo(cache)</code> 时直接用缓存 → <b>改了 jar 却一周不生效</b>，这是"我明明更新了"的头号元凶。</li>
+    <li><code>img+</code> 前缀表示 jar 藏在图片里（下载后按图片解析）。</li>
+    <li><b>全文 <code>storeHouse</code> 出现 0 次</b> —— 这类多仓它完全不认。</li>
+  </ul>
+
+  <h3>1.2 FongMi / TV（Android，js/py 系代表）</h3>
+  <pre><code>// VodConfig.java（L165 起）
+if (object.has("urls")) {
+    List&lt;Depot&gt; items = Depot.arrayFrom(object.getAsJsonArray("urls").toString());
+}
+setSites(Json.safeListElement(object, "sites").stream()
+        .map(e -&gt; Site.objectFrom(e, spider))          // 顶层 spider 注入每个站点
+        .distinct()                                     // 按站点身份去重
+        .collect(Collectors.toCollection(ArrayList::new)));
+</code></pre>
+  <ul>
+    <li>多仓只认 <code>urls</code>（<code>Depot</code>），<b>不认 storeHouse</b>。</li>
+    <li>站点侧 <code>Site.objectFrom(e, spider)</code>：顶层 <code>spider</code> 自动注入，站点 <code>jar</code> 可覆盖；<code>.distinct()</code> 意味着<b>重复 key 的站点会被吃掉</b>（不是覆盖，是"只留一个"）。</li>
+    <li>引擎加载器齐全：<code>JarLoader / JsLoader / PyLoader / NodeLoader / SpiderLoader</code> —— 四引擎（jar/JS/Python/Node）都能跑。</li>
+    <li>顶层还读 <code>logo / flags / lives / wallpaper / parses</code>。</li>
+  </ul>
+
+  <h3>1.3 TVBox Desktop（Electron 桌面端，最能说明"端能力差异"）</h3>
+  <p>解包 <code>app.asar</code> 后看主进程 <code>out/main/index.js</code>：</p>
+  <pre><code>function normalizeSite(input, ctx) {
+  const api = normalizeApi(String(raw.api ?? raw.url ?? raw.ext?.api ?? ""));
+  const key = String(raw.key ?? raw.id ?? `csp_${shortHash(name+"|"+api)}`);  // key 可省，自动生成
+  if (!site.api || /^(proxy|assets|file|clan|to):/i.test(site.api)) {
+    site.unsupported = "该站点依赖内置 Spider 或本地资源，桌面端无法直接请求";
+  } else if (type === 0) {
+    site.unsupported = "需要配套 Spider（jar/dex），桌面端无法运行";   // ← jar 站点全废
+  } else if (type === 2) {
+    site.unsupported = "未知站点类型，暂不支持";
+  }
+}</code></pre>
+  <ul>
+    <li>只读 <code>sites</code>：<code>parseConfig</code> 里没有 <code>urls</code>、也没有 <code>storeHouse</code>（grep 0 命中）→ <b>桌面端吃不了多仓</b>，只能一条条加单仓。</li>
+    <li>站点级容忍度最高：<code>key</code> 可省（自动 <code>csp_</code>+hash）、<code>ext</code> 对象会自动 JSON.stringify、<code>name</code> 可省、重复 key 直接丢后面的。</li>
+    <li>但引擎能力最低：<b>type 0（jar）、type 2、<code>clan:</code>/<code>proxy:</code> 前缀的 api 全标 unsupported</b>。这解释了我上一轮测出来"TVBox Desktop 483 个站点只有 7 个 ACTIVE"——不是源都挂了，是<b>这个端根本跑不了 jar</b>。</li>
+  </ul>
+
+  <div class="callout">
+    <b>一句话原理链：</b>多仓文件（urls/storeHouse）→ 一组单仓 URL → 单仓里是 sites 列表 → 每个 site 的 <code>type</code> 决定用哪个引擎（0=jar、1=cms、3=js、py_=python）→ 引擎拿着 <code>api</code>+<code>ext</code> 去抓真实站点。任一层写错，上一层正常、下一层静默空。
+  </div>
+</section>
+
+<section id="s2">
+  <h2><span class="num">2</span>支持矩阵：一个配置能活在哪端</h2>
+  <p class="lede">同一个 JSON，不同客户端的接受度差异巨大。写数据源前先决定"给谁用"，这张表就是取舍依据。</p>
+  <table>
+    <thead><tr>
+      <th>能力 / 写法</th><th>TVBoxOS（jar 系）</th><th>FongMi / TV（js·py 系）</th><th>影视仓·宝盒系</th><th>TVBox Desktop（Electron）</th>
+    </tr></thead>
+    <tbody>
+      <tr><td>单仓 <code>{"sites":[...]}</code></td>
+        <td><span class="tag t-ok">支持</span> 需 key+type+api</td>
+        <td><span class="tag t-ok">支持</span> spider 自动注入</td>
+        <td><span class="tag t-ok">支持</span></td>
+        <td><span class="tag t-ok">支持</span> key 可省</td></tr>
+      <tr><td>多仓 <code>{"urls":[...]}</code></td>
+        <td><span class="tag t-ok">支持</span> 有 sites 则失效</td>
+        <td><span class="tag t-ok">支持</span> Depot</td>
+        <td><span class="tag t-ok">支持</span></td>
+        <td><span class="tag t-bad">不支持</span></td></tr>
+      <tr><td>多仓 <code>{"storeHouse":[...]}</code></td>
+        <td><span class="tag t-bad">不认</span> 0 次命中</td>
+        <td><span class="tag t-bad">不认</span></td>
+        <td><span class="tag t-ok">原生</span> 键名 <code>sourceUrl/sourceName</code></td>
+        <td><span class="tag t-bad">不认</span></td></tr>
+      <tr><td>type 0 · jar 蜘蛛（<code>csp_*</code>）</td>
+        <td><span class="tag t-ok">支持</span> md5+周缓存</td>
+        <td><span class="tag t-ok">支持</span> JarLoader</td>
+        <td><span class="tag t-ok">支持</span></td>
+        <td><span class="tag t-bad">不支持</span></td></tr>
+      <tr><td>type 1 · CMS / 自定义 JSON 接口</td>
+        <td><span class="tag t-ok">支持</span></td>
+        <td><span class="tag t-ok">支持</span></td>
+        <td><span class="tag t-ok">支持</span></td>
+        <td><span class="tag t-ok">支持</span> 主用</td></tr>
+      <tr><td>type 3 · JS 规则（<code>csp_*</code> + .js）</td>
+        <td><span class="tag t-ok">支持</span> JsLoader</td>
+        <td><span class="tag t-ok">支持</span> JsHost</td>
+        <td><span class="tag t-ok">支持</span></td>
+        <td><span class="tag t-warn">部分</span> 取决于实现</td></tr>
+      <tr><td>type 4 · 聚合/混合</td>
+        <td><span class="tag t-warn">视实现</span></td>
+        <td><span class="tag t-warn">视实现</span></td>
+        <td><span class="tag t-warn">视实现</span></td>
+        <td><span class="tag t-ok">支持</span> 可筛选</td></tr>
+      <tr><td><code>py_</code> · Python 蜘蛛</td>
+        <td><span class="tag t-ok">支持</span> PyLoader</td>
+        <td><span class="tag t-ok">支持</span> PyLoader</td>
+        <td><span class="tag t-warn">部分</span></td>
+        <td><span class="tag t-bad">不支持</span></td></tr>
+      <tr><td>图片封装（JPEG/PNG + <code>**</code> + base64）</td>
+        <td><span class="tag t-ok">支持</span></td>
+        <td><span class="tag t-ok">支持</span></td>
+        <td><span class="tag t-ok">支持</span> 说明中明列</td>
+        <td><span class="tag t-warn">看实现</span></td></tr>
+      <tr><td>hex 加密配置（<code>$#口令#$</code>）</td>
+        <td><span class="tag t-warn">视版本</span></td>
+        <td><span class="tag t-warn">视版本</span></td>
+        <td><span class="tag t-ok">原生</span></td>
+        <td><span class="tag t-bad">不支持</span></td></tr>
+      <tr><td>TXT 行列表多仓（一行一 URL）</td>
+        <td><span class="tag t-bad">不支持</span></td>
+        <td><span class="tag t-bad">不支持</span></td>
+        <td><span class="tag t-ok">支持</span></td>
+        <td><span class="tag t-bad">不支持</span></td></tr>
+      <tr><td><code>clan://</code> / 本地相对路径（<code>./x.jar</code>）</td>
+        <td><span class="tag t-ok">支持</span> 本地包</td>
+        <td><span class="tag t-ok">支持</span></td>
+        <td><span class="tag t-ok">支持</span></td>
+        <td><span class="tag t-bad">不支持</span></td></tr>
+    </tbody>
+  </table>
+  <p class="small">注：前三列的"支持"来自源码（TVBoxOS / FongMi）与官方格式说明（影视仓系列描述其支持 urls / storeHouse / sites / hex / TXT）；Desktop 列来自 <code>app.asar</code> 主进程代码。影视仓为闭源，标"原生"者属其对外声明的格式，仍建议真机复验。</p>
+</section>
+
+<section id="s3">
+  <h2><span class="num">3</span>响应方式全景：五引擎 × 九载体</h2>
+  <p class="lede">"数据源"这个词混着两件事：<b>载体</b>（这个 URL 返回什么形状的字节）和<b>引擎</b>（站点靠什么代码去抓）。分清了，探活逻辑才写得对。</p>
+
+  <h3>3.1 五种引擎（站点级）</h3>
+  <table>
+    <thead><tr><th>引擎</th><th>触发条件</th><th>库内站点数</th><th>占比</th><th>服务端可测性</th></tr></thead>
+    <tbody>
+      <tr><td><code>jar</code> 蜘蛛</td><td>type=0 或 key 以 <code>csp_</code> 开头</td><td class="num-col">3085</td><td class="num-col">53.7%</td><td><span class="tag t-bad">不可测</span> 需 Android 运行时</td></tr>
+      <tr><td><code>js</code> 规则</td><td>type=3 且 api 指向 .js / 规则串</td><td class="num-col">1606</td><td class="num-col">27.9%</td><td><span class="tag t-warn">半可测</span> 可取规则文件</td></tr>
+      <tr><td><code>cms</code> 采集接口</td><td>type=1，api 形如 <code>/api.php/provide/vod</code></td><td class="num-col">418</td><td class="num-col">7.3%</td><td><span class="tag t-ok">全可测</span> 直连取 JSON</td></tr>
+      <tr><td><code>py</code> 蜘蛛</td><td>key 以 <code>py_</code> 开头</td><td class="num-col">298</td><td class="num-col">5.2%</td><td><span class="tag t-warn">半可测</span> 可取 py 文件</td></tr>
+      <tr><td><code>http</code>/<code>other</code>/<code>live</code></td><td>自定义 JSON、外链、直播</td><td class="num-col">344</td><td class="num-col">6.0%</td><td><span class="tag t-warn">看协议</span></td></tr>
+    </tbody>
+  </table>
+  <p class="small">口径：<span class="mono-s">site</span> 表全量 5748 条，engine 由 <code>type</code> + key 前缀 + api 形态推断。</p>
+
+  <h3>3.2 九种载体（入口级）</h3>
+  <table>
+    <thead><tr><th>载体</th><th>特征</th><th>本轮/库内真实样本</th><th>判定要点</th></tr></thead>
+    <tbody>
+      <tr><td>纯 JSON 单仓</td><td>顶层 <code>{"sites":[...]}</code></td><td>老刘备 m.json（234 站）、jk9（383 站）、安忆（541 站）</td><td>能否解析出 sites 且每条有 key/type/api</td></tr>
+      <tr><td>urls 多仓</td><td>顶层 <code>{"urls":[{name,url}]}</code></td><td>noimank tvboxmuti（15 仓）、tv2022 line2026（8 仓）</td><td>子仓能否再解析出 sites</td></tr>
+      <tr><td>storeHouse 多仓</td><td>键名 <code>sourceUrl/sourceName</code></td><td>盒子迷 MAX（16 仓）、露元博（2 仓）</td><td>能否被目标客户端识别（3 大开源端不认）</td></tr>
+      <tr><td>TXT 行列表</td><td>一行一 URL，可带 <code>#</code> 注释</td><td>liucn dm.txt、奇奇 123.txt</td><td>逐行判别、忽略注释行</td></tr>
+      <tr><td>图片封装</td><td>真图 + <code>**</code> + base64(JSON)</td><td><b>饭太硬 /tv</b>：18.4KB JPEG，EOI 后 15.9KB base64 → 49 站</td><td>找 <code>**</code>、剔非 base64 字节、补齐 padding</td></tr>
+      <tr><td>hex 加密</td><td>整段 16 进制或 <code>$#口令#$</code></td><td>南风 XC 72,104B、无意线路 30,444B</td><td>只判"可下载 + 密文完整"，内容需客户端解密</td></tr>
+      <tr><td>JS 跳转壳</td><td>114B 的 <code>location.href="/lander"</code></td><td>agit.ai 全系（猫技/小胡/宝盒max）</td><td>识别后直接判死，别当活的</td></tr>
+      <tr><td>HTML 落地页</td><td>返回网页/防盗链页</td><td>luhttp.kooldns.cn（503）、dxawi.github.io（404 页）</td><td>看 <code>&lt;html</code> 头 400 字节</td></tr>
+      <tr><td>图片内嵌 jar</td><td><code>spider</code> 指向 <code>.jpg</code> 且带 <code>;md5;</code></td><td>饭太硬 spider=<code>.../posters/xxx.jpg;md5;9d27dfc2…</code></td><td>需按 <code>img+</code> 逻辑解包，HTTP 200 不等于可用</td></tr>
+    </tbody>
+  </table>
+
+  <div class="callout warn">
+    <b>关键认知：</b>HTTP 200 只说明"这个 URL 有字节回来"。数据源"能用"要过四关：<b>能下载 → 能解析成结构 → 子仓/站点齐全 → 站点背后引擎能跑</b>。上一轮 45 个入口里 25 个 200，最终只有 10 个是合格多仓——差的就是后三关。
+  </div>
+</section>
+
+<section id="s4">
+  <h2><span class="num">4</span>本轮实抓与实测</h2>
+  <p class="lede">本轮新抓 68 个候选入口（MT 论坛、七匣子、飞扬下载、青云志博客、CSDN 资源页、GitHub star 榜的新仓库），逐个探测、分类、提取站点并入库。</p>
+
+  <h3>4.1 结果分布（61 条主批次）</h3>
+  <table>
+    <thead><tr><th>类型</th><th class="num-col">条数</th><th>说明</th></tr></thead>
+    <tbody>
+      <tr><td><span class="tag t-ok">SINGLE</span> 单仓可解析</td><td class="num-col">20</td><td>安忆 541、高天流云 js 298、老刘备 234、分享者0 183、qist 电视 155、Clun 110、摸鱼儿 101、牛娃 99…</td></tr>
+      <tr><td><span class="tag t-info">STOREHOUSE</span></td><td class="num-col">1</td><td>露元博多仓（2 仓，键名 sourceUrl/sourceName）</td></tr>
+      <tr><td><span class="tag t-warn">ENCRYPTED</span></td><td class="num-col">2</td><td>南风 XC 72KB、无意线路 30KB（hex）</td></tr>
+      <tr><td><span class="tag t-warn">TEXT</span></td><td class="num-col">4</td><td>3 条实际是 401/404/落地页，1 条是 meta refresh 跳百度</td></tr>
+      <tr><td><span class="tag t-warn">JSON_BROKEN</span></td><td class="num-col">3</td><td>全部是"注释写法"导致：<code>##</code> 行尾注释、<code>#</code> 行尾注释、<code>//</code> 行首注释</td></tr>
+      <tr><td><span class="tag t-bad">HTML</span></td><td class="num-col">10</td><td>agit.ai 3 条 JS 跳转壳、luhttp 2 条 503、其余落地页/404 页</td></tr>
+      <tr><td><span class="tag t-bad">FAIL</span></td><td class="num-col">20</td><td>DNS 不解析（猎狼/meowcf/cai512）、超时（欧歌/日后/52bsj）、SSL 重置（裸 IP 主机）</td></tr>
+    </tbody>
+  </table>
+
+  <h3>4.2 三个"原来如此"的实证</h3>
+  <h4>① 图片封装：假活其实是真活</h4>
+  <p>饭太硬 <code>http://www.饭太硬.cc/tv</code> 返回的是 <b>18,371 字节的 JPEG</b>，前 2,399 字节是真图，<code>FFD9</code>（EOI）之后追加 <code>**</code> + base64。解码后是完整单仓：<code>spider</code>、<code>wallpaper</code>、<code>sites</code>（49 条）、<code>logo</code>、<code>hosts</code>、<code>lives</code>。而且它的 <code>spider</code> 本身又是一张 jpg：</p>
+  <pre><code>"spider":"https://xiuxiu-pro-new.meitudata.com/posters/f416b8c…jpg;md5;9d27dfc2e257edd2f1a0f34a115be155"</code></pre>
+  <p>→ 对应 TVBoxOS 的 <code>img+</code> 逻辑：<b>jar 藏在图片里</b>，md5 校验后落地为 <code>csp/*.jar</code>。所以"返回图片"绝不能一律判死。</p>
+
+  <h4>② 注释三种写法，能把好配置判成坏配置</h4>
+  <pre><code>jk9.json 第 6 行:   //{"key":"csp_biubiu_真不卡影院…"},        ← 行首 //
+jk9.json 第 94 行:  …"139影视.json"},## XPath系列              ← 行尾 ##
+jk9.json 第 396 行: …"leduo"}],# type0 手动解析                 ← 行尾 #
+pastebin 第 29 行:  …},{"name":"Pro","type":1,…}               ← # 分节标题</code></pre>
+  <p>按严格 JSON，jk9 直接 <code>JSON_BROKEN</code>；把三种注释剥掉后是 <b>383 个站点</b>的正常单仓。也因此我的工具补了容错解析（BOM、前后脏字节、<code>//</code> <code>#</code> <code>##</code>、<code>/* */</code>、尾逗号、裸换行），jk9 与 pastebin 从"死"变成"活"。</p>
+
+  <h4>③ 30 分钟内三连测，命中率 20 → 13 → 14</h4>
+  <p>同一份 61 条候选清单，间隔十几分钟跑三次，第二、三次几乎全部 GitHub raw 入口同时超时（<code>The read operation timed out</code>），而 cnb.cool、gitlab.com、kstore、pastebin 等照常。结论：<b>这不是源死了，是探测端被限流。</b>任何"存活率"数字都必须标注"何时、从哪、用什么 UA、几轮、有无镜像"。这也直接回答了你早先那个"存活率差 20 倍"的问题——差别往往不在源，在谁在什么时候用什么网络测了几轮。</p>
+</section>
+
+<section id="s5">
+  <h2><span class="num">5</span>库内真实统计</h2>
+  <p class="lede">口径：<span class="mono-s">data/tvbox.db</span>，SQLite，累计 6 轮抓取与 5 轮复检，最后一次复检 2026-12-27 09:13。</p>
+  <div class="grid g3">
+    <div class="card"><b>入口 source</b><span class="kpi">67</span><br><span>单仓 47 · urls 8 · storeHouse 6 · multi 3 · 应用库 2 · uz 1</span></div>
+    <div class="card"><b>子仓 child</b><span class="kpi">340</span><br><span>ACTIVE 180（52.9%）· DEAD 160（47.1%）</span></div>
+    <div class="card"><b>站点 site</b><span class="kpi">5748</span><br><span>child_site 关联 16,866 条 → 冗余 65.9%</span></div>
+    <div class="card"><b>复检记录 check_log</b><span class="kpi">3621</span><br><span>今日单轮全库 43 秒</span></div>
+    <div class="card"><b>CMS 站点存活</b><span class="kpi">36.9%</span><br><span>155 ACTIVE / 226 DEAD / 39 DEGRADED / 93 未测</span></div>
+    <div class="card"><b>重复 api 组</b><span class="kpi">325</span><br><span>不同 key 指同一 api → 同一站点被包装多次</span></div>
+  </div>
+
+  <h3>5.1 站点引擎 × 状态</h3>
+  <table>
+    <thead><tr><th>engine</th><th class="num-col">ACTIVE</th><th class="num-col">DEAD</th><th class="num-col">DEGRADED</th><th class="num-col">UNKNOWN(不可测)</th><th class="num-col">合计</th></tr></thead>
+    <tbody>
+      <tr><td>cms</td><td class="num-col">155</td><td class="num-col">226</td><td class="num-col">39</td><td class="num-col">93</td><td class="num-col">513</td></tr>
+      <tr><td>js</td><td class="num-col">31</td><td class="num-col">29</td><td class="num-col">—</td><td class="num-col">1606</td><td class="num-col">1666</td></tr>
+      <tr><td>jar</td><td class="num-col">—</td><td class="num-col">—</td><td class="num-col">—</td><td class="num-col">3085</td><td class="num-col">3085</td></tr>
+      <tr><td>py</td><td class="num-col">—</td><td class="num-col">—</td><td class="num-col">—</td><td class="num-col">298</td><td class="num-col">298</td></tr>
+      <tr><td>http / other / live</td><td class="num-col">9</td><td class="num-col">3</td><td class="num-col">—</td><td class="num-col">174</td><td class="num-col">186</td></tr>
+    </tbody>
+  </table>
+  <p class="small">"UNKNOWN(不可测)"不是失效，是<b>服务端没有对应引擎、无法判定</b>。把这类计入"死链"是上一轮统计被高估的主因。</p>
+
+  <h3>5.2 站点承载宿主 TOP</h3>
+  <table>
+    <thead><tr><th>host</th><th class="num-col">站点数</th><th>含义</th></tr></thead>
+    <tbody>
+      <tr><td>gitcode.net</td><td class="num-col">194</td><td>国内 Git 镜像，规则文件常挂这里（易 418）</td></tr>
+      <tr><td>gh-proxy.com / gh-proxy.org</td><td class="num-col">89 / 63</td><td>GitHub 反代，配置里被硬编码为"加速地址"</td></tr>
+      <tr><td>cdn.jsdelivr.net</td><td class="num-col">67</td><td>jsDelivr，稳定但国内偶发超时</td></tr>
+      <tr><td>catbox.n13.club / jihulab.com</td><td class="num-col">63 / 26</td><td>第三方图床 / GitLab 国内镜像</td></tr>
+      <tr><td>raw.giteeusercontent.com</td><td class="num-col">37</td><td>Gitee raw，302 跳转后易超时</td></tr>
+      <tr><td>raw.githubusercontent.com</td><td class="num-col">16</td><td>原始地址，国内直连不稳</td></tr>
+    </tbody>
+  </table>
+  <div class="callout">
+    这张表本身就是一条写法建议：<b>你自己的配置里引用的资源域名越"绕"（反代、镜像、短链），长期存活率越低。</b>尽量用能直连的稳定托管，并给每个资源准备 2 个等价地址。
+  </div>
+</section>
+
+<section id="s6">
+  <h2><span class="num">6</span>单仓最优写法</h2>
+  <p class="lede">目标：一个文件在 TVBoxOS、FongMi、影视仓、桌面端四类客户端里都尽量"不丢站点、不报错"。</p>
+
+  <h3>6.1 可直接用的模板</h3>
+  <pre><code>{
+  "name": "我的影视仓（2026-12 版）",
+  "notice": "仅供个人测试；失效请在 XXX 反馈",
+  "spider": "https://your.cdn/tvbox/spider.jar;md5;替换成32位md5",
+  "wallpaper": "https://your.cdn/tvbox/bg.jpg",
+  "logo": "https://your.cdn/tvbox/logo.png",
+  "sites": [
+    {
+      "key": "csp_mysite_1",
+      "name": "① 我的主站",
+      "type": 3,
+      "api": "csp_MyRule",
+      "ext": "https://your.cdn/tvbox/rules/mysite.json",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 0,
+      "timeout": 15
+    },
+    {
+      "key": "cms_demo",
+      "name": "② CMS 采集站",
+      "type": 1,
+      "api": "https://api.example.com/api.php/provide/vod",
+      "ext": "",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    }
+  ],
+  "lives": [
+    { "name": "备用直播", "type": 0, "url": "https://your.cdn/tvbox/live.m3u", "epg": "https://your.cdn/tvbox/epg.xml" }
+  ],
+  "parses": [
+    { "name": "聚合解析", "type": 1, "url": "https://jx.example.com/?url=" }
+  ]
+}</code></pre>
+
+  <h3>6.2 字段规则（照抄即可）</h3>
+  <table>
+    <thead><tr><th>字段</th><th>必填</th><th>类型</th><th>规则 / 坑</th></tr></thead>
+    <tbody>
+      <tr><td><code>key</code></td><td><span class="tag t-bad">必填</span></td><td>字符串</td><td>全局唯一；<b>不要重复</b>（FongMi <code>distinct</code> 只留一个、Desktop 丢后者）。<code>csp_</code>→jar，<code>py_</code>→python，其余按 type</td></tr>
+      <tr><td><code>name</code></td><td>建议</td><td>字符串</td><td>缺省回落成 key（用户看到 <code>csp_xxx</code> 很难看）。用 ①②③ 前缀可控制排序观感</td></tr>
+      <tr><td><code>type</code></td><td><span class="tag t-bad">必填</span></td><td><b>数字</b></td><td>0=jar、1=cms/custom、3=js、4=聚合。<b>别写 "1" 或 "cms"</b> 这类字符串（TVBoxOS 走 <code>getAsInt</code>，类型不符即异常被吞）</td></tr>
+      <tr><td><code>api</code></td><td><span class="tag t-bad">必填</span></td><td>字符串</td><td>type0/3 填 <code>csp_规则名</code>；type1 填完整接口 URL。不能为空串</td></tr>
+      <tr><td><code>ext</code></td><td>可选</td><td><b>字符串</b></td><td>TVBoxOS 用 <code>safeJsonString</code> 取，<b>写对象会丢</b>；Desktop 会自动 stringify。<b>跨端安全做法：写成字符串</b>（URL 或 <code>{"k":"v"}</code> 的转义串）</td></tr>
+      <tr><td><code>jar</code></td><td>可选</td><td>字符串</td><td>站点级私有 jar，覆盖顶层 spider。同一份规则给多站点用时就别写</td></tr>
+      <tr><td><code>searchable / quickSearch</code></td><td>可选</td><td>0/1</td><td>默认 1。<b>设为 0 会让站点在搜索里彻底消失</b>，别为了"少点噪声"乱关</td></tr>
+      <tr><td><code>filterable</code></td><td>可选</td><td>0/1</td><td><code>py_</code> 前缀会被强制置 1</td></tr>
+      <tr><td><code>playerType / playUrl</code></td><td>可选</td><td>int / str</td><td>影响播放器选择；写错表现为"能搜到不能播"</td></tr>
+      <tr><td><code>style</code></td><td>可选</td><td>对象</td><td><code>{"type":"rect","ratio":1.6}</code> 控制卡片比例</td></tr>
+      <tr><td><code>spider</code>（顶层）</td><td>jar 站点必填</td><td>字符串</td><td>格式 <code>URL;md5;32位</code>。别用短链（<code>gg.gg</code> 这类）——重定向会让 md5 与下载都失败</td></tr>
+    </tbody>
+  </table>
+
+  <h3>6.3 拿体检工具跑 6 个热门单仓：1333 个站点的真实毛病</h3>
+  <p>用本轮新写的 <span class="mono-s">tools/lint_source.py</span> 对 6 个公开热门单仓逐条体检（老刘备 m.json 234 站、jk9 383 站、安忆 541 站、牛娃 99 站、饭太硬 49 站、菜妮丝 37 站）：</p>
+  <table>
+    <thead><tr><th>问题</th><th class="num-col">命中</th><th>后果</th></tr></thead>
+    <tbody>
+      <tr><td><code>ext</code> 写成对象而非字符串</td><td class="num-col">188</td><td>TVBoxOS 用 <code>safeJsonString</code> 取，对象取值失败 → 站点缺参数（安忆单个配置里就有 126 处）</td></tr>
+      <tr><td><code>searchable</code> 与 <code>quickSearch</code> 同时为 0</td><td class="num-col">179</td><td>站点在搜索里彻底不可见（有的是作者有意为之，比如直播/教学类）</td></tr>
+      <tr><td><code>api</code> 含非 ASCII（中文域名/路径）</td><td class="num-col">18</td><td>Python/Node 侧直接抛异常；不同端 IDNA 实现不一</td></tr>
+      <tr><td>key 前缀与 type 不自洽（<code>csp_</code> 配 type1、<code>py_</code> 配 type3）</td><td class="num-col">9</td><td>引擎选择可能走错，表现为"能搜到不能播"</td></tr>
+      <tr><td><code>key</code> 重复</td><td class="num-col">8</td><td>FongMi <code>distinct</code> 只留一个 → 整条站点消失（老刘备 6 条、jk9 2 条）</td></tr>
+      <tr><td>spider 非直链 / 缺 <code>;md5;</code></td><td class="num-col">2</td><td>jar 更新不生效或下载失败（老刘备用的是相对路径 <code>./fty.jar</code>，只对本地包有效）</td></tr>
+      <tr><td>站点缺 key/type/api</td><td class="num-col">1</td><td>该站点在 TVBoxOS 里静默消失（安忆 541 站里有 1 条）</td></tr>
+      <tr><td>站点数 &gt; 200</td><td class="num-col">3</td><td>首屏与全局搜索变慢，单条坏站点拖累整体</td></tr>
+    </tbody>
+  </table>
+  <p class="small">说明：这些是"公开热门源"的现状，不是罕见的边缘案例——也就是说，绝大多数流传的配置都带着上述毛病在跑，只是用户看不到"少了哪个台"。</p>
+
+  <h3>6.4 单仓十条硬规矩</h3>
+  <ol>
+    <li><b>key/type/api 三件套一个都不能少</b>，缺则静默消失，没有任何用户可见报错。</li>
+    <li><b>type 用数字</b>，不用语义字符串。</li>
+    <li><b>key 唯一且带前缀</b>：<code>csp_</code>/<code>py_</code>/<code>cms_</code>，前缀与引擎必须一致。</li>
+    <li><b>ext 一律写字符串</b>，对象只在桌面端可靠。</li>
+    <li><b>spider 带 <code>;md5;</code></b>，否则客户端按周缓存、你更新了也不生效。</li>
+    <li><b>不同时写 sites 与 urls</b>；要发多仓就单独一个文件。</li>
+    <li><b>注释尽量别写</b>；真要写只在文件头用 <code>//</code>，不要夹在数组元素之间（<code>##</code>/<code>#</code> 行尾最容易被第三方导入器判死）。</li>
+    <li><b>UTF-8 无 BOM</b>，结尾不留尾逗号（虽然大多数客户端能容错）。</li>
+    <li><b>站点数控制在 200 以内</b>，按主题拆分多个单仓——一次加载 500+ 站点首屏会明显卡顿，而且单条坏站点会拖慢整体搜索。</li>
+    <li><b>中文域名、中文路径、空格的 URL 别用</b>：IDNA 与百分号编码各家实现不一，Python/Node 侧经常直接抛异常。</li>
+  </ol>
+</section>
+
+<section id="s7">
+  <h2><span class="num">7</span>多仓最优写法</h2>
+  <p class="lede">多仓的价值是"一个有变化，全量刷新"。三种格式各有代价，选错等于把一部分用户直接挡在门外。</p>
+
+  <h3>7.1 三种格式的取舍</h3>
+  <table>
+    <thead><tr><th>格式</th><th>样例</th><th>跨端覆盖</th><th>代价 / 风险</th></tr></thead>
+    <tbody>
+      <tr><td><b>urls 多仓</b>（首选）</td><td><code>{"urls":[{"name":"A","url":"…"}]}</code></td><td>TVBoxOS ✔ / FongMi ✔ / 影视仓 ✔ / Desktop ✘</td><td>子仓任一坏 → 空仓；需自己做子仓存活表</td></tr>
+      <tr><td>storeHouse 多仓</td><td><code>{"storeHouse":[{"sourceName":"A","sourceUrl":"…"}]}</code></td><td>仅影视仓系</td><td>写错键名（<code>name/url</code>）直接空仓；三大开源端完全无视</td></tr>
+      <tr><td>TXT 行列表</td><td>一行一 URL，<code>#</code> 开头为注释</td><td>仅影视仓系</td><td>无法携带名字/分组；编码错误会整行乱码</td></tr>
+    </tbody>
+  </table>
+
+  <h3>7.2 urls 多仓模板（推荐）</h3>
+  <pre><code>{
+  "name": "我的多仓（2026-12）",
+  "urls": [
+    { "name": "① 主仓（FongMi 系）", "url": "https://your.cdn/tvbox/cang/main.json" },
+    { "name": "② 备用仓（jar 系）",   "url": "https://your.cdn/tvbox/cang/jar.json" },
+    { "name": "③ 直播单独仓",        "url": "https://your.cdn/tvbox/cang/live.json" }
+  ]
+}</code></pre>
+  <ul>
+    <li>元素支持纯字符串（<code>"https://…"</code>），但<b>强烈建议写对象带 name</b>——否则客户端里显示成一串 URL。</li>
+    <li><code>url</code> 为空时会回落读 <code>api</code> 字段（TVBoxOS 行为），别依赖这个兼容。</li>
+    <li>顶层别再放 <code>sites</code>：一旦有 sites，整个文件被当单仓，urls 全丢。</li>
+  </ul>
+
+  <h3>7.3 双发策略（我推荐的落地方式）</h3>
+  <p>同一套内容发两个入口，各端按自己的能力取：</p>
+  <ul>
+    <li><code>…/cang/urls.json</code> —— <code>{"urls":[…]}</code>，给 TVBoxOS / FongMi / 影视仓。</li>
+    <li><code>…/cang/storehouse.json</code> —— <code>{"storeHouse":[{"sourceName","sourceUrl"}]}</code>，只给影视仓/宝盒系（可选）。</li>
+    <li>每个子仓都是<b>独立完整单仓</b>（含自己的 spider），不要指望"父仓 spider 继承"——各端实现不一致。</li>
+    <li>子仓 URL 用<b>稳定不跳转</b>的地址（自建 CDN / GitHub raw / jsDelivr），并在 README 里同时给出 2 个镜像。</li>
+  </ul>
+
+  <div class="callout warn">
+    <b>多仓最容易被忽略的一条：</b>子仓的<b>可解析率</b>决定多仓体感。库里 340 个子仓只有 180 个 ACTIVE，<code>multi</code> 格式的子仓 68 死 / 12 活，<code>storeHouse</code> 13 死 / 7 活。多仓里只要挂一半，用户看到的就是"这个仓库一堆空"。所以多仓作者必须像维护单仓一样，天天盯<b>子仓</b>。
+  </div>
+</section>
+
+<section id="s8">
+  <h2><span class="num">8</span>踩坑清单（写作侧 16 条）</h2>
+  <p class="lede">每条都标注"现象 → 原因 → 对策"，来源为本轮源码与实测。</p>
+  <table>
+    <thead><tr><th style="width:28%">现象</th><th style="width:36%">原因（证据）</th><th>对策</th></tr></thead>
+    <tbody>
+      <tr><td>站点写了但界面上没有</td><td>缺 key/type/api → <code>echo-skip incomplete site config</code></td><td>三件套齐；查日志关键字</td></tr>
+      <tr><td>多仓里一个子仓都没有</td><td>文件里同时有 <code>sites</code>，被当单仓</td><td>多仓文件里绝不出现 sites</td></tr>
+      <tr><td>改了配置客户端不变</td><td>配置按 <code>MD5(apiUrl)</code> 缓存</td><td>换 URL 或让用户"刷新/清缓存"</td></tr>
+      <tr><td>更新了 jar 但规则仍是旧的</td><td><code>jarCache=true</code> + <code>isWeekAgo</code> 一周内不重下</td><td>改 spider 的 md5 或换文件名</td></tr>
+      <tr><td>jar 下载失败、报 md5 失效</td><td><code>;md5;</code> 与实际不符，或下载被重定向</td><td>spider 用直链，不带短链跳转</td></tr>
+      <tr><td>同一站点出现两次/只出现一次</td><td>FongMi <code>distinct</code>、Desktop <code>seen</code> 去重</td><td>key 唯一</td></tr>
+      <tr><td>桌面端一片"不支持"</td><td>type 0 / type 2 / <code>clan:</code> 前缀 → 明确 unsupported</td><td>给桌面用户单独准备 type1 集合</td></tr>
+      <tr><td>ext 参数丢了</td><td>TVBoxOS 用 <code>safeJsonString</code> 取 ext</td><td>ext 写成字符串</td></tr>
+      <tr><td>站点搜不到</td><td><code>searchable:0</code> 或 <code>quickSearch:0</code></td><td>确认再关</td></tr>
+      <tr><td>能搜到、点进去不能播</td><td><code>playerType</code>/<code>playUrl</code> 与内容不匹配</td><td>不写就删，别留错值</td></tr>
+      <tr><td>整份配置被判"格式错误"</td><td><code>##</code>/<code>#</code> 行尾注释、尾逗号、裸换行</td><td>注释只放文件头且用 <code>//</code></td></tr>
+      <tr><td>Python/Node 侧直接报错</td><td>中文域名、中文路径、空格未编码</td><td>全部 ASCII + 百分号编码</td></tr>
+      <tr><td>导入后只进来个位数站点</td><td>第三方导入器跳过 spider（jar/js/py 无法执行）</td><td>属正常，别以为是源坏了</td></tr>
+      <tr><td>首屏卡 3–5 秒</td><td>单仓 300–500+ 站点、含大量超时站点</td><td>按主题拆分，剔除死站点</td></tr>
+      <tr><td>lives 里 ua/playerType 不生效</td><td>非标准字段，只有部分端认</td><td>用标准 <code>name/type/url/epg</code></td></tr>
+      <tr><td>图片封装被判死</td><td>客户端按图片处理，第三方工具不认识 <code>**</code></td><td>同时提供一个纯 JSON 入口</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section id="s9">
+  <h2><span class="num">9</span>踩坑清单（检测侧 8 条）</h2>
+  <p class="lede">这一节是给"复检工具/自动化"写的。踩这些坑，会把活源判死、把死源判活。</p>
+  <ol>
+    <li><b>UA 决定内容。</b>实测：某宝盒接口用浏览器 UA 返回 HTML 落地页，用 <code>okhttp/3.15</code> 才返回 77 站 JSON。→ 必须至少"浏览器 UA + okhttp UA"双路取，取到 JSON 的那路为准。</li>
+    <li><b>不能只信 HTTP 200。</b>200 可能是 JS 跳转壳（114B）、落地页、JPEG、字节流。→ 必须做内容分类，再判结构。</li>
+    <li><b>严格 JSON 会误杀。</b>本轮 3 条"JSON_BROKEN"里有 2 条剥掉注释就是好配置。→ 用"严格 + 容错"双解析，容错成功即视为可用，但要在报告里标注"需客户端容错"。</li>
+    <li><b>单次探测不可信。</b>同一批入口 30 分钟内命中率 20→13→14，全因 GitHub raw 限流。→ 三轮 + 退避（0s / 5s / 30s）+ 至少一个镜像。</li>
+    <li><b>裸 IP 主机别用 DoH 判死。</b>DoH 对 IP 字面量不返回 A 记录，属正常。→ 直连端口判活。</li>
+    <li><b>403/423/401 不等于死。</b>平台风控会随手拦，过几分钟就好。→ 计入 DEGRADED，连续 3 轮才 DEAD。</li>
+    <li><b>jar/js/py 站点服务端测不了。</b>库内 3085 条 jar（53.7%）只能标 UNKNOWN。→ 报告里单列"不可测"，不要混进分母。</li>
+    <li><b>只看入口不看子仓 = 假繁荣。</b>多仓 15 个子仓全死，入口照样 200。→ 多仓必须下钻到子仓，子仓再下钻到站点。</li>
+  </ol>
+</section>
+
+<section id="s10">
+  <h2><span class="num">10</span>复检与自动化</h2>
+  <p class="lede">已落地的工具链（全部纯标准库，可在 Windows 直接跑）：</p>
+  <table>
+    <thead><tr><th>脚本</th><th>作用</th></tr></thead>
+    <tbody>
+      <tr><td><code>tools/tvbox.py</code></td><td>核心：fetch / ascii_url（含 IDNA）/ decode / <b>load_json 容错解析</b> / <b>unwrap_image 图片封装解码</b> / classify / upsert_site / check_child / check_cms / recheck / publish / stats</td></tr>
+      <tr><td><code>tools/discover.py</code> · <code>discover3.py</code></td><td>候选入口批量探测 → 分类 → 入库 → 提取站点；支持 <code>--cand</code> 指定清单</td></tr>
+      <tr><td><code>tools/ingest_apps.py</code></td><td>从本机 ZYFUN（SQLite）与 TVBox Desktop（JSON）提取源并探活</td></tr>
+      <tr><td><code>tools/report_html.py</code></td><td>从库直接生成 HTML 报告（避免手抄数字）</td></tr>
+      <tr><td><code>tools/lint_source.py</code></td><td><b>体检器</b>：对任意单仓/多仓执行 L1–L14 共 14 项规则检查，输出 PASS/WARN/FAIL 与退出码，可 <code>--json</code> 接入 CI；<code>--probe N</code> 抽检 cms 站点</td></tr>
+      <tr><td><code>tools/daily.ps1</code> + <code>register_task.ps1</code> + <code>.github/workflows/recheck.yml</code></td><td>每日自动复检（本机计划任务 / GitHub Actions 两套）</td></tr>
+    </tbody>
+  </table>
+
+  <h3>10.1 一轮复检的判定链</h3>
+  <pre><code>入口 URL
+ ├─ 双 UA 取内容（浏览器 / okhttp）
+ ├─ 分类：JSON / 图片封装 / hex / TXT / HTML / 跳转壳 / 空
+ ├─ 结构校验
+ │   ├─ SINGLE  → 每条 site 是否 key+type+api 齐全、api 是否可请求
+ │   ├─ MULTI   → 子仓数、子仓再解析成功率
+ │   └─ STOREHOUSE → 键名是否 sourceUrl/sourceName
+ └─ 写状态机：ACTIVE ⇄ DEGRADED(失败 1–2 轮) → DEAD(连续 ≥3 轮)</code></pre>
+
+  <h3>10.2 为什么"存活率会差 20 倍"</h3>
+  <p>拿库里两个真实样本对比：<b>tv2022 的 line2026.json</b> 76.6% 存活，<b>月光宝盒 dc/dc2</b> 为 0。差别不在"写法风格"，而在：</p>
+  <ul>
+    <li>前者作者<b>按天做全量复检</b>（其 README 记录了第十二轮复检，98/98 零失效，双 UA 各 3 次重试，剔除硬死链）；</li>
+    <li>后者<b>没人维护</b>，域名整批死亡；</li>
+    <li>再加上检测端的网络抖动（本轮实测 20→13→14），单次快照的"存活率"根本没有可比性。</li>
+  </ul>
+  <p>所以结论是：<b>存活率 = 维护频率 × 检测方法</b>，与你 JSON 写得多漂亮关系不大。写法只决定"上线时能活多少"，复检决定"三个月后还剩多少"。</p>
+</section>
+
+<section id="s11">
+  <h2><span class="num">11</span>发布前验收清单</h2>
+  <table>
+    <thead><tr><th style="width:52%">检查项</th><th>判定</th></tr></thead>
+    <tbody>
+      <tr><td>JSON 可被严格解析（无注释/无尾逗号/无 BOM）</td><td>必须</td></tr>
+      <tr><td>每个 site 都有 key + type + api，type 为数字</td><td>必须</td></tr>
+      <tr><td>key 全局唯一，且前缀与引擎一致（csp_/py_）</td><td>必须</td></tr>
+      <tr><td>spider 为直链且带 <code>;md5;</code></td><td>必须</td></tr>
+      <tr><td>ext 全部为字符串</td><td>必须</td></tr>
+      <tr><td>多仓文件内不含 sites；单仓文件内不含 urls</td><td>必须</td></tr>
+      <tr><td>所有 URL 为 ASCII（无中文域名/中文路径/空格）</td><td>必须</td></tr>
+      <tr><td>每个子仓单独打开都是完整单仓</td><td>必须</td></tr>
+      <tr><td>cms 站点逐个 GET 返回合法 JSON（code/list 或 vod_*）</td><td>必须</td></tr>
+      <tr><td>站点数 ≤ 200，且无连续 3 轮失败的站点</td><td>建议</td></tr>
+      <tr><td>提供 1 个纯 JSON 入口 + 1 个镜像地址</td><td>建议</td></tr>
+      <tr><td>有 <code>notice</code> 说明反馈渠道与更新日期</td><td>建议</td></tr>
+    </tbody>
+  </table>
+
+  <div class="callout">
+    <b>本报告的数据可以复现：</b><span class="mono-s">python tools/tvbox.py stats</span> 看库内统计；<span class="mono-s">python tools/discover3.py --cand data/candidates3.txt</span> 重跑本轮抓取；<span class="mono-s">python tools/tvbox.py recheck</span> 复检全库。所有中间结果在 <span class="mono-s">data/</span> 下。
+  </div>
+</section>
+
+<section id="s12">
+<h2><span class="num">12</span>全库汇总：67 个入口逐条账本</h2>
+<p class="lede">这张表是整库总账，按"入口 → 子仓 → 站点"三层展开。口径：<span class="mono-s">data/tvbox.db</span>，最后一次复检 2026-12-27 09:13。</p>
+<div class="grid g3">
+<div class="card"><b>入口 source</b><span class="kpi">67</span><br><span>含单仓/多仓/应用库/uz</span></div>
+<div class="card"><b>子仓 child</b><span class="kpi">340</span><br><span>ACTIVE 180 · DEAD 160</span></div>
+<div class="card"><b>站点 site</b><span class="kpi">5748</span><br><span>关联记录 16866（冗余 65.9%）</span></div>
+<div class="card"><b>复检记录</b><span class="kpi">3621</span><br><span>单轮全库约 43 秒</span></div>
+</div>
+<table><thead><tr><th>#</th><th>入口</th><th>格式</th><th>来源批次</th><th class="num-col">子仓</th><th class="num-col">活</th><th class="num-col">死</th><th class="num-col">站点</th><th>最近复检</th></tr></thead><tbody>
+<tr><td>1</td><td>tv2022 line2026<div class="small mono-s">1</div></td><td>多仓 urls</td><td>首轮</td><td class="num-col">94</td><td class="num-col"><span class="tag t-warn">85</span></td><td class="num-col">9</td><td class="num-col">8446</td><td class="small">2026-12-27 09:13</td></tr>
+<tr><td>2</td><td>TVBox Desktop · gitlab.com<div class="small mono-s">50</div></td><td>多仓 urls</td><td>TVBox Desktop</td><td class="num-col">44</td><td class="num-col"><span class="tag t-warn">5</span></td><td class="num-col">39</td><td class="num-col">152</td><td class="small">2026-12-27 09:13</td></tr>
+<tr><td>3</td><td>TVBox Desktop · ztha.top<div class="small mono-s">47</div></td><td>多仓 urls</td><td>TVBox Desktop</td><td class="num-col">31</td><td class="num-col"><span class="tag t-warn">6</span></td><td class="num-col">25</td><td class="num-col">428</td><td class="small">2026-12-27 09:13</td></tr>
+<tr><td>4</td><td>应用多多 duo<div class="small mono-s">2</div></td><td>多仓 urls</td><td>首轮</td><td class="num-col">21</td><td class="num-col"><span class="tag t-warn">2</span></td><td class="num-col">19</td><td class="num-col">344</td><td class="small">2026-12-27 09:13</td></tr>
+<tr><td>5</td><td>盒子迷 MAX 仓<div class="small mono-s">3</div></td><td>多仓 storeHouse</td><td>首轮</td><td class="num-col">16</td><td class="num-col"><span class="tag t-warn">6</span></td><td class="num-col">10</td><td class="num-col">0</td><td class="small">2026-12-27 09:13</td></tr>
+<tr><td>6</td><td>noimank 多仓<div class="small mono-s">4</div></td><td>多仓 urls</td><td>首轮</td><td class="num-col">15</td><td class="num-col"><span class="tag t-warn">9</span></td><td class="num-col">6</td><td class="num-col">740</td><td class="small">2026-12-27 09:13</td></tr>
+<tr><td>7</td><td>月光宝盒 dc<div class="small mono-s">5</div></td><td>多仓 urls</td><td>首轮</td><td class="num-col">13</td><td class="num-col"><span class="tag t-bad">0</span></td><td class="num-col">13</td><td class="num-col">0</td><td class="small">2026-12-27 09:13</td></tr>
+<tr><td>8</td><td>大佬多仓 duocang<div class="small mono-s">6</div></td><td>多仓 urls</td><td>首轮</td><td class="num-col">11</td><td class="num-col"><span class="tag t-warn">4</span></td><td class="num-col">7</td><td class="num-col">504</td><td class="small">2026-12-27 09:13</td></tr>
+<tr><td>9</td><td>liu673cn 多仓 dm.txt<div class="small mono-s">41</div></td><td>多仓 storeHouse</td><td>第 2 轮</td><td class="num-col">11</td><td class="num-col"><span class="tag t-warn">1</span></td><td class="num-col">10</td><td class="num-col">0</td><td class="small">2026-12-27 09:13</td></tr>
+<tr><td>10</td><td>月光宝盒 dc2<div class="small mono-s">7</div></td><td>多仓 urls</td><td>首轮</td><td class="num-col">10</td><td class="num-col"><span class="tag t-bad">0</span></td><td class="num-col">10</td><td class="num-col">0</td><td class="small">2026-12-27 09:13</td></tr>
+<tr><td>11</td><td>福利多仓 fulidc<div class="small mono-s">8</div></td><td>多仓 urls</td><td>首轮</td><td class="num-col">6</td><td class="num-col"><span class="tag t-warn">4</span></td><td class="num-col">2</td><td class="num-col">235</td><td class="small">2026-12-27 09:13</td></tr>
+<tr><td>12</td><td>TVBox Desktop · bitbucket.org<div class="small mono-s">46</div></td><td>多仓 storeHouse</td><td>TVBox Desktop</td><td class="num-col">5</td><td class="num-col"><span class="tag t-warn">2</span></td><td class="num-col">3</td><td class="num-col">0</td><td class="small">2026-12-27 09:13</td></tr>
+<tr><td>13</td><td>TVBox Desktop · jihulab.com<div class="small mono-s">48</div></td><td>多仓 urls</td><td>TVBox Desktop</td><td class="num-col">5</td><td class="num-col"><span class="tag t-warn">1</span></td><td class="num-col">4</td><td class="num-col">63</td><td class="small">2026-12-27 09:13</td></tr>
+<tr><td>14</td><td>应用多多 fast<div class="small mono-s">9</div></td><td>多仓 storeHouse</td><td>首轮</td><td class="num-col">4</td><td class="num-col"><span class="tag t-ok">4</span></td><td class="num-col">0</td><td class="num-col">0</td><td class="small">2026-12-27 09:13</td></tr>
+<tr><td>15</td><td>露元博多仓(github中文路径)<div class="small mono-s">53</div></td><td>多仓 storeHouse</td><td>第 5 轮</td><td class="num-col">2</td><td class="num-col"><span class="tag t-ok">2</span></td><td class="num-col">0</td><td class="num-col">0</td><td class="small">2026-12-27 09:13</td></tr>
+<tr><td>16</td><td>露元博多仓(镜像直链)<div class="small mono-s">67</div></td><td>多仓 storeHouse</td><td>第 5 轮</td><td class="num-col">2</td><td class="num-col"><span class="tag t-ok">2</span></td><td class="num-col">0</td><td class="num-col">0</td><td class="small">2026-12-27 09:13</td></tr>
+<tr><td>17</td><td>爱TV吧 cang<div class="small mono-s">10</div></td><td>多仓 urls</td><td>首轮</td><td class="num-col">1</td><td class="num-col"><span class="tag t-bad">0</span></td><td class="num-col">1</td><td class="num-col">0</td><td class="small">2026-12-27 09:12</td></tr>
+<tr><td>18</td><td>uz影视 扩展索引 uzAio<div class="small mono-s">11</div></td><td>插件索引</td><td>uz</td><td class="num-col">1</td><td class="num-col"><span class="tag t-ok">1</span></td><td class="num-col">0</td><td class="num-col">75</td><td class="small">—</td></tr>
+<tr><td>19</td><td>qist fty(豆豆)<div class="small mono-s">12</div></td><td>单仓 sites</td><td>第 2 轮</td><td class="num-col">1</td><td class="num-col"><span class="tag t-ok">1</span></td><td class="num-col">0</td><td class="num-col">49</td><td class="small">2026-12-27 09:13</td></tr>
+<tr><td>20</td><td>安忆 主接口<div class="small mono-s">13</div></td><td>单仓 sites</td><td>第 2 轮</td><td class="num-col">1</td><td class="num-col"><span class="tag t-ok">1</span></td><td class="num-col">0</td><td class="num-col">506</td><td class="small">2026-12-27 09:13</td></tr>
+<tr><td>21</td><td>安忆 备用<div class="small mono-s">14</div></td><td>单仓 sites</td><td>第 2 轮</td><td class="num-col">1</td><td class="num-col"><span class="tag t-ok">1</span></td><td class="num-col">0</td><td class="num-col">506</td><td class="small">2026-12-27 09:13</td></tr>
+<tr><td>22</td><td>心魔修改版<div class="small mono-s">15</div></td><td>单仓 sites</td><td>第 2 轮</td><td class="num-col">1</td><td class="num-col"><span class="tag t-ok">1</span></td><td class="num-col">0</td><td class="num-col">34</td><td class="small">2026-12-27 09:13</td></tr>
+<tr><td>23</td><td>小马<div class="small mono-s">16</div></td><td>单仓 sites</td><td>第 2 轮</td><td class="num-col">1</td><td class="num-col"><span class="tag t-ok">1</span></td><td class="num-col">0</td><td class="num-col">61</td><td class="small">2026-12-27 09:13</td></tr>
+<tr><td>24</td><td>软件小哥哥 svip<div class="small mono-s">17</div></td><td>单仓 sites</td><td>第 2 轮</td><td class="num-col">1</td><td class="num-col"><span class="tag t-ok">1</span></td><td class="num-col">0</td><td class="num-col">65</td><td class="small">2026-12-27 09:13</td></tr>
+<tr><td>25</td><td>摸鱼儿 fish<div class="small mono-s">18</div></td><td>单仓 sites</td><td>第 2 轮</td><td class="num-col">1</td><td class="num-col"><span class="tag t-ok">1</span></td><td class="num-col">0</td><td class="num-col">101</td><td class="small">2026-12-27 09:13</td></tr>
+<tr><td>26</td><td>分享者0<div class="small mono-s">19</div></td><td>单仓 sites</td><td>第 2 轮</td><td class="num-col">1</td><td class="num-col"><span class="tag t-ok">1</span></td><td class="num-col">0</td><td class="num-col">182</td><td class="small">2026-12-27 09:13</td></tr>
+<tr><td>27</td><td>分享者1<div class="small mono-s">20</div></td><td>单仓 sites</td><td>第 2 轮</td><td class="num-col">1</td><td class="num-col"><span class="tag t-ok">1</span></td><td class="num-col">0</td><td class="num-col">167</td><td class="small">2026-12-27 09:13</td></tr>
+<tr><td>28</td><td>qist dianshi<div class="small mono-s">21</div></td><td>单仓 sites</td><td>第 2 轮</td><td class="num-col">1</td><td class="num-col"><span class="tag t-ok">1</span></td><td class="num-col">0</td><td class="num-col">155</td><td class="small">2026-12-27 09:13</td></tr>
+<tr><td>29</td><td>极恶 官方源<div class="small mono-s">22</div></td><td>单仓 sites</td><td>第 2 轮</td><td class="num-col">1</td><td class="num-col"><span class="tag t-ok">1</span></td><td class="num-col">0</td><td class="num-col">190</td><td class="small">2026-12-27 09:13</td></tr>
+<tr><td>30</td><td>极恶 饭太硬<div class="small mono-s">23</div></td><td>单仓 sites</td><td>第 2 轮</td><td class="num-col">1</td><td class="num-col"><span class="tag t-ok">1</span></td><td class="num-col">0</td><td class="num-col">49</td><td class="small">2026-12-27 09:13</td></tr>
+<tr><td>31</td><td>潇洒 qzz<div class="small mono-s">24</div></td><td>单仓 sites</td><td>第 2 轮</td><td class="num-col">1</td><td class="num-col"><span class="tag t-ok">1</span></td><td class="num-col">0</td><td class="num-col">112</td><td class="small">2026-12-27 09:13</td></tr>
+<tr><td>32</td><td>极恶 王小二<div class="small mono-s">25</div></td><td>单仓 sites</td><td>第 2 轮</td><td class="num-col">1</td><td class="num-col"><span class="tag t-ok">1</span></td><td class="num-col">0</td><td class="num-col">95</td><td class="small">2026-12-27 09:13</td></tr>
+<tr><td>33</td><td>极恶 嗷呜<div class="small mono-s">26</div></td><td>单仓 sites</td><td>第 2 轮</td><td class="num-col">1</td><td class="num-col"><span class="tag t-ok">1</span></td><td class="num-col">0</td><td class="num-col">86</td><td class="small">2026-12-27 09:13</td></tr>
+<tr><td>34</td><td>极恶 牛二<div class="small mono-s">27</div></td><td>单仓 sites</td><td>第 2 轮</td><td class="num-col">1</td><td class="num-col"><span class="tag t-ok">1</span></td><td class="num-col">0</td><td class="num-col">61</td><td class="small">2026-12-27 09:13</td></tr>
+<tr><td>35</td><td>刺桐<div class="small mono-s">28</div></td><td>单仓 sites</td><td>第 2 轮</td><td class="num-col">1</td><td class="num-col"><span class="tag t-ok">1</span></td><td class="num-col">0</td><td class="num-col">162</td><td class="small">2026-12-27 09:13</td></tr>
+<tr><td>36</td><td>极恶 小虎斑<div class="small mono-s">29</div></td><td>单仓 sites</td><td>第 2 轮</td><td class="num-col">1</td><td class="num-col"><span class="tag t-ok">1</span></td><td class="num-col">0</td><td class="num-col">83</td><td class="small">2026-12-27 09:13</td></tr>
+<tr><td>37</td><td>Clun在线<div class="small mono-s">30</div></td><td>单仓 sites</td><td>第 2 轮</td><td class="num-col">1</td><td class="num-col"><span class="tag t-ok">1</span></td><td class="num-col">0</td><td class="num-col">100</td><td class="small">2026-12-27 09:13</td></tr>
+<tr><td>38</td><td>极恶 菜妮丝<div class="small mono-s">31</div></td><td>单仓 sites</td><td>第 2 轮</td><td class="num-col">1</td><td class="num-col"><span class="tag t-ok">1</span></td><td class="num-col">0</td><td class="num-col">52</td><td class="small">2026-12-27 09:13</td></tr>
+<tr><td>39</td><td>俊于 top98<div class="small mono-s">32</div></td><td>单仓 sites</td><td>第 2 轮</td><td class="num-col">1</td><td class="num-col"><span class="tag t-ok">1</span></td><td class="num-col">0</td><td class="num-col">24</td><td class="small">2026-12-27 09:13</td></tr>
+<tr><td>40</td><td>pastebin sbPp<div class="small mono-s">33</div></td><td>单仓 sites</td><td>第 2 轮</td><td class="num-col">1</td><td class="num-col"><span class="tag t-ok">1</span></td><td class="num-col">0</td><td class="num-col">19</td><td class="small">2026-12-27 09:13</td></tr>
+<tr><td>41</td><td>俊于 yosakoi<div class="small mono-s">34</div></td><td>单仓 sites</td><td>第 2 轮</td><td class="num-col">1</td><td class="num-col"><span class="tag t-ok">1</span></td><td class="num-col">0</td><td class="num-col">49</td><td class="small">2026-12-27 09:13</td></tr>
+<tr><td>42</td><td>tvbox18 蜂蜜<div class="small mono-s">35</div></td><td>单仓 sites</td><td>第 2 轮</td><td class="num-col">1</td><td class="num-col"><span class="tag t-ok">1</span></td><td class="num-col">0</td><td class="num-col">36</td><td class="small">2026-12-27 09:13</td></tr>
+<tr><td>43</td><td>tvbox18 道长drjs<div class="small mono-s">36</div></td><td>单仓 sites</td><td>第 2 轮</td><td class="num-col">1</td><td class="num-col"><span class="tag t-ok">1</span></td><td class="num-col">0</td><td class="num-col">221</td><td class="small">2026-12-27 09:13</td></tr>
+<tr><td>44</td><td>gao js.json<div class="small mono-s">37</div></td><td>单仓 sites</td><td>第 2 轮</td><td class="num-col">1</td><td class="num-col"><span class="tag t-ok">1</span></td><td class="num-col">0</td><td class="num-col">295</td><td class="small">2026-12-27 09:13</td></tr>
+<tr><td>45</td><td>gao 0821<div class="small mono-s">38</div></td><td>单仓 sites</td><td>第 2 轮</td><td class="num-col">1</td><td class="num-col"><span class="tag t-ok">1</span></td><td class="num-col">0</td><td class="num-col">85</td><td class="small">2026-12-27 09:13</td></tr>
+<tr><td>46</td><td>qist jsm cf<div class="small mono-s">39</div></td><td>单仓 sites</td><td>第 2 轮</td><td class="num-col">1</td><td class="num-col"><span class="tag t-ok">1</span></td><td class="num-col">0</td><td class="num-col">154</td><td class="small">2026-12-27 09:13</td></tr>
+<tr><td>47</td><td>OK/刘备 m.json<div class="small mono-s">40</div></td><td>单仓 sites</td><td>第 2 轮</td><td class="num-col">1</td><td class="num-col"><span class="tag t-ok">1</span></td><td class="num-col">0</td><td class="num-col">230</td><td class="small">2026-12-27 09:13</td></tr>
+<tr><td>48</td><td>liu673cn box m.json<div class="small mono-s">42</div></td><td>单仓 sites</td><td>第 2 轮</td><td class="num-col">1</td><td class="num-col"><span class="tag t-ok">1</span></td><td class="num-col">0</td><td class="num-col">230</td><td class="small">2026-12-27 09:13</td></tr>
+<tr><td>49</td><td>ZYFUN 本地站点表<div class="small mono-s">43</div></td><td>本机应用库</td><td>ZYFUN</td><td class="num-col">1</td><td class="num-col"><span class="tag t-bad">0</span></td><td class="num-col">1</td><td class="num-col">70</td><td class="small">2026-12-27 09:13</td></tr>
+<tr><td>50</td><td>ZYFUN 直播源配置<div class="small mono-s">44</div></td><td>本机应用库</td><td>ZYFUN</td><td class="num-col">1</td><td class="num-col"><span class="tag t-bad">0</span></td><td class="num-col">1</td><td class="num-col">4</td><td class="small">2026-12-27 09:13</td></tr>
+<tr><td>51</td><td>TVBox Desktop · jihulab.com<div class="small mono-s">49</div></td><td>单仓 sites</td><td>TVBox Desktop</td><td class="num-col">1</td><td class="num-col"><span class="tag t-ok">1</span></td><td class="num-col">0</td><td class="num-col">28</td><td class="small">2026-12-27 09:13</td></tr>
+<tr><td>52</td><td>TVBox Desktop · 700sjro44343.vicp.<div class="small mono-s">51</div></td><td>单仓 sites</td><td>TVBox Desktop</td><td class="num-col">1</td><td class="num-col"><span class="tag t-ok">1</span></td><td class="num-col">0</td><td class="num-col">33</td><td class="small">2026-12-27 09:13</td></tr>
+<tr><td>53</td><td>牛娃<div class="small mono-s">52</div></td><td>单仓 sites</td><td>第 5 轮</td><td class="num-col">1</td><td class="num-col"><span class="tag t-ok">1</span></td><td class="num-col">0</td><td class="num-col">98</td><td class="small">2026-12-27 09:13</td></tr>
+<tr><td>54</td><td>香雅情<div class="small mono-s">54</div></td><td>单仓 sites</td><td>第 5 轮</td><td class="num-col">1</td><td class="num-col"><span class="tag t-ok">1</span></td><td class="num-col">0</td><td class="num-col">48</td><td class="small">2026-12-27 09:13</td></tr>
+<tr><td>55</td><td>巧计<div class="small mono-s">55</div></td><td>单仓 sites</td><td>第 5 轮</td><td class="num-col">1</td><td class="num-col"><span class="tag t-ok">1</span></td><td class="num-col">0</td><td class="num-col">31</td><td class="small">2026-12-27 09:13</td></tr>
+<tr><td>56</td><td>分享者0<div class="small mono-s">56</div></td><td>单仓 sites</td><td>第 5 轮</td><td class="num-col">1</td><td class="num-col"><span class="tag t-ok">1</span></td><td class="num-col">0</td><td class="num-col">182</td><td class="small">2026-12-27 09:13</td></tr>
+<tr><td>57</td><td>分享者1<div class="small mono-s">57</div></td><td>单仓 sites</td><td>第 5 轮</td><td class="num-col">1</td><td class="num-col"><span class="tag t-ok">1</span></td><td class="num-col">0</td><td class="num-col">167</td><td class="small">2026-12-27 09:13</td></tr>
+<tr><td>58</td><td>qist 电视<div class="small mono-s">58</div></td><td>单仓 sites</td><td>第 5 轮</td><td class="num-col">1</td><td class="num-col"><span class="tag t-ok">1</span></td><td class="num-col">0</td><td class="num-col">155</td><td class="small">2026-12-27 09:13</td></tr>
+<tr><td>59</td><td>高天流云0827<div class="small mono-s">59</div></td><td>单仓 sites</td><td>第 5 轮</td><td class="num-col">1</td><td class="num-col"><span class="tag t-ok">1</span></td><td class="num-col">0</td><td class="num-col">33</td><td class="small">2026-12-27 09:13</td></tr>
+<tr><td>60</td><td>高天流云js<div class="small mono-s">60</div></td><td>单仓 sites</td><td>第 5 轮</td><td class="num-col">1</td><td class="num-col"><span class="tag t-ok">1</span></td><td class="num-col">0</td><td class="num-col">295</td><td class="small">2026-12-27 09:13</td></tr>
+<tr><td>61</td><td>健康家用(noimank gitlab)<div class="small mono-s">61</div></td><td>单仓 sites</td><td>第 5 轮</td><td class="num-col">1</td><td class="num-col"><span class="tag t-ok">1</span></td><td class="num-col">0</td><td class="num-col">64</td><td class="small">2026-12-27 09:13</td></tr>
+<tr><td>62</td><td>PyramidStore py<div class="small mono-s">62</div></td><td>单仓 sites</td><td>第 5 轮</td><td class="num-col">1</td><td class="num-col"><span class="tag t-ok">1</span></td><td class="num-col">0</td><td class="num-col">23</td><td class="small">2026-12-27 09:13</td></tr>
+<tr><td>63</td><td>菜妮丝FongMi<div class="small mono-s">63</div></td><td>单仓 sites</td><td>第 5 轮</td><td class="num-col">1</td><td class="num-col"><span class="tag t-ok">1</span></td><td class="num-col">0</td><td class="num-col">34</td><td class="small">2026-12-27 09:13</td></tr>
+<tr><td>64</td><td>pastebin 1<div class="small mono-s">64</div></td><td>单仓 sites</td><td>第 5 轮</td><td class="num-col">1</td><td class="num-col"><span class="tag t-ok">1</span></td><td class="num-col">0</td><td class="num-col">21</td><td class="small">2026-12-27 09:13</td></tr>
+<tr><td>65</td><td>jk9<div class="small mono-s">65</div></td><td>单仓 sites</td><td>第 5 轮</td><td class="num-col">1</td><td class="num-col"><span class="tag t-ok">1</span></td><td class="num-col">0</td><td class="num-col">380</td><td class="small">2026-12-27 09:13</td></tr>
+<tr><td>66</td><td>饭太硬cc(图片封装)<div class="small mono-s">66</div></td><td>单仓 sites</td><td>第 5 轮</td><td class="num-col">1</td><td class="num-col"><span class="tag t-ok">1</span></td><td class="num-col">0</td><td class="num-col">49</td><td class="small">2026-12-27 09:13</td></tr>
+<tr><td>67</td><td>TVBox Desktop · 公开可用源（苹果CMS 采集站）<div class="small mono-s">45</div></td><td>单仓 sites</td><td>TVBox Desktop</td><td class="num-col">0</td><td class="num-col"><span class="tag t-warn">0</span></td><td class="num-col">0</td><td class="num-col">0</td><td class="small">—</td></tr>
+</tbody></table>
+<p class="small">读法：<b>子仓 0 的多半是单仓入口</b>（自身即一个 child）；"活"= 至少一次复检 HTTP 200 且内容可解析；单仓的"站点"是它携带的唯一站点数。</p>
+</section>
+<footer>
+  第 5 轮分析 · 数据口径 data/tvbox.db（67 源 / 340 子仓 / 5748 站点）· 客户端证据 data/clients/*.java 与 app.asar 解包 · 2026-12-27
+</footer>
+
+</div>
+</body>
+</html>

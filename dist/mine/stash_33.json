@@ -1,0 +1,221 @@
+{
+ "spider": "https://clun.top/jar/pro.jar",
+ "sites": [
+  {
+   "key": "csp_ProxySpider",
+   "name": "红果",
+   "type": 3,
+   "api": "csp_ProxySpider",
+   "ext": "{\"class\": \"Hgtv\"}"
+  },
+  {
+   "key": "csp_ProxySpider_2",
+   "name": "AI 平台",
+   "type": 3,
+   "api": "csp_ProxySpider",
+   "ext": "{\"class\": \"Ai\"}",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_ProxySpider_3",
+   "name": "油管 | SO",
+   "type": 3,
+   "api": "csp_ProxySpider",
+   "ext": "{\"class\": \"Ytdl\", \"ext\": {\"youtube_txt\": \"./lib/yt2.json\"}, \"style\": {\"type\": \"rect\", \"ratio\": 1.33}}"
+  },
+  {
+   "key": "csp_ProxySpider_4",
+   "name": "油管网页",
+   "type": 3,
+   "api": "csp_ProxySpider",
+   "ext": "{\"class\": \"YoutubeSpidertv\", \"ext\": \"./lib/yt2.json\"}"
+  },
+  {
+   "key": "csp_ProxySpider_5",
+   "name": "哔哩哔哩",
+   "type": 3,
+   "api": "csp_ProxySpider",
+   "ext": "{\"class\": \"Bilibili\", \"ext\": \"./lib/bilibili.json\"}",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_ProxySpider_6",
+   "name": "华人视频",
+   "type": 3,
+   "api": "csp_ProxySpider",
+   "ext": "{\"class\": \"Hua\"}"
+  },
+  {
+   "key": "csp_ProxySpider_7",
+   "name": "爱瓜实验",
+   "type": 3,
+   "api": "csp_ProxySpider",
+   "ext": "{\"class\": \"AiguaTV\"}",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_ProxySpider_8",
+   "name": "网页工具",
+   "type": 3,
+   "api": "csp_ProxySpider",
+   "ext": "{\"class\": \"Yt\"}"
+  },
+  {
+   "key": "csp_ProxySpider_9",
+   "name": "虎牙直播",
+   "type": 3,
+   "api": "csp_ProxySpider",
+   "ext": "{\"class\": \"HuyaLive\"}",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_ProxySpider_10",
+   "name": "虎牙合集",
+   "type": 3,
+   "api": "csp_ProxySpider",
+   "ext": "{\"class\": \"TxtLiveSpider\", \"ext\": \"./lib/虎牙全集.txt\"}",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_ProxySpider_11",
+   "name": "采集全集",
+   "type": 3,
+   "api": "csp_ProxySpider",
+   "ext": "{\"class\": \"CJJH\", \"ext\": \"./lib/cj.json\"}",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_ProxySpider_12",
+   "name": "捡的音乐",
+   "type": 3,
+   "api": "csp_ProxySpider",
+   "ext": "{\"class\": \"Music1\", \"ext\": \"./lib/jdyy.json\"}"
+  },
+  {
+   "key": "csp_ProxySpider_13",
+   "name": "音乐实验",
+   "type": 3,
+   "api": "csp_ProxySpider",
+   "ext": "{\"class\": \"AiTingSpider\"}",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_ProxySpider_14",
+   "name": "听书达人",
+   "type": 3,
+   "api": "csp_ProxySpider",
+   "ext": "{\"class\": \"TingShu\"}",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_ProxySpider_15",
+   "name": "三三小说",
+   "type": 3,
+   "api": "csp_ProxySpider",
+   "ext": "{\"class\": \"SanSanNovel\"}",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_ProxySpider_16",
+   "name": "七猫小说",
+   "type": 3,
+   "api": "csp_ProxySpider",
+   "ext": "{\"class\": \"NovelReader\"}",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_ProxySpider_17",
+   "name": "阅读资源",
+   "type": 3,
+   "api": "csp_ProxySpider",
+   "ext": "{\"class\": \"Lego\", \"ext\": \"./lib/sources.json\"}",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_ProxySpider_18",
+   "name": "阅读助手",
+   "type": 3,
+   "api": "csp_ProxySpider",
+   "ext": "{\"class\": \"ReaderHelper\"}",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_ProxySpider_19",
+   "name": "本地小说",
+   "type": 3,
+   "api": "csp_ProxySpider",
+   "ext": "{\"class\": \"NovelBd\"}",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_ProxySpider_20",
+   "name": "服务管理",
+   "type": 3,
+   "api": "csp_ProxySpider",
+   "ext": "ServerManager",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_ProxySpider_21",
+   "name": "终端窗口",
+   "type": 3,
+   "api": "csp_ProxySpider",
+   "ext": "{\"class\": \"PureTermuxSpider\"}"
+  },
+  {
+   "key": "csp_ProxySpider_22",
+   "name": "动态背景",
+   "type": 3,
+   "api": "csp_ProxySpider",
+   "ext": "{\"class\": \"Dybj\", \"ext\": \"1\"}",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_ProxySpider_23",
+   "name": "动态背景t",
+   "type": 3,
+   "api": "csp_ProxySpider",
+   "ext": "{\"class\": \"Dybjt\", \"title_scale\": 1.0, \"font_scale\": 1.0, \"tmdb_key\": \"d7040155454e7fdf547c4d889ebbcca7\"}",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_ProxySpider_24",
+   "name": "运行模块",
+   "type": 3,
+   "api": "csp_ProxySpider",
+   "ext": "{\"class\": \"PureTermuxSpider\", \"json\": \"./lib/xl.json\"}"
+  },
+  {
+   "key": "csp_ProxySpider_25",
+   "name": "管理模块",
+   "type": 3,
+   "api": "csp_ProxySpider",
+   "ext": "{\"class\": \"Ui\", \"ext\": {\"tmdb_key\": \"d7040155454e7fdf547c4d889ebbcca7\", \"theme\": \"emerald\"}}"
+  },
+  {
+   "key": "csp_ProxySpider_26",
+   "name": "实验替代UI源",
+   "type": 3,
+   "api": "csp_ProxySpider",
+   "ext": "{\"class\": \"ExperimentUiSpider\"}",
+   "searchable": 0,
+   "quickSearch": 0
+  }
+ ],
+ "notice": "自建仓 · 站点经载体验证（jar可下载+类存在）· 2026-12-27 · 本轮有效 26 个"
+}

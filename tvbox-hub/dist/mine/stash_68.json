@@ -1,0 +1,45 @@
+{
+ "spider": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/huangju/jar/pg.jar",
+ "sites": [
+  {
+   "key": "csp_TGYunPan",
+   "name": "TG|涩涩",
+   "type": 3,
+   "api": "csp_TGYunPan",
+   "ext": "{\"token\": \"./ext/tokenm.json\", \"json\": \"./ext/18pan.json\", \"keywords\": \"名称,片名,推荐\", \"channellist\": \"CosMM18,avpush,ribenseyuge1,cilitu,cctav,ppg1314,avab01,SeseAnime,AVnew,jpccav,PornXOS,CCCTAV\", \"proxy\": \"noproxy\", \"danmu\": true}",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Doll",
+   "name": "玩偶姐姐",
+   "type": 3,
+   "api": "csp_Doll",
+   "ext": "proxy",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Zuise",
+   "name": "最色",
+   "type": 3,
+   "api": "csp_Zuise",
+   "ext": "proxy",
+   "searchable": 0
+  },
+  {
+   "key": "csp_Eighteen",
+   "name": "18AV",
+   "type": 3,
+   "api": "csp_Eighteen",
+   "ext": "proxy",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Netflav",
+   "name": "Netflav",
+   "type": 3,
+   "api": "csp_Netflav",
+   "ext": "proxy"
+  }
+ ],
+ "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"
+}

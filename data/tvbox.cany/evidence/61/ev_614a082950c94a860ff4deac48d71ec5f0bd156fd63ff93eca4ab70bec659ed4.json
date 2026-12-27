@@ -1,0 +1,49 @@
+{
+  "id": "ev_614a082950c94a860ff4deac48d71ec5f0bd156fd63ff93eca4ab70bec659ed4",
+  "subject": {
+    "kind": "apk",
+    "sha256": "2d6712d1004b94816eaa27a0ba18417ddede897e963e7d3b20095f31c2914d25",
+    "name": "影视仓 6.2.8-电视版-64位.apk"
+  },
+  "operation": "android_classes_find",
+  "params": {
+    "limit": 25,
+    "offset": 0,
+    "path": "D:\\PPT\\TV点播软件\\播放器\\影视仓 6.2.8-电视版-64位.apk",
+    "query": "SourceBean"
+  },
+  "result": {
+    "classes": [],
+    "classes_total": 17871,
+    "dex_files": [
+      "classes.dex",
+      "classes2.dex",
+      "classes3.dex",
+      "classes4.dex"
+    ],
+    "matches": 0,
+    "query": "SourceBean"
+  },
+  "summary": "0 of 17871 classes match \"SourceBean\" in 4 DEX file(s); showing 0.",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [],
+  "coverage": {
+    "status": "complete",
+    "examined": 0,
+    "total": 0
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "D:\\PPT\\TV点播软件\\播放器\\影视仓 6.2.8-电视版-64位.apk"
+    }
+  ],
+  "links": []
+}

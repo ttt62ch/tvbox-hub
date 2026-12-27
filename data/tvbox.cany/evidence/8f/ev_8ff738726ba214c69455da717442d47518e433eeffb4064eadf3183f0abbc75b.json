@@ -1,0 +1,167 @@
+{
+  "id": "ev_8ff738726ba214c69455da717442d47518e433eeffb4064eadf3183f0abbc75b",
+  "subject": {
+    "kind": "apk",
+    "sha256": "c3aee40419fe9cef88dbac99aa7aff6e26503f8fb5e3dd1dd07e46e8e28b3c02",
+    "name": "TVBox_q215613905_20261111-1518-java64.apk"
+  },
+  "operation": "android_classes_find",
+  "params": {
+    "limit": 25,
+    "offset": 0,
+    "path": "D:\\PPT\\TV点播软件\\播放器\\TVBox_q215613905_20261111-1518-java64.apk",
+    "query": "Site"
+  },
+  "result": {
+    "classes": [
+      {
+        "access": [],
+        "descriptor": "Landroidx/lifecycle/CompositeGeneratedAdaptersObserver;",
+        "dex": "classes.dex",
+        "fields": 1,
+        "methods": 2,
+        "name": "androidx.lifecycle.CompositeGeneratedAdaptersObserver",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [
+          "public",
+          "abstract"
+        ],
+        "descriptor": "Lcom/google/android/exoplayer2/source/CompositeMediaSource;",
+        "dex": "classes.dex",
+        "fields": 3,
+        "methods": 16,
+        "name": "com.google.android.exoplayer2.source.CompositeMediaSource",
+        "superclass": "com.google.android.exoplayer2.source.BaseMediaSource"
+      },
+      {
+        "access": [
+          "final"
+        ],
+        "descriptor": "Lcom/google/android/exoplayer2/source/CompositeMediaSource$ForwardingEventListener;",
+        "dex": "classes.dex",
+        "fields": 4,
+        "methods": 16,
+        "name": "com.google.android.exoplayer2.source.CompositeMediaSource$ForwardingEventListener",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [
+          "final"
+        ],
+        "descriptor": "Lcom/google/android/exoplayer2/source/CompositeMediaSource$MediaSourceAndListener;",
+        "dex": "classes.dex",
+        "fields": 3,
+        "methods": 1,
+        "name": "com.google.android.exoplayer2.source.CompositeMediaSource$MediaSourceAndListener",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [
+          "public"
+        ],
+        "descriptor": "Lcom/google/android/exoplayer2/source/CompositeSequenceableLoader;",
+        "dex": "classes.dex",
+        "fields": 1,
+        "methods": 6,
+        "name": "com.google.android.exoplayer2.source.CompositeSequenceableLoader",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [
+          "public",
+          "interface",
+          "abstract"
+        ],
+        "descriptor": "Lcom/google/android/exoplayer2/source/CompositeSequenceableLoaderFactory;",
+        "dex": "classes.dex",
+        "fields": 0,
+        "methods": 1,
+        "name": "com.google.android.exoplayer2.source.CompositeSequenceableLoaderFactory",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [
+          "public",
+          "final"
+        ],
+        "descriptor": "Lcom/google/android/exoplayer2/source/DefaultCompositeSequenceableLoaderFactory;",
+        "dex": "classes.dex",
+        "fields": 0,
+        "methods": 2,
+        "name": "com.google.android.exoplayer2.source.DefaultCompositeSequenceableLoaderFactory",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [
+          "public"
+        ],
+        "descriptor": "Lcom/thoughtworks/xstream/core/util/CompositeClassLoader;",
+        "dex": "classes.dex",
+        "fields": 4,
+        "methods": 7,
+        "name": "com.thoughtworks.xstream.core.util.CompositeClassLoader",
+        "superclass": "java.lang.ClassLoader"
+      },
+      {
+        "access": [],
+        "descriptor": "Lcom/thoughtworks/xstream/core/util/CompositeClassLoader$1;",
+        "dex": "classes.dex",
+        "fields": 1,
+        "methods": 3,
+        "name": "com.thoughtworks.xstream.core.util.CompositeClassLoader$1",
+        "superclass": "java.util.ArrayList"
+      },
+      {
+        "access": [
+          "public"
+        ],
+        "descriptor": "Lcom/thoughtworks/xstream/persistence/AbstractFilePersistenceStrategy$XmlMapEntriesIterator;",
+        "dex": "classes.dex",
+        "fields": 4,
+        "methods": 8,
+        "name": "com.thoughtworks.xstream.persistence.AbstractFilePersistenceStrategy$XmlMapEntriesIterator",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [],
+        "descriptor": "Lcom/thoughtworks/xstream/persistence/AbstractFilePersistenceStrategy$XmlMapEntriesIterator$1;",
+        "dex": "classes.dex",
+        "fields": 3,
+        "methods": 5,
+        "name": "com.thoughtworks.xstream.persistence.AbstractFilePersistenceStrategy$XmlMapEntriesIterator$1",
+        "superclass": "java.lang.Object"
+      }
+    ],
+    "classes_total": 11837,
+    "dex_files": [
+      "classes.dex",
+      "classes2.dex"
+    ],
+    "matches": 11,
+    "query": "Site"
+  },
+  "summary": "11 of 11837 classes match \"Site\" in 2 DEX file(s); showing 11.",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [],
+  "coverage": {
+    "status": "complete",
+    "examined": 11,
+    "total": 11
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "D:\\PPT\\TV点播软件\\播放器\\TVBox_q215613905_20261111-1518-java64.apk"
+    }
+  ],
+  "links": []
+}

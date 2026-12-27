@@ -1,0 +1,139 @@
+{
+  "id": "ev_b41b35a5636be75661726f9bbae9cf7df30fa36758771d5a52a60dec439fe818",
+  "subject": {
+    "kind": "apk",
+    "sha256": "2d6712d1004b94816eaa27a0ba18417ddede897e963e7d3b20095f31c2914d25",
+    "name": "影视仓 6.2.8-电视版-64位.apk"
+  },
+  "operation": "android_method_show",
+  "params": {
+    "class_name": "com.dex2c.shell.ShellApplication",
+    "java_source": false,
+    "limit": 2500,
+    "method_name": "attachBaseContext",
+    "offset": 0,
+    "overload_index": 0,
+    "path": "D:\\PPT\\TV点播软件\\播放器\\影视仓 6.2.8-电视版-64位.apk"
+  },
+  "result": {
+    "access": [
+      "protected"
+    ],
+    "class": "Lcom/dex2c/shell/ShellApplication;",
+    "dex": "classes.dex",
+    "ins": 2,
+    "instructions": [
+      {
+        "offset": "0000",
+        "opcode": "0x71",
+        "text": "invoke-static {}, Lcom/dex2c/shell/ShellDexLoader;->bypassHiddenApiRestrictions()V",
+        "units": 3
+      },
+      {
+        "offset": "0003",
+        "opcode": "0x6f",
+        "text": "invoke-super {v2, v3}, Landroid/app/Application;->attachBaseContext(Landroid/content/Context;)V",
+        "units": 3
+      },
+      {
+        "offset": "0006",
+        "opcode": "0x71",
+        "text": "invoke-static {v3}, Lcom/dex2c/shell/ShellDexLoader;->install(Landroid/content/Context;)V",
+        "units": 3
+      },
+      {
+        "offset": "0009",
+        "opcode": "0x00",
+        "text": "nop",
+        "units": 1
+      },
+      {
+        "offset": "000a",
+        "opcode": "0x0e",
+        "text": "return-void",
+        "units": 1
+      },
+      {
+        "offset": "000b",
+        "opcode": "0x0d",
+        "text": "move-exception v3",
+        "units": 1
+      },
+      {
+        "offset": "000c",
+        "opcode": "0x22",
+        "text": "new-instance v0, Ljava/lang/RuntimeException;",
+        "units": 2
+      },
+      {
+        "offset": "000e",
+        "opcode": "0x1a",
+        "text": "const-string v1, \"Dex2C shell install failed\"",
+        "units": 2
+      },
+      {
+        "offset": "0010",
+        "opcode": "0x70",
+        "text": "invoke-direct {v0, v1, v3}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V",
+        "units": 3
+      },
+      {
+        "offset": "0013",
+        "opcode": "0x27",
+        "text": "throw v0",
+        "units": 1
+      }
+    ],
+    "instructions_total": 10,
+    "java_source": {
+      "status": "not_requested"
+    },
+    "listing": "0000: invoke-static {}, Lcom/dex2c/shell/ShellDexLoader;->bypassHiddenApiRestrictions()V\n0003: invoke-super {v2, v3}, Landroid/app/Application;->attachBaseContext(Landroid/content/Context;)V\n0006: invoke-static {v3}, Lcom/dex2c/shell/ShellDexLoader;->install(Landroid/content/Context;)V\n0009: nop\n000a: return-void\n000b: move-exception v3\n000c: new-instance v0, Ljava/lang/RuntimeException;\n000e: const-string v1, \"Dex2C shell install failed\"\n0010: invoke-direct {v0, v1, v3}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V\n0013: throw v0",
+    "method": "Lcom/dex2c/shell/ShellApplication;->attachBaseContext(Landroid/content/Context;)V",
+    "outs": 3,
+    "overload_index": 0,
+    "overloads": [
+      "protected void attachBaseContext(android.content.Context)"
+    ],
+    "registers": 4,
+    "signature": "protected void attachBaseContext(android.content.Context)",
+    "tries": [
+      {
+        "end": 9,
+        "handlers": [
+          {
+            "address": 11,
+            "exception": null
+          }
+        ],
+        "start": 6
+      }
+    ]
+  },
+  "summary": "Lcom/dex2c/shell/ShellApplication;->attachBaseContext(Landroid/content/Context;)V (classes.dex): 10 instructions, 1 try block(s).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [],
+  "coverage": {
+    "status": "complete",
+    "examined": 10,
+    "total": 10
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "D:\\PPT\\TV点播软件\\播放器\\影视仓 6.2.8-电视版-64位.apk"
+    },
+    {
+      "kind": "method",
+      "value": "Lcom/dex2c/shell/ShellApplication;->attachBaseContext(Landroid/content/Context;)V"
+    }
+  ],
+  "links": []
+}

@@ -1,0 +1,1213 @@
+{
+ "sites": [
+  {
+   "key": "cms_.",
+   "name": "🐬[追剧]采集聚合.py",
+   "type": 3,
+   "api": "./ext/采集聚合.py",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_._2",
+   "name": "🐬[动漫]共和国动漫.py(关梯)",
+   "type": 3,
+   "api": "./ext/共和国动漫.py",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_._3",
+   "name": "🐬[短剧]河马剧场.py",
+   "type": 3,
+   "api": "./ext/河马剧场.py",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_._4",
+   "name": "🐬[听书]275听书.py",
+   "type": 3,
+   "api": "./ext/275听书.py",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_._5",
+   "name": "🍎┃苹果┃影视",
+   "type": 3,
+   "api": "./lib/apple.py"
+  },
+  {
+   "key": "cms_._6",
+   "name": "🥇瓜子｜影视",
+   "type": 3,
+   "api": "./lib/GZYS.py"
+  },
+  {
+   "key": "cms_._7",
+   "name": "B站｜星源",
+   "type": 3,
+   "api": "./lib/哔哩合集.py"
+  },
+  {
+   "key": "cms_._8",
+   "name": "🌀华数｜1920",
+   "type": 3,
+   "api": "./lib/华数.py"
+  },
+  {
+   "key": "cms_._9",
+   "name": "😄星芽｜[短剧]",
+   "type": 3,
+   "api": "./lib/apiv741星芽短剧.py"
+  },
+  {
+   "key": "cms_._10",
+   "name": "剧王｜短剧",
+   "type": 3,
+   "api": "./lib/剧王短剧.py"
+  },
+  {
+   "key": "cms_._11",
+   "name": "📻爱听｜音乐",
+   "type": 3,
+   "api": "./lib/爱听音乐.py"
+  },
+  {
+   "key": "cms_._12",
+   "name": "📺网络┃点播",
+   "type": 3,
+   "api": "./lib/网络直播.py"
+  },
+  {
+   "key": "cms_._13",
+   "name": "📺哔哩｜点播",
+   "type": 3,
+   "api": "./lib/哔哩直播.py"
+  },
+  {
+   "key": "cms_chigua.eu.org",
+   "name": "💥｜山楂 | 影视",
+   "type": 3,
+   "api": "https://chigua.eu.org/py/山楂影视.py"
+  },
+  {
+   "key": "cms_chigua.eu.org_2",
+   "name": "🌇｜哔哩｜直播",
+   "type": 3,
+   "api": "https://chigua.eu.org/py/哔哩直播.py"
+  },
+  {
+   "key": "cms_._14",
+   "name": "🎬七星丨短剧",
+   "type": 3,
+   "api": "./lib/qxdj.py"
+  },
+  {
+   "key": "cms_chigua.eu.org_3",
+   "name": "♦｜爱听｜音乐",
+   "type": 3,
+   "api": "https://chigua.eu.org/py/爱听音乐.py"
+  },
+  {
+   "key": "cms_._15",
+   "name": "🦋采集合集(py)｜Tg：@huliys9",
+   "type": 3,
+   "api": "./lib/采集合集.py"
+  },
+  {
+   "key": "cms_._16",
+   "name": "🦋 优酷视频.py｜Tg：@huliys9",
+   "type": 3,
+   "api": "./lib/优酷视频.py"
+  },
+  {
+   "key": "cms_._17",
+   "name": "🦋 腾讯视频.py",
+   "type": 3,
+   "api": "./lib/腾讯视频.py"
+  },
+  {
+   "key": "cms_._18",
+   "name": "🦋 芒果TV.py",
+   "type": 3,
+   "api": "./lib/芒果TV.py"
+  },
+  {
+   "key": "cms_._19",
+   "name": "🦋 油管.py",
+   "type": 3,
+   "api": "./lib/油管.py"
+  },
+  {
+   "key": "cms_._20",
+   "name": "🦋 低端影视.py",
+   "type": 3,
+   "api": "./lib/低端影视.py"
+  },
+  {
+   "key": "cms_._21",
+   "name": "🦋 茶杯狐.py(关梯)",
+   "type": 3,
+   "api": "./lib/茶杯狐.py"
+  },
+  {
+   "key": "cms_._22",
+   "name": "🦋 皮皮虾.py",
+   "type": 3,
+   "api": "./lib/皮皮虾.py"
+  },
+  {
+   "key": "cms_._23",
+   "name": "🦋 嘀嗒影视.py(关梯)",
+   "type": 3,
+   "api": "./lib/嘀嗒影视.py"
+  },
+  {
+   "key": "cms_._24",
+   "name": "🦋 可可影视.py",
+   "type": 3,
+   "api": "./lib/可可影视.py"
+  },
+  {
+   "key": "cms_._25",
+   "name": "🦋 808影院.py(关梯)",
+   "type": 3,
+   "api": "./lib/808影院.py"
+  },
+  {
+   "key": "cms_._26",
+   "name": "🦋 共青春影院.py(关梯)",
+   "type": 3,
+   "api": "./lib/共青春影院.py"
+  },
+  {
+   "key": "cms_._27",
+   "name": "🦋 麒麟影视.py",
+   "type": 3,
+   "api": "./lib/麒麟影视.py"
+  },
+  {
+   "key": "cms_._28",
+   "name": "🦋 悟空影视.py(关梯)",
+   "type": 3,
+   "api": "./lib/悟空影视.py"
+  },
+  {
+   "key": "cms_._29",
+   "name": "🦋 熊猫视频.py｜🔞",
+   "type": 3,
+   "api": "./lib/熊猫视频.py"
+  },
+  {
+   "key": "cms_._30",
+   "name": "🦋 布布追剧.py",
+   "type": 3,
+   "api": "./lib/布布追剧.py"
+  },
+  {
+   "key": "cms_._31",
+   "name": "🦋 枫叶影院.py(关梯子使用)",
+   "type": 3,
+   "api": "./lib/枫叶影院.py"
+  },
+  {
+   "key": "cms_._32",
+   "name": "🦋 哇哇APP.py(关梯)",
+   "type": 3,
+   "api": "./lib/哇哇APP.py"
+  },
+  {
+   "key": "cms_._33",
+   "name": "🦋 热播APP.py",
+   "type": 3,
+   "api": "./lib/热播APP.py"
+  },
+  {
+   "key": "cms_._34",
+   "name": "🦋 金牌APP.py",
+   "type": 3,
+   "api": "./lib/金牌APP.py"
+  },
+  {
+   "key": "cms_._35",
+   "name": "🦋 瓜子APP.py",
+   "type": 3,
+   "api": "./lib/瓜子APP.py"
+  },
+  {
+   "key": "cms_._36",
+   "name": "🦋 努努影院.py",
+   "type": 3,
+   "api": "./lib/努努影院.py"
+  },
+  {
+   "key": "cms_._37",
+   "name": "🦋 泥视频.py",
+   "type": 3,
+   "api": "./lib/泥视频.py"
+  },
+  {
+   "key": "cms_._38",
+   "name": "🦋 奇优影院.py",
+   "type": 3,
+   "api": "./lib/奇优影院.py"
+  },
+  {
+   "key": "cms_._39",
+   "name": "🦋 永乐视频.py",
+   "type": 3,
+   "api": "./lib/永乐视频.py"
+  },
+  {
+   "key": "cms_._40",
+   "name": "🦋 麦田影院.py",
+   "type": 3,
+   "api": "./lib/麦田影院.py"
+  },
+  {
+   "key": "cms_._41",
+   "name": "🦋 骚火影视.py",
+   "type": 3,
+   "api": "./lib/骚火影视.py"
+  },
+  {
+   "key": "cms_._42",
+   "name": "🦋 爱壹帆影视.py",
+   "type": 3,
+   "api": "./lib/爱壹帆.py"
+  },
+  {
+   "key": "cms_._43",
+   "name": "🦋 麻花影视.py",
+   "type": 3,
+   "api": "./lib/麻花影视.py"
+  },
+  {
+   "key": "cms_._44",
+   "name": "🦋 星河影视.py",
+   "type": 3,
+   "api": "./lib/星河影视.py"
+  },
+  {
+   "key": "cms_._45",
+   "name": "🦋 观风影视.py(关梯)",
+   "type": 3,
+   "api": "./lib/观风影视.py"
+  },
+  {
+   "key": "cms_._46",
+   "name": "🦋 山楂影视.py(关梯)",
+   "type": 3,
+   "api": "./lib/山楂影视.py"
+  },
+  {
+   "key": "cms_._47",
+   "name": "🦋 七猫影视.py",
+   "type": 3,
+   "api": "./lib/七猫影视.py"
+  },
+  {
+   "key": "cms_._48",
+   "name": "🦋 农民影视.py",
+   "type": 3,
+   "api": "./lib/农民影视.py"
+  },
+  {
+   "key": "cms_._49",
+   "name": "🦋 星辰影院.py(关梯)",
+   "type": 3,
+   "api": "./lib/星辰影院.py"
+  },
+  {
+   "key": "cms_._50",
+   "name": "🦋 华数TV.py(关梯)",
+   "type": 3,
+   "api": "./lib/华数TV.py"
+  },
+  {
+   "key": "cms_._51",
+   "name": "🦋 蛋挞TV.py",
+   "type": 3,
+   "api": "./lib/蛋挞TV.py"
+  },
+  {
+   "key": "cms_._52",
+   "name": "🦋 威视TV.py",
+   "type": 3,
+   "api": "./lib/威视TV.py"
+  },
+  {
+   "key": "cms_._53",
+   "name": "🦋 毒舌影视.py(关梯)",
+   "type": 3,
+   "api": "./lib/毒舌影视.py"
+  },
+  {
+   "key": "cms_._54",
+   "name": "🦋 456电影网.py",
+   "type": 3,
+   "api": "./lib/456电影网.py"
+  },
+  {
+   "key": "cms_._55",
+   "name": "🦋 七味.py(关梯)",
+   "type": 3,
+   "api": "./lib/七味.py"
+  },
+  {
+   "key": "cms_._56",
+   "name": "🦋 八天电影.py",
+   "type": 3,
+   "api": "./lib/八天电影.py"
+  },
+  {
+   "key": "cms_._57",
+   "name": "🦋 采集聚合.py",
+   "type": 3,
+   "api": "./lib/采集聚合.py"
+  },
+  {
+   "key": "cms_._58",
+   "name": "🦋 河马剧场.py",
+   "type": 3,
+   "api": "./lib/河马剧场.py"
+  },
+  {
+   "key": "cms_._59",
+   "name": "🦋 黄豆短剧.py",
+   "type": 3,
+   "api": "./lib/黄豆短剧.py"
+  },
+  {
+   "key": "cms_._60",
+   "name": "🦋 短剧聚合.py",
+   "type": 3,
+   "api": "./lib/短剧聚合.py"
+  },
+  {
+   "key": "cms_._61",
+   "name": "MiFun｜动漫",
+   "type": 3,
+   "api": "./lib/MiFunP.py"
+  },
+  {
+   "key": "cms_._62",
+   "name": "🦋 映像星球.py(关梯)",
+   "type": 3,
+   "api": "./lib/映像星球.py"
+  },
+  {
+   "key": "cms_._63",
+   "name": "🦋 咖啡体育直播.py",
+   "type": 3,
+   "api": "./lib/咖啡直播.py"
+  },
+  {
+   "key": "cms_._64",
+   "name": "🦋 韩国熊猫直播",
+   "type": 3,
+   "api": "./lib/熊猫直播.py"
+  },
+  {
+   "key": "cms_._65",
+   "name": "🦋 哔哩直播.py",
+   "type": 3,
+   "api": "./lib/哔哩直播_2.py"
+  },
+  {
+   "key": "cms_._66",
+   "name": "🦋 聚合直播.py",
+   "type": 3,
+   "api": "./lib/聚合直播.py"
+  },
+  {
+   "key": "cms_._67",
+   "name": "🦋 油管直播,py",
+   "type": 3,
+   "api": "./lib/油管直播.py"
+  },
+  {
+   "key": "cms_._68",
+   "name": "🦋 酷我音乐.py",
+   "type": 3,
+   "api": "./lib/酷我音乐.py"
+  },
+  {
+   "key": "cms_._69",
+   "name": "🦋 优视频.py 有🔞",
+   "type": 3,
+   "api": "./lib/优视频.py"
+  },
+  {
+   "key": "cms_._70",
+   "name": "🦋 小鸭子看看.py 有🔞",
+   "type": 3,
+   "api": "./lib/小鸭子看看.py"
+  },
+  {
+   "key": "cms_._71",
+   "name": "🦋 星芽短剧.py",
+   "type": 3,
+   "api": "./lib/星芽短剧.py"
+  },
+  {
+   "key": "cms_._72",
+   "name": "🦋 色播聚合.py｜🔞",
+   "type": 3,
+   "api": "./lib/色播聚合.py"
+  },
+  {
+   "key": "cms_._73",
+   "name": "🦋 stripchat直播.py｜🔞",
+   "type": 3,
+   "api": "./lib/stripchat.py"
+  },
+  {
+   "key": "cms_._74",
+   "name": "🦋 Cam4直播.py｜🔞",
+   "type": 3,
+   "api": "./lib/Cam4直播.py"
+  },
+  {
+   "key": "cms_._75",
+   "name": "🦋 韩国Pandalive直播.py｜🔞",
+   "type": 3,
+   "api": "./lib/Pandalive直播.py"
+  },
+  {
+   "key": "cms_._76",
+   "name": "🦋 007吃瓜.py｜🔞",
+   "type": 3,
+   "api": "./lib/007吃瓜.py"
+  },
+  {
+   "key": "cms_._77",
+   "name": "🦋 51吃瓜.py｜🔞",
+   "type": 3,
+   "api": "./lib/51吃瓜.py"
+  },
+  {
+   "key": "cms_._78",
+   "name": "🦋 51大赛.py｜🔞",
+   "type": 3,
+   "api": "./lib/51大赛.py"
+  },
+  {
+   "key": "cms_._79",
+   "name": "🦋 51爆料.py｜🔞",
+   "type": 3,
+   "api": "./lib/51爆料.py"
+  },
+  {
+   "key": "cms_._80",
+   "name": "🦋 51视频.py｜🔞",
+   "type": 3,
+   "api": "./lib/51视频.py"
+  },
+  {
+   "key": "cms_._81",
+   "name": "🦋 818黑料网.py｜🔞",
+   "type": 3,
+   "api": "./lib/818黑料网.py"
+  },
+  {
+   "key": "cms_._82",
+   "name": "🦋 91爆料.py｜🔞",
+   "type": 3,
+   "api": "./lib/91爆料.py"
+  },
+  {
+   "key": "cms_._83",
+   "name": "🦋 91吃瓜中心.py｜🔞",
+   "type": 3,
+   "api": "./lib/91吃瓜中心.py"
+  },
+  {
+   "key": "cms_._84",
+   "name": "🦋 每日大赛.py｜🔞",
+   "type": 3,
+   "api": "./lib/每日大赛.py"
+  },
+  {
+   "key": "cms_._85",
+   "name": "🦋 每日大乱斗.py｜🔞",
+   "type": 3,
+   "api": "./lib/每日大乱斗.py"
+  },
+  {
+   "key": "cms_._86",
+   "name": "🦋 今日看料.py｜🔞",
+   "type": 3,
+   "api": "./lib/今日看料.py"
+  },
+  {
+   "key": "cms_._87",
+   "name": "🦋 黑料不打烊.py｜🔞",
+   "type": 3,
+   "api": "./lib/黑料不打烊.py"
+  },
+  {
+   "key": "cms_._88",
+   "name": "🦋 五月天.py｜🔞",
+   "type": 3,
+   "api": "./lib/五月天.py"
+  },
+  {
+   "key": "cms_._89",
+   "name": "🦋 禁片天堂.py｜🔞",
+   "type": 3,
+   "api": "./lib/禁片天堂.py"
+  },
+  {
+   "key": "cms_._90",
+   "name": "🦋 韩国色情电影.py｜🔞",
+   "type": 3,
+   "api": "./lib/韩国色情电影.py"
+  },
+  {
+   "key": "cms_._91",
+   "name": "🦋 神秘电影.py｜🔞",
+   "type": 3,
+   "api": "./lib/神秘电影.py"
+  },
+  {
+   "key": "cms_._92",
+   "name": "🦋 香蕉视频.py(关梯)｜🔞",
+   "type": 3,
+   "api": "./lib/香蕉视频.py"
+  },
+  {
+   "key": "cms_._93",
+   "name": "🦋 妲己高清视频.py(关梯)｜🔞",
+   "type": 3,
+   "api": "./lib/妲己.py"
+  },
+  {
+   "key": "cms_._94",
+   "name": "🦋 四虎视频.py｜🔞",
+   "type": 3,
+   "api": "./lib/四虎视频.py"
+  },
+  {
+   "key": "cms_._95",
+   "name": "🦋 撸一天.py｜🔞",
+   "type": 3,
+   "api": "./lib/撸一天.py"
+  },
+  {
+   "key": "cms_._96",
+   "name": "🦋 香肠派对.py｜🔞",
+   "type": 3,
+   "api": "./lib/香肠派对.py"
+  },
+  {
+   "key": "cms_._97",
+   "name": "🦋 萝莉AV.py｜🔞",
+   "type": 3,
+   "api": "./lib/萝莉AV.py"
+  },
+  {
+   "key": "cms_._98",
+   "name": "🦋 123AV.py｜🔞",
+   "type": 3,
+   "api": "./lib/123AV.py"
+  },
+  {
+   "key": "cms_._99",
+   "name": "🦋 Xvideos.py｜🔞",
+   "type": 3,
+   "api": "./lib/Xvideos.py"
+  },
+  {
+   "key": "cms_._100",
+   "name": "🦋 Pornhub.py｜🔞",
+   "type": 3,
+   "api": "./lib/Pornhub.py"
+  },
+  {
+   "key": "cms_._101",
+   "name": "🦋 xhamster.py｜🔞",
+   "type": 3,
+   "api": "./lib/xhamster.py"
+  },
+  {
+   "key": "cms_._102",
+   "name": "🦋 EPORNER.py｜🔞",
+   "type": 3,
+   "api": "./lib/EPORNER.py"
+  },
+  {
+   "key": "cms_._103",
+   "name": "🦋 91porn.py｜🔞",
+   "type": 3,
+   "api": "./lib/91porn.py"
+  },
+  {
+   "key": "cms_._104",
+   "name": "🦋 FullHD.py｜🔞",
+   "type": 3,
+   "api": "./lib/FullHD.py"
+  },
+  {
+   "key": "cms_._105",
+   "name": "🦋 JAV36.py｜🔞",
+   "type": 3,
+   "api": "./lib/JAV36.py"
+  },
+  {
+   "key": "cms_._106",
+   "name": "🦋 久久視頻.py｜🔞",
+   "type": 3,
+   "api": "./lib/久久視頻.py"
+  },
+  {
+   "key": "cms_._107",
+   "name": "🦋 TOPTV.py｜🔞",
+   "type": 3,
+   "api": "./lib/TOPTV.py"
+  },
+  {
+   "key": "cms_._108",
+   "name": "🦋 麻豆免费在线播放.py｜🔞",
+   "type": 3,
+   "api": "./lib/麻豆免费在线播放.py"
+  },
+  {
+   "key": "cms_._109",
+   "name": "🦋 vf(py)｜🔞",
+   "type": 3,
+   "api": "./lib/vf.py"
+  },
+  {
+   "key": "cms_._110",
+   "name": "🦋 MissAV(py)｜🔞",
+   "type": 3,
+   "api": "./lib/爱AV.py"
+  },
+  {
+   "key": "cms_._111",
+   "name": "🦋 Hanime(py)｜🔞",
+   "type": 3,
+   "api": "./lib/Hanime.py"
+  },
+  {
+   "key": "cms_._112",
+   "name": "🦋 91rb(py)｜🔞",
+   "type": 3,
+   "api": "./lib/91rb.py"
+  },
+  {
+   "key": "cms_raw.githubusercontent.co",
+   "name": "DSYS.py",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/yuanwangokk-1/TV-BOX/main/纯福利/plugin/adult/DSYS.py"
+  },
+  {
+   "key": "cms_._113",
+   "name": "🦋 lav(py)｜🔞",
+   "type": 3,
+   "api": "./lib/lav.py"
+  },
+  {
+   "key": "cms_._114",
+   "name": "🦋 色播聚合(py)｜🔞",
+   "type": 3,
+   "api": "./lib/色播聚合_2.py"
+  },
+  {
+   "key": "cms_._115",
+   "name": "🦋 一个区(py)｜🔞",
+   "type": 3,
+   "api": "./lib/一个区.py"
+  },
+  {
+   "key": "cms_._116",
+   "name": "🦋 九个区(py)｜🔞",
+   "type": 3,
+   "api": "./lib/九个区.py"
+  },
+  {
+   "key": "cms_._117",
+   "name": "🦋 香蕉视频(py)｜🔞",
+   "type": 3,
+   "api": "./lib/香蕉视频_2.py"
+  },
+  {
+   "key": "cms_._118",
+   "name": "🦋 小红薯(py)｜🔞",
+   "type": 3,
+   "api": "./lib/小红薯.py"
+  },
+  {
+   "key": "cms_._119",
+   "name": "🦋 推特(py)｜🔞",
+   "type": 3,
+   "api": "./lib/推特.py"
+  },
+  {
+   "key": "cms_._120",
+   "name": "🦋 kemono(py)｜🔞",
+   "type": 3,
+   "api": "./lib/kemono.py"
+  },
+  {
+   "key": "cms_._121",
+   "name": "豆瓣[py]",
+   "type": 3,
+   "api": "./lib/douban.py"
+  },
+  {
+   "key": "cms_._122",
+   "name": "枫叶[py]",
+   "type": 3,
+   "api": "./lib/maple.py"
+  },
+  {
+   "key": "cms_._123",
+   "name": "剧踪[py]",
+   "type": 3,
+   "api": "./lib/juzong.py"
+  },
+  {
+   "key": "cms_._124",
+   "name": "红果[py]",
+   "type": 3,
+   "api": "./lib/hongguo.py"
+  },
+  {
+   "key": "cms_._125",
+   "name": "瓜子[py]",
+   "type": 3,
+   "api": "./lib/guazi.py"
+  },
+  {
+   "key": "cms_._126",
+   "name": "片库[py]",
+   "type": 3,
+   "api": "./lib/pianku4k.py"
+  },
+  {
+   "key": "cms_._127",
+   "name": "华视[py]",
+   "type": 3,
+   "api": "./lib/huavod.py"
+  },
+  {
+   "key": "cms_._128",
+   "name": "LIBVIO[py]",
+   "type": 3,
+   "api": "./lib/libvio.py"
+  },
+  {
+   "key": "cms_._129",
+   "name": "可可追剧[py]",
+   "type": 3,
+   "api": "./lib/kkys.py"
+  },
+  {
+   "key": "cms_._130",
+   "name": "布布追剧[py]",
+   "type": 3,
+   "api": "./lib/bubuzhuiju.py"
+  },
+  {
+   "key": "cms_._131",
+   "name": "袋鼠影视[py]",
+   "type": 3,
+   "api": "./lib/dsystv.py"
+  },
+  {
+   "key": "cms_._132",
+   "name": "影视天堂[py]",
+   "type": 3,
+   "api": "./lib/ysttv.py"
+  },
+  {
+   "key": "cms_._133",
+   "name": "雪落影视[py]",
+   "type": 3,
+   "api": "./lib/xlys.py"
+  },
+  {
+   "key": "cms_._134",
+   "name": "山楂影视[py]",
+   "type": 3,
+   "api": "./lib/shanzha.py"
+  },
+  {
+   "key": "cms_._135",
+   "name": "奇优影视[py]",
+   "type": 3,
+   "api": "./lib/qiyoudy.py"
+  },
+  {
+   "key": "cms_._136",
+   "name": "蛋挞影视[py]",
+   "type": 3,
+   "api": "./lib/dantatv.py"
+  },
+  {
+   "key": "cms_._137",
+   "name": "阳光影视[py]",
+   "type": 3,
+   "api": "./lib/yangguang.py"
+  },
+  {
+   "key": "cms_._138",
+   "name": "骚火影视[py]",
+   "type": 3,
+   "api": "./lib/saohuo.py"
+  },
+  {
+   "key": "cms_._139",
+   "name": "云朵影视[py]",
+   "type": 3,
+   "api": "./lib/yunduo.py"
+  },
+  {
+   "key": "cms_._140",
+   "name": "多多影视[py]",
+   "type": 3,
+   "api": "./lib/duoduo.py"
+  },
+  {
+   "key": "cms_._141",
+   "name": "剧OK[py]",
+   "type": 3,
+   "api": "./lib/juok3.py"
+  },
+  {
+   "key": "cms_._142",
+   "name": "番茄动漫[py]",
+   "type": 3,
+   "api": "./lib/fqdm.py"
+  },
+  {
+   "key": "cms_._143",
+   "name": "高清电影[py]",
+   "type": 3,
+   "api": "./lib/高清电影.py"
+  },
+  {
+   "key": "cms_._144",
+   "name": "金牌影院[py]",
+   "type": 3,
+   "api": "./lib/金牌.py"
+  },
+  {
+   "key": "cms_._145",
+   "name": "奇优动漫[py]",
+   "type": 3,
+   "api": "./lib/奇优动漫.py"
+  },
+  {
+   "key": "cms_._146",
+   "name": "粤漫动漫[py]",
+   "type": 3,
+   "api": "./lib/粤漫.py"
+  },
+  {
+   "key": "cms_7337.kstore.vip",
+   "name": "☀七星🔹影界",
+   "type": 3,
+   "api": "https://7337.kstore.vip/xw/py/jieyingshi.py"
+  },
+  {
+   "key": "cms_._147",
+   "name": "爱瓜TV[py]",
+   "type": 3,
+   "api": "./lib/aigua.py"
+  },
+  {
+   "key": "cms_._148",
+   "name": "国外剧情[py]",
+   "type": 3,
+   "api": "./lib/py_guowaiju.py"
+  },
+  {
+   "key": "cms_._149",
+   "name": "偷乐短剧[py]",
+   "type": 3,
+   "api": "./lib/偷乐短剧.py"
+  },
+  {
+   "key": "cms_._150",
+   "name": "嗨皮影视[py]",
+   "type": 3,
+   "api": "./lib/嗨皮影视.py"
+  },
+  {
+   "key": "cms_._151",
+   "name": "云端影视[py]",
+   "type": 3,
+   "api": "./lib/云端影视.py"
+  },
+  {
+   "key": "cms_._152",
+   "name": "云速影视[py]",
+   "type": 3,
+   "api": "./lib/云速影视.py"
+  },
+  {
+   "key": "cms_._153",
+   "name": "农牧影视[py]",
+   "type": 3,
+   "api": "./lib/农民影视_2.py"
+  },
+  {
+   "key": "cms_._154",
+   "name": "🥇文才｜影视",
+   "type": 3,
+   "api": "./lib/文才影视.py"
+  },
+  {
+   "key": "cms_._155",
+   "name": "4KAV[py]",
+   "type": 3,
+   "api": "./lib/4KAV.py"
+  },
+  {
+   "key": "cms_._156",
+   "name": "YYMP3[py]",
+   "type": 3,
+   "api": "./lib/yymp3.py"
+  },
+  {
+   "key": "cms_._157",
+   "name": "CliCli｜动漫",
+   "type": 3,
+   "api": "./lib/CliCli动漫.py"
+  },
+  {
+   "key": "cms_._158",
+   "name": "山木",
+   "type": 3,
+   "api": "./lib/山有木兮.py"
+  },
+  {
+   "key": "cms_._159",
+   "name": "应该可以",
+   "type": 3,
+   "api": "./lib/4K影视.py"
+  },
+  {
+   "key": "cms_._160",
+   "name": "爱影",
+   "type": 3,
+   "api": "./lib/whaleapp.py"
+  },
+  {
+   "key": "cms_._161",
+   "name": "高清点播",
+   "type": 3,
+   "api": "./lib/323eba3848f29250c407a014113c784a.py"
+  },
+  {
+   "key": "cms_._162",
+   "name": "♨️下饭｜4K线路",
+   "type": 3,
+   "api": "./lib/jxf.py"
+  },
+  {
+   "key": "cms_._163",
+   "name": "咕噜",
+   "type": 3,
+   "api": "./lib/2542f809bfd6602273ad747965ce77f9.py"
+  },
+  {
+   "key": "cms_._164",
+   "name": "青麦",
+   "type": 3,
+   "api": "./lib/ae21421b9e2ae3f513f4518db5ca030c.py"
+  },
+  {
+   "key": "cms_._165",
+   "name": "橘汁",
+   "type": 3,
+   "api": "./lib/9a77fbfdf66962bb95202e05bc5d551f.py"
+  },
+  {
+   "key": "cms_._166",
+   "name": "♨️漫闪｜4K线路",
+   "type": 3,
+   "api": "./lib/ms.py"
+  },
+  {
+   "key": "cms_._167",
+   "name": "还行",
+   "type": 3,
+   "api": "./lib/58019eaac174bc33efa304e43e2898fb.py"
+  },
+  {
+   "key": "cms_._168",
+   "name": "云播",
+   "type": 3,
+   "api": "./lib/50044f29473ab3d13de5d21fdf224154.py"
+  },
+  {
+   "key": "cms_._169",
+   "name": "♨️巴卜｜4K线路",
+   "type": 3,
+   "api": "./lib/yb.py"
+  },
+  {
+   "key": "cms_._170",
+   "name": "雪落",
+   "type": 3,
+   "api": "./lib/f729b5a1d215a4cbaa147d67f85a410e.py"
+  },
+  {
+   "key": "cms_._171",
+   "name": "4k-av",
+   "type": 3,
+   "api": "./lib/0c67ff200a5ff8b2a2e95a14d3b80563.py"
+  },
+  {
+   "key": "cms_._172",
+   "name": "山楂",
+   "type": 3,
+   "api": "./lib/393b1f31b4e5525ff2b9a73878a646ee.py"
+  },
+  {
+   "key": "cms_._173",
+   "name": "Acfun",
+   "type": 3,
+   "api": "./lib/Acfun.py"
+  },
+  {
+   "key": "cms_._174",
+   "name": "🐷布布",
+   "type": 3,
+   "api": "./lib/254f42dd986cccf7bec7c7f069ef5346.py"
+  },
+  {
+   "key": "cms_._175",
+   "name": "枫叶",
+   "type": 3,
+   "api": "./lib/b963d79ea0ea6e386515863d823eab89.py"
+  },
+  {
+   "key": "cms_._176",
+   "name": "哔哩4K",
+   "type": 3,
+   "api": "./lib/哔哩影视.py"
+  },
+  {
+   "key": "cms_._177",
+   "name": "我的哔哩",
+   "type": 3,
+   "api": "./lib/我的哔哩影视.py"
+  },
+  {
+   "key": "cms_._178",
+   "name": "界影",
+   "type": 3,
+   "api": "./lib/jieyingshi.py"
+  },
+  {
+   "key": "cms_._179",
+   "name": "文才｜影视",
+   "type": 3,
+   "api": "./lib/文才影视_2.py"
+  },
+  {
+   "key": "cms_._180",
+   "name": "聚搜影视",
+   "type": 3,
+   "api": "./lib/56ac2028f2dd8336dccad017927cbef1.py"
+  },
+  {
+   "key": "cms_._181",
+   "name": "丧尸",
+   "type": 3,
+   "api": "./lib/9678aa77539e99560d71475e0dd0fddd.py"
+  },
+  {
+   "key": "cms_._182",
+   "name": "鬼屋",
+   "type": 3,
+   "api": "./lib/鬼片网.py"
+  },
+  {
+   "key": "cms_._183",
+   "name": "鬼片之家",
+   "type": 3,
+   "api": "./lib/鬼片之家.py"
+  },
+  {
+   "key": "cms_._184",
+   "name": "甜圈｜短剧",
+   "type": 3,
+   "api": "./lib/甜圈短剧.py"
+  },
+  {
+   "key": "cms_._185",
+   "name": "聚合剧➋",
+   "type": 3,
+   "api": "./lib/短剧聚合_2.py"
+  },
+  {
+   "key": "cms_._186",
+   "name": "界影",
+   "type": 3,
+   "api": "./lib/4440a9a56b6d222647a856452eefb21a.py"
+  },
+  {
+   "key": "cms_._187",
+   "name": "丨央视丨",
+   "type": 3,
+   "api": "./lib/2dfd46b7b542f1f4ac34e0af4ec5549b.py"
+  },
+  {
+   "key": "cms_._188",
+   "name": "👀耐看┃",
+   "type": 3,
+   "api": "./lib/64822fa89d2b95024b3d621b379dc166.py"
+  },
+  {
+   "key": "cms_._189",
+   "name": "🪐星辰",
+   "type": 3,
+   "api": "./lib/a89881364b7134fb2db0ab0ddeffa018.py"
+  },
+  {
+   "key": "cms_._190",
+   "name": "♨️人人｜影视",
+   "type": 3,
+   "api": "./lib/人人影视.py"
+  },
+  {
+   "key": "cms_._191",
+   "name": "♨️皮虾｜皮皮",
+   "type": 3,
+   "api": "./lib/540e0c721a30390c4f5d2d77b8286905.py"
+  },
+  {
+   "key": "cms_._192",
+   "name": "七猫｜短剧",
+   "type": 3,
+   "api": "./lib/fd932d46caef0995cb0b6936f0413946.py"
+  },
+  {
+   "key": "cms_._193",
+   "name": "央视｜云聚",
+   "type": 3,
+   "api": "./lib/央库云.py"
+  },
+  {
+   "key": "cms_._194",
+   "name": "央视｜APP",
+   "type": 3,
+   "api": "./lib/央视影视.py"
+  },
+  {
+   "key": "cms_._195",
+   "name": "☀金牌🔹天微",
+   "type": 3,
+   "api": "./lib/金牌影视.py"
+  }
+ ],
+ "notice": "自建仓 · 仅 cms/js/py 站点（无需 spider）· 2026-12-27 · 第 7/9 片"
+}

@@ -1,0 +1,187 @@
+{
+  "id": "ev_dad6de354a437f85095a9f90645e8420372b0a6564107f9091ddf9d99f1929f4",
+  "subject": {
+    "kind": "apk",
+    "sha256": "2d6712d1004b94816eaa27a0ba18417ddede897e963e7d3b20095f31c2914d25",
+    "name": "影视仓 6.2.8-电视版-64位.apk"
+  },
+  "operation": "android_method_show",
+  "params": {
+    "class_name": "com.dex2c.shell.ShellApplication",
+    "java_source": false,
+    "limit": 2500,
+    "method_name": "onCreate",
+    "offset": 0,
+    "overload_index": 0,
+    "path": "D:\\PPT\\TV点播软件\\播放器\\影视仓 6.2.8-电视版-64位.apk"
+  },
+  "result": {
+    "access": [
+      "public"
+    ],
+    "class": "Lcom/dex2c/shell/ShellApplication;",
+    "dex": "classes.dex",
+    "ins": 1,
+    "instructions": [
+      {
+        "offset": "0000",
+        "opcode": "0x6f",
+        "text": "invoke-super {v3}, Landroid/app/Application;->onCreate()V",
+        "units": 3
+      },
+      {
+        "offset": "0003",
+        "opcode": "0x71",
+        "text": "invoke-static {}, Lcom/dex2c/shell/ShellDexLoader;->ensureNativeLoaded()V",
+        "units": 3
+      },
+      {
+        "offset": "0006",
+        "opcode": "0x71",
+        "text": "invoke-static {v3}, Lcom/dex2c/shell/ShellRealApplication;->replace(Landroid/app/Application;)Landroid/app/Application;",
+        "units": 3
+      },
+      {
+        "offset": "0009",
+        "opcode": "0x0c",
+        "text": "move-result-object v0",
+        "units": 1
+      },
+      {
+        "offset": "000a",
+        "opcode": "0x5b",
+        "text": "iput-object v0, v3, Lcom/dex2c/shell/ShellApplication;->realApplication:Landroid/app/Application;",
+        "units": 2
+      },
+      {
+        "offset": "000c",
+        "opcode": "0x54",
+        "text": "iget-object v0, v3, Lcom/dex2c/shell/ShellApplication;->realApplication:Landroid/app/Application;",
+        "units": 2
+      },
+      {
+        "offset": "000e",
+        "opcode": "0x38",
+        "text": "if-eqz v0, :001a",
+        "units": 2
+      },
+      {
+        "offset": "0010",
+        "opcode": "0x54",
+        "text": "iget-object v0, v3, Lcom/dex2c/shell/ShellApplication;->realApplication:Landroid/app/Application;",
+        "units": 2
+      },
+      {
+        "offset": "0012",
+        "opcode": "0x71",
+        "text": "invoke-static {v3, v0}, Lcom/dex2c/shell/ShellAppRebind;->rebind(Landroid/app/Application;Landroid/app/Application;)V",
+        "units": 3
+      },
+      {
+        "offset": "0015",
+        "opcode": "0x54",
+        "text": "iget-object v0, v3, Lcom/dex2c/shell/ShellApplication;->realApplication:Landroid/app/Application;",
+        "units": 2
+      },
+      {
+        "offset": "0017",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v0}, Landroid/app/Application;->onCreate()V",
+        "units": 3
+      },
+      {
+        "offset": "001a",
+        "opcode": "0x00",
+        "text": "nop",
+        "units": 1
+      },
+      {
+        "offset": "001b",
+        "opcode": "0x0e",
+        "text": "return-void",
+        "units": 1
+      },
+      {
+        "offset": "001c",
+        "opcode": "0x0d",
+        "text": "move-exception v0",
+        "units": 1
+      },
+      {
+        "offset": "001d",
+        "opcode": "0x22",
+        "text": "new-instance v1, Ljava/lang/RuntimeException;",
+        "units": 2
+      },
+      {
+        "offset": "001f",
+        "opcode": "0x1a",
+        "text": "const-string v2, \"Dex2C shell bootstrap failed\"",
+        "units": 2
+      },
+      {
+        "offset": "0021",
+        "opcode": "0x70",
+        "text": "invoke-direct {v1, v2, v0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V",
+        "units": 3
+      },
+      {
+        "offset": "0024",
+        "opcode": "0x27",
+        "text": "throw v1",
+        "units": 1
+      }
+    ],
+    "instructions_total": 18,
+    "java_source": {
+      "status": "not_requested"
+    },
+    "listing": "0000: invoke-super {v3}, Landroid/app/Application;->onCreate()V\n0003: invoke-static {}, Lcom/dex2c/shell/ShellDexLoader;->ensureNativeLoaded()V\n0006: invoke-static {v3}, Lcom/dex2c/shell/ShellRealApplication;->replace(Landroid/app/Application;)Landroid/app/Application;\n0009: move-result-object v0\n000a: iput-object v0, v3, Lcom/dex2c/shell/ShellApplication;->realApplication:Landroid/app/Application;\n000c: iget-object v0, v3, Lcom/dex2c/shell/ShellApplication;->realApplication:Landroid/app/Application;\n000e: if-eqz v0, :001a\n0010: iget-object v0, v3, Lcom/dex2c/shell/ShellApplication;->realApplication:Landroid/app/Application;\n0012: invoke-static {v3, v0}, Lcom/dex2c/shell/ShellAppRebind;->rebind(Landroid/app/Application;Landroid/app/Application;)V\n0015: iget-object v0, v3, Lcom/dex2c/shell/ShellApplication;->realApplication:Landroid/app/Application;\n0017: invoke-virtual {v0}, Landroid/app/Application;->onCreate()V\n001a: nop\n001b: return-void\n001c: move-exception v0\n001d: new-instance v1, Ljava/lang/RuntimeException;\n001f: const-string v2, \"Dex2C shell bootstrap failed\"\n0021: invoke-direct {v1, v2, v0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V\n0024: throw v1",
+    "method": "Lcom/dex2c/shell/ShellApplication;->onCreate()V",
+    "outs": 3,
+    "overload_index": 0,
+    "overloads": [
+      "public void onCreate()"
+    ],
+    "registers": 4,
+    "signature": "public void onCreate()",
+    "tries": [
+      {
+        "end": 26,
+        "handlers": [
+          {
+            "address": 28,
+            "exception": null
+          }
+        ],
+        "start": 3
+      }
+    ]
+  },
+  "summary": "Lcom/dex2c/shell/ShellApplication;->onCreate()V (classes.dex): 18 instructions, 1 try block(s).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [],
+  "coverage": {
+    "status": "complete",
+    "examined": 18,
+    "total": 18
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "D:\\PPT\\TV点播软件\\播放器\\影视仓 6.2.8-电视版-64位.apk"
+    },
+    {
+      "kind": "method",
+      "value": "Lcom/dex2c/shell/ShellApplication;->onCreate()V"
+    }
+  ],
+  "links": []
+}

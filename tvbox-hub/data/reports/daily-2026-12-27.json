@@ -1,0 +1,76 @@
+{
+ "ingest": {
+  "entries": 74,
+  "new_source": 0,
+  "new_child": 8,
+  "singles_parsed": 0,
+  "seconds": 48.8
+ },
+ "probe": {
+  "total": 615,
+  "active": 329
+ },
+ "extract": {
+  "children": 0,
+  "sites": 0
+ },
+ "verify": {
+  "carriers": 937,
+  "ok_sites": 4588,
+  "agg": {
+   "OK": 457,
+   "DEAD": 414,
+   "WARN": 5,
+   "FAIL": 61
+  }
+ },
+ "repair": {
+  "checked": 216,
+  "fixed": 10
+ },
+ "export": {
+  "files": 88,
+  "sites": 3964,
+  "dir": "D:\\PPT\\TV点播软件\\tvbox-hub\\dist\\mine"
+ },
+ "stats": {
+  "source": 74,
+  "child": 613,
+  "child_active": 337,
+  "child_dead": 206,
+  "child_unknown": 0,
+  "site": 7879,
+  "link": 26567,
+  "checks": 5626,
+  "site_ok": 4443,
+  "cms_active": 172,
+  "last_check": "2026-12-27 10:57:38",
+  "last_source": "2026-12-27 10:10:18",
+  "engine": {
+   "jar": 4291,
+   "js": 1855,
+   "py": 945,
+   "cms": 565,
+   "http": 162,
+   "other": 47,
+   "live": 12,
+   "empty": 2
+  },
+  "verdict": {
+   "UNKNOWN": 285,
+   "DEAD": 1930,
+   "FAIL": 1043,
+   "OK": 4443,
+   "WARN": 178
+  },
+  "source_family": {
+   "tvbox-r2": 31,
+   "tvbox": 17,
+   "tvbox-r5": 16,
+   "tvbox-desktop": 7,
+   "zyfun": 2,
+   "uz": 1
+  }
+ },
+ "seconds": 401.8
+}

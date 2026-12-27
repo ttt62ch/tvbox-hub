@@ -1,0 +1,61 @@
+url|label
+https://cnb.cool/ayrjk/tvbox/-/git/raw/main/api.json|安忆主接口(cnb.cool)
+https://cnb.cool/ayrjk/tvbox/-/git/raw/main/4gg4.json|安忆4gg4(cnb.cool)
+https://mpimg.cn/down.php/b6f16dacfb20196a46f999287f1e9a87.json|心魔修改版安卓4
+http://tvbox.xn--4kq62z5rby2qupq9ub.top|牛娃
+https://szyyds.cn/tv/x.json|小马
+http://47.96.82.41:5188/svip/svip.json|软件小哥哥本地包
+https://raw.liucn.cc/box/m.json|老刘备m.json
+https://luhttp.kooldns.cn/lu/API/%E5%BD%B1%E8%A7%86%E4%BB%93%E6%8E%A5%E5%8F%A3/%E6%8E%A5%E5%8F%A3.json|luyuanbo 影视仓接口
+https://luhttp.kooldns.cn/lu/API/%E5%BD%B1%E8%A7%86%E4%BB%93%E6%8E%A5%E5%8F%A3/%E6%8E%A5%E5%8F%A32.json|luyuanbo 接口2
+https://raw.githubusercontent.com/luyuanbo79/luyuanbo/refs/heads/%E5%8D%A2/iptv-api/%E5%A4%9A%E4%BB%93.json|露元博多仓(github中文路径)
+https://9877.kstore.space/AnotherD/api.json|潇洒
+https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json|香雅情
+https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/qiaoji/qjtvbox.json|巧计
+https://raw.githubusercontent.com/maoystv/6/main/000.json|分享者0
+https://raw.githubusercontent.com/maoystv/6/main/001.json|分享者1
+https://raw.githubusercontent.com/qist/tvbox/master/dianshi.json|qist 电视
+https://cdn.jsdmirror.com/gh/qist/tvbox@master/fty.json|豆豆(qist fty)
+https://raw.githubusercontent.com/yoursmile66/TVBox/main/XC.json|南风XC
+https://raw.githubusercontent.com/FGBLH/FG/main/%E6%B5%B7%E8%B1%9A%E5%BD%B1%E8%A7%86.json|海豚影视
+http://itvbox.cc/%E5%8F%AF%E8%A7%86TV/%E4%BA%91%E6%98%9F%E6%97%A5%E8%AE%B0/%E4%BB%93%E5%BA%93.json|云星日记仓库
+http://tvbox.lltv8.top|猎狼多仓
+http://134.122.170.64/dc.json|裸IP多仓
+https://369936.xyz/web119|春风影视
+http://tv.nxog.top|欧歌仓
+http://rihou.cc:66/|日后仓
+https://cn.kstore.space/download/2904/123.txt|奇奇多仓txt
+http://52bsj.vip:98/xiaohu|小胡多仓
+http://52bsj.vip:98/wuaihosue|吾爱有三日月与卿
+https://agit.ai/xiaohu/tvbox/raw/branch/main/duocang|小胡软件多仓(agit)
+https://agit.ai/ddx/TVBox/raw/branch/master/d.json|猫技多仓(agit)
+https://agit.ai/butterfly/md/raw/branch/master/zYGBHmax|宝盒max多仓(agit)
+https://raw.githubusercontent.com/gaotianliuyun/gao/master/0827.json|高天流云0827
+https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json|高天流云js
+https://clun.top/box.json|Clun在线
+http://www.lyyytv.cn/yt/yt.json|影探线路
+https://www.wya6.cn/tv/yc.json|无意线路
+https://gitlab.com/noimank/tvbox/-/raw/main/tvbox1.json|健康家用(noimank gitlab)
+https://%E7%9B%92%E5%AD%90%E8%BF%B7.top/%E7%A6%81%E6%AD%A2%E8%B4%A9%E5%8D%96|盒子迷单仓
+https://%E7%9B%92%E5%AD%90%E8%BF%B7.top/ZB|盒子迷直播
+http://www.%E9%A5%AD%E5%A4%AA%E7%A1%AC.cc/tv|饭太硬cc
+http://fty.xxooo.cf/tv|fty备用
+https://raw.atomgit.com/xxxooo/fan/blobs/cef5f441c422cffe4852e0fc8b102f9be6d2bb2b/in.bmp|饭太硬图片封装(atomgit)
+https://tv.%E8%8F%9C%E5%A6%AE%E4%B8%9D.top|菜妮丝FongMi
+https://d.kstore.dev/download/9280/wex.json|王二小kstore
+https://6800.kstore.vip/fish.json|摸鱼儿fish
+http://home.jundie.top:81/top98.json|jundie top98
+http://pandown.pro/tvbox/tvbox.json|pandown tvbox
+https://dxawi.github.io/0/0.json|dxawi
+https://raw.githubusercontent.com/UndCover/PyramidStore/main/py.json|PyramidStore py
+https://notabug.org/imbig66/tv-spider-man/raw/master/%E9%85%8D%E7%BD%AE/0801.json|notabug spider-man
+https://freed.yuanhsing.cf/TVBox/meowcf.json|meowcf
+https://gitea.com/Yoursmile/TVBox/raw/branch/main/XC.json|gitea Yoursmile
+https://pastebin.com/raw/gtbKvnE1|pastebin 1
+http://byyds.top/w.txt|byyds txt
+https://www.cai512.eu.org/a.json|cai512
+https://kebedd69.github.io/TVbox-interface/py%E7%94%9C%E8%9C%9C.json|py甜甜
+https://kjsc0310.github.io/tvy/jk9.json|jk9
+https://wds.ecsxs.com/223843.txt|ecsxs txt
+https://download.kstore.space/download/2863/01.txt|kstore 01.txt
+https://%E7%9B%92%E5%AD%90%E8%BF%B7.top/%E7%9B%92%E5%AD%90%E8%BF%B7|盒子迷主页

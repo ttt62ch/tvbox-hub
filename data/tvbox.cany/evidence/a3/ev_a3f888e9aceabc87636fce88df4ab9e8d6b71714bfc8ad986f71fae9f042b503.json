@@ -1,0 +1,59 @@
+{
+  "id": "ev_a3f888e9aceabc87636fce88df4ab9e8d6b71714bfc8ad986f71fae9f042b503",
+  "subject": {
+    "kind": "elf",
+    "sha256": "945931186a86cdecb6d38ceadaabd2e03fb18d7e84a2bf2810af343528f46ef3",
+    "name": "libnc.so"
+  },
+  "operation": "native_strings_find",
+  "params": {
+    "case_sensitive": false,
+    "limit": 20,
+    "mode": "literal",
+    "offset": 0,
+    "pattern": "decryptPayload"
+  },
+  "result": {
+    "matches": [
+      {
+        "address": "0x3ad2b",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": ".dynstr",
+        "text": "Java_com_dex2c_shell_ShellNative_decryptPayload"
+      },
+      {
+        "address": "0x3adf4",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": ".dynstr",
+        "text": "Java_com_dex2c_shell_ShellNative_decryptPayloadToFile"
+      }
+    ],
+    "total": 2
+  },
+  "summary": "2 strings match \"decryptPayload\".",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "data_sections_only",
+      "message": "only strings stored in the file are searched (absence is not proof)"
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 2,
+    "total": 2
+  },
+  "locations": [],
+  "links": []
+}

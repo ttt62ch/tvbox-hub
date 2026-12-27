@@ -1,0 +1,99 @@
+{
+  "id": "ev_dc7dfb8baa7bddaa342d980f72d7b304c82a06917eaa8e12ea9766c3c29a8a31",
+  "subject": {
+    "kind": "elf",
+    "sha256": "945931186a86cdecb6d38ceadaabd2e03fb18d7e84a2bf2810af343528f46ef3",
+    "name": "libnc.so"
+  },
+  "operation": "native_strings_find",
+  "params": {
+    "case_sensitive": false,
+    "limit": 20,
+    "mode": "literal",
+    "offset": 0,
+    "pattern": "ShellNative"
+  },
+  "result": {
+    "matches": [
+      {
+        "address": "0x3ac23",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": ".dynstr",
+        "text": "Java_com_dex2c_shell_ShellNative_realApplication"
+      },
+      {
+        "address": "0x3aca1",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": ".dynstr",
+        "text": "Java_com_dex2c_shell_ShellNative_payloadAsset"
+      },
+      {
+        "address": "0x3accf",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": ".dynstr",
+        "text": "Java_com_dex2c_shell_ShellNative_workDirName"
+      },
+      {
+        "address": "0x3acfc",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": ".dynstr",
+        "text": "Java_com_dex2c_shell_ShellNative_cacheFileName"
+      },
+      {
+        "address": "0x3ad2b",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": ".dynstr",
+        "text": "Java_com_dex2c_shell_ShellNative_decryptPayload"
+      },
+      {
+        "address": "0x3adf4",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": ".dynstr",
+        "text": "Java_com_dex2c_shell_ShellNative_decryptPayloadToFile"
+      },
+      {
+        "address": "0x3ae74",
+        "reference_count": 0,
+        "references": [],
+        "references_capped": false,
+        "section": ".dynstr",
+        "text": "Java_com_dex2c_shell_ShellNative_registerCompiledMethods"
+      }
+    ],
+    "total": 7
+  },
+  "summary": "7 strings match \"ShellNative\".",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "data_sections_only",
+      "message": "only strings stored in the file are searched (absence is not proof)"
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 7,
+    "total": 7
+  },
+  "locations": [],
+  "links": []
+}

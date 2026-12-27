@@ -1,0 +1,910 @@
+# -*- coding: utf-8 -*-
+"""tvboxhub.core —— 数据层与业务：采集 / 探活 / 修复 / 生成自建仓
+
+复用项目 tools/ 下已验证过的解析与探测逻辑（tvbox.py、verify_carriers.py），
+本模块只做编排与写库，保证 CLI 与桌面应用行为一致。
+"""
+import concurrent.futures as cf
+import collections
+import json
+import os
+import re
+import shutil
+import sqlite3
+import sys
+import threading
+import time
+import urllib.parse
+
+HUB = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))   # tvbox-hub/
+PRJ = os.path.dirname(HUB)                                           # 项目根 D:\PPT\TV点播软件
+sys.path.insert(0, os.path.join(PRJ, "tools"))
+
+import tvbox as T          # noqa: E402
+import verify_carriers as VC  # noqa: E402
+
+DATA = os.path.join(HUB, "data")
+LOGS = os.path.join(HUB, "logs")
+EXPORT = os.path.join(HUB, "dist")
+SETTINGS = os.path.join(DATA, "settings.json")
+LOCK = os.path.join(DATA, "hub.lock")
+for d in (DATA, LOGS, EXPORT):
+    os.makedirs(d, exist_ok=True)
+
+DEFAULTS = {
+    "db": os.path.join(PRJ, "data", "tvbox.db"),
+    "timeout": 12,
+    "conc": 32,
+    "daily_time": "12:10",
+    "auto_exit": True,
+    "repair": True,
+    "dead_archive": True,   # 连续 N 轮 DEAD 就归档，不再探活、不再导出
+    "dead_rounds": 5,       # N
+    "deep_ingest": True,    # 把库里活跃的多仓再当下层入口抓一遍（发现二/三层新仓）
+    "shard": 200,
+    "max_files": 0,       # 0=不限制；不再静默截断站点
+    "full_export": False,
+    "public_base": "",    # 自建仓公网基址，例如 https://user.github.io/repo/
+    "min_ok_sites": 100,  # 导出前质量门：verdict=OK 站点下限
+    "snapshot_keep": 5,   # 保留最近 N 份导出快照
+    "port": 8809,
+    "candidates": [
+        # 内置常青入口（可在界面里增删）
+        "https://gitee.com/heshilong2020/tv2022/raw/master/line2026.json|tv2022 line2026",
+        "https://cdn.jsdelivr.net/gh/noimank/tvbox/tvboxmuti.json|noimank 多仓",
+        "https://jihulab.com/duomv/apps/-/raw/main/duo.json|应用多多 duo",
+        "https://raw.githubusercontent.com/yutian81/data-source/main/txbox/duocang.json|大佬多仓",
+        "https://cnb.cool/ayrjk/tvbox/-/git/raw/main/api.json|安忆 主接口",
+        "https://raw.liucn.cc/box/m.json|老刘备 m.json",
+        "https://raw.githubusercontent.com/qist/tvbox/master/dianshi.json|qist 电视",
+        "https://raw.githubusercontent.com/maoystv/6/main/000.json|分享者0",
+        "https://clun.top/box.json|Clun 在线",
+        "https://kjsc0310.github.io/tvy/jk9.json|jk9",
+        "https://cdn.jsdelivr.net/gh/ouhaibo1980/uzVideo-extensions@main/uzAio.json|uz 扩展索引",
+    ],
+}
+
+_lock = threading.Lock()
+
+
+# ---------------------------------------------------------------- 设置
+def load_settings():
+    s = dict(DEFAULTS)
+    if os.path.exists(SETTINGS):
+        try:
+            s.update(json.load(open(SETTINGS, encoding="utf-8")))
+        except Exception:
+            pass
+    if os.environ.get("TVBOX_DB"):
+        s["db"] = os.environ["TVBOX_DB"]
+    if os.environ.get("TVBOX_PUBLIC_BASE"):
+        s["public_base"] = os.environ["TVBOX_PUBLIC_BASE"]
+    return s
+
+
+def save_settings(patch):
+    s = load_settings()
+    for k, v in (patch or {}).items():
+        if k in DEFAULTS or k in ("sources_extra",):
+            s[k] = v
+    json.dump(s, open(SETTINGS, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    # 让 tvbox 模块用同一个库
+    T.DB = s["db"]
+    return s
+
+
+def con_open():
+    s = load_settings()
+    T.DB = s["db"]
+    if not os.path.exists(s["db"]):
+        T.cmd_init(None)
+    c = sqlite3.connect(s["db"], timeout=30)
+    c.row_factory = sqlite3.Row
+    ensure_cols(c)
+    return c
+
+
+_COLS_READY = [False]
+
+
+def ensure_cols(c):
+    if _COLS_READY[0]:
+        return
+    for table, col in (("site", "carrier"), ("site", "verdict"),
+                       ("site", "risk_flags"), ("child", "risk_flags")):
+        try:
+            c.execute("ALTER TABLE %s ADD COLUMN %s TEXT" % (table, col))
+        except Exception:
+            pass
+    c.commit()
+    _COLS_READY[0] = True
+
+
+# ---------------------------------------------------------------- 工具
+def norm(u):
+    u = (u or "").strip()
+    if not u:
+        return u
+    if "://" not in u:
+        u = "http://" + u
+    parts = urllib.parse.urlsplit(u)
+    path = urllib.parse.quote(urllib.parse.unquote(parts.path), safe="/%:@&=+$,~*!'()")
+    return urllib.parse.urlunsplit((parts.scheme, parts.netloc, path, parts.query, parts.fragment))
+
+
+def split_md5(sp):
+    if ";md5;" in (sp or ""):
+        u, _, m = sp.partition(";md5;")
+        return u.strip(), m.strip().lower()[:32]
+    return (sp or "").strip(), ""
+
+
+def child_urls_of(body, kind):
+    """从多仓配置里拆出子仓列表 [{url,name}]"""
+    out = []
+    try:
+        j = T.parse_config_body(body)   # 兼容图片封装(JPEG/PNG + ** + base64)
+    except Exception:
+        return out
+    if not isinstance(j, dict):
+        return out
+    arr = j.get("urls") if kind == "MULTI" else j.get("storeHouse")
+    seen = set()
+    for it in (arr or []):
+        if isinstance(it, str):
+            u, nm = it, ""
+        elif isinstance(it, dict):
+            u = it.get("url") or it.get("source") or it.get("sourceUrl") or it.get("api") or ""
+            nm = it.get("name") or it.get("sourceName") or ""
+        else:
+            continue
+        if isinstance(u, str) and "$" in u and "://" in u:
+            a, _, b = u.partition("$")
+            if "://" in a and not "://" in b:
+                u, nm = a, (nm or b)
+            else:
+                u, nm = b, (nm or a)
+        if u:
+            cu = u.strip()
+            if not cu or cu in seen:
+                continue
+            seen.add(cu)
+            out.append({"url": cu, "name": (nm or "").strip()})
+    return out
+
+
+# ---------------------------------------------------------------- 统计
+def stats(c=None):
+    c = c or con_open()
+    one = lambda q, *a: c.execute(q, a).fetchone()[0]
+    st = {
+        "source": one("SELECT COUNT(*) FROM source"),
+        "child": one("SELECT COUNT(*) FROM child"),
+        "child_active": one("SELECT COUNT(*) FROM child WHERE status='ACTIVE'"),
+        "child_dead": one("SELECT COUNT(*) FROM child WHERE status='DEAD'"),
+        "child_unknown": one("SELECT COUNT(*) FROM child WHERE status='UNKNOWN'"),
+    "child_archived": one("SELECT COUNT(*) FROM child WHERE status='ARCHIVED'"),
+        "site": one("SELECT COUNT(*) FROM site"),
+        "link": one("SELECT COUNT(*) FROM child_site"),
+        "checks": one("SELECT COUNT(*) FROM check_log"),
+        "site_ok": one("SELECT COUNT(*) FROM site WHERE verdict='OK'") if has_col(c, "site", "verdict") else 0,
+        "cms_active": one("SELECT COUNT(*) FROM site WHERE engine='cms' AND status='ACTIVE'"),
+        "last_check": one("SELECT MAX(ts) FROM check_log"),
+        "last_source": one("SELECT MAX(created_at) FROM source"),
+    }
+    st["engine"] = {r[0]: r[1] for r in c.execute(
+        "SELECT engine,COUNT(*) FROM site GROUP BY engine ORDER BY 2 DESC")}
+    st["verdict"] = {r[0] or "UNKNOWN": r[1] for r in c.execute(
+        "SELECT verdict,COUNT(*) FROM site GROUP BY verdict")} if has_col(c, "site", "verdict") else {}
+    st["source_family"] = {r[0]: r[1] for r in c.execute(
+        "SELECT family,COUNT(*) FROM source GROUP BY family ORDER BY 2 DESC")}
+    return st
+
+
+def has_col(c, table, col):
+    return any(r[1] == col for r in c.execute("PRAGMA table_info(%s)" % table))
+
+
+# ---------------------------------------------------------------- 1 采集
+def ingest(t, entries=None, family="hub"):
+    """抓入口 → 入 source → 拆子仓 → 抽取单仓站点"""
+    s = load_settings()
+    c = con_open()
+    if entries is None:
+        entries = []
+        for line in s["candidates"]:
+            u, _, lb = line.partition("|")
+            if u.strip():
+                entries.append((u.strip(), (lb or u).strip()))
+        for r in c.execute("SELECT url,label FROM source"):
+            entries.append((r["url"], r["label"]))
+        if s.get("deep_ingest"):
+            # 深挖：库里仍在活跃的多仓，本身就是下一层入口
+            for r in c.execute("SELECT url,name FROM child WHERE fmt IN ('multi','storeHouse')"
+                               " AND status='ACTIVE'"):
+                entries.append((r["url"], r["name"] or r["url"]))
+    seen, uniq = set(), []
+    for u, lb in entries:
+        if u in seen:
+            continue
+        seen.add(u)
+        uniq.append((u, lb))
+    if t:
+        t.step("抓取 %d 个入口" % len(uniq))
+    t0 = time.time()
+    results = []
+
+    def probe_one(item):
+        url, label = item
+        u = norm(url)
+        st, body, ct, ms, err = T.fetch(u, timeout=s["timeout"])
+        info = T.classify(body) if body else {"kind": "FAIL", "sites": 0, "lives": 0,
+                                             "parses": 0, "spider": "", "detail": err}
+        return {"url": u, "label": label, "code": st, "ms": ms, "bytes": len(body),
+                "kind": info["kind"], "sites": info.get("sites", 0),
+                "detail": (info.get("detail") or "")[:120],
+                "children": child_urls_of(body, info["kind"]) if info["kind"] in ("MULTI", "STOREHOUSE") else [],
+                "body": body if info["kind"] == "SINGLE" else b""}
+
+    with cf.ThreadPoolExecutor(max_workers=s["conc"]) as ex:
+        for r in ex.map(probe_one, uniq):
+            results.append(r)
+    if t:
+        t.step("入库与拆仓")
+
+    new_src = new_child = 0
+    singles = []
+    for r in results:
+        if r["kind"] not in ("MULTI", "STOREHOUSE", "SINGLE", "PLUGIN_INDEX"):
+            continue
+        fmt = {"MULTI": "multi", "STOREHOUSE": "storeHouse", "SINGLE": "single",
+               "PLUGIN_INDEX": "plugin-index"}[r["kind"]]
+        cur = c.execute("INSERT OR IGNORE INTO source(url,label,fmt,family,created_at,note) "
+                        "VALUES(?,?,?,?,?,?)",
+                        (r["url"], r["label"], fmt, family, T.now(),
+                         "%s %dB" % (r["kind"], r["bytes"])))
+        new_src += cur.rowcount
+        sid = c.execute("SELECT id FROM source WHERE url=?", (r["url"],)).fetchone()["id"]
+        if r["children"]:
+            for ch in r["children"]:
+                cu = norm(ch["url"])
+                if not cu:
+                    continue
+                rc = c.execute(
+                    "INSERT OR IGNORE INTO child(source_id,url,name,fmt,kind,sites_n,first_seen,status) "
+                    "VALUES(?,?,?,?,'UNKNOWN',0,?,'UNKNOWN')",
+                    (sid, cu, ch.get("name") or "", fmt, T.now()))
+                new_child += rc.rowcount
+                if not rc.rowcount:
+                    # 曾被归档的死仓又出现了：解除归档，重新排队探活
+                    c.execute("UPDATE child SET status='UNKNOWN', fail_streak=0, ok_streak=0,"
+                              " detail='重新采集到，解除归档' WHERE source_id=? AND url=? AND status='ARCHIVED'",
+                              (sid, cu))
+        elif r["kind"] == "SINGLE":
+            cu = r["url"]
+            rc = c.execute(
+                "INSERT OR IGNORE INTO child(source_id,url,name,fmt,kind,sites_n,lives_n,parses_n,spider,"
+                "first_seen,status) VALUES(?,?,?,?,?,?,?,?,?,?,'UNKNOWN')",
+                (sid, cu, r["label"], "single", "SINGLE", r["sites"], 0, 0, "", T.now()))
+            new_child += rc.rowcount
+            if not rc.rowcount:
+                c.execute("UPDATE child SET status='UNKNOWN', fail_streak=0, ok_streak=0,"
+                          " detail='重新采集到，解除归档' WHERE source_id=? AND url=? AND status='ARCHIVED'",
+                          (sid, cu))
+            singles.append((cu, r["body"]))
+    c.commit()
+
+    # 抽取单仓站点（含本轮新抓的 + 库里还没抽过的）
+    todo = c.execute("SELECT id,url FROM child WHERE kind='SINGLE' AND sites_n=0").fetchall()
+    if t:
+        t.step("抽取 %d 个单仓的站点" % len(todo))
+
+    def work(row):
+        st, body, ct, ms, err = T.fetch(row["url"], timeout=s["timeout"])
+        if not body:
+            return row["id"], None, err or "empty"
+        try:
+            j = T.parse_config_body(body)
+        except Exception as e:
+            return row["id"], None, "parse:%s" % str(e)[:50]
+        if not isinstance(j, dict) or "sites" not in j:
+            return row["id"], None, "no sites"
+        return row["id"], j, ""
+
+    okn = 0
+    if todo:
+        with cf.ThreadPoolExecutor(max_workers=s["conc"]) as ex:
+            for cid, j, err in ex.map(work, todo):
+                if j is None:
+                    c.execute("UPDATE child SET detail=? WHERE id=?", (str(err)[:100], cid))
+                    continue
+                for si in (j.get("sites") or []):
+                    if isinstance(si, dict) and (si.get("api") or "").strip():
+                        sid2 = T.upsert_site(c, si)
+                        c.execute("INSERT OR IGNORE INTO child_site(child_id,site_id) VALUES(?,?)", (cid, sid2))
+                c.execute("UPDATE child SET sites_n=?,lives_n=?,parses_n=?,spider=? WHERE id=?",
+                          (len(j.get("sites") or []), len(j.get("lives") or []),
+                           len(j.get("parses") or []), str(j.get("spider") or ""), cid))
+                okn += 1
+        c.commit()
+    res = {"entries": len(uniq), "new_source": new_src, "new_child": new_child,
+           "singles_parsed": okn, "seconds": round(time.time() - t0, 1)}
+    if t:
+        t.log_line("采集完成：入口 %d，新增源 %d，新增子仓 %d，解析单仓 %d，用时 %.1fs" % (
+            len(uniq), new_src, new_child, okn, res["seconds"]))
+    return res
+
+
+# ---------------------------------------------------------------- 2 探活
+def archive_dead(t=None):
+    """连续 N 轮 DEAD 的子仓归档：不再探活、不再导出，但记录保留可恢复"""
+    s = load_settings()
+    if not s.get("dead_archive"):
+        return {"archived": 0, "rounds": s.get("dead_rounds")}
+    n = int(s.get("dead_rounds") or 5)
+    c = con_open()
+    cur = c.execute("UPDATE child SET status='ARCHIVED', detail=? WHERE status='DEAD' AND fail_streak>=?",
+                    ("连续 %d 轮 DEAD，已归档（可在界面恢复）" % n, n))
+    c.commit()
+    got = cur.rowcount
+    if t:
+        t.log_line("死仓归档：连续 %d 轮未活 %d 个（不再探活/不再导出）" % (n, got))
+    return {"archived": got, "rounds": n}
+
+
+def unarchive(keyword=None):
+    """把归档的子仓恢复成待探活（界面或脚本用）"""
+    c = con_open()
+    if keyword:
+        cur = c.execute("UPDATE child SET status='UNKNOWN', fail_streak=0, detail='手动恢复'"
+                        " WHERE status='ARCHIVED' AND (url LIKE ? OR name LIKE ?)",
+                        ("%" + keyword + "%", "%" + keyword + "%"))
+    else:
+        cur = c.execute("UPDATE child SET status='UNKNOWN', fail_streak=0, detail='手动恢复'"
+                        " WHERE status='ARCHIVED'")
+    c.commit()
+    return {"restored": cur.rowcount}
+
+
+def probe_children(t=None, limit=None):
+    s = load_settings()
+    c = con_open()
+    q = "SELECT id,url,name FROM child WHERE kind!='PLUGIN_INDEX' AND status!='ARCHIVED'"
+    if limit:
+        q += " ORDER BY COALESCE(last_check,'') ASC LIMIT %d" % int(limit)
+    rows = c.execute(q).fetchall()
+    if t:
+        t.step("探活 %d 个子仓" % len(rows))
+    ok_all = 0
+
+    def work(r):
+        return T.check_child(r, s["timeout"])
+
+    # 分批 + 批次硬超时：`ex.map` 按序返回，只要有一两个 URL 卡在 DNS/半开连接上，
+    # 整个探活就会永久停住（实测 1012 条只跑了 200 条就没动静）。改成批次等待，
+    # 超时未返回的直接记 DEAD(超时)，保证一轮一定能跑完。
+    conc = max(4, int(s["conc"]))
+    batch = conc * 2
+    deadline = max(45, int(s["timeout"]) * 4)
+    done_n = 0
+    skipped = 0
+    with cf.ThreadPoolExecutor(max_workers=conc) as ex:
+        for i0 in range(0, len(rows), batch):
+            chunk = rows[i0:i0 + batch]
+            futs = {ex.submit(work, r): r for r in chunk}
+            fins, pending = cf.wait(futs, timeout=deadline)
+            for f in fins:
+                cid, ok, st, ms, kind, res, info = f.result()
+                T.bump(c, "child", cid, ok, st, ms, kind, res, "child")
+                if ok:
+                    c.execute("UPDATE child SET sites_n=?,lives_n=?,parses_n=? WHERE id=?",
+                              (info.get("sites", 0), info.get("lives", 0), info.get("parses", 0), cid))
+                    ok_all += 1
+                done_n += 1
+            for f in pending:
+                r = futs[f]
+                f.cancel()
+                c.execute("UPDATE child SET detail='探活超时（DNS/连接卡住），本轮跳过' WHERE id=?", (r["id"],))
+                skipped += 1
+                done_n += 1
+            c.commit()
+            if t and (i0 // batch) % 2 == 0:
+                t.progress(done_n, len(rows), "已探 %d/%d，活 %d，跳过 %d" % (done_n, len(rows), ok_all, skipped))
+    c.commit()
+    if t:
+        t.log_line("子仓探活完成：%d 个，ACTIVE %d，超时跳过 %d" % (len(rows), ok_all, skipped))
+    return {"total": len(rows), "active": ok_all}
+
+
+def verify_sites(t=None):
+    """载体验证：jar 可下载 + md5 + 类存在；cms 返回真 JSON"""
+    s = load_settings()
+    c = con_open()
+    carriers, site2car, nsite = VC.build_carriers(c)
+    if t:
+        t.step("校验 %d 个载体（覆盖 %d 站点）" % (len(carriers), nsite))
+    todo = list(carriers.values())
+    res = []
+    with cf.ThreadPoolExecutor(max_workers=s["conc"]) as ex:
+        for i, r in enumerate(ex.map(VC.probe, todo), 1):
+            res.append(r)
+            if t and i % 30 == 0:
+                t.progress(i, len(todo), "已校验 %d/%d" % (i, len(todo)))
+    car2res = {(r["kind"], r.get("url")): r for r in res}
+    for sid, key in site2car.items():
+        r = car2res.get((key[0], key[1]))
+        if not r:
+            continue
+        v = r.get("verdict")
+        if v == "OK" and r.get("cls_total"):
+            api = next((x["api"] for x in carriers[key]["sites"] if x["id"] == sid), "")
+            cls = VC.site_cls(api or "")
+            if cls and cls in (r.get("cls_missing") or []):
+                v = "FAIL"
+        c.execute("UPDATE site SET carrier=?, verdict=? WHERE id=?",
+                  (key[0] + ":" + (key[1] or ""), v, sid))
+    c.commit()
+    agg = collections.Counter(r.get("verdict") for r in res)
+    ok_sites = sum(r.get("sites", 0) for r in res if r.get("verdict") == "OK")
+    if t:
+        t.log_line("载体验证完成：OK %d / DEAD %d / FAIL %d / WARN %d，可用站点 %d" % (
+            agg.get("OK", 0), agg.get("DEAD", 0), agg.get("FAIL", 0), agg.get("WARN", 0), ok_sites))
+    return {"carriers": len(res), "ok_sites": ok_sites, "agg": dict(agg), "detail": res}
+
+
+# ---------------------------------------------------------------- 3 修复死链
+MIRRORS = [
+    ("https://raw.githubusercontent.com/", "https://gh-proxy.com/https://raw.githubusercontent.com/"),
+    ("https://raw.githubusercontent.com/", "https://cdn.jsdelivr.net/gh/"),
+    ("https://raw.githubusercontent.com/", "https://ghfast.top/https://raw.githubusercontent.com/"),
+    ("https://gitee.com/", "https://gitee.com/"),
+    ("https://jihulab.com/", "https://gitlab.com/"),
+    ("https://cdn.jsdelivr.net/gh/", "https://gh-proxy.com/https://raw.githubusercontent.com/"),
+]
+
+
+def variants(u, hosts=None):
+    """给一个地址生成镜像/等价候选（换传输通道、换域名但保持路径不变）"""
+    out = []
+    if u.startswith("http://"):
+        out.append("https://" + u[7:])
+    if u.startswith("https://"):
+        out.append("http://" + u[8:])
+    for a, b in MIRRORS:
+        if u.startswith(a) and b != a:
+            rest = u[len(a):]
+            if "/gh/" in b:      # jsdelivr: owner/repo@ref/path
+                if rest.count("/") >= 2:
+                    owner, repo, *p = rest.split("/")
+                    ref, _, path = "/".join(p).partition("/")
+                    if path:
+                        out.append("https://cdn.jsdelivr.net/gh/%s/%s@%s/%s" % (owner, repo, ref, path))
+            else:
+                out.append(b + rest)
+    # 换域名不换路径：同生态里很多仓只是换了主机
+    if hosts:
+        p = urllib.parse.urlsplit(u)
+        tail = p.path + (("?" + p.query) if p.query else "")
+        if tail and tail != "/":
+            for h in hosts[:3]:
+                if h != p.netloc:
+                    out.append("%s://%s%s" % (p.scheme or "http", h, tail))
+    return [x for x in dict.fromkeys(out) if x != u]
+
+
+def _sig_index(c):
+    """child → 站点集合；以及 site → 活跃 child 倒排，用于"同一仓的另一个镜像"识别"""
+    import collections as _c
+    sigs = _c.defaultdict(set)
+    for cid, sid in c.execute("SELECT child_id, site_id FROM child_site"):
+        sigs[cid].add(sid)
+    act = [r[0] for r in c.execute("SELECT id FROM child WHERE status='ACTIVE'")]
+    inv = _c.defaultdict(list)
+    for cid in act:
+        for sid in sigs.get(cid, ()):
+            inv[sid].append(cid)
+    return sigs, inv
+
+
+def repair_dead(t=None, limit=None):
+    """修死链：① 换传输通道（gh 代理 / jsDelivr）② 同指纹换镜像（同一仓的另一个地址）
+
+    说明：整站跑路（域名解析不了、站点关了）修不了，这类只能从库里下架。
+    """
+    s = load_settings()
+    c = con_open()
+    q = ("SELECT id,url,name,fail_streak,sites_n FROM child WHERE status='DEAD' AND kind!='PLUGIN_INDEX'"
+         " ORDER BY fail_streak DESC")
+    if limit:
+        q += " LIMIT %d" % int(limit)
+    rows = c.execute(q).fetchall()
+    if t:
+        t.step("尝试修复 %d 个死链子仓" % len(rows))
+    sigs, inv = _sig_index(c)
+    act_url = {r[0]: r[1] for r in c.execute("SELECT id,url FROM child WHERE status='ACTIVE'")}
+    # 同路径 / 同末段 的活跃镜像（TVBox 生态里换域名不换路径很常见）
+    by_path, by_tail = {}, {}
+    for u in act_url.values():
+        sp = urllib.parse.urlsplit(u)
+        key = (sp.path or "").lower() + (("?" + sp.query) if sp.query else "")
+        tail = key.rsplit("/", 1)[-1]
+        by_path.setdefault(key, []).append(u)
+        if len(tail) >= 10:
+            by_tail.setdefault(tail, []).append(u)
+
+    def candidates(r):
+        """① 同指纹换镜像 ② 同路径/同末段换域名 ③ 换传输通道"""
+        out = []
+        mine = sigs.get(r["id"]) or set()
+        if len(mine) >= 5:
+            hits = collections.Counter()
+            for sid in mine:
+                for cid in inv.get(sid, ()):
+                    hits[cid] += 1
+            for cid, n in hits.most_common(3):
+                if n / len(mine) >= 0.8 and act_url.get(cid) and act_url[cid] != r["url"]:
+                    out.append(act_url[cid])
+        sp = urllib.parse.urlsplit(r["url"])
+        key = (sp.path or "").lower() + (("?" + sp.query) if sp.query else "")
+        tail = key.rsplit("/", 1)[-1]
+        if len(key) >= 4:            # 空路径（裸域名）不能拿去按路径匹配，会匹配到任意裸域名
+            out += (by_path.get(key) or [])[:2]
+        if len(tail) >= 10 and "." in tail:
+            out += (by_tail.get(tail) or [])[:2]
+        out += variants(r["url"])[:4]
+        return [x for x in dict.fromkeys(out) if x != r["url"]][:8]
+
+    def work(r):
+        for v in candidates(r):
+            st, body, ct, ms, err = T.fetch(v, timeout=min(8, s["timeout"]))
+            if not body:
+                continue
+            info = T.classify(body)
+            if info["kind"] in ("SINGLE", "MULTI", "STOREHOUSE") and (
+                    info["kind"] != "SINGLE" or info.get("sites")):
+                return r["id"], v, info
+        return r["id"], None, None
+
+    fixed = 0
+    with cf.ThreadPoolExecutor(max_workers=max(8, s["conc"] // 2)) as ex:
+        for i, (cid, v, info) in enumerate(ex.map(work, rows), 1):
+            if v:
+                old = c.execute("SELECT url FROM child WHERE id=?", (cid,)).fetchone()["url"]
+                try:
+                    c.execute("UPDATE child SET url=?, detail=?, status='ACTIVE', fail_streak=0, ok_streak=1, "
+                              "last_check=?, last_ok=? WHERE id=?",
+                              (v, ("镜像修复 ← " + old)[:200], T.now(), T.now(), cid))
+                except sqlite3.IntegrityError:
+                    # 目标地址已经是同源下的另一条子仓记录：合并掉这条死仓，不再重复入库
+                    c.execute("DELETE FROM child_site WHERE child_id=?", (cid,))
+                    c.execute("DELETE FROM child WHERE id=?", (cid,))
+                    c.execute("INSERT INTO check_log(target_kind,target_id,ts,ok,status,latency_ms,kind,result) "
+                              "VALUES('child',?,?,1,200,0,'REPAIR',?)",
+                              (cid, T.now(), ("merged->" + v)[:200]))
+                    fixed += 1
+                    if t and i % 20 == 0:
+                        c.commit()
+                        t.progress(i, len(rows), "已试 %d/%d，修复 %d" % (i, len(rows), fixed))
+                    continue
+                c.execute("INSERT INTO check_log(target_kind,target_id,ts,ok,status,latency_ms,kind,result) "
+                          "VALUES('child',?,?,1,200,0,'REPAIR',?)", (cid, T.now(), ("image->" + v)[:200]))
+                fixed += 1
+            if t and i % 20 == 0:
+                c.commit()
+                t.progress(i, len(rows), "已试 %d/%d，修复 %d" % (i, len(rows), fixed))
+    c.commit()
+    if t:
+        t.log_line("死链修复：检查 %d，修复 %d" % (len(rows), fixed))
+    return {"checked": len(rows), "fixed": fixed}
+
+
+# ---------------------------------------------------------------- 4 生成自建仓
+def _abs_ref(base_url, val):
+    """把 ./lib/x.js、/js/x.js 这类相对引用按来源子仓地址转成绝对 URL；解析不了返回 None"""
+    v = "" if val is None else str(val).strip()
+    if not v:
+        return ""
+    if v.startswith("img+"):
+        return v
+    if v.startswith("./") or v.startswith("../") or v.startswith("/"):
+        if base_url and re.match(r"^https?://", base_url, re.I):
+            return urllib.parse.urljoin(base_url, v)
+        return None
+    return v
+
+
+def _spider_of(car):
+    """从 carrier('jar:url') 取 spider；图片伪装 jar 自动加 img+ 前缀"""
+    jar = (car or "").split(":", 1)[1].strip() if ":" in (car or "") else ""
+    if not jar:
+        return ""
+    if jar.startswith("img+"):
+        return jar
+    if re.search(r"\.(jpe?g|png|webp)(\?|$)", jar, re.I):
+        return "img+" + jar
+    return jar
+
+
+def _snapshot_export(out_dir, keep=5):
+    if not os.path.isdir(out_dir):
+        return None
+    if not any(f.endswith(".json") for f in os.listdir(out_dir)):
+        return None
+    snaps = os.path.join(DATA, "snapshots")
+    os.makedirs(snaps, exist_ok=True)
+    dst = os.path.join(snaps, "mine-%s" % time.strftime("%Y%m%d-%H%M%S"))
+    if os.path.exists(dst):
+        dst += "-%d" % int(time.time() * 1000 % 1000)
+    shutil.copytree(out_dir, dst)
+    dirs = sorted([os.path.join(snaps, d) for d in os.listdir(snaps)
+                   if os.path.isdir(os.path.join(snaps, d))], reverse=True)
+    for old in dirs[max(1, int(keep or 5)):]:
+        shutil.rmtree(old, ignore_errors=True)
+    return dst
+
+
+def _restore_export(snapshot, out_dir):
+    if not snapshot or not os.path.isdir(snapshot):
+        return False
+    for f in os.listdir(out_dir):
+        p = os.path.join(out_dir, f)
+        if os.path.isfile(p) and f.endswith(".json"):
+            os.remove(p)
+    for f in os.listdir(snapshot):
+        src = os.path.join(snapshot, f)
+        if os.path.isfile(src):
+            shutil.copy2(src, os.path.join(out_dir, f))
+    return True
+
+
+def build_export(t=None, out_dir=None, shard=None, full=None, only_ok=True):
+    s = load_settings()
+    shard = max(1, int(shard or s["shard"]))
+    full = s["full_export"] if full is None else full
+    out_dir = out_dir or os.path.join(EXPORT, "mine")
+    os.makedirs(out_dir, exist_ok=True)
+    c = con_open()
+
+    # 站点 -> 来源子仓 URL（优先 ACTIVE、无风险；用于把相对 api/ext 转绝对地址）
+    bases = {}
+    for r in c.execute("SELECT cs.site_id, ch.url, ch.status, COALESCE(ch.risk_flags,'') rf "
+                       "FROM child_site cs JOIN child ch ON ch.id=cs.child_id "
+                       "ORDER BY CASE ch.status WHEN 'ACTIVE' THEN 0 ELSE 1 END, ch.id"):
+        if r["rf"] == "":
+            bases.setdefault(r["site_id"], r["url"])
+
+    cols = "s.id,s.sig,s.name,s.api,s.ext,s.type,s.engine,s.searchable,s.quicksearch,s.carrier,s.verdict"
+    if only_ok:
+        rows = c.execute(
+            "SELECT " + cols + " FROM site s WHERE s.verdict='OK' AND COALESCE(s.risk_flags,'')='' "
+            "AND EXISTS (SELECT 1 FROM child_site cs JOIN child ch ON ch.id=cs.child_id "
+            "WHERE cs.site_id=s.id AND ch.status='ACTIVE' AND COALESCE(ch.risk_flags,'')='')"
+        ).fetchall()
+    else:
+        rows = c.execute("SELECT " + cols + " FROM site s WHERE COALESCE(s.risk_flags,'')=''").fetchall()
+    seen = {}
+    for r in rows:
+        seen.setdefault(r["sig"], r)
+    rows = list(seen.values())
+    if only_ok and not rows:
+        raise RuntimeError("没有 verdict=OK 且来源子仓 ACTIVE 的可用站点，拒绝导出")
+    min_ok = int(s.get("min_ok_sites") or 0)
+    if only_ok and len(rows) < min_ok:
+        raise RuntimeError("可用站点 %d < 质量门 min_ok_sites=%d，拒绝导出" % (len(rows), min_ok))
+    if t:
+        t.step("整理 %d 个可用站点" % len(rows))
+
+    def clean_ext(e):
+        e = "" if e is None else str(e).strip()
+        return "" if e.lower() in ("null", "undefined", "none", "[]", "{}") else e
+
+    skipped = []
+
+    def site_obj(r, used):
+        base_url = bases.get(r["id"]) or ""
+        api = _abs_ref(base_url, r["api"])
+        if api is None or not api:
+            skipped.append(r["name"] or r["api"] or str(r["id"]))
+            return None
+        raw_ext = clean_ext(r["ext"])
+        e = _abs_ref(base_url, raw_ext) if raw_ext else ""
+        if e is None:
+            skipped.append(r["name"] or r["api"] or str(r["id"]))
+            return None
+        base = api
+        if re.match(r"^(https?://|\./)", api):
+            host = re.sub(r"^https?://", "", api).split("/")[0]
+            base = "cms_" + re.sub(r"[^0-9A-Za-z._-]", "_", host)[:24]
+        base = base or "site"
+        k, n = base, 2
+        while k in used:
+            k = "%s_%d" % (base, n)
+            n += 1
+        used.add(k)
+        typ = r["type"]
+        try:
+            typ = 3 if typ is None or typ == "" else int(typ)
+        except Exception:
+            typ = 3
+        o = {"key": k, "name": r["name"] or api[:30], "type": typ, "api": api}
+        if e:
+            o["ext"] = e
+        if r["searchable"] == 0:
+            o["searchable"] = 0
+        if r["quicksearch"] == 0:
+            o["quickSearch"] = 0
+        return o
+
+    def make_sites(items):
+        used, out = set(), []
+        for r in items:
+            o = site_obj(r, used)
+            if o is not None:
+                out.append(o)
+        return out
+
+    groups, loose = collections.defaultdict(list), []
+    for r in rows:
+        car = r["carrier"] or ""
+        (groups[car].append(r) if car.split(":", 1)[0] == "jar" else loose.append(r))
+
+    prev_total = 0
+    ip = os.path.join(out_dir, "index.json")
+    if os.path.exists(ip):
+        try:
+            prev_total = int(json.load(open(ip, encoding="utf-8")).get("total_sites") or 0)
+        except Exception:
+            pass
+    snapshot = _snapshot_export(out_dir, s.get("snapshot_keep") or 5)
+    for f in os.listdir(out_dir):
+        if f.endswith(".json"):
+            os.remove(os.path.join(out_dir, f))
+
+    files, warnings = [], []
+
+    def write_file(name, body, spider):
+        json.dump(body, open(os.path.join(out_dir, name), "w", encoding="utf-8"),
+                  ensure_ascii=False, indent=1)
+        files.append({"file": name, "sites": len(body.get("sites") or []), "jar": spider})
+
+    ordered = sorted(groups.items(), key=lambda kv: -len(kv[1]))
+    for car, items in ordered:
+        chunks = [items] if full else [items[i:i + shard] for i in range(0, len(items), shard)]
+        spider = _spider_of(car)
+        for ch in chunks:
+            sites = make_sites(ch)
+            if not sites:
+                continue
+            name = "main.json" if not files else "stash_%02d.json" % (len(files) + 1)
+            write_file(name, {
+                "spider": spider,
+                "sites": sites,
+                "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · %s" % T.now()[:10],
+            }, spider)
+
+    if loose:
+        chunks = [loose] if full else [loose[i:i + shard] for i in range(0, len(loose), shard)]
+        for idx, ch in enumerate(chunks):
+            sites = make_sites(ch)
+            if not sites:
+                continue
+            if not files and len(chunks) == 1:
+                nm = "main.json"
+            else:
+                nm = "loose.json" if len(chunks) == 1 else "loose_%02d.json" % (idx + 1)
+            write_file(nm, {
+                "sites": sites,
+                "notice": "自建仓 · cms/js/py（无需 spider） · 第 %d/%d 片" % (idx + 1, len(chunks)),
+            }, "")
+
+    max_files = int(s.get("max_files") or 0)
+    if max_files and len(files) > max_files:
+        warnings.append("输出 %d 份超过 max_files=%d，为保证不丢站未截断" % (len(files), max_files))
+    if skipped:
+        warnings.append("%d 个站点因相对路径无法解析被跳过" % len(skipped))
+
+    base = (os.environ.get("TVBOX_PUBLIC_BASE") or s.get("public_base") or "").strip().rstrip("/")
+    if base:
+        multi = {"urls": [{"name": f["file"].replace(".json", ""), "url": base + "/" + f["file"]}
+                          for f in files]}
+    else:
+        multi = {"urls": [{"name": f["file"].replace(".json", ""),
+                           "url": "https://你的域名/" + f["file"]} for f in files]}
+    json.dump(multi, open(os.path.join(out_dir, "multi.json"), "w", encoding="utf-8"),
+              ensure_ascii=False, indent=1)
+    total = sum(f["sites"] for f in files)
+    index = {"generated_at": T.now(), "files": files, "total_sites": total, "shard": shard,
+             "full": bool(full), "public_base": base, "skipped_sites": len(skipped),
+             "warnings": warnings}
+    json.dump(index, open(os.path.join(out_dir, "index.json"), "w", encoding="utf-8"),
+              ensure_ascii=False, indent=1)
+
+    # 交付物校验 + 数量骤降保护；失败自动回滚上一版
+    try:
+        from .validate import validate_export
+        vr = validate_export(out_dir, allow_placeholder=not bool(base), base=base)
+        if not vr["ok"]:
+            raise RuntimeError("交付物校验失败: " + "; ".join(vr["errors"][:5]))
+        warnings.extend(vr.get("warnings") or [])
+    except Exception:
+        _restore_export(snapshot, out_dir)
+        raise
+    if prev_total and total < prev_total * 0.7:
+        _restore_export(snapshot, out_dir)
+        raise RuntimeError("站点数骤降 %d -> %d，已回滚" % (prev_total, total))
+
+    if t:
+        t.log_line("生成自建仓：%d 份单仓 + multi.json，站点合计 %d，跳过 %d" % (
+            len(files), total, len(skipped)))
+    return {"files": len(files), "sites": total, "dir": out_dir, "index": index,
+            "skipped_sites": len(skipped), "warnings": warnings, "snapshot": snapshot}
+
+
+# ---------------------------------------------------------------- 5 每日流水线
+def extract_missing(t=None, limit=None):
+    """把探活后确认为单仓、但还没抽过站点的子仓补进站点库（探活只更新计数不抽站点）"""
+    s = load_settings()
+    c = con_open()
+    q = ("SELECT id,url FROM child WHERE kind='SINGLE' AND sites_n>0 AND id NOT IN"
+         " (SELECT child_id FROM child_site) ORDER BY sites_n DESC")
+    if limit:
+        q += " LIMIT %d" % int(limit)
+    rows = c.execute(q).fetchall()
+    if t:
+        t.step("补抽 %d 个子仓的站点" % len(rows))
+    if not rows:
+        return {"children": 0, "sites": 0}
+
+    def work(r):
+        st, body, ct, ms, err = T.fetch(r["url"], timeout=s["timeout"])
+        if not body:
+            return r["id"], None
+        try:
+            j = T.parse_config_body(body)
+        except Exception:
+            return r["id"], None
+        return (r["id"], j) if isinstance(j, dict) and isinstance(j.get("sites"), list) else (r["id"], None)
+
+    nsite = 0
+    done = 0
+    with cf.ThreadPoolExecutor(max_workers=s["conc"]) as ex:
+        for cid, j in ex.map(work, rows):
+            if not j:
+                continue
+            for si in j["sites"]:
+                if isinstance(si, dict) and (si.get("api") or "").strip():
+                    try:
+                        sid2 = T.upsert_site(c, si)
+                        c.execute("INSERT OR IGNORE INTO child_site(child_id,site_id) VALUES(?,?)", (cid, sid2))
+                        nsite += 1
+                    except Exception:
+                        pass
+            c.execute("UPDATE child SET sites_n=?,lives_n=?,parses_n=?,spider=? WHERE id=?",
+                      (len(j.get("sites") or []), len(j.get("lives") or []),
+                       len(j.get("parses") or []), str(j.get("spider") or ""), cid))
+            done += 1
+    c.commit()
+    if t:
+        t.log_line("补抽完成：%d 个子仓，%d 条站点关联" % (done, nsite))
+    return {"children": done, "sites": nsite}
+
+
+def daily(t):
+    t0 = time.time()
+    out = {}
+    out["ingest"] = ingest(t)
+    out["probe"] = probe_children(t)
+    out["extract"] = extract_missing(t)
+    out["verify"] = {k: v for k, v in verify_sites(t).items() if k != "detail"}
+    if load_settings()["repair"]:
+        out["repair"] = repair_dead(t)
+    out["archive"] = archive_dead(t)
+    out["export"] = {k: v for k, v in build_export(t).items() if k != "index"}
+    out["stats"] = stats()
+    out["seconds"] = round(time.time() - t0, 1)
+    rec = os.path.join(DATA, "reports")
+    os.makedirs(rec, exist_ok=True)
+    json.dump(out, open(os.path.join(rec, "daily-%s.json" % T.now()[:10]), "w", encoding="utf-8"),
+              ensure_ascii=False, indent=1)
+    t.log_line("每日流水线完成，用时 %.0fs" % out["seconds"])
+    return out

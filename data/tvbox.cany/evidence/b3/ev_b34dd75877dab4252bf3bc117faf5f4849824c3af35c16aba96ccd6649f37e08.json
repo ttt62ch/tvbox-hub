@@ -1,0 +1,643 @@
+{
+  "id": "ev_b34dd75877dab4252bf3bc117faf5f4849824c3af35c16aba96ccd6649f37e08",
+  "subject": {
+    "kind": "apk",
+    "sha256": "2d6712d1004b94816eaa27a0ba18417ddede897e963e7d3b20095f31c2914d25",
+    "name": "影视仓 6.2.8-电视版-64位.apk"
+  },
+  "operation": "android_method_show",
+  "params": {
+    "class_name": "com.dex2c.shell.ShellDexLoader",
+    "java_source": false,
+    "limit": 2500,
+    "method_name": "install",
+    "offset": 0,
+    "overload_index": 0,
+    "path": "D:\\PPT\\TV点播软件\\播放器\\影视仓 6.2.8-电视版-64位.apk"
+  },
+  "result": {
+    "access": [
+      "static"
+    ],
+    "class": "Lcom/dex2c/shell/ShellDexLoader;",
+    "dex": "classes.dex",
+    "ins": 1,
+    "instructions": [
+      {
+        "offset": "0000",
+        "opcode": "0x63",
+        "text": "sget-boolean v0, Lcom/dex2c/shell/ShellDexLoader;->INSTALLED:Z",
+        "units": 2
+      },
+      {
+        "offset": "0002",
+        "opcode": "0x38",
+        "text": "if-eqz v0, :0005",
+        "units": 2
+      },
+      {
+        "offset": "0004",
+        "opcode": "0x0e",
+        "text": "return-void",
+        "units": 1
+      },
+      {
+        "offset": "0005",
+        "opcode": "0x62",
+        "text": "sget-object v0, Lcom/dex2c/shell/ShellDexLoader;->LOCK:Ljava/lang/Object;",
+        "units": 2
+      },
+      {
+        "offset": "0007",
+        "opcode": "0x1d",
+        "text": "monitor-enter v0",
+        "units": 1
+      },
+      {
+        "offset": "0008",
+        "opcode": "0x63",
+        "text": "sget-boolean v1, Lcom/dex2c/shell/ShellDexLoader;->INSTALLED:Z",
+        "units": 2
+      },
+      {
+        "offset": "000a",
+        "opcode": "0x38",
+        "text": "if-eqz v1, :000e",
+        "units": 2
+      },
+      {
+        "offset": "000c",
+        "opcode": "0x1e",
+        "text": "monitor-exit v0",
+        "units": 1
+      },
+      {
+        "offset": "000d",
+        "opcode": "0x0e",
+        "text": "return-void",
+        "units": 1
+      },
+      {
+        "offset": "000e",
+        "opcode": "0x71",
+        "text": "invoke-static {}, Lcom/dex2c/shell/ShellDexLoader;->bypassHiddenApiRestrictions()V",
+        "units": 3
+      },
+      {
+        "offset": "0011",
+        "opcode": "0x71",
+        "text": "invoke-static {}, Lcom/dex2c/shell/ShellDexLoader;->ensureNativeLoaded()V",
+        "units": 3
+      },
+      {
+        "offset": "0014",
+        "opcode": "0x22",
+        "text": "new-instance v1, Ljava/io/File;",
+        "units": 2
+      },
+      {
+        "offset": "0016",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v11}, Landroid/content/Context;->getCodeCacheDir()Ljava/io/File;",
+        "units": 3
+      },
+      {
+        "offset": "0019",
+        "opcode": "0x0c",
+        "text": "move-result-object v2",
+        "units": 1
+      },
+      {
+        "offset": "001a",
+        "opcode": "0x71",
+        "text": "invoke-static {}, Lcom/dex2c/shell/ShellNative;->workDirName()Ljava/lang/String;",
+        "units": 3
+      },
+      {
+        "offset": "001d",
+        "opcode": "0x0c",
+        "text": "move-result-object v3",
+        "units": 1
+      },
+      {
+        "offset": "001e",
+        "opcode": "0x70",
+        "text": "invoke-direct {v1, v2, v3}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V",
+        "units": 3
+      },
+      {
+        "offset": "0021",
+        "opcode": "0x22",
+        "text": "new-instance v2, Ljava/io/File;",
+        "units": 2
+      },
+      {
+        "offset": "0023",
+        "opcode": "0x1a",
+        "text": "const-string v3, \"o\"",
+        "units": 2
+      },
+      {
+        "offset": "0025",
+        "opcode": "0x70",
+        "text": "invoke-direct {v2, v1, v3}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V",
+        "units": 3
+      },
+      {
+        "offset": "0028",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v1}, Ljava/io/File;->exists()Z",
+        "units": 3
+      },
+      {
+        "offset": "002b",
+        "opcode": "0x0a",
+        "text": "move-result v3",
+        "units": 1
+      },
+      {
+        "offset": "002c",
+        "opcode": "0x39",
+        "text": "if-nez v3, :003d",
+        "units": 2
+      },
+      {
+        "offset": "002e",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v1}, Ljava/io/File;->mkdirs()Z",
+        "units": 3
+      },
+      {
+        "offset": "0031",
+        "opcode": "0x0a",
+        "text": "move-result v3",
+        "units": 1
+      },
+      {
+        "offset": "0032",
+        "opcode": "0x38",
+        "text": "if-eqz v3, :0035",
+        "units": 2
+      },
+      {
+        "offset": "0034",
+        "opcode": "0x28",
+        "text": "goto :003d",
+        "units": 1
+      },
+      {
+        "offset": "0035",
+        "opcode": "0x22",
+        "text": "new-instance v11, Ljava/lang/IllegalStateException;",
+        "units": 2
+      },
+      {
+        "offset": "0037",
+        "opcode": "0x1a",
+        "text": "const-string v1, \"Cannot create work dir\"",
+        "units": 2
+      },
+      {
+        "offset": "0039",
+        "opcode": "0x70",
+        "text": "invoke-direct {v11, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V",
+        "units": 3
+      },
+      {
+        "offset": "003c",
+        "opcode": "0x27",
+        "text": "throw v11",
+        "units": 1
+      },
+      {
+        "offset": "003d",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v2}, Ljava/io/File;->exists()Z",
+        "units": 3
+      },
+      {
+        "offset": "0040",
+        "opcode": "0x0a",
+        "text": "move-result v3",
+        "units": 1
+      },
+      {
+        "offset": "0041",
+        "opcode": "0x39",
+        "text": "if-nez v3, :0052",
+        "units": 2
+      },
+      {
+        "offset": "0043",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v2}, Ljava/io/File;->mkdirs()Z",
+        "units": 3
+      },
+      {
+        "offset": "0046",
+        "opcode": "0x0a",
+        "text": "move-result v3",
+        "units": 1
+      },
+      {
+        "offset": "0047",
+        "opcode": "0x38",
+        "text": "if-eqz v3, :004a",
+        "units": 2
+      },
+      {
+        "offset": "0049",
+        "opcode": "0x28",
+        "text": "goto :0052",
+        "units": 1
+      },
+      {
+        "offset": "004a",
+        "opcode": "0x22",
+        "text": "new-instance v11, Ljava/lang/IllegalStateException;",
+        "units": 2
+      },
+      {
+        "offset": "004c",
+        "opcode": "0x1a",
+        "text": "const-string v1, \"Cannot create opt dir\"",
+        "units": 2
+      },
+      {
+        "offset": "004e",
+        "opcode": "0x70",
+        "text": "invoke-direct {v11, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V",
+        "units": 3
+      },
+      {
+        "offset": "0051",
+        "opcode": "0x27",
+        "text": "throw v11",
+        "units": 1
+      },
+      {
+        "offset": "0052",
+        "opcode": "0x22",
+        "text": "new-instance v3, Ljava/io/File;",
+        "units": 2
+      },
+      {
+        "offset": "0054",
+        "opcode": "0x71",
+        "text": "invoke-static {}, Lcom/dex2c/shell/ShellNative;->cacheFileName()Ljava/lang/String;",
+        "units": 3
+      },
+      {
+        "offset": "0057",
+        "opcode": "0x0c",
+        "text": "move-result-object v4",
+        "units": 1
+      },
+      {
+        "offset": "0058",
+        "opcode": "0x70",
+        "text": "invoke-direct {v3, v1, v4}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V",
+        "units": 3
+      },
+      {
+        "offset": "005b",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v3}, Ljava/io/File;->exists()Z",
+        "units": 3
+      },
+      {
+        "offset": "005e",
+        "opcode": "0x0a",
+        "text": "move-result v1",
+        "units": 1
+      },
+      {
+        "offset": "005f",
+        "opcode": "0x39",
+        "text": "if-nez v1, :0064",
+        "units": 2
+      },
+      {
+        "offset": "0061",
+        "opcode": "0x71",
+        "text": "invoke-static {v11, v3}, Lcom/dex2c/shell/ShellDexLoader;->decryptPayloadStreaming(Landroid/content/Context;Ljava/io/File;)V",
+        "units": 3
+      },
+      {
+        "offset": "0064",
+        "opcode": "0x1a",
+        "text": "const-string v1, \"dalvik.system.DexPathList\"",
+        "units": 2
+      },
+      {
+        "offset": "0066",
+        "opcode": "0x71",
+        "text": "invoke-static {v1}, Ljava/lang/Class;->forName(Ljava/lang/String;)Ljava/lang/Class;",
+        "units": 3
+      },
+      {
+        "offset": "0069",
+        "opcode": "0x0c",
+        "text": "move-result-object v1",
+        "units": 1
+      },
+      {
+        "offset": "006a",
+        "opcode": "0x12",
+        "text": "const/4 v4, 4",
+        "units": 1
+      },
+      {
+        "offset": "006b",
+        "opcode": "0x23",
+        "text": "new-array v5, v4, [Ljava/lang/Class;",
+        "units": 2
+      },
+      {
+        "offset": "006d",
+        "opcode": "0x1c",
+        "text": "const-class v6, Ljava/lang/ClassLoader;",
+        "units": 2
+      },
+      {
+        "offset": "006f",
+        "opcode": "0x12",
+        "text": "const/4 v7, 0",
+        "units": 1
+      },
+      {
+        "offset": "0070",
+        "opcode": "0x4d",
+        "text": "aput-object v6, v5, v7",
+        "units": 2
+      },
+      {
+        "offset": "0072",
+        "opcode": "0x1c",
+        "text": "const-class v6, Ljava/lang/String;",
+        "units": 2
+      },
+      {
+        "offset": "0074",
+        "opcode": "0x12",
+        "text": "const/4 v8, 1",
+        "units": 1
+      },
+      {
+        "offset": "0075",
+        "opcode": "0x4d",
+        "text": "aput-object v6, v5, v8",
+        "units": 2
+      },
+      {
+        "offset": "0077",
+        "opcode": "0x12",
+        "text": "const/4 v9, 2",
+        "units": 1
+      },
+      {
+        "offset": "0078",
+        "opcode": "0x4d",
+        "text": "aput-object v6, v5, v9",
+        "units": 2
+      },
+      {
+        "offset": "007a",
+        "opcode": "0x1c",
+        "text": "const-class v6, Ljava/io/File;",
+        "units": 2
+      },
+      {
+        "offset": "007c",
+        "opcode": "0x12",
+        "text": "const/4 v10, 3",
+        "units": 1
+      },
+      {
+        "offset": "007d",
+        "opcode": "0x4d",
+        "text": "aput-object v6, v5, v10",
+        "units": 2
+      },
+      {
+        "offset": "007f",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v1, v5}, Ljava/lang/Class;->getDeclaredConstructor([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;",
+        "units": 3
+      },
+      {
+        "offset": "0082",
+        "opcode": "0x0c",
+        "text": "move-result-object v1",
+        "units": 1
+      },
+      {
+        "offset": "0083",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v1, v8}, Ljava/lang/reflect/Constructor;->setAccessible(Z)V",
+        "units": 3
+      },
+      {
+        "offset": "0086",
+        "opcode": "0x00",
+        "text": "nop",
+        "units": 1
+      },
+      {
+        "offset": "0087",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v11}, Landroid/content/Context;->getClassLoader()Ljava/lang/ClassLoader;",
+        "units": 3
+      },
+      {
+        "offset": "008a",
+        "opcode": "0x0c",
+        "text": "move-result-object v5",
+        "units": 1
+      },
+      {
+        "offset": "008b",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v3}, Ljava/io/File;->getAbsolutePath()Ljava/lang/String;",
+        "units": 3
+      },
+      {
+        "offset": "008e",
+        "opcode": "0x0c",
+        "text": "move-result-object v3",
+        "units": 1
+      },
+      {
+        "offset": "008f",
+        "opcode": "0x23",
+        "text": "new-array v4, v4, [Ljava/lang/Object;",
+        "units": 2
+      },
+      {
+        "offset": "0091",
+        "opcode": "0x4d",
+        "text": "aput-object v5, v4, v7",
+        "units": 2
+      },
+      {
+        "offset": "0093",
+        "opcode": "0x4d",
+        "text": "aput-object v3, v4, v8",
+        "units": 2
+      },
+      {
+        "offset": "0095",
+        "opcode": "0x12",
+        "text": "const/4 v3, 0",
+        "units": 1
+      },
+      {
+        "offset": "0096",
+        "opcode": "0x4d",
+        "text": "aput-object v3, v4, v9",
+        "units": 2
+      },
+      {
+        "offset": "0098",
+        "opcode": "0x4d",
+        "text": "aput-object v2, v4, v10",
+        "units": 2
+      },
+      {
+        "offset": "009a",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v1, v4}, Ljava/lang/reflect/Constructor;->newInstance([Ljava/lang/Object;)Ljava/lang/Object;",
+        "units": 3
+      },
+      {
+        "offset": "009d",
+        "opcode": "0x0c",
+        "text": "move-result-object v1",
+        "units": 1
+      },
+      {
+        "offset": "009e",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v11}, Landroid/content/Context;->getClassLoader()Ljava/lang/ClassLoader;",
+        "units": 3
+      },
+      {
+        "offset": "00a1",
+        "opcode": "0x0c",
+        "text": "move-result-object v2",
+        "units": 1
+      },
+      {
+        "offset": "00a2",
+        "opcode": "0x71",
+        "text": "invoke-static {v2, v1}, Lcom/dex2c/shell/ShellDexLoader;->mergeClassLoader(Ljava/lang/ClassLoader;Ljava/lang/Object;)V",
+        "units": 3
+      },
+      {
+        "offset": "00a5",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v11}, Landroid/content/Context;->getClassLoader()Ljava/lang/ClassLoader;",
+        "units": 3
+      },
+      {
+        "offset": "00a8",
+        "opcode": "0x0c",
+        "text": "move-result-object v11",
+        "units": 1
+      },
+      {
+        "offset": "00a9",
+        "opcode": "0x71",
+        "text": "invoke-static {v11}, Lcom/dex2c/shell/ShellNative;->registerCompiledMethods(Ljava/lang/ClassLoader;)V",
+        "units": 3
+      },
+      {
+        "offset": "00ac",
+        "opcode": "0x6a",
+        "text": "sput-boolean v8, Lcom/dex2c/shell/ShellDexLoader;->INSTALLED:Z",
+        "units": 2
+      },
+      {
+        "offset": "00ae",
+        "opcode": "0x1e",
+        "text": "monitor-exit v0",
+        "units": 1
+      },
+      {
+        "offset": "00af",
+        "opcode": "0x0e",
+        "text": "return-void",
+        "units": 1
+      },
+      {
+        "offset": "00b0",
+        "opcode": "0x0d",
+        "text": "move-exception v11",
+        "units": 1
+      },
+      {
+        "offset": "00b1",
+        "opcode": "0x1e",
+        "text": "monitor-exit v0",
+        "units": 1
+      },
+      {
+        "offset": "00b2",
+        "opcode": "0x27",
+        "text": "throw v11",
+        "units": 1
+      }
+    ],
+    "instructions_total": 94,
+    "java_source": {
+      "status": "not_requested"
+    },
+    "listing": "0000: sget-boolean v0, Lcom/dex2c/shell/ShellDexLoader;->INSTALLED:Z\n0002: if-eqz v0, :0005\n0004: return-void\n0005: sget-object v0, Lcom/dex2c/shell/ShellDexLoader;->LOCK:Ljava/lang/Object;\n0007: monitor-enter v0\n0008: sget-boolean v1, Lcom/dex2c/shell/ShellDexLoader;->INSTALLED:Z\n000a: if-eqz v1, :000e\n000c: monitor-exit v0\n000d: return-void\n000e: invoke-static {}, Lcom/dex2c/shell/ShellDexLoader;->bypassHiddenApiRestrictions()V\n0011: invoke-static {}, Lcom/dex2c/shell/ShellDexLoader;->ensureNativeLoaded()V\n0014: new-instance v1, Ljava/io/File;\n0016: invoke-virtual {v11}, Landroid/content/Context;->getCodeCacheDir()Ljava/io/File;\n0019: move-result-object v2\n001a: invoke-static {}, Lcom/dex2c/shell/ShellNative;->workDirName()Ljava/lang/String;\n001d: move-result-object v3\n001e: invoke-direct {v1, v2, v3}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V\n0021: new-instance v2, Ljava/io/File;\n0023: const-string v3, \"o\"\n0025: invoke-direct {v2, v1, v3}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V\n0028: invoke-virtual {v1}, Ljava/io/File;->exists()Z\n002b: move-result v3\n002c: if-nez v3, :003d\n002e: invoke-virtual {v1}, Ljava/io/File;->mkdirs()Z\n0031: move-result v3\n0032: if-eqz v3, :0035\n0034: goto :003d\n0035: new-instance v11, Ljava/lang/IllegalStateException;\n0037: const-string v1, \"Cannot create work dir\"\n0039: invoke-direct {v11, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V\n003c: throw v11\n003d: invoke-virtual {v2}, Ljava/io/File;->exists()Z\n0040: move-result v3\n0041: if-nez v3, :0052\n0043: invoke-virtual {v2}, Ljava/io/File;->mkdirs()Z\n0046: move-result v3\n0047: if-eqz v3, :004a\n0049: goto :0052\n004a: new-instance v11, Ljava/lang/IllegalStateException;\n004c: const-string v1, \"Cannot create opt dir\"\n004e: invoke-direct {v11, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V\n0051: throw v11\n0052: new-instance v3, Ljava/io/File;\n0054: invoke-static {}, Lcom/dex2c/shell/ShellNative;->cacheFileName()Ljava/lang/String;\n0057: move-result-object v4\n0058: invoke-direct {v3, v1, v4}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V\n005b: invoke-virtual {v3}, Ljava/io/File;->exists()Z\n005e: move-result v1\n005f: if-nez v1, :0064\n0061: invoke-static {v11, v3}, Lcom/dex2c/shell/ShellDexLoader;->decryptPayloadStreaming(Landroid/content/Context;Ljava/io/File;)V\n0064: const-string v1, \"dalvik.system.DexPathList\"\n0066: invoke-static {v1}, Ljava/lang/Class;->forName(Ljava/lang/String;)Ljava/lang/Class;\n0069: move-result-object v1\n006a: const/4 v4, 4\n006b: new-array v5, v4, [Ljava/lang/Class;\n006d: const-class v6, Ljava/lang/ClassLoader;\n006f: const/4 v7, 0\n0070: aput-object v6, v5, v7\n0072: const-class v6, Ljava/lang/String;\n0074: const/4 v8, 1\n0075: aput-object v6, v5, v8\n0077: const/4 v9, 2\n0078: aput-object v6, v5, v9\n007a: const-class v6, Ljava/io/File;\n007c: const/4 v10, 3\n007d: aput-object v6, v5, v10\n007f: invoke-virtual {v1, v5}, Ljava/lang/Class;->getDeclaredConstructor([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;\n0082: move-result-object v1\n0083: invoke-virtual {v1, v8}, Ljava/lang/reflect/Constructor;->setAccessible(Z)V\n0086: nop\n0087: invoke-virtual {v11}, Landroid/content/Context;->getClassLoader()Ljava/lang/ClassLoader;\n008a: move-result-object v5\n008b: invoke-virtual {v3}, Ljava/io/File;->getAbsolutePath()Ljava/lang/String;\n008e: move-result-object v3\n008f: new-array v4, v4, [Ljava/lang/Object;\n0091: aput-object v5, v4, v7\n0093: aput-object v3, v4, v8\n0095: const/4 v3, 0\n0096: aput-object v3, v4, v9\n0098: aput-object v2, v4, v10\n009a: invoke-virtual {v1, v4}, Ljava/lang/reflect/Constructor;->newInstance([Ljava/lang/Object;)Ljava/lang/Object;\n009d: move-result-object v1\n009e: invoke-virtual {v11}, Landroid/content/Context;->getClassLoader()Ljava/lang/ClassLoader;\n00a1: move-result-object v2\n00a2: invoke-static {v2, v1}, Lcom/dex2c/shell/ShellDexLoader;->mergeClassLoader(Ljava/lang/ClassLoader;Ljava/lang/Object;)V\n00a5: invoke-virtual {v11}, Landroid/content/Context;->getClassLoader()Ljava/lang/ClassLoader;\n00a8: move-result-object v11\n00a9: invoke-static {v11}, Lcom/dex2c/shell/ShellNative;->registerCompiledMethods(Ljava/lang/ClassLoader;)V\n00ac: sput-boolean v8, Lcom/dex2c/shell/ShellDexLoader;->INSTALLED:Z\n00ae: monitor-exit v0\n00af: return-void\n00b0: move-exception v11\n00b1: monitor-exit v0\n00b2: throw v11",
+    "method": "Lcom/dex2c/shell/ShellDexLoader;->install(Landroid/content/Context;)V",
+    "outs": 3,
+    "overload_index": 0,
+    "overloads": [
+      "static void install(android.content.Context)"
+    ],
+    "registers": 12,
+    "signature": "static void install(android.content.Context)",
+    "tries": [
+      {
+        "end": 178,
+        "handlers": [
+          {
+            "address": 176,
+            "exception": null
+          }
+        ],
+        "start": 8
+      }
+    ]
+  },
+  "summary": "Lcom/dex2c/shell/ShellDexLoader;->install(Landroid/content/Context;)V (classes.dex): 94 instructions, 1 try block(s).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [],
+  "coverage": {
+    "status": "complete",
+    "examined": 94,
+    "total": 94
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "D:\\PPT\\TV点播软件\\播放器\\影视仓 6.2.8-电视版-64位.apk"
+    },
+    {
+      "kind": "method",
+      "value": "Lcom/dex2c/shell/ShellDexLoader;->install(Landroid/content/Context;)V"
+    }
+  ],
+  "links": []
+}

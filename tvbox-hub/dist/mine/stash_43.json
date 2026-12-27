@@ -1,0 +1,151 @@
+{
+ "spider": "https://jihulab.com/jyqhkd1/kai/-/raw/main/PandaQ240225.jar",
+ "sites": [
+  {
+   "key": "csp_XBPQ",
+   "name": "🐼┃豆瓣┃预告",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "{\"首页\": \"正在热映\", \"图片代理\": \"\", \"分类url\": \"https://movie.douban.com/{cateId}/;;aRC\", \"分类\": \"即将上映$cinema/later#正在热映$cinema/nowplaying\", \"数组\": \"class=\\\"item mod &&</ul>||正在热映--class=\\\"list-item&&</ul>\", \"图片\": \"src=\\\"&&\\\"\", \"标题\": \"\\\"intro\\\">&&</a>\", \"链接\": \"href=\\\"&&\\\"\", \"副标题\": \"data-score=\\\"&&\\\"+class=\\\"release-date\\\">&&</li>\", \"播放数组\": \"<li class=\\\"video&&</li>\", \"播放列表\": \"<a&&</a>\", \"播放标题\": \"alt=\\\"&&\\\"\", \"播放链接\": \"https://m.douban.com+href=\\\"&&\\\"\"}",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Wogg",
+   "name": "👲┃玩偶┃影视",
+   "type": 3,
+   "api": "csp_Wogg",
+   "ext": "http://127.0.0.1:9978/file/fatcat/token.txt",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Bttwo",
+   "name": "✌️️┃比特┃影视",
+   "type": 3,
+   "api": "csp_Bttwo",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Lggys",
+   "name": "🏮┃攻阁┃影视",
+   "type": 3,
+   "api": "csp_Lggys",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Freeok",
+   "name": "️️👌┃FreeOK┃影视",
+   "type": 3,
+   "api": "csp_Freeok",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Nmys",
+   "name": "🌾┃农民┃影视",
+   "type": 3,
+   "api": "csp_Nmys",
+   "ext": "https://m.emsdn.cn"
+  },
+  {
+   "key": "csp_Xinsj",
+   "name": "🐦┃视觉┃影视",
+   "type": 3,
+   "api": "csp_Xinsj",
+   "ext": "https://www.80yy3.com/"
+  },
+  {
+   "key": "csp_Lvdou",
+   "name": "🪢┃麻瓜┃影视",
+   "type": 3,
+   "api": "csp_Lvdou",
+   "ext": "{\"server\": \"https://4k.ysctv.cn/api.php/app/\", \"mackey\": \"yingshichetvQ4Zi|PHRBxdt7PppocRJ5\"}",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Lvdou_2",
+   "name": "⚡┃布蕾┃影视",
+   "type": 3,
+   "api": "csp_Lvdou",
+   "ext": "{\"server\": \"http://38.12.25.109:158/api.php/app/\", \"mackey\": \"weZtRbfJDgzyvHiG|YLdoqhUccdDmEPQU\", \"parsekey\": \"mupfinBA986icmAZ|eV7YDmhgzThSiR1s\", \"parseurl\": \"https://maya.x3322.net/api/index?parsesId=5&parsesUrl=\"}",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_XBPQ_2",
+   "name": "🥰️┃开心┃影视",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "https://jihulab.com/jyqhkd1/kai/-/raw/main/lib/开心HK影视.json"
+  },
+  {
+   "key": "csp_XBPQ_3",
+   "name": "🦊┃黑狐┃影视",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "{\"站名\": \"黑狐影院\", \"主页url\": \"http://fagmn.com\", \"数组\": \"class=\\\"stui-vodlist__box\\\"&&</a\", \"图片\": \"data-original=\\\"&&\\\"\", \"标题\": \"title=\\\"&&\\\"\", \"链接\": \"href=\\\"&&\\\"\", \"嗅探词\": \".m3u8?#v3.huoshanvod.com#.m3u8#v3-dy-o.zjcdn#sf16-sg.larksuitecdn.com#v.kd1.qq.com#.mp4\", \"过滤词\": \"/hls/#php\", \"副标题\": \"<span class=\\\"pic-text text-right\\\">&&</span>\", \"搜索url\": \"http://fagmn.com/search.php;post;searchword={wd}\", \"搜索模式\": \"1\", \"搜索数组\": \"<a class=\\\"v-thumb stui-vodlist__thumb&&</a>\", \"搜索图片\": \"data-original=\\\"&&\\\"\", \"搜索标题\": \"title=\\\"&&\\\"\", \"搜索链接\": \"href=\\\"&&\\\"\", \"搜索副标题\": \"<span class=\\\"pic-text text-right\\\">&&</span>\", \"搜索后缀\": \"/view/\", \"线路数组\": \"href=\\\"#down&&/a>[替换:奇异视频>>黑狐一线#优酷视频>>黑狐二线#搜狐视频>>黑狐三线#咪咕视频>>黑狐四线]\", \"线路标题\": \">&&<\", \"播放数组\": \"class=\\\"stui-content__playlist clearfix&&</ul>\", \"状态\": \"地区：&&</p>\", \"导演\": \"导演：&&</p>\", \"主演\": \"主演：&&</p>\", \"简介\": \"简介：&&</div>\", \"播放列表\": \"<a&&/a>\", \"播放标题\": \">&&<\", \"播放链接\": \"href=\\\"&&\\\"\", \"免嗅\": \"0\", \"分类\": \"电影$1#电视剧$2#动漫$3#综艺$4\", \"分类url\": \"http://fagmn.com/list/{cateId}_{catePg}.html?order=time\"}"
+  },
+  {
+   "key": "csp_AList",
+   "name": "🍰┃小鸭┃网盘",
+   "type": 3,
+   "api": "csp_AList",
+   "ext": "https://jihulab.com/jyqhkd1/kai/-/raw/main/lib/alist.json"
+  },
+  {
+   "key": "csp_BookTing",
+   "name": "📚┃听书┃音频",
+   "type": 3,
+   "api": "csp_BookTing",
+   "ext": "https://m.ting275.com",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Dovx",
+   "name": "🌖┃七夜┃网盘",
+   "type": 3,
+   "api": "csp_Dovx",
+   "ext": "http://127.0.0.1:9978/file/tvbox/token.txt",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_PanSearch",
+   "name": "🚃┃盘搜┃网盘2",
+   "type": 3,
+   "api": "csp_PanSearch",
+   "ext": "http://127.0.0.1:9978/file/tvbox/token.txt",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_UpYun",
+   "name": "🍒┃Up搜┃网盘",
+   "type": 3,
+   "api": "csp_UpYun",
+   "ext": "http://127.0.0.1:9978/file/tvbox/token.txt",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_XiaoZhiTiao",
+   "name": "📜┃纸条┃网盘",
+   "type": 3,
+   "api": "csp_XiaoZhiTiao",
+   "ext": "http://127.0.0.1:9978/file/fatcat/token.txt"
+  },
+  {
+   "key": "csp_Push",
+   "name": "机缘巧盒凯弟",
+   "type": 3,
+   "api": "csp_Push",
+   "ext": "http://127.0.0.1:9978/file/tvbox/token.txt",
+   "searchable": 0,
+   "quickSearch": 0
+  }
+ ],
+ "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"
+}

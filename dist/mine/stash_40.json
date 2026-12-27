@@ -1,0 +1,167 @@
+{
+ "spider": "https://play.iptv365.org/PG/pg.jar",
+ "sites": [
+  {
+   "key": "csp_Libvio",
+   "name": "LIBVIO|网盘",
+   "type": 3,
+   "api": "csp_Libvio",
+   "ext": "./lib/tokenm.json$$$https://www.libvio.fun/$$$null",
+   "searchable": 0
+  },
+  {
+   "key": "csp_Bt0",
+   "name": "不太灵|磁力",
+   "type": 3,
+   "api": "csp_Bt0",
+   "ext": "./lib/tokenm.json$$$null$$$noproxy$$$1",
+   "searchable": 0
+  },
+  {
+   "key": "csp_Xpanpan",
+   "name": "小盘盘|网盘",
+   "type": 3,
+   "api": "csp_Xpanpan",
+   "ext": "./lib/tokenm.json$$$https://xpanpan.site$$$noproxy$$$1",
+   "searchable": 0
+  },
+  {
+   "key": "csp_Wogg",
+   "name": "玩偶哥哥|网盘",
+   "type": 3,
+   "api": "csp_Wogg",
+   "ext": "./lib/tokenm.json$$$https://wogg.888484.xyz/$$$noproxy$$$1$$$./lib/wogg.json$$$WOGG",
+   "searchable": 0
+  },
+  {
+   "key": "csp_Wo4k",
+   "name": "玩偶4K|磁力",
+   "type": 3,
+   "api": "csp_Wo4k",
+   "ext": "./lib/tokenm.json$$$https://www.wo4k.com/$$$proxy$$$1$$$./lib/wogg.json",
+   "searchable": 0
+  },
+  {
+   "key": "csp_Wobg",
+   "name": "玩偶表哥|网盘",
+   "type": 3,
+   "api": "csp_Wobg",
+   "ext": "./lib/tokenm.json$$$https://wobge.run.goorm.io$$$proxy$$$1$$$./lib/wogg.json",
+   "searchable": 0
+  },
+  {
+   "key": "csp_Wobg_2",
+   "name": "玩你老哥|网盘",
+   "type": 3,
+   "api": "csp_Wobg",
+   "ext": "./lib/tokenm.json$$$https://tv.yydsys.top/$$$proxy$$$1$$$./lib/wogg.json",
+   "searchable": 0
+  },
+  {
+   "key": "csp_Wobg_3",
+   "name": "蜡笔|网盘",
+   "type": 3,
+   "api": "csp_Wobg",
+   "ext": "./lib/tokenm.json$$$https://duopan.fun/$$$noproxy$$$1$$$./lib/wogg.json",
+   "searchable": 0
+  },
+  {
+   "key": "csp_Gaoqing",
+   "name": "中国高清网|网盘",
+   "type": 3,
+   "api": "csp_Gaoqing",
+   "ext": "./lib/tokenm.json$$$https://gaoqing.la/$$$proxy$$$1",
+   "searchable": 0
+  },
+  {
+   "key": "csp_Gaoqing_2",
+   "name": "音范丝|磁力",
+   "type": 3,
+   "api": "csp_Gaoqing",
+   "ext": "./lib/tokenm.json$$$https://www.yinfans.me/$$$proxy$$$1",
+   "searchable": 0
+  },
+  {
+   "key": "csp_Xinshijue",
+   "name": "新视觉|网盘",
+   "type": 3,
+   "api": "csp_Xinshijue",
+   "ext": "./lib/tokenm.json$$$https://6080z.com/$$$noproxy$$$1$$$./lib/wogg.json",
+   "searchable": 0
+  },
+  {
+   "key": "csp_TZFile",
+   "name": "团长资源|网盘",
+   "type": 3,
+   "api": "csp_TZFile",
+   "ext": "./lib/tokenm.json$$$noproxy$$$1",
+   "searchable": 0
+  },
+  {
+   "key": "csp_Olevod",
+   "name": "欧乐影院|海外",
+   "type": 3,
+   "api": "csp_Olevod",
+   "ext": "./lib/tokenm.json$$$null$$$proxy$$$1",
+   "searchable": 0
+  },
+  {
+   "key": "csp_Hdhive",
+   "name": "影巢|网盘",
+   "type": 3,
+   "api": "csp_Hdhive",
+   "ext": "./lib/tokenm.json$$$noproxy$$$1",
+   "searchable": 0
+  },
+  {
+   "key": "csp_Ppxzy",
+   "name": "皮皮虾|网盘",
+   "type": 3,
+   "api": "csp_Ppxzy",
+   "ext": "./lib/tokenm.json$$$https://ppxzy.ink$$$proxy$$$1",
+   "searchable": 0
+  },
+  {
+   "key": "csp_Bdys01",
+   "name": "哔滴┃磁力",
+   "type": 3,
+   "api": "csp_Bdys01",
+   "ext": "./lib/tokenm.json$$$https://www.yjys01.com/$$$proxy$$$1"
+  },
+  {
+   "key": "csp_TGYunPan",
+   "name": "TG搜索|网盘搜索",
+   "type": 3,
+   "api": "csp_TGYunPan",
+   "ext": "./lib/tokenm.json$$$http://144.126.217.226:8000/$$$hao115,Aliyundrive_Share_Channel,kuakeyun$$$noproxy$$$1",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_YingShi",
+   "name": "影视|海外",
+   "type": 3,
+   "api": "csp_YingShi",
+   "ext": "proxy",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Star",
+   "name": "星星 | 海外",
+   "type": 3,
+   "api": "csp_Star",
+   "ext": "proxy",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_XPathMacFilter",
+   "name": "獨播 | 海外",
+   "type": 3,
+   "api": "csp_XPathMacFilter",
+   "ext": "./lib/duboku.json$$$proxy",
+   "quickSearch": 0
+  }
+ ],
+ "notice": "自建仓 · 站点经载体验证（jar可下载+类存在）· 2026-12-27 · 本轮有效 20 个"
+}

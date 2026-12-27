@@ -1,0 +1,154 @@
+{
+  "id": "ev_a420ab82b3997e95ba6fc6ee5316277c2bdb8c8515d2fa63c67cd8a297050d08",
+  "subject": {
+    "kind": "apk",
+    "sha256": "2d6712d1004b94816eaa27a0ba18417ddede897e963e7d3b20095f31c2914d25",
+    "name": "影视仓 6.2.8-电视版-64位.apk"
+  },
+  "operation": "android_class_show",
+  "params": {
+    "class_name": "y1.m0",
+    "path": "D:\\PPT\\TV点播软件\\播放器\\影视仓 6.2.8-电视版-64位.apk"
+  },
+  "result": {
+    "access": [
+      "public",
+      "final"
+    ],
+    "annotations": [
+      "Ldalvik/annotation/MemberClasses; (system)",
+      "Ldalvik/annotation/Signature; (system)"
+    ],
+    "descriptor": "Ly1/m0;",
+    "dex": "classes3.dex",
+    "fields": [
+      {
+        "access": [
+          "public",
+          "final"
+        ],
+        "kind": "instance",
+        "name": "a",
+        "reference": "Ly1/m0;->a:Ljava/util/ArrayList;",
+        "type": "java.util.ArrayList"
+      },
+      {
+        "access": [
+          "public"
+        ],
+        "kind": "instance",
+        "name": "b",
+        "reference": "Ly1/m0;->b:I",
+        "type": "int"
+      },
+      {
+        "access": [
+          "public",
+          "final"
+        ],
+        "kind": "instance",
+        "name": "c",
+        "reference": "Ly1/m0;->c:Ly1/m0$a;",
+        "type": "y1.m0$a"
+      },
+      {
+        "access": [
+          "public",
+          "final"
+        ],
+        "kind": "instance",
+        "name": "d",
+        "reference": "Ly1/m0;->d:Z",
+        "type": "boolean"
+      }
+    ],
+    "interfaces": [],
+    "methods": [
+      {
+        "access": [
+          "public",
+          "constructor"
+        ],
+        "code_units": 18,
+        "kind": "direct",
+        "name": "<init>",
+        "overload_index": 0,
+        "reference": "Ly1/m0;-><init>(Ly1/m0$a;Landroidx/recyclerview/widget/DiffUtil$ItemCallback;Z)V",
+        "registers": 4,
+        "signature": "public void <init>(y1.m0$a, androidx.recyclerview.widget.DiffUtil$ItemCallback, boolean)",
+        "try_blocks": 0
+      },
+      {
+        "access": [
+          "public",
+          "final"
+        ],
+        "code_units": 7,
+        "kind": "virtual",
+        "name": "getItemCount",
+        "overload_index": 0,
+        "reference": "Ly1/m0;->getItemCount()I",
+        "registers": 2,
+        "signature": "public final int getItemCount()",
+        "try_blocks": 0
+      },
+      {
+        "access": [
+          "public",
+          "final"
+        ],
+        "code_units": 162,
+        "kind": "virtual",
+        "name": "onBindViewHolder",
+        "overload_index": 0,
+        "reference": "Ly1/m0;->onBindViewHolder(Landroidx/recyclerview/widget/RecyclerView$ViewHolder;I)V",
+        "registers": 11,
+        "signature": "public final void onBindViewHolder(androidx.recyclerview.widget.RecyclerView$ViewHolder, int)",
+        "try_blocks": 0
+      },
+      {
+        "access": [
+          "public",
+          "final"
+        ],
+        "code_units": 47,
+        "kind": "virtual",
+        "name": "onCreateViewHolder",
+        "overload_index": 0,
+        "reference": "Ly1/m0;->onCreateViewHolder(Landroid/view/ViewGroup;I)Landroidx/recyclerview/widget/RecyclerView$ViewHolder;",
+        "registers": 6,
+        "signature": "public final androidx.recyclerview.widget.RecyclerView$ViewHolder onCreateViewHolder(android.view.ViewGroup, int)",
+        "try_blocks": 0
+      }
+    ],
+    "name": "y1.m0",
+    "source_file": "SourceFile",
+    "superclass": "Landroidx/recyclerview/widget/ListAdapter;"
+  },
+  "summary": "y1.m0 (classes3.dex) extends androidx.recyclerview.widget.ListAdapter: 4 fields, 4 methods, from SourceFile.",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [],
+  "coverage": {
+    "status": "complete",
+    "examined": 1,
+    "total": 1
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "D:\\PPT\\TV点播软件\\播放器\\影视仓 6.2.8-电视版-64位.apk"
+    },
+    {
+      "kind": "class",
+      "value": "Ly1/m0;"
+    }
+  ],
+  "links": []
+}

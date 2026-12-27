@@ -1,0 +1,339 @@
+{
+  "id": "ev_4e4fcbd33ced4b5568721d94e95f2d73b4b24486880ef568f4868ac2f107985f",
+  "subject": {
+    "kind": "apk",
+    "sha256": "c3aee40419fe9cef88dbac99aa7aff6e26503f8fb5e3dd1dd07e46e8e28b3c02",
+    "name": "TVBox_q215613905_20261111-1518-java64.apk"
+  },
+  "operation": "android_classes_find",
+  "params": {
+    "limit": 25,
+    "offset": 0,
+    "path": "D:\\PPT\\TV点播软件\\播放器\\TVBox_q215613905_20261111-1518-java64.apk",
+    "query": "Parse"
+  },
+  "result": {
+    "classes": [
+      {
+        "access": [
+          "public"
+        ],
+        "descriptor": "Landroidx/collection/LongSparseArray;",
+        "dex": "classes.dex",
+        "fields": 5,
+        "methods": 29,
+        "name": "androidx.collection.LongSparseArray",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [
+          "public"
+        ],
+        "descriptor": "Landroidx/collection/SparseArrayCompat;",
+        "dex": "classes.dex",
+        "fields": 5,
+        "methods": 30,
+        "name": "androidx.collection.SparseArrayCompat",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [
+          "public"
+        ],
+        "descriptor": "Landroidx/core/content/pm/ShortcutXmlParser;",
+        "dex": "classes.dex",
+        "fields": 6,
+        "methods": 7,
+        "name": "androidx.core.content.pm.ShortcutXmlParser",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [
+          "public"
+        ],
+        "descriptor": "Landroidx/core/content/res/FontResourcesParserCompat;",
+        "dex": "classes.dex",
+        "fields": 6,
+        "methods": 9,
+        "name": "androidx.core.content.res.FontResourcesParserCompat",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [],
+        "descriptor": "Landroidx/core/content/res/FontResourcesParserCompat$Api21Impl;",
+        "dex": "classes.dex",
+        "fields": 0,
+        "methods": 2,
+        "name": "androidx.core.content.res.FontResourcesParserCompat$Api21Impl",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [
+          "public",
+          "interface",
+          "abstract"
+        ],
+        "descriptor": "Landroidx/core/content/res/FontResourcesParserCompat$FamilyResourceEntry;",
+        "dex": "classes.dex",
+        "fields": 0,
+        "methods": 0,
+        "name": "androidx.core.content.res.FontResourcesParserCompat$FamilyResourceEntry",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [
+          "public",
+          "interface",
+          "abstract",
+          "annotation"
+        ],
+        "descriptor": "Landroidx/core/content/res/FontResourcesParserCompat$FetchStrategy;",
+        "dex": "classes.dex",
+        "fields": 0,
+        "methods": 0,
+        "name": "androidx.core.content.res.FontResourcesParserCompat$FetchStrategy",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [
+          "public",
+          "final"
+        ],
+        "descriptor": "Landroidx/core/content/res/FontResourcesParserCompat$FontFamilyFilesResourceEntry;",
+        "dex": "classes.dex",
+        "fields": 1,
+        "methods": 2,
+        "name": "androidx.core.content.res.FontResourcesParserCompat$FontFamilyFilesResourceEntry",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [
+          "public",
+          "final"
+        ],
+        "descriptor": "Landroidx/core/content/res/FontResourcesParserCompat$FontFileResourceEntry;",
+        "dex": "classes.dex",
+        "fields": 6,
+        "methods": 7,
+        "name": "androidx.core.content.res.FontResourcesParserCompat$FontFileResourceEntry",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [
+          "public",
+          "final"
+        ],
+        "descriptor": "Landroidx/core/content/res/FontResourcesParserCompat$ProviderResourceEntry;",
+        "dex": "classes.dex",
+        "fields": 4,
+        "methods": 6,
+        "name": "androidx.core.content.res.FontResourcesParserCompat$ProviderResourceEntry",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [
+          "public"
+        ],
+        "descriptor": "Landroidx/core/graphics/PathParser;",
+        "dex": "classes.dex",
+        "fields": 1,
+        "methods": 12,
+        "name": "androidx.core.graphics.PathParser",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [],
+        "descriptor": "Landroidx/core/graphics/PathParser$ExtractFloatResult;",
+        "dex": "classes.dex",
+        "fields": 2,
+        "methods": 1,
+        "name": "androidx.core.graphics.PathParser$ExtractFloatResult",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [
+          "public"
+        ],
+        "descriptor": "Landroidx/core/graphics/PathParser$PathDataNode;",
+        "dex": "classes.dex",
+        "fields": 2,
+        "methods": 7,
+        "name": "androidx.core.graphics.PathParser$PathDataNode",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [
+          "public"
+        ],
+        "descriptor": "Landroidx/core/net/ParseException;",
+        "dex": "classes.dex",
+        "fields": 1,
+        "methods": 1,
+        "name": "androidx.core.net.ParseException",
+        "superclass": "java.lang.RuntimeException"
+      },
+      {
+        "access": [
+          "public",
+          "final"
+        ],
+        "descriptor": "Landroidx/core/util/LongSparseArrayKt;",
+        "dex": "classes.dex",
+        "fields": 0,
+        "methods": 15,
+        "name": "androidx.core.util.LongSparseArrayKt",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [
+          "public",
+          "final"
+        ],
+        "descriptor": "Landroidx/core/util/LongSparseArrayKt$keyIterator$1;",
+        "dex": "classes.dex",
+        "fields": 2,
+        "methods": 5,
+        "name": "androidx.core.util.LongSparseArrayKt$keyIterator$1",
+        "superclass": "androidx.base.mv"
+      },
+      {
+        "access": [
+          "public",
+          "final"
+        ],
+        "descriptor": "Landroidx/core/util/LongSparseArrayKt$valueIterator$1;",
+        "dex": "classes.dex",
+        "fields": 2,
+        "methods": 6,
+        "name": "androidx.core.util.LongSparseArrayKt$valueIterator$1",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [
+          "public",
+          "final"
+        ],
+        "descriptor": "Landroidx/core/util/SparseArrayKt;",
+        "dex": "classes.dex",
+        "fields": 0,
+        "methods": 15,
+        "name": "androidx.core.util.SparseArrayKt",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [
+          "public",
+          "final"
+        ],
+        "descriptor": "Landroidx/core/util/SparseArrayKt$keyIterator$1;",
+        "dex": "classes.dex",
+        "fields": 2,
+        "methods": 5,
+        "name": "androidx.core.util.SparseArrayKt$keyIterator$1",
+        "superclass": "androidx.base.tq"
+      },
+      {
+        "access": [
+          "public",
+          "final"
+        ],
+        "descriptor": "Landroidx/core/util/SparseArrayKt$valueIterator$1;",
+        "dex": "classes.dex",
+        "fields": 2,
+        "methods": 6,
+        "name": "androidx.core.util.SparseArrayKt$valueIterator$1",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [
+          "public",
+          "final"
+        ],
+        "descriptor": "Landroidx/core/util/SparseBooleanArrayKt;",
+        "dex": "classes.dex",
+        "fields": 0,
+        "methods": 15,
+        "name": "androidx.core.util.SparseBooleanArrayKt",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [
+          "public",
+          "final"
+        ],
+        "descriptor": "Landroidx/core/util/SparseBooleanArrayKt$keyIterator$1;",
+        "dex": "classes.dex",
+        "fields": 2,
+        "methods": 5,
+        "name": "androidx.core.util.SparseBooleanArrayKt$keyIterator$1",
+        "superclass": "androidx.base.tq"
+      },
+      {
+        "access": [
+          "public",
+          "final"
+        ],
+        "descriptor": "Landroidx/core/util/SparseBooleanArrayKt$valueIterator$1;",
+        "dex": "classes.dex",
+        "fields": 2,
+        "methods": 5,
+        "name": "androidx.core.util.SparseBooleanArrayKt$valueIterator$1",
+        "superclass": "androidx.base.u3"
+      },
+      {
+        "access": [
+          "public",
+          "final"
+        ],
+        "descriptor": "Landroidx/core/util/SparseIntArrayKt;",
+        "dex": "classes.dex",
+        "fields": 0,
+        "methods": 15,
+        "name": "androidx.core.util.SparseIntArrayKt",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [
+          "public",
+          "final"
+        ],
+        "descriptor": "Landroidx/core/util/SparseIntArrayKt$keyIterator$1;",
+        "dex": "classes.dex",
+        "fields": 2,
+        "methods": 5,
+        "name": "androidx.core.util.SparseIntArrayKt$keyIterator$1",
+        "superclass": "androidx.base.tq"
+      }
+    ],
+    "classes_total": 11837,
+    "dex_files": [
+      "classes.dex",
+      "classes2.dex"
+    ],
+    "matches": 170,
+    "query": "Parse"
+  },
+  "summary": "170 of 11837 classes match \"Parse\" in 2 DEX file(s); showing 25.",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [],
+  "coverage": {
+    "status": "partial",
+    "examined": 25,
+    "total": 170,
+    "next_offset": 25
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "D:\\PPT\\TV点播软件\\播放器\\TVBox_q215613905_20261111-1518-java64.apk"
+    }
+  ],
+  "links": []
+}

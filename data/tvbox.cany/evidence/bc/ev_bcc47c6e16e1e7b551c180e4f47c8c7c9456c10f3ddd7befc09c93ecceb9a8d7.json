@@ -1,0 +1,341 @@
+{
+  "id": "ev_bcc47c6e16e1e7b551c180e4f47c8c7c9456c10f3ddd7befc09c93ecceb9a8d7",
+  "subject": {
+    "kind": "apk",
+    "sha256": "2d6712d1004b94816eaa27a0ba18417ddede897e963e7d3b20095f31c2914d25",
+    "name": "影视仓 6.2.8-电视版-64位.apk"
+  },
+  "operation": "android_classes_find",
+  "params": {
+    "limit": 25,
+    "offset": 0,
+    "path": "D:\\PPT\\TV点播软件\\播放器\\影视仓 6.2.8-电视版-64位.apk",
+    "query": "Parse"
+  },
+  "result": {
+    "classes": [
+      {
+        "access": [
+          "public",
+          "interface",
+          "abstract",
+          "synthetic"
+        ],
+        "descriptor": "Landroid/media/MediaParser$InputReader;",
+        "dex": "classes2.dex",
+        "fields": 0,
+        "methods": 1,
+        "name": "android.media.MediaParser$InputReader",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [
+          "public",
+          "interface",
+          "abstract",
+          "synthetic"
+        ],
+        "descriptor": "Landroid/media/MediaParser$OutputConsumer;",
+        "dex": "classes2.dex",
+        "fields": 0,
+        "methods": 1,
+        "name": "android.media.MediaParser$OutputConsumer",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [
+          "public",
+          "interface",
+          "abstract",
+          "synthetic"
+        ],
+        "descriptor": "Landroid/media/MediaParser$SeekableInputReader;",
+        "dex": "classes2.dex",
+        "fields": 0,
+        "methods": 1,
+        "name": "android.media.MediaParser$SeekableInputReader",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [
+          "public"
+        ],
+        "descriptor": "Landroidx/collection/LongSparseArray;",
+        "dex": "classes2.dex",
+        "fields": 5,
+        "methods": 29,
+        "name": "androidx.collection.LongSparseArray",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [
+          "public"
+        ],
+        "descriptor": "Landroidx/collection/SparseArrayCompat;",
+        "dex": "classes2.dex",
+        "fields": 5,
+        "methods": 30,
+        "name": "androidx.collection.SparseArrayCompat",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [
+          "public"
+        ],
+        "descriptor": "Landroidx/constraintlayout/core/motion/parse/KeyParser;",
+        "dex": "classes2.dex",
+        "fields": 0,
+        "methods": 4,
+        "name": "androidx.constraintlayout.core.motion.parse.KeyParser",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [
+          "interface",
+          "abstract"
+        ],
+        "descriptor": "Landroidx/constraintlayout/core/motion/parse/KeyParser$DataType;",
+        "dex": "classes2.dex",
+        "fields": 0,
+        "methods": 1,
+        "name": "androidx.constraintlayout.core.motion.parse.KeyParser$DataType",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [
+          "interface",
+          "abstract"
+        ],
+        "descriptor": "Landroidx/constraintlayout/core/motion/parse/KeyParser$Ids;",
+        "dex": "classes2.dex",
+        "fields": 0,
+        "methods": 1,
+        "name": "androidx.constraintlayout.core.motion.parse.KeyParser$Ids",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [
+          "public",
+          "final",
+          "synthetic"
+        ],
+        "descriptor": "Landroidx/constraintlayout/core/motion/parse/a;",
+        "dex": "classes2.dex",
+        "fields": 0,
+        "methods": 1,
+        "name": "androidx.constraintlayout.core.motion.parse.a",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [
+          "public",
+          "final",
+          "synthetic"
+        ],
+        "descriptor": "Landroidx/constraintlayout/core/motion/parse/b;",
+        "dex": "classes2.dex",
+        "fields": 0,
+        "methods": 1,
+        "name": "androidx.constraintlayout.core.motion.parse.b",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [
+          "public"
+        ],
+        "descriptor": "Landroidx/constraintlayout/core/parser/CLArray;",
+        "dex": "classes2.dex",
+        "fields": 0,
+        "methods": 4,
+        "name": "androidx.constraintlayout.core.parser.CLArray",
+        "superclass": "androidx.constraintlayout.core.parser.CLContainer"
+      },
+      {
+        "access": [
+          "public"
+        ],
+        "descriptor": "Landroidx/constraintlayout/core/parser/CLContainer;",
+        "dex": "classes2.dex",
+        "fields": 1,
+        "methods": 39,
+        "name": "androidx.constraintlayout.core.parser.CLContainer",
+        "superclass": "androidx.constraintlayout.core.parser.CLElement"
+      },
+      {
+        "access": [
+          "public"
+        ],
+        "descriptor": "Landroidx/constraintlayout/core/parser/CLElement;",
+        "dex": "classes2.dex",
+        "fields": 7,
+        "methods": 26,
+        "name": "androidx.constraintlayout.core.parser.CLElement",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [
+          "public"
+        ],
+        "descriptor": "Landroidx/constraintlayout/core/parser/CLKey;",
+        "dex": "classes2.dex",
+        "fields": 1,
+        "methods": 11,
+        "name": "androidx.constraintlayout.core.parser.CLKey",
+        "superclass": "androidx.constraintlayout.core.parser.CLContainer"
+      },
+      {
+        "access": [
+          "public"
+        ],
+        "descriptor": "Landroidx/constraintlayout/core/parser/CLNumber;",
+        "dex": "classes2.dex",
+        "fields": 1,
+        "methods": 11,
+        "name": "androidx.constraintlayout.core.parser.CLNumber",
+        "superclass": "androidx.constraintlayout.core.parser.CLElement"
+      },
+      {
+        "access": [
+          "public"
+        ],
+        "descriptor": "Landroidx/constraintlayout/core/parser/CLObject;",
+        "dex": "classes2.dex",
+        "fields": 0,
+        "methods": 10,
+        "name": "androidx.constraintlayout.core.parser.CLObject",
+        "superclass": "androidx.constraintlayout.core.parser.CLContainer"
+      },
+      {
+        "access": [],
+        "descriptor": "Landroidx/constraintlayout/core/parser/CLObject$CLObjectIterator;",
+        "dex": "classes2.dex",
+        "fields": 2,
+        "methods": 4,
+        "name": "androidx.constraintlayout.core.parser.CLObject$CLObjectIterator",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [
+          "public"
+        ],
+        "descriptor": "Landroidx/constraintlayout/core/parser/CLParser;",
+        "dex": "classes2.dex",
+        "fields": 4,
+        "methods": 5,
+        "name": "androidx.constraintlayout.core.parser.CLParser",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [
+          "final",
+          "enum"
+        ],
+        "descriptor": "Landroidx/constraintlayout/core/parser/CLParser$TYPE;",
+        "dex": "classes2.dex",
+        "fields": 8,
+        "methods": 5,
+        "name": "androidx.constraintlayout.core.parser.CLParser$TYPE",
+        "superclass": "java.lang.Enum"
+      },
+      {
+        "access": [
+          "public"
+        ],
+        "descriptor": "Landroidx/constraintlayout/core/parser/CLParsingException;",
+        "dex": "classes2.dex",
+        "fields": 3,
+        "methods": 3,
+        "name": "androidx.constraintlayout.core.parser.CLParsingException",
+        "superclass": "java.lang.Exception"
+      },
+      {
+        "access": [
+          "public"
+        ],
+        "descriptor": "Landroidx/constraintlayout/core/parser/CLString;",
+        "dex": "classes2.dex",
+        "fields": 0,
+        "methods": 7,
+        "name": "androidx.constraintlayout.core.parser.CLString",
+        "superclass": "androidx.constraintlayout.core.parser.CLElement"
+      },
+      {
+        "access": [
+          "public"
+        ],
+        "descriptor": "Landroidx/constraintlayout/core/parser/CLToken;",
+        "dex": "classes2.dex",
+        "fields": 5,
+        "methods": 8,
+        "name": "androidx.constraintlayout.core.parser.CLToken",
+        "superclass": "androidx.constraintlayout.core.parser.CLElement"
+      },
+      {
+        "access": [
+          "final",
+          "enum"
+        ],
+        "descriptor": "Landroidx/constraintlayout/core/parser/CLToken$Type;",
+        "dex": "classes2.dex",
+        "fields": 5,
+        "methods": 5,
+        "name": "androidx.constraintlayout.core.parser.CLToken$Type",
+        "superclass": "java.lang.Enum"
+      },
+      {
+        "access": [
+          "public"
+        ],
+        "descriptor": "Landroidx/constraintlayout/core/state/ConstraintSetParser;",
+        "dex": "classes2.dex",
+        "fields": 1,
+        "methods": 32,
+        "name": "androidx.constraintlayout.core.state.ConstraintSetParser",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [
+          "public"
+        ],
+        "descriptor": "Landroidx/constraintlayout/core/state/ConstraintSetParser$DesignElement;",
+        "dex": "classes2.dex",
+        "fields": 3,
+        "methods": 4,
+        "name": "androidx.constraintlayout.core.state.ConstraintSetParser$DesignElement",
+        "superclass": "java.lang.Object"
+      }
+    ],
+    "classes_total": 17871,
+    "dex_files": [
+      "classes.dex",
+      "classes2.dex",
+      "classes3.dex",
+      "classes4.dex"
+    ],
+    "matches": 365,
+    "query": "Parse"
+  },
+  "summary": "365 of 17871 classes match \"Parse\" in 4 DEX file(s); showing 25.",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [],
+  "coverage": {
+    "status": "partial",
+    "examined": 25,
+    "total": 365,
+    "next_offset": 25
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "D:\\PPT\\TV点播软件\\播放器\\影视仓 6.2.8-电视版-64位.apk"
+    }
+  ],
+  "links": []
+}

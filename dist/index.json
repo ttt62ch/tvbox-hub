@@ -1,0 +1,12 @@
+{
+  "generated": "2026-12-27 08:55:00",
+  "multi_repo": {
+    "file": "tvbox.json",
+    "count": 117,
+    "policy": "仅 status=ACTIVE 且 sites>=5，连续 3 次失败剔除"
+  },
+  "uz_video": {
+    "file": "uz-video.json",
+    "count": 61
+  }
+}

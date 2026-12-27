@@ -1,0 +1,2368 @@
+{
+  "id": "ev_749a5d14ffb0d8dc9202230cbb7353d596fd277dc31a43e9cd28378c9370d7ed",
+  "subject": {
+    "kind": "apk",
+    "sha256": "c3aee40419fe9cef88dbac99aa7aff6e26503f8fb5e3dd1dd07e46e8e28b3c02",
+    "name": "TVBox_q215613905_20261111-1518-java64.apk"
+  },
+  "operation": "android_method_show",
+  "params": {
+    "class_name": "androidx.base.j0",
+    "java_source": false,
+    "limit": 2500,
+    "method_name": "B",
+    "offset": 0,
+    "overload_index": 0,
+    "path": "D:\\PPT\\TV点播软件\\播放器\\TVBox_q215613905_20261111-1518-java64.apk"
+  },
+  "result": {
+    "access": [
+      "public",
+      "final"
+    ],
+    "class": "Landroidx/base/j0;",
+    "dex": "classes.dex",
+    "ins": 2,
+    "instructions": [
+      {
+        "offset": "0000",
+        "opcode": "0x08",
+        "text": "move-object/from16 v1, v19",
+        "units": 2
+      },
+      {
+        "offset": "0002",
+        "opcode": "0x08",
+        "text": "move-object/from16 v0, v20",
+        "units": 2
+      },
+      {
+        "offset": "0004",
+        "opcode": "0x1a",
+        "text": "const-string v2, \"jar\"",
+        "units": 2
+      },
+      {
+        "offset": "0006",
+        "opcode": "0x1b",
+        "text": "const-string/jumbo v3, \"ua\"",
+        "units": 3
+      },
+      {
+        "offset": "0009",
+        "opcode": "0x1a",
+        "text": "const-string v4, \"header\"",
+        "units": 2
+      },
+      {
+        "offset": "000b",
+        "opcode": "0x1b",
+        "text": "const-string/jumbo v5, \"timeout\"",
+        "units": 3
+      },
+      {
+        "offset": "000e",
+        "opcode": "0x1a",
+        "text": "const-string v6, \"playerType\"",
+        "units": 2
+      },
+      {
+        "offset": "0010",
+        "opcode": "0x1b",
+        "text": "const-string/jumbo v7, \"url\"",
+        "units": 3
+      },
+      {
+        "offset": "0013",
+        "opcode": "0x1a",
+        "text": "const-string v8, \"epg\"",
+        "units": 2
+      },
+      {
+        "offset": "0015",
+        "opcode": "0x1b",
+        "text": "const-string/jumbo v9, \"type\"",
+        "units": 3
+      },
+      {
+        "offset": "0018",
+        "opcode": "0x1a",
+        "text": "const-string v10, \"api\"",
+        "units": 2
+      },
+      {
+        "offset": "001a",
+        "opcode": "0x1a",
+        "text": "const-string v11, \"\"",
+        "units": 2
+      },
+      {
+        "offset": "001c",
+        "opcode": "0x1a",
+        "text": "const-string v12, \"echo-loadLiveApi\"",
+        "units": 2
+      },
+      {
+        "offset": "001e",
+        "opcode": "0x71",
+        "text": "invoke-static {v12}, Landroidx/base/xm;->W(Ljava/lang/String;)V",
+        "units": 3
+      },
+      {
+        "offset": "0021",
+        "opcode": "0x54",
+        "text": "iget-object v12, v1, Landroidx/base/j0;->d:Ljava/util/ArrayList;",
+        "units": 2
+      },
+      {
+        "offset": "0023",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v12}, Ljava/util/ArrayList;->clear()V",
+        "units": 3
+      },
+      {
+        "offset": "0026",
+        "opcode": "0x5b",
+        "text": "iput-object v11, v1, Landroidx/base/j0;->B:Ljava/lang/String;",
+        "units": 2
+      },
+      {
+        "offset": "0028",
+        "opcode": "0x5b",
+        "text": "iput-object v11, v1, Landroidx/base/j0;->k:Ljava/lang/String;",
+        "units": 2
+      },
+      {
+        "offset": "002a",
+        "opcode": "0x74",
+        "text": "invoke-virtual/range {v20 .. v20}, Lcom/google/gson/JsonElement;->toString()Ljava/lang/String;",
+        "units": 3
+      },
+      {
+        "offset": "002d",
+        "opcode": "0x0c",
+        "text": "move-result-object v12",
+        "units": 1
+      },
+      {
+        "offset": "002e",
+        "opcode": "0x1a",
+        "text": "const-string v13, \"proxy://\"",
+        "units": 2
+      },
+      {
+        "offset": "0030",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v12, v13}, Ljava/lang/String;->indexOf(Ljava/lang/String;)I",
+        "units": 3
+      },
+      {
+        "offset": "0033",
+        "opcode": "0x0a",
+        "text": "move-result v13",
+        "units": 1
+      },
+      {
+        "offset": "0034",
+        "opcode": "0x1a",
+        "text": "const-string v14, \"http\"",
+        "units": 2
+      },
+      {
+        "offset": "0036",
+        "opcode": "0x1a",
+        "text": "const-string v15, \"UTF-8\"",
+        "units": 2
+      },
+      {
+        "offset": "0038",
+        "opcode": "0x08",
+        "text": "move-object/from16 v16, v3",
+        "units": 2
+      },
+      {
+        "offset": "003a",
+        "opcode": "0x1a",
+        "text": "const-string v3, \"ext\"",
+        "units": 2
+      },
+      {
+        "offset": "003c",
+        "opcode": "0x08",
+        "text": "move-object/from16 v17, v4",
+        "units": 2
+      },
+      {
+        "offset": "003e",
+        "opcode": "0x12",
+        "text": "const/4 v4, -1",
+        "units": 1
+      },
+      {
+        "offset": "003f",
+        "opcode": "0x08",
+        "text": "move-object/from16 v18, v5",
+        "units": 2
+      },
+      {
+        "offset": "0041",
+        "opcode": "0x13",
+        "text": "const/16 v5, 0xa",
+        "units": 2
+      },
+      {
+        "offset": "0043",
+        "opcode": "0x32",
+        "text": "if-eq v13, v4, :008b",
+        "units": 2
+      },
+      {
+        "offset": "0045",
+        "opcode": "0x1a",
+        "text": "const-string v2, \"\\\"\"",
+        "units": 2
+      },
+      {
+        "offset": "0047",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v12, v2}, Ljava/lang/String;->lastIndexOf(Ljava/lang/String;)I",
+        "units": 3
+      },
+      {
+        "offset": "004a",
+        "opcode": "0x0a",
+        "text": "move-result v2",
+        "units": 1
+      },
+      {
+        "offset": "004b",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v12, v13, v2}, Ljava/lang/String;->substring(II)Ljava/lang/String;",
+        "units": 3
+      },
+      {
+        "offset": "004e",
+        "opcode": "0x0c",
+        "text": "move-result-object v2",
+        "units": 1
+      },
+      {
+        "offset": "004f",
+        "opcode": "0x71",
+        "text": "invoke-static {v2}, Landroidx/base/lc;->b(Ljava/lang/String;)Ljava/lang/String;",
+        "units": 3
+      },
+      {
+        "offset": "0052",
+        "opcode": "0x0c",
+        "text": "move-result-object v2",
+        "units": 1
+      },
+      {
+        "offset": "0053",
+        "opcode": "0x71",
+        "text": "invoke-static {v2}, Landroid/net/Uri;->parse(Ljava/lang/String;)Landroid/net/Uri;",
+        "units": 3
+      },
+      {
+        "offset": "0056",
+        "opcode": "0x0c",
+        "text": "move-result-object v7",
+        "units": 1
+      },
+      {
+        "offset": "0057",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v7, v3}, Landroid/net/Uri;->getQueryParameter(Ljava/lang/String;)Ljava/lang/String;",
+        "units": 3
+      },
+      {
+        "offset": "005a",
+        "opcode": "0x0c",
+        "text": "move-result-object v3",
+        "units": 1
+      },
+      {
+        "offset": "005b",
+        "opcode": "0x38",
+        "text": "if-eqz v3, :020f",
+        "units": 2
+      },
+      {
+        "offset": "005d",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v3}, Ljava/lang/String;->isEmpty()Z",
+        "units": 3
+      },
+      {
+        "offset": "0060",
+        "opcode": "0x0a",
+        "text": "move-result v7",
+        "units": 1
+      },
+      {
+        "offset": "0061",
+        "opcode": "0x39",
+        "text": "if-nez v7, :020f",
+        "units": 2
+      },
+      {
+        "offset": "0063",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v3, v14}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z",
+        "units": 3
+      },
+      {
+        "offset": "0066",
+        "opcode": "0x0a",
+        "text": "move-result v7",
+        "units": 1
+      },
+      {
+        "offset": "0067",
+        "opcode": "0x39",
+        "text": "if-nez v7, :007c",
+        "units": 2
+      },
+      {
+        "offset": "0069",
+        "opcode": "0x1a",
+        "text": "const-string v7, \"clan://\"",
+        "units": 2
+      },
+      {
+        "offset": "006b",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v3, v7}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z",
+        "units": 3
+      },
+      {
+        "offset": "006e",
+        "opcode": "0x0a",
+        "text": "move-result v7",
+        "units": 1
+      },
+      {
+        "offset": "006f",
+        "opcode": "0x38",
+        "text": "if-eqz v7, :0072",
+        "units": 2
+      },
+      {
+        "offset": "0071",
+        "opcode": "0x28",
+        "text": "goto :007c",
+        "units": 1
+      },
+      {
+        "offset": "0072",
+        "opcode": "0x22",
+        "text": "new-instance v7, Ljava/lang/String;",
+        "units": 2
+      },
+      {
+        "offset": "0074",
+        "opcode": "0x71",
+        "text": "invoke-static {v3, v5}, Landroid/util/Base64;->decode(Ljava/lang/String;I)[B",
+        "units": 3
+      },
+      {
+        "offset": "0077",
+        "opcode": "0x0c",
+        "text": "move-result-object v9",
+        "units": 1
+      },
+      {
+        "offset": "0078",
+        "opcode": "0x70",
+        "text": "invoke-direct {v7, v9, v15}, Ljava/lang/String;-><init>([BLjava/lang/String;)V",
+        "units": 3
+      },
+      {
+        "offset": "007b",
+        "opcode": "0x28",
+        "text": "goto :007d",
+        "units": 1
+      },
+      {
+        "offset": "007c",
+        "opcode": "0x07",
+        "text": "move-object v7, v3",
+        "units": 1
+      },
+      {
+        "offset": "007d",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v7, v15}, Ljava/lang/String;->getBytes(Ljava/lang/String;)[B",
+        "units": 3
+      },
+      {
+        "offset": "0080",
+        "opcode": "0x0c",
+        "text": "move-result-object v7",
+        "units": 1
+      },
+      {
+        "offset": "0081",
+        "opcode": "0x71",
+        "text": "invoke-static {v7, v5}, Landroid/util/Base64;->encodeToString([BI)Ljava/lang/String;",
+        "units": 3
+      },
+      {
+        "offset": "0084",
+        "opcode": "0x0c",
+        "text": "move-result-object v5",
+        "units": 1
+      },
+      {
+        "offset": "0085",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v2, v3, v5}, Ljava/lang/String;->replace(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;",
+        "units": 3
+      },
+      {
+        "offset": "0088",
+        "opcode": "0x0c",
+        "text": "move-result-object v2",
+        "units": 1
+      },
+      {
+        "offset": "0089",
+        "opcode": "0x29",
+        "text": "goto/16 :020f",
+        "units": 2
+      },
+      {
+        "offset": "008b",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v0, v10}, Lcom/google/gson/JsonObject;->has(Ljava/lang/String;)Z",
+        "units": 3
+      },
+      {
+        "offset": "008e",
+        "opcode": "0x0a",
+        "text": "move-result v12",
+        "units": 1
+      },
+      {
+        "offset": "008f",
+        "opcode": "0x38",
+        "text": "if-eqz v12, :009e",
+        "units": 2
+      },
+      {
+        "offset": "0091",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v0, v10}, Lcom/google/gson/JsonObject;->get(Ljava/lang/String;)Lcom/google/gson/JsonElement;",
+        "units": 3
+      },
+      {
+        "offset": "0094",
+        "opcode": "0x0c",
+        "text": "move-result-object v10",
+        "units": 1
+      },
+      {
+        "offset": "0095",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v10}, Lcom/google/gson/JsonElement;->getAsString()Ljava/lang/String;",
+        "units": 3
+      },
+      {
+        "offset": "0098",
+        "opcode": "0x0c",
+        "text": "move-result-object v10",
+        "units": 1
+      },
+      {
+        "offset": "0099",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v10}, Ljava/lang/String;->trim()Ljava/lang/String;",
+        "units": 3
+      },
+      {
+        "offset": "009c",
+        "opcode": "0x0c",
+        "text": "move-result-object v10",
+        "units": 1
+      },
+      {
+        "offset": "009d",
+        "opcode": "0x28",
+        "text": "goto :009f",
+        "units": 1
+      },
+      {
+        "offset": "009e",
+        "opcode": "0x07",
+        "text": "move-object v10, v11",
+        "units": 1
+      },
+      {
+        "offset": "009f",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v0, v9}, Lcom/google/gson/JsonObject;->has(Ljava/lang/String;)Z",
+        "units": 3
+      },
+      {
+        "offset": "00a2",
+        "opcode": "0x0a",
+        "text": "move-result v12",
+        "units": 1
+      },
+      {
+        "offset": "00a3",
+        "opcode": "0x1a",
+        "text": "const-string v13, \"0\"",
+        "units": 2
+      },
+      {
+        "offset": "00a5",
+        "opcode": "0x1a",
+        "text": "const-string v4, \"3\"",
+        "units": 2
+      },
+      {
+        "offset": "00a7",
+        "opcode": "0x38",
+        "text": "if-eqz v12, :00b2",
+        "units": 2
+      },
+      {
+        "offset": "00a9",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v0, v9}, Lcom/google/gson/JsonObject;->get(Ljava/lang/String;)Lcom/google/gson/JsonElement;",
+        "units": 3
+      },
+      {
+        "offset": "00ac",
+        "opcode": "0x0c",
+        "text": "move-result-object v9",
+        "units": 1
+      },
+      {
+        "offset": "00ad",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v9}, Lcom/google/gson/JsonElement;->getAsString()Ljava/lang/String;",
+        "units": 3
+      },
+      {
+        "offset": "00b0",
+        "opcode": "0x0c",
+        "text": "move-result-object v9",
+        "units": 1
+      },
+      {
+        "offset": "00b1",
+        "opcode": "0x28",
+        "text": "goto :00bb",
+        "units": 1
+      },
+      {
+        "offset": "00b2",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v1, v10}, Landroidx/base/j0;->x(Ljava/lang/String;)Z",
+        "units": 3
+      },
+      {
+        "offset": "00b5",
+        "opcode": "0x0a",
+        "text": "move-result v9",
+        "units": 1
+      },
+      {
+        "offset": "00b6",
+        "opcode": "0x38",
+        "text": "if-eqz v9, :00ba",
+        "units": 2
+      },
+      {
+        "offset": "00b8",
+        "opcode": "0x07",
+        "text": "move-object v9, v4",
+        "units": 1
+      },
+      {
+        "offset": "00b9",
+        "opcode": "0x28",
+        "text": "goto :00bb",
+        "units": 1
+      },
+      {
+        "offset": "00ba",
+        "opcode": "0x07",
+        "text": "move-object v9, v13",
+        "units": 1
+      },
+      {
+        "offset": "00bb",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v9, v13}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z",
+        "units": 3
+      },
+      {
+        "offset": "00be",
+        "opcode": "0x0a",
+        "text": "move-result v12",
+        "units": 1
+      },
+      {
+        "offset": "00bf",
+        "opcode": "0x39",
+        "text": "if-nez v12, :00ce",
+        "units": 2
+      },
+      {
+        "offset": "00c1",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v9, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z",
+        "units": 3
+      },
+      {
+        "offset": "00c4",
+        "opcode": "0x0a",
+        "text": "move-result v12",
+        "units": 1
+      },
+      {
+        "offset": "00c5",
+        "opcode": "0x38",
+        "text": "if-eqz v12, :00c8",
+        "units": 2
+      },
+      {
+        "offset": "00c7",
+        "opcode": "0x28",
+        "text": "goto :00ce",
+        "units": 1
+      },
+      {
+        "offset": "00c8",
+        "opcode": "0x54",
+        "text": "iget-object v0, v1, Landroidx/base/j0;->d:Ljava/util/ArrayList;",
+        "units": 2
+      },
+      {
+        "offset": "00ca",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v0}, Ljava/util/ArrayList;->clear()V",
+        "units": 3
+      },
+      {
+        "offset": "00cd",
+        "opcode": "0x0e",
+        "text": "return-void",
+        "units": 1
+      },
+      {
+        "offset": "00ce",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v0, v7}, Lcom/google/gson/JsonObject;->has(Ljava/lang/String;)Z",
+        "units": 3
+      },
+      {
+        "offset": "00d1",
+        "opcode": "0x0a",
+        "text": "move-result v12",
+        "units": 1
+      },
+      {
+        "offset": "00d2",
+        "opcode": "0x38",
+        "text": "if-eqz v12, :00dd",
+        "units": 2
+      },
+      {
+        "offset": "00d4",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v0, v7}, Lcom/google/gson/JsonObject;->get(Ljava/lang/String;)Lcom/google/gson/JsonElement;",
+        "units": 3
+      },
+      {
+        "offset": "00d7",
+        "opcode": "0x0c",
+        "text": "move-result-object v7",
+        "units": 1
+      },
+      {
+        "offset": "00d8",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v7}, Lcom/google/gson/JsonElement;->getAsString()Ljava/lang/String;",
+        "units": 3
+      },
+      {
+        "offset": "00db",
+        "opcode": "0x0c",
+        "text": "move-result-object v7",
+        "units": 1
+      },
+      {
+        "offset": "00dc",
+        "opcode": "0x28",
+        "text": "goto :00de",
+        "units": 1
+      },
+      {
+        "offset": "00dd",
+        "opcode": "0x07",
+        "text": "move-object v7, v11",
+        "units": 1
+      },
+      {
+        "offset": "00de",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v7}, Ljava/lang/String;->isEmpty()Z",
+        "units": 3
+      },
+      {
+        "offset": "00e1",
+        "opcode": "0x0a",
+        "text": "move-result v12",
+        "units": 1
+      },
+      {
+        "offset": "00e2",
+        "opcode": "0x38",
+        "text": "if-eqz v12, :00e5",
+        "units": 2
+      },
+      {
+        "offset": "00e4",
+        "opcode": "0x07",
+        "text": "move-object v7, v10",
+        "units": 1
+      },
+      {
+        "offset": "00e5",
+        "opcode": "0x22",
+        "text": "new-instance v12, Ljava/lang/StringBuilder;",
+        "units": 2
+      },
+      {
+        "offset": "00e7",
+        "opcode": "0x70",
+        "text": "invoke-direct {v12}, Ljava/lang/StringBuilder;-><init>()V",
+        "units": 3
+      },
+      {
+        "offset": "00ea",
+        "opcode": "0x1a",
+        "text": "const-string v13, \"echo-liveurl\"",
+        "units": 2
+      },
+      {
+        "offset": "00ec",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v12, v13}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;",
+        "units": 3
+      },
+      {
+        "offset": "00ef",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v12, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;",
+        "units": 3
+      },
+      {
+        "offset": "00f2",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v12}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;",
+        "units": 3
+      },
+      {
+        "offset": "00f5",
+        "opcode": "0x0c",
+        "text": "move-result-object v12",
+        "units": 1
+      },
+      {
+        "offset": "00f6",
+        "opcode": "0x71",
+        "text": "invoke-static {v12}, Landroidx/base/xm;->W(Ljava/lang/String;)V",
+        "units": 3
+      },
+      {
+        "offset": "00f9",
+        "opcode": "0x1a",
+        "text": "const-string v12, \"http://127.0.0.1\"",
+        "units": 2
+      },
+      {
+        "offset": "00fb",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v7, v12}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z",
+        "units": 3
+      },
+      {
+        "offset": "00fe",
+        "opcode": "0x0a",
+        "text": "move-result v12",
+        "units": 1
+      },
+      {
+        "offset": "00ff",
+        "opcode": "0x39",
+        "text": "if-nez v12, :0121",
+        "units": 2
+      },
+      {
+        "offset": "0101",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v7, v14}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z",
+        "units": 3
+      },
+      {
+        "offset": "0104",
+        "opcode": "0x0a",
+        "text": "move-result v12",
+        "units": 1
+      },
+      {
+        "offset": "0105",
+        "opcode": "0x38",
+        "text": "if-eqz v12, :010f",
+        "units": 2
+      },
+      {
+        "offset": "0107",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v7, v15}, Ljava/lang/String;->getBytes(Ljava/lang/String;)[B",
+        "units": 3
+      },
+      {
+        "offset": "010a",
+        "opcode": "0x0c",
+        "text": "move-result-object v7",
+        "units": 1
+      },
+      {
+        "offset": "010b",
+        "opcode": "0x71",
+        "text": "invoke-static {v7, v5}, Landroid/util/Base64;->encodeToString([BI)Ljava/lang/String;",
+        "units": 3
+      },
+      {
+        "offset": "010e",
+        "opcode": "0x0c",
+        "text": "move-result-object v7",
+        "units": 1
+      },
+      {
+        "offset": "010f",
+        "opcode": "0x22",
+        "text": "new-instance v5, Ljava/lang/StringBuilder;",
+        "units": 2
+      },
+      {
+        "offset": "0111",
+        "opcode": "0x70",
+        "text": "invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V",
+        "units": 3
+      },
+      {
+        "offset": "0114",
+        "opcode": "0x1a",
+        "text": "const-string v12, \"http://127.0.0.1:9978/proxy?do=live&type=txt&ext=\"",
+        "units": 2
+      },
+      {
+        "offset": "0116",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v5, v12}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;",
+        "units": 3
+      },
+      {
+        "offset": "0119",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v5, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;",
+        "units": 3
+      },
+      {
+        "offset": "011c",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;",
+        "units": 3
+      },
+      {
+        "offset": "011f",
+        "opcode": "0x0c",
+        "text": "move-result-object v5",
+        "units": 1
+      },
+      {
+        "offset": "0120",
+        "opcode": "0x28",
+        "text": "goto :0122",
+        "units": 1
+      },
+      {
+        "offset": "0121",
+        "opcode": "0x07",
+        "text": "move-object v5, v7",
+        "units": 1
+      },
+      {
+        "offset": "0122",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v9, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z",
+        "units": 3
+      },
+      {
+        "offset": "0125",
+        "opcode": "0x0a",
+        "text": "move-result v4",
+        "units": 1
+      },
+      {
+        "offset": "0126",
+        "opcode": "0x38",
+        "text": "if-eqz v4, :020e",
+        "units": 2
+      },
+      {
+        "offset": "0128",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v0, v2}, Lcom/google/gson/JsonObject;->has(Ljava/lang/String;)Z",
+        "units": 3
+      },
+      {
+        "offset": "012b",
+        "opcode": "0x0a",
+        "text": "move-result v4",
+        "units": 1
+      },
+      {
+        "offset": "012c",
+        "opcode": "0x38",
+        "text": "if-eqz v4, :013b",
+        "units": 2
+      },
+      {
+        "offset": "012e",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v0, v2}, Lcom/google/gson/JsonObject;->get(Ljava/lang/String;)Lcom/google/gson/JsonElement;",
+        "units": 3
+      },
+      {
+        "offset": "0131",
+        "opcode": "0x0c",
+        "text": "move-result-object v2",
+        "units": 1
+      },
+      {
+        "offset": "0132",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v2}, Lcom/google/gson/JsonElement;->getAsString()Ljava/lang/String;",
+        "units": 3
+      },
+      {
+        "offset": "0135",
+        "opcode": "0x0c",
+        "text": "move-result-object v2",
+        "units": 1
+      },
+      {
+        "offset": "0136",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v2}, Ljava/lang/String;->trim()Ljava/lang/String;",
+        "units": 3
+      },
+      {
+        "offset": "0139",
+        "opcode": "0x0c",
+        "text": "move-result-object v2",
+        "units": 1
+      },
+      {
+        "offset": "013a",
+        "opcode": "0x28",
+        "text": "goto :013c",
+        "units": 1
+      },
+      {
+        "offset": "013b",
+        "opcode": "0x07",
+        "text": "move-object v2, v11",
+        "units": 1
+      },
+      {
+        "offset": "013c",
+        "opcode": "0x22",
+        "text": "new-instance v4, Ljava/lang/StringBuilder;",
+        "units": 2
+      },
+      {
+        "offset": "013e",
+        "opcode": "0x70",
+        "text": "invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V",
+        "units": 3
+      },
+      {
+        "offset": "0141",
+        "opcode": "0x1a",
+        "text": "const-string v7, \"echo-liveApi1\"",
+        "units": 2
+      },
+      {
+        "offset": "0143",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v4, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;",
+        "units": 3
+      },
+      {
+        "offset": "0146",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v4, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;",
+        "units": 3
+      },
+      {
+        "offset": "0149",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;",
+        "units": 3
+      },
+      {
+        "offset": "014c",
+        "opcode": "0x0c",
+        "text": "move-result-object v4",
+        "units": 1
+      },
+      {
+        "offset": "014d",
+        "opcode": "0x71",
+        "text": "invoke-static {v4}, Landroidx/base/xm;->W(Ljava/lang/String;)V",
+        "units": 3
+      },
+      {
+        "offset": "0150",
+        "opcode": "0x1a",
+        "text": "const-string v4, \".py\"",
+        "units": 2
+      },
+      {
+        "offset": "0152",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v10, v4}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z",
+        "units": 3
+      },
+      {
+        "offset": "0155",
+        "opcode": "0x0a",
+        "text": "move-result v4",
+        "units": 1
+      },
+      {
+        "offset": "0156",
+        "opcode": "0x38",
+        "text": "if-eqz v4, :0192",
+        "units": 2
+      },
+      {
+        "offset": "0158",
+        "opcode": "0x1a",
+        "text": "const-string v4, \"echo-pyLoader.getSpider\"",
+        "units": 2
+      },
+      {
+        "offset": "015a",
+        "opcode": "0x71",
+        "text": "invoke-static {v4}, Landroidx/base/xm;->W(Ljava/lang/String;)V",
+        "units": 3
+      },
+      {
+        "offset": "015d",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v0, v3}, Lcom/google/gson/JsonObject;->has(Ljava/lang/String;)Z",
+        "units": 3
+      },
+      {
+        "offset": "0160",
+        "opcode": "0x0a",
+        "text": "move-result v4",
+        "units": 1
+      },
+      {
+        "offset": "0161",
+        "opcode": "0x38",
+        "text": "if-eqz v4, :0180",
+        "units": 2
+      },
+      {
+        "offset": "0163",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v0, v3}, Lcom/google/gson/JsonObject;->get(Ljava/lang/String;)Lcom/google/gson/JsonElement;",
+        "units": 3
+      },
+      {
+        "offset": "0166",
+        "opcode": "0x0c",
+        "text": "move-result-object v4",
+        "units": 1
+      },
+      {
+        "offset": "0167",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v4}, Lcom/google/gson/JsonElement;->isJsonObject()Z",
+        "units": 3
+      },
+      {
+        "offset": "016a",
+        "opcode": "0x0a",
+        "text": "move-result v4",
+        "units": 1
+      },
+      {
+        "offset": "016b",
+        "opcode": "0x39",
+        "text": "if-nez v4, :0177",
+        "units": 2
+      },
+      {
+        "offset": "016d",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v0, v3}, Lcom/google/gson/JsonObject;->get(Ljava/lang/String;)Lcom/google/gson/JsonElement;",
+        "units": 3
+      },
+      {
+        "offset": "0170",
+        "opcode": "0x0c",
+        "text": "move-result-object v4",
+        "units": 1
+      },
+      {
+        "offset": "0171",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v4}, Lcom/google/gson/JsonElement;->isJsonArray()Z",
+        "units": 3
+      },
+      {
+        "offset": "0174",
+        "opcode": "0x0a",
+        "text": "move-result v4",
+        "units": 1
+      },
+      {
+        "offset": "0175",
+        "opcode": "0x38",
+        "text": "if-eqz v4, :0180",
+        "units": 2
+      },
+      {
+        "offset": "0177",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v0, v3}, Lcom/google/gson/JsonObject;->get(Ljava/lang/String;)Lcom/google/gson/JsonElement;",
+        "units": 3
+      },
+      {
+        "offset": "017a",
+        "opcode": "0x0c",
+        "text": "move-result-object v3",
+        "units": 1
+      },
+      {
+        "offset": "017b",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v3}, Lcom/google/gson/JsonElement;->toString()Ljava/lang/String;",
+        "units": 3
+      },
+      {
+        "offset": "017e",
+        "opcode": "0x0c",
+        "text": "move-result-object v3",
+        "units": 1
+      },
+      {
+        "offset": "017f",
+        "opcode": "0x28",
+        "text": "goto :0184",
+        "units": 1
+      },
+      {
+        "offset": "0180",
+        "opcode": "0x71",
+        "text": "invoke-static {v0, v3, v11}, Landroidx/base/lc;->e(Lcom/google/gson/JsonObject;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;",
+        "units": 3
+      },
+      {
+        "offset": "0183",
+        "opcode": "0x0c",
+        "text": "move-result-object v3",
+        "units": 1
+      },
+      {
+        "offset": "0184",
+        "opcode": "0x71",
+        "text": "invoke-static {v10}, Landroidx/base/ee;->A(Ljava/lang/String;)Ljava/lang/String;",
+        "units": 3
+      },
+      {
+        "offset": "0187",
+        "opcode": "0x0c",
+        "text": "move-result-object v4",
+        "units": 1
+      },
+      {
+        "offset": "0188",
+        "opcode": "0x5b",
+        "text": "iput-object v4, v1, Landroidx/base/j0;->k:Ljava/lang/String;",
+        "units": 2
+      },
+      {
+        "offset": "018a",
+        "opcode": "0x5b",
+        "text": "iput-object v10, v1, Landroidx/base/j0;->B:Ljava/lang/String;",
+        "units": 2
+      },
+      {
+        "offset": "018c",
+        "opcode": "0x54",
+        "text": "iget-object v7, v1, Landroidx/base/j0;->s:Lcom/github/catvod/crawler/pyLoader;",
+        "units": 2
+      },
+      {
+        "offset": "018e",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v7, v4, v10, v3}, Lcom/github/catvod/crawler/pyLoader;->getSpider(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Lcom/github/catvod/crawler/Spider;",
+        "units": 3
+      },
+      {
+        "offset": "0191",
+        "opcode": "0x28",
+        "text": "goto :01d1",
+        "units": 1
+      },
+      {
+        "offset": "0192",
+        "opcode": "0x1a",
+        "text": "const-string v4, \".js\"",
+        "units": 2
+      },
+      {
+        "offset": "0194",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v10, v4}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z",
+        "units": 3
+      },
+      {
+        "offset": "0197",
+        "opcode": "0x0a",
+        "text": "move-result v4",
+        "units": 1
+      },
+      {
+        "offset": "0198",
+        "opcode": "0x38",
+        "text": "if-eqz v4, :01d1",
+        "units": 2
+      },
+      {
+        "offset": "019a",
+        "opcode": "0x1a",
+        "text": "const-string v4, \"echo-jsLoader.getSpider\"",
+        "units": 2
+      },
+      {
+        "offset": "019c",
+        "opcode": "0x71",
+        "text": "invoke-static {v4}, Landroidx/base/xm;->W(Ljava/lang/String;)V",
+        "units": 3
+      },
+      {
+        "offset": "019f",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v0, v3}, Lcom/google/gson/JsonObject;->has(Ljava/lang/String;)Z",
+        "units": 3
+      },
+      {
+        "offset": "01a2",
+        "opcode": "0x0a",
+        "text": "move-result v4",
+        "units": 1
+      },
+      {
+        "offset": "01a3",
+        "opcode": "0x38",
+        "text": "if-eqz v4, :01c2",
+        "units": 2
+      },
+      {
+        "offset": "01a5",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v0, v3}, Lcom/google/gson/JsonObject;->get(Ljava/lang/String;)Lcom/google/gson/JsonElement;",
+        "units": 3
+      },
+      {
+        "offset": "01a8",
+        "opcode": "0x0c",
+        "text": "move-result-object v4",
+        "units": 1
+      },
+      {
+        "offset": "01a9",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v4}, Lcom/google/gson/JsonElement;->isJsonObject()Z",
+        "units": 3
+      },
+      {
+        "offset": "01ac",
+        "opcode": "0x0a",
+        "text": "move-result v4",
+        "units": 1
+      },
+      {
+        "offset": "01ad",
+        "opcode": "0x39",
+        "text": "if-nez v4, :01b9",
+        "units": 2
+      },
+      {
+        "offset": "01af",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v0, v3}, Lcom/google/gson/JsonObject;->get(Ljava/lang/String;)Lcom/google/gson/JsonElement;",
+        "units": 3
+      },
+      {
+        "offset": "01b2",
+        "opcode": "0x0c",
+        "text": "move-result-object v4",
+        "units": 1
+      },
+      {
+        "offset": "01b3",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v4}, Lcom/google/gson/JsonElement;->isJsonArray()Z",
+        "units": 3
+      },
+      {
+        "offset": "01b6",
+        "opcode": "0x0a",
+        "text": "move-result v4",
+        "units": 1
+      },
+      {
+        "offset": "01b7",
+        "opcode": "0x38",
+        "text": "if-eqz v4, :01c2",
+        "units": 2
+      },
+      {
+        "offset": "01b9",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v0, v3}, Lcom/google/gson/JsonObject;->get(Ljava/lang/String;)Lcom/google/gson/JsonElement;",
+        "units": 3
+      },
+      {
+        "offset": "01bc",
+        "opcode": "0x0c",
+        "text": "move-result-object v3",
+        "units": 1
+      },
+      {
+        "offset": "01bd",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v3}, Lcom/google/gson/JsonElement;->toString()Ljava/lang/String;",
+        "units": 3
+      },
+      {
+        "offset": "01c0",
+        "opcode": "0x0c",
+        "text": "move-result-object v3",
+        "units": 1
+      },
+      {
+        "offset": "01c1",
+        "opcode": "0x28",
+        "text": "goto :01c6",
+        "units": 1
+      },
+      {
+        "offset": "01c2",
+        "opcode": "0x71",
+        "text": "invoke-static {v0, v3, v11}, Landroidx/base/lc;->e(Lcom/google/gson/JsonObject;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;",
+        "units": 3
+      },
+      {
+        "offset": "01c5",
+        "opcode": "0x0c",
+        "text": "move-result-object v3",
+        "units": 1
+      },
+      {
+        "offset": "01c6",
+        "opcode": "0x5b",
+        "text": "iput-object v10, v1, Landroidx/base/j0;->B:Ljava/lang/String;",
+        "units": 2
+      },
+      {
+        "offset": "01c8",
+        "opcode": "0x54",
+        "text": "iget-object v4, v1, Landroidx/base/j0;->r:Lcom/github/catvod/crawler/JsLoader;",
+        "units": 2
+      },
+      {
+        "offset": "01ca",
+        "opcode": "0x71",
+        "text": "invoke-static {v10}, Landroidx/base/ee;->A(Ljava/lang/String;)Ljava/lang/String;",
+        "units": 3
+      },
+      {
+        "offset": "01cd",
+        "opcode": "0x0c",
+        "text": "move-result-object v7",
+        "units": 1
+      },
+      {
+        "offset": "01ce",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v4, v7, v10, v3, v2}, Lcom/github/catvod/crawler/JsLoader;->getSpider(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Lcom/github/catvod/crawler/Spider;",
+        "units": 3
+      },
+      {
+        "offset": "01d1",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v2}, Ljava/lang/String;->isEmpty()Z",
+        "units": 3
+      },
+      {
+        "offset": "01d4",
+        "opcode": "0x0a",
+        "text": "move-result v3",
+        "units": 1
+      },
+      {
+        "offset": "01d5",
+        "opcode": "0x39",
+        "text": "if-nez v3, :01ed",
+        "units": 2
+      },
+      {
+        "offset": "01d7",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v1, v10}, Landroidx/base/j0;->x(Ljava/lang/String;)Z",
+        "units": 3
+      },
+      {
+        "offset": "01da",
+        "opcode": "0x0a",
+        "text": "move-result v3",
+        "units": 1
+      },
+      {
+        "offset": "01db",
+        "opcode": "0x39",
+        "text": "if-nez v3, :01ed",
+        "units": 2
+      },
+      {
+        "offset": "01dd",
+        "opcode": "0x54",
+        "text": "iget-object v3, v1, Landroidx/base/j0;->q:Lcom/github/catvod/crawler/JarLoader;",
+        "units": 2
+      },
+      {
+        "offset": "01df",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v3, v2}, Lcom/github/catvod/crawler/JarLoader;->loadLiveJar(Ljava/lang/String;)V",
+        "units": 3
+      },
+      {
+        "offset": "01e2",
+        "opcode": "0x54",
+        "text": "iget-object v3, v1, Landroidx/base/j0;->B:Ljava/lang/String;",
+        "units": 2
+      },
+      {
+        "offset": "01e4",
+        "opcode": "0x71",
+        "text": "invoke-static {v3}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z",
+        "units": 3
+      },
+      {
+        "offset": "01e7",
+        "opcode": "0x0a",
+        "text": "move-result v3",
+        "units": 1
+      },
+      {
+        "offset": "01e8",
+        "opcode": "0x38",
+        "text": "if-eqz v3, :020e",
+        "units": 2
+      },
+      {
+        "offset": "01ea",
+        "opcode": "0x5b",
+        "text": "iput-object v2, v1, Landroidx/base/j0;->B:Ljava/lang/String;",
+        "units": 2
+      },
+      {
+        "offset": "01ec",
+        "opcode": "0x28",
+        "text": "goto :020e",
+        "units": 1
+      },
+      {
+        "offset": "01ed",
+        "opcode": "0x54",
+        "text": "iget-object v2, v1, Landroidx/base/j0;->z:Ljava/lang/String;",
+        "units": 2
+      },
+      {
+        "offset": "01ef",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v2}, Ljava/lang/String;->isEmpty()Z",
+        "units": 3
+      },
+      {
+        "offset": "01f2",
+        "opcode": "0x0a",
+        "text": "move-result v2",
+        "units": 1
+      },
+      {
+        "offset": "01f3",
+        "opcode": "0x39",
+        "text": "if-nez v2, :020e",
+        "units": 2
+      },
+      {
+        "offset": "01f5",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v1, v10}, Landroidx/base/j0;->x(Ljava/lang/String;)Z",
+        "units": 3
+      },
+      {
+        "offset": "01f8",
+        "opcode": "0x0a",
+        "text": "move-result v2",
+        "units": 1
+      },
+      {
+        "offset": "01f9",
+        "opcode": "0x39",
+        "text": "if-nez v2, :020e",
+        "units": 2
+      },
+      {
+        "offset": "01fb",
+        "opcode": "0x54",
+        "text": "iget-object v2, v1, Landroidx/base/j0;->q:Lcom/github/catvod/crawler/JarLoader;",
+        "units": 2
+      },
+      {
+        "offset": "01fd",
+        "opcode": "0x54",
+        "text": "iget-object v3, v1, Landroidx/base/j0;->z:Ljava/lang/String;",
+        "units": 2
+      },
+      {
+        "offset": "01ff",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v2, v3}, Lcom/github/catvod/crawler/JarLoader;->loadLiveJar(Ljava/lang/String;)V",
+        "units": 3
+      },
+      {
+        "offset": "0202",
+        "opcode": "0x54",
+        "text": "iget-object v2, v1, Landroidx/base/j0;->B:Ljava/lang/String;",
+        "units": 2
+      },
+      {
+        "offset": "0204",
+        "opcode": "0x71",
+        "text": "invoke-static {v2}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z",
+        "units": 3
+      },
+      {
+        "offset": "0207",
+        "opcode": "0x0a",
+        "text": "move-result v2",
+        "units": 1
+      },
+      {
+        "offset": "0208",
+        "opcode": "0x38",
+        "text": "if-eqz v2, :020e",
+        "units": 2
+      },
+      {
+        "offset": "020a",
+        "opcode": "0x54",
+        "text": "iget-object v2, v1, Landroidx/base/j0;->z:Ljava/lang/String;",
+        "units": 2
+      },
+      {
+        "offset": "020c",
+        "opcode": "0x5b",
+        "text": "iput-object v2, v1, Landroidx/base/j0;->B:Ljava/lang/String;",
+        "units": 2
+      },
+      {
+        "offset": "020e",
+        "opcode": "0x07",
+        "text": "move-object v2, v5",
+        "units": 1
+      },
+      {
+        "offset": "020f",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v0, v8}, Lcom/google/gson/JsonObject;->has(Ljava/lang/String;)Z",
+        "units": 3
+      },
+      {
+        "offset": "0212",
+        "opcode": "0x0a",
+        "text": "move-result v3",
+        "units": 1
+      },
+      {
+        "offset": "0213",
+        "opcode": "0x1a",
+        "text": "const-string v4, \"epg_url\"",
+        "units": 2
+      },
+      {
+        "offset": "0215",
+        "opcode": "0x38",
+        "text": "if-eqz v3, :0223",
+        "units": 2
+      },
+      {
+        "offset": "0217",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v0, v8}, Lcom/google/gson/JsonObject;->get(Ljava/lang/String;)Lcom/google/gson/JsonElement;",
+        "units": 3
+      },
+      {
+        "offset": "021a",
+        "opcode": "0x0c",
+        "text": "move-result-object v3",
+        "units": 1
+      },
+      {
+        "offset": "021b",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v3}, Lcom/google/gson/JsonElement;->getAsString()Ljava/lang/String;",
+        "units": 3
+      },
+      {
+        "offset": "021e",
+        "opcode": "0x0c",
+        "text": "move-result-object v3",
+        "units": 1
+      },
+      {
+        "offset": "021f",
+        "opcode": "0x71",
+        "text": "invoke-static {v4, v3}, Lcom/orhanobut/hawk/Hawk;->put(Ljava/lang/String;Ljava/lang/Object;)Z",
+        "units": 3
+      },
+      {
+        "offset": "0222",
+        "opcode": "0x28",
+        "text": "goto :0226",
+        "units": 1
+      },
+      {
+        "offset": "0223",
+        "opcode": "0x71",
+        "text": "invoke-static {v4, v11}, Lcom/orhanobut/hawk/Hawk;->put(Ljava/lang/String;Ljava/lang/Object;)Z",
+        "units": 3
+      },
+      {
+        "offset": "0226",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v0, v6}, Lcom/google/gson/JsonObject;->has(Ljava/lang/String;)Z",
+        "units": 3
+      },
+      {
+        "offset": "0229",
+        "opcode": "0x0a",
+        "text": "move-result v3",
+        "units": 1
+      },
+      {
+        "offset": "022a",
+        "opcode": "0x1a",
+        "text": "const-string v4, \"live_play_type\"",
+        "units": 2
+      },
+      {
+        "offset": "022c",
+        "opcode": "0x38",
+        "text": "if-eqz v3, :023c",
+        "units": 2
+      },
+      {
+        "offset": "022e",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v0, v6}, Lcom/google/gson/JsonObject;->get(Ljava/lang/String;)Lcom/google/gson/JsonElement;",
+        "units": 3
+      },
+      {
+        "offset": "0231",
+        "opcode": "0x0c",
+        "text": "move-result-object v3",
+        "units": 1
+      },
+      {
+        "offset": "0232",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v3}, Lcom/google/gson/JsonElement;->getAsString()Ljava/lang/String;",
+        "units": 3
+      },
+      {
+        "offset": "0235",
+        "opcode": "0x0c",
+        "text": "move-result-object v3",
+        "units": 1
+      },
+      {
+        "offset": "0236",
+        "opcode": "0x71",
+        "text": "invoke-static {v4, v3}, Lcom/orhanobut/hawk/Hawk;->put(Ljava/lang/String;Ljava/lang/Object;)Z",
+        "units": 3
+      },
+      {
+        "offset": "0239",
+        "opcode": "0x08",
+        "text": "move-object/from16 v3, v18",
+        "units": 2
+      },
+      {
+        "offset": "023b",
+        "opcode": "0x28",
+        "text": "goto :024d",
+        "units": 1
+      },
+      {
+        "offset": "023c",
+        "opcode": "0x1a",
+        "text": "const-string v3, \"play_type\"",
+        "units": 2
+      },
+      {
+        "offset": "023e",
+        "opcode": "0x12",
+        "text": "const/4 v5, 2",
+        "units": 1
+      },
+      {
+        "offset": "023f",
+        "opcode": "0x71",
+        "text": "invoke-static {v5}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;",
+        "units": 3
+      },
+      {
+        "offset": "0242",
+        "opcode": "0x0c",
+        "text": "move-result-object v5",
+        "units": 1
+      },
+      {
+        "offset": "0243",
+        "opcode": "0x71",
+        "text": "invoke-static {v3, v5}, Lcom/orhanobut/hawk/Hawk;->get(Ljava/lang/String;Ljava/lang/Object;)Ljava/lang/Object;",
+        "units": 3
+      },
+      {
+        "offset": "0246",
+        "opcode": "0x0c",
+        "text": "move-result-object v3",
+        "units": 1
+      },
+      {
+        "offset": "0247",
+        "opcode": "0x1f",
+        "text": "check-cast v3, Ljava/lang/Integer;",
+        "units": 2
+      },
+      {
+        "offset": "0249",
+        "opcode": "0x71",
+        "text": "invoke-static {v4, v3}, Lcom/orhanobut/hawk/Hawk;->put(Ljava/lang/String;Ljava/lang/Object;)Z",
+        "units": 3
+      },
+      {
+        "offset": "024c",
+        "opcode": "0x28",
+        "text": "goto :0239",
+        "units": 1
+      },
+      {
+        "offset": "024d",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v0, v3}, Lcom/google/gson/JsonObject;->has(Ljava/lang/String;)Z",
+        "units": 3
+      },
+      {
+        "offset": "0250",
+        "opcode": "0x0a",
+        "text": "move-result v4",
+        "units": 1
+      },
+      {
+        "offset": "0251",
+        "opcode": "0x38",
+        "text": "if-eqz v4, :0274",
+        "units": 2
+      },
+      {
+        "offset": "0253",
+        "opcode": "0x13",
+        "text": "const/16 v4, 0x1e",
+        "units": 2
+      },
+      {
+        "offset": "0255",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v0, v3}, Lcom/google/gson/JsonObject;->get(Ljava/lang/String;)Lcom/google/gson/JsonElement;",
+        "units": 3
+      },
+      {
+        "offset": "0258",
+        "opcode": "0x0c",
+        "text": "move-result-object v3",
+        "units": 1
+      },
+      {
+        "offset": "0259",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v3}, Lcom/google/gson/JsonElement;->getAsInt()I",
+        "units": 3
+      },
+      {
+        "offset": "025c",
+        "opcode": "0x0a",
+        "text": "move-result v3",
+        "units": 1
+      },
+      {
+        "offset": "025d",
+        "opcode": "0x71",
+        "text": "invoke-static {v4, v3}, Ljava/lang/Math;->min(II)I",
+        "units": 3
+      },
+      {
+        "offset": "0260",
+        "opcode": "0x0a",
+        "text": "move-result v3",
+        "units": 1
+      },
+      {
+        "offset": "0261",
+        "opcode": "0x12",
+        "text": "const/4 v4, 5",
+        "units": 1
+      },
+      {
+        "offset": "0262",
+        "opcode": "0x71",
+        "text": "invoke-static {v4, v3}, Ljava/lang/Math;->max(II)I",
+        "units": 3
+      },
+      {
+        "offset": "0265",
+        "opcode": "0x0a",
+        "text": "move-result v3",
+        "units": 1
+      },
+      {
+        "offset": "0266",
+        "opcode": "0x1a",
+        "text": "const-string v5, \"live_connect_timeout\"",
+        "units": 2
+      },
+      {
+        "offset": "0268",
+        "opcode": "0xd8",
+        "text": "add-int/lit8 v3, v3, 4",
+        "units": 2
+      },
+      {
+        "offset": "026a",
+        "opcode": "0xb3",
+        "text": "div-int/2addr v3, v4",
+        "units": 1
+      },
+      {
+        "offset": "026b",
+        "opcode": "0x12",
+        "text": "const/4 v4, -1",
+        "units": 1
+      },
+      {
+        "offset": "026c",
+        "opcode": "0xb0",
+        "text": "add-int/2addr v3, v4",
+        "units": 1
+      },
+      {
+        "offset": "026d",
+        "opcode": "0x71",
+        "text": "invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;",
+        "units": 3
+      },
+      {
+        "offset": "0270",
+        "opcode": "0x0c",
+        "text": "move-result-object v3",
+        "units": 1
+      },
+      {
+        "offset": "0271",
+        "opcode": "0x71",
+        "text": "invoke-static {v5, v3}, Lcom/orhanobut/hawk/Hawk;->put(Ljava/lang/String;Ljava/lang/Object;)Z",
+        "units": 3
+      },
+      {
+        "offset": "0274",
+        "opcode": "0x08",
+        "text": "move-object/from16 v3, v17",
+        "units": 2
+      },
+      {
+        "offset": "0276",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v0, v3}, Lcom/google/gson/JsonObject;->has(Ljava/lang/String;)Z",
+        "units": 3
+      },
+      {
+        "offset": "0279",
+        "opcode": "0x0a",
+        "text": "move-result v4",
+        "units": 1
+      },
+      {
+        "offset": "027a",
+        "opcode": "0x1a",
+        "text": "const-string v5, \"live_web_header\"",
+        "units": 2
+      },
+      {
+        "offset": "027c",
+        "opcode": "0x38",
+        "text": "if-eqz v4, :02b3",
+        "units": 2
+      },
+      {
+        "offset": "027e",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v0, v3}, Lcom/google/gson/JsonObject;->getAsJsonObject(Ljava/lang/String;)Lcom/google/gson/JsonObject;",
+        "units": 3
+      },
+      {
+        "offset": "0281",
+        "opcode": "0x0c",
+        "text": "move-result-object v0",
+        "units": 1
+      },
+      {
+        "offset": "0282",
+        "opcode": "0x22",
+        "text": "new-instance v3, Ljava/util/HashMap;",
+        "units": 2
+      },
+      {
+        "offset": "0284",
+        "opcode": "0x70",
+        "text": "invoke-direct {v3}, Ljava/util/HashMap;-><init>()V",
+        "units": 3
+      },
+      {
+        "offset": "0287",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v0}, Lcom/google/gson/JsonObject;->entrySet()Ljava/util/Set;",
+        "units": 3
+      },
+      {
+        "offset": "028a",
+        "opcode": "0x0c",
+        "text": "move-result-object v0",
+        "units": 1
+      },
+      {
+        "offset": "028b",
+        "opcode": "0x72",
+        "text": "invoke-interface {v0}, Ljava/util/Set;->iterator()Ljava/util/Iterator;",
+        "units": 3
+      },
+      {
+        "offset": "028e",
+        "opcode": "0x0c",
+        "text": "move-result-object v0",
+        "units": 1
+      },
+      {
+        "offset": "028f",
+        "opcode": "0x72",
+        "text": "invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z",
+        "units": 3
+      },
+      {
+        "offset": "0292",
+        "opcode": "0x0a",
+        "text": "move-result v4",
+        "units": 1
+      },
+      {
+        "offset": "0293",
+        "opcode": "0x38",
+        "text": "if-eqz v4, :02af",
+        "units": 2
+      },
+      {
+        "offset": "0295",
+        "opcode": "0x72",
+        "text": "invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;",
+        "units": 3
+      },
+      {
+        "offset": "0298",
+        "opcode": "0x0c",
+        "text": "move-result-object v4",
+        "units": 1
+      },
+      {
+        "offset": "0299",
+        "opcode": "0x1f",
+        "text": "check-cast v4, Ljava/util/Map$Entry;",
+        "units": 2
+      },
+      {
+        "offset": "029b",
+        "opcode": "0x72",
+        "text": "invoke-interface {v4}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;",
+        "units": 3
+      },
+      {
+        "offset": "029e",
+        "opcode": "0x0c",
+        "text": "move-result-object v6",
+        "units": 1
+      },
+      {
+        "offset": "029f",
+        "opcode": "0x1f",
+        "text": "check-cast v6, Ljava/lang/String;",
+        "units": 2
+      },
+      {
+        "offset": "02a1",
+        "opcode": "0x72",
+        "text": "invoke-interface {v4}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;",
+        "units": 3
+      },
+      {
+        "offset": "02a4",
+        "opcode": "0x0c",
+        "text": "move-result-object v4",
+        "units": 1
+      },
+      {
+        "offset": "02a5",
+        "opcode": "0x1f",
+        "text": "check-cast v4, Lcom/google/gson/JsonElement;",
+        "units": 2
+      },
+      {
+        "offset": "02a7",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v4}, Lcom/google/gson/JsonElement;->getAsString()Ljava/lang/String;",
+        "units": 3
+      },
+      {
+        "offset": "02aa",
+        "opcode": "0x0c",
+        "text": "move-result-object v4",
+        "units": 1
+      },
+      {
+        "offset": "02ab",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v3, v6, v4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;",
+        "units": 3
+      },
+      {
+        "offset": "02ae",
+        "opcode": "0x28",
+        "text": "goto :028f",
+        "units": 1
+      },
+      {
+        "offset": "02af",
+        "opcode": "0x71",
+        "text": "invoke-static {v5, v3}, Lcom/orhanobut/hawk/Hawk;->put(Ljava/lang/String;Ljava/lang/Object;)Z",
+        "units": 3
+      },
+      {
+        "offset": "02b2",
+        "opcode": "0x28",
+        "text": "goto :02d5",
+        "units": 1
+      },
+      {
+        "offset": "02b3",
+        "opcode": "0x08",
+        "text": "move-object/from16 v3, v16",
+        "units": 2
+      },
+      {
+        "offset": "02b5",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v0, v3}, Lcom/google/gson/JsonObject;->has(Ljava/lang/String;)Z",
+        "units": 3
+      },
+      {
+        "offset": "02b8",
+        "opcode": "0x0a",
+        "text": "move-result v4",
+        "units": 1
+      },
+      {
+        "offset": "02b9",
+        "opcode": "0x38",
+        "text": "if-eqz v4, :02d1",
+        "units": 2
+      },
+      {
+        "offset": "02bb",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v0, v3}, Lcom/google/gson/JsonObject;->get(Ljava/lang/String;)Lcom/google/gson/JsonElement;",
+        "units": 3
+      },
+      {
+        "offset": "02be",
+        "opcode": "0x0c",
+        "text": "move-result-object v0",
+        "units": 1
+      },
+      {
+        "offset": "02bf",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v0}, Lcom/google/gson/JsonElement;->getAsString()Ljava/lang/String;",
+        "units": 3
+      },
+      {
+        "offset": "02c2",
+        "opcode": "0x0c",
+        "text": "move-result-object v0",
+        "units": 1
+      },
+      {
+        "offset": "02c3",
+        "opcode": "0x22",
+        "text": "new-instance v3, Ljava/util/HashMap;",
+        "units": 2
+      },
+      {
+        "offset": "02c5",
+        "opcode": "0x70",
+        "text": "invoke-direct {v3}, Ljava/util/HashMap;-><init>()V",
+        "units": 3
+      },
+      {
+        "offset": "02c8",
+        "opcode": "0x1a",
+        "text": "const-string v4, \"User-Agent\"",
+        "units": 2
+      },
+      {
+        "offset": "02ca",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v3, v4, v0}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;",
+        "units": 3
+      },
+      {
+        "offset": "02cd",
+        "opcode": "0x71",
+        "text": "invoke-static {v5, v3}, Lcom/orhanobut/hawk/Hawk;->put(Ljava/lang/String;Ljava/lang/Object;)Z",
+        "units": 3
+      },
+      {
+        "offset": "02d0",
+        "opcode": "0x28",
+        "text": "goto :02d5",
+        "units": 1
+      },
+      {
+        "offset": "02d1",
+        "opcode": "0x12",
+        "text": "const/4 v0, 0",
+        "units": 1
+      },
+      {
+        "offset": "02d2",
+        "opcode": "0x71",
+        "text": "invoke-static {v5, v0}, Lcom/orhanobut/hawk/Hawk;->put(Ljava/lang/String;Ljava/lang/Object;)Z",
+        "units": 3
+      },
+      {
+        "offset": "02d5",
+        "opcode": "0x22",
+        "text": "new-instance v0, Landroidx/base/jt;",
+        "units": 2
+      },
+      {
+        "offset": "02d7",
+        "opcode": "0x70",
+        "text": "invoke-direct {v0}, Landroidx/base/jt;-><init>()V",
+        "units": 3
+      },
+      {
+        "offset": "02da",
+        "opcode": "0x5b",
+        "text": "iput-object v2, v0, Landroidx/base/jt;->b:Ljava/lang/String;",
+        "units": 2
+      },
+      {
+        "offset": "02dc",
+        "opcode": "0x54",
+        "text": "iget-object v2, v1, Landroidx/base/j0;->d:Ljava/util/ArrayList;",
+        "units": 2
+      },
+      {
+        "offset": "02de",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v2}, Ljava/util/ArrayList;->clear()V",
+        "units": 3
+      },
+      {
+        "offset": "02e1",
+        "opcode": "0x54",
+        "text": "iget-object v2, v1, Landroidx/base/j0;->d:Ljava/util/ArrayList;",
+        "units": 2
+      },
+      {
+        "offset": "02e3",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v2, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z",
+        "units": 3
+      },
+      {
+        "offset": "02e6",
+        "opcode": "0x28",
+        "text": "goto :02eb",
+        "units": 1
+      },
+      {
+        "offset": "02e7",
+        "opcode": "0x0d",
+        "text": "move-exception v0",
+        "units": 1
+      },
+      {
+        "offset": "02e8",
+        "opcode": "0x6e",
+        "text": "invoke-virtual {v0}, Ljava/lang/Throwable;->printStackTrace()V",
+        "units": 3
+      },
+      {
+        "offset": "02eb",
+        "opcode": "0x0e",
+        "text": "return-void",
+        "units": 1
+      }
+    ],
+    "instructions_total": 373,
+    "java_source": {
+      "status": "not_requested"
+    },
+    "listing": "0000: move-object/from16 v1, v19\n0002: move-object/from16 v0, v20\n0004: const-string v2, \"jar\"\n0006: const-string/jumbo v3, \"ua\"\n0009: const-string v4, \"header\"\n000b: const-string/jumbo v5, \"timeout\"\n000e: const-string v6, \"playerType\"\n0010: const-string/jumbo v7, \"url\"\n0013: const-string v8, \"epg\"\n0015: const-string/jumbo v9, \"type\"\n0018: const-string v10, \"api\"\n001a: const-string v11, \"\"\n001c: const-string v12, \"echo-loadLiveApi\"\n001e: invoke-static {v12}, Landroidx/base/xm;->W(Ljava/lang/String;)V\n0021: iget-object v12, v1, Landroidx/base/j0;->d:Ljava/util/ArrayList;\n0023: invoke-virtual {v12}, Ljava/util/ArrayList;->clear()V\n0026: iput-object v11, v1, Landroidx/base/j0;->B:Ljava/lang/String;\n0028: iput-object v11, v1, Landroidx/base/j0;->k:Ljava/lang/String;\n002a: invoke-virtual/range {v20 .. v20}, Lcom/google/gson/JsonElement;->toString()Ljava/lang/String;\n002d: move-result-object v12\n002e: const-string v13, \"proxy://\"\n0030: invoke-virtual {v12, v13}, Ljava/lang/String;->indexOf(Ljava/lang/String;)I\n0033: move-result v13\n0034: const-string v14, \"http\"\n0036: const-string v15, \"UTF-8\"\n0038: move-object/from16 v16, v3\n003a: const-string v3, \"ext\"\n003c: move-object/from16 v17, v4\n003e: const/4 v4, -1\n003f: move-object/from16 v18, v5\n0041: const/16 v5, 0xa\n0043: if-eq v13, v4, :008b\n0045: const-string v2, \"\\\"\"\n0047: invoke-virtual {v12, v2}, Ljava/lang/String;->lastIndexOf(Ljava/lang/String;)I\n004a: move-result v2\n004b: invoke-virtual {v12, v13, v2}, Ljava/lang/String;->substring(II)Ljava/lang/String;\n004e: move-result-object v2\n004f: invoke-static {v2}, Landroidx/base/lc;->b(Ljava/lang/String;)Ljava/lang/String;\n0052: move-result-object v2\n0053: invoke-static {v2}, Landroid/net/Uri;->parse(Ljava/lang/String;)Landroid/net/Uri;\n0056: move-result-object v7\n0057: invoke-virtual {v7, v3}, Landroid/net/Uri;->getQueryParameter(Ljava/lang/String;)Ljava/lang/String;\n005a: move-result-object v3\n005b: if-eqz v3, :020f\n005d: invoke-virtual {v3}, Ljava/lang/String;->isEmpty()Z\n0060: move-result v7\n0061: if-nez v7, :020f\n0063: invoke-virtual {v3, v14}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z\n0066: move-result v7\n0067: if-nez v7, :007c\n0069: const-string v7, \"clan://\"\n006b: invoke-virtual {v3, v7}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z\n006e: move-result v7\n006f: if-eqz v7, :0072\n0071: goto :007c\n0072: new-instance v7, Ljava/lang/String;\n0074: invoke-static {v3, v5}, Landroid/util/Base64;->decode(Ljava/lang/String;I)[B\n0077: move-result-object v9\n0078: invoke-direct {v7, v9, v15}, Ljava/lang/String;-><init>([BLjava/lang/String;)V\n007b: goto :007d\n007c: move-object v7, v3\n007d: invoke-virtual {v7, v15}, Ljava/lang/String;->getBytes(Ljava/lang/String;)[B\n0080: move-result-object v7\n0081: invoke-static {v7, v5}, Landroid/util/Base64;->encodeToString([BI)Ljava/lang/String;\n0084: move-result-object v5\n0085: invoke-virtual {v2, v3, v5}, Ljava/lang/String;->replace(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;\n0088: move-result-object v2\n0089: goto/16 :020f\n008b: invoke-virtual {v0, v10}, Lcom/google/gson/JsonObject;->has(Ljava/lang/String;)Z\n008e: move-result v12\n008f: if-eqz v12, :009e\n0091: invoke-virtual {v0, v10}, Lcom/google/gson/JsonObject;->get(Ljava/lang/String;)Lcom/google/gson/JsonElement;\n0094: move-result-object v10\n0095: invoke-virtual {v10}, Lcom/google/gson/JsonElement;->getAsString()Ljava/lang/String;\n0098: move-result-object v10\n0099: invoke-virtual {v10}, Ljava/lang/String;->trim()Ljava/lang/String;\n009c: move-result-object v10\n009d: goto :009f\n009e: move-object v10, v11\n009f: invoke-virtual {v0, v9}, Lcom/google/gson/JsonObject;->has(Ljava/lang/String;)Z\n00a2: move-result v12\n00a3: const-string v13, \"0\"\n00a5: const-string v4, \"3\"\n00a7: if-eqz v12, :00b2\n00a9: invoke-virtual {v0, v9}, Lcom/google/gson/JsonObject;->get(Ljava/lang/String;)Lcom/google/gson/JsonElement;\n00ac: move-result-object v9\n00ad: invoke-virtual {v9}, Lcom/google/gson/JsonElement;->getAsString()Ljava/lang/String;\n00b0: move-result-object v9\n00b1: goto :00bb\n00b2: invoke-virtual {v1, v10}, Landroidx/base/j0;->x(Ljava/lang/String;)Z\n00b5: move-result v9\n00b6: if-eqz v9, :00ba\n00b8: move-object v9, v4\n00b9: goto :00bb\n00ba: move-object v9, v13\n00bb: invoke-virtual {v9, v13}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z\n00be: move-result v12\n00bf: if-nez v12, :00ce\n00c1: invoke-virtual {v9, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z\n00c4: move-result v12\n00c5: if-eqz v12, :00c8\n00c7: goto :00ce\n00c8: iget-object v0, v1, Landroidx/base/j0;->d:Ljava/util/ArrayList;\n00ca: invoke-virtual {v0}, Ljava/util/ArrayList;->clear()V\n00cd: return-void\n00ce: invoke-virtual {v0, v7}, Lcom/google/gson/JsonObject;->has(Ljava/lang/String;)Z\n00d1: move-result v12\n00d2: if-eqz v12, :00dd\n00d4: invoke-virtual {v0, v7}, Lcom/google/gson/JsonObject;->get(Ljava/lang/String;)Lcom/google/gson/JsonElement;\n00d7: move-result-object v7\n00d8: invoke-virtual {v7}, Lcom/google/gson/JsonElement;->getAsString()Ljava/lang/String;\n00db: move-result-object v7\n00dc: goto :00de\n00dd: move-object v7, v11\n00de: invoke-virtual {v7}, Ljava/lang/String;->isEmpty()Z\n00e1: move-result v12\n00e2: if-eqz v12, :00e5\n00e4: move-object v7, v10\n00e5: new-instance v12, Ljava/lang/StringBuilder;\n00e7: invoke-direct {v12}, Ljava/lang/StringBuilder;-><init>()V\n00ea: const-string v13, \"echo-liveurl\"\n00ec: invoke-virtual {v12, v13}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;\n00ef: invoke-virtual {v12, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;\n00f2: invoke-virtual {v12}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;\n00f5: move-result-object v12\n00f6: invoke-static {v12}, Landroidx/base/xm;->W(Ljava/lang/String;)V\n00f9: const-string v12, \"http://127.0.0.1\"\n00fb: invoke-virtual {v7, v12}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z\n00fe: move-result v12\n00ff: if-nez v12, :0121\n0101: invoke-virtual {v7, v14}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z\n0104: move-result v12\n0105: if-eqz v12, :010f\n0107: invoke-virtual {v7, v15}, Ljava/lang/String;->getBytes(Ljava/lang/String;)[B\n010a: move-result-object v7\n010b: invoke-static {v7, v5}, Landroid/util/Base64;->encodeToString([BI)Ljava/lang/String;\n010e: move-result-object v7\n010f: new-instance v5, Ljava/lang/StringBuilder;\n0111: invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V\n0114: const-string v12, \"http://127.0.0.1:9978/proxy?do=live&type=txt&ext=\"\n0116: invoke-virtual {v5, v12}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;\n0119: invoke-virtual {v5, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;\n011c: invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;\n011f: move-result-object v5\n0120: goto :0122\n0121: move-object v5, v7\n0122: invoke-virtual {v9, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z\n0125: move-result v4\n0126: if-eqz v4, :020e\n0128: invoke-virtual {v0, v2}, Lcom/google/gson/JsonObject;->has(Ljava/lang/String;)Z\n012b: move-result v4\n012c: if-eqz v4, :013b\n012e: invoke-virtual {v0, v2}, Lcom/google/gson/JsonObject;->get(Ljava/lang/String;)Lcom/google/gson/JsonElement;\n0131: move-result-object v2\n0132: invoke-virtual {v2}, Lcom/google/gson/JsonElement;->getAsString()Ljava/lang/String;\n0135: move-result-object v2\n0136: invoke-virtual {v2}, Ljava/lang/String;->trim()Ljava/lang/String;\n0139: move-result-object v2\n013a: goto :013c\n013b: move-object v2, v11\n013c: new-instance v4, Ljava/lang/StringBuilder;\n013e: invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V\n0141: const-string v7, \"echo-liveApi1\"\n0143: invoke-virtual {v4, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;\n0146: invoke-virtual {v4, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;\n0149: invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;\n014c: move-result-object v4\n014d: invoke-static {v4}, Landroidx/base/xm;->W(Ljava/lang/String;)V\n0150: const-string v4, \".py\"\n0152: invoke-virtual {v10, v4}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z\n0155: move-result v4\n0156: if-eqz v4, :0192\n0158: const-string v4, \"echo-pyLoader.getSpider\"\n015a: invoke-static {v4}, Landroidx/base/xm;->W(Ljava/lang/String;)V\n015d: invoke-virtual {v0, v3}, Lcom/google/gson/JsonObject;->has(Ljava/lang/String;)Z\n0160: move-result v4\n0161: if-eqz v4, :0180\n0163: invoke-virtual {v0, v3}, Lcom/google/gson/JsonObject;->get(Ljava/lang/String;)Lcom/google/gson/JsonElement;\n0166: move-result-object v4\n0167: invoke-virtual {v4}, Lcom/google/gson/JsonElement;->isJsonObject()Z\n016a: move-result v4\n016b: if-nez v4, :0177\n016d: invoke-virtual {v0, v3}, Lcom/google/gson/JsonObject;->get(Ljava/lang/String;)Lcom/google/gson/JsonElement;\n0170: move-result-object v4\n0171: invoke-virtual {v4}, Lcom/google/gson/JsonElement;->isJsonArray()Z\n0174: move-result v4\n0175: if-eqz v4, :0180\n0177: invoke-virtual {v0, v3}, Lcom/google/gson/JsonObject;->get(Ljava/lang/String;)Lcom/google/gson/JsonElement;\n017a: move-result-object v3\n017b: invoke-virtual {v3}, Lcom/google/gson/JsonElement;->toString()Ljava/lang/String;\n017e: move-result-object v3\n017f: goto :0184\n0180: invoke-static {v0, v3, v11}, Landroidx/base/lc;->e(Lcom/google/gson/JsonObject;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;\n0183: move-result-object v3\n0184: invoke-static {v10}, Landroidx/base/ee;->A(Ljava/lang/String;)Ljava/lang/String;\n0187: move-result-object v4\n0188: iput-object v4, v1, Landroidx/base/j0;->k:Ljava/lang/String;\n018a: iput-object v10, v1, Landroidx/base/j0;->B:Ljava/lang/String;\n018c: iget-object v7, v1, Landroidx/base/j0;->s:Lcom/github/catvod/crawler/pyLoader;\n018e: invoke-virtual {v7, v4, v10, v3}, Lcom/github/catvod/crawler/pyLoader;->getSpider(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Lcom/github/catvod/crawler/Spider;\n0191: goto :01d1\n0192: const-string v4, \".js\"\n0194: invoke-virtual {v10, v4}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z\n0197: move-result v4\n0198: if-eqz v4, :01d1\n019a: const-string v4, \"echo-jsLoader.getSpider\"\n019c: invoke-static {v4}, Landroidx/base/xm;->W(Ljava/lang/String;)V\n019f: invoke-virtual {v0, v3}, Lcom/google/gson/JsonObject;->has(Ljava/lang/String;)Z\n01a2: move-result v4\n01a3: if-eqz v4, :01c2\n01a5: invoke-virtual {v0, v3}, Lcom/google/gson/JsonObject;->get(Ljava/lang/String;)Lcom/google/gson/JsonElement;\n01a8: move-result-object v4\n01a9: invoke-virtual {v4}, Lcom/google/gson/JsonElement;->isJsonObject()Z\n01ac: move-result v4\n01ad: if-nez v4, :01b9\n01af: invoke-virtual {v0, v3}, Lcom/google/gson/JsonObject;->get(Ljava/lang/String;)Lcom/google/gson/JsonElement;\n01b2: move-result-object v4\n01b3: invoke-virtual {v4}, Lcom/google/gson/JsonElement;->isJsonArray()Z\n01b6: move-result v4\n01b7: if-eqz v4, :01c2\n01b9: invoke-virtual {v0, v3}, Lcom/google/gson/JsonObject;->get(Ljava/lang/String;)Lcom/google/gson/JsonElement;\n01bc: move-result-object v3\n01bd: invoke-virtual {v3}, Lcom/google/gson/JsonElement;->toString()Ljava/lang/String;\n01c0: move-result-object v3\n01c1: goto :01c6\n01c2: invoke-static {v0, v3, v11}, Landroidx/base/lc;->e(Lcom/google/gson/JsonObject;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;\n01c5: move-result-object v3\n01c6: iput-object v10, v1, Landroidx/base/j0;->B:Ljava/lang/String;\n01c8: iget-object v4, v1, Landroidx/base/j0;->r:Lcom/github/catvod/crawler/JsLoader;\n01ca: invoke-static {v10}, Landroidx/base/ee;->A(Ljava/lang/String;)Ljava/lang/String;\n01cd: move-result-object v7\n01ce: invoke-virtual {v4, v7, v10, v3, v2}, Lcom/github/catvod/crawler/JsLoader;->getSpider(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Lcom/github/catvod/crawler/Spider;\n01d1: invoke-virtual {v2}, Ljava/lang/String;->isEmpty()Z\n01d4: move-result v3\n01d5: if-nez v3, :01ed\n01d7: invoke-virtual {v1, v10}, Landroidx/base/j0;->x(Ljava/lang/String;)Z\n01da: move-result v3\n01db: if-nez v3, :01ed\n01dd: iget-object v3, v1, Landroidx/base/j0;->q:Lcom/github/catvod/crawler/JarLoader;\n01df: invoke-virtual {v3, v2}, Lcom/github/catvod/crawler/JarLoader;->loadLiveJar(Ljava/lang/String;)V\n01e2: iget-object v3, v1, Landroidx/base/j0;->B:Ljava/lang/String;\n01e4: invoke-static {v3}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z\n01e7: move-result v3\n01e8: if-eqz v3, :020e\n01ea: iput-object v2, v1, Landroidx/base/j0;->B:Ljava/lang/String;\n01ec: goto :020e\n01ed: iget-object v2, v1, Landroidx/base/j0;->z:Ljava/lang/String;\n01ef: invoke-virtual {v2}, Ljava/lang/String;->isEmpty()Z\n01f2: move-result v2\n01f3: if-nez v2, :020e\n01f5: invoke-virtual {v1, v10}, Landroidx/base/j0;->x(Ljava/lang/String;)Z\n01f8: move-result v2\n01f9: if-nez v2, :020e\n01fb: iget-object v2, v1, Landroidx/base/j0;->q:Lcom/github/catvod/crawler/JarLoader;\n01fd: iget-object v3, v1, Landroidx/base/j0;->z:Ljava/lang/String;\n01ff: invoke-virtual {v2, v3}, Lcom/github/catvod/crawler/JarLoader;->loadLiveJar(Ljava/lang/String;)V\n0202: iget-object v2, v1, Landroidx/base/j0;->B:Ljava/lang/String;\n0204: invoke-static {v2}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z\n0207: move-result v2\n0208: if-eqz v2, :020e\n020a: iget-object v2, v1, Landroidx/base/j0;->z:Ljava/lang/String;\n020c: iput-object v2, v1, Landroidx/base/j0;->B:Ljava/lang/String;\n020e: move-object v2, v5\n020f: invoke-virtual {v0, v8}, Lcom/google/gson/JsonObject;->has(Ljava/lang/String;)Z\n0212: move-result v3\n0213: const-string v4, \"epg_url\"\n0215: if-eqz v3, :0223\n0217: invoke-virtual {v0, v8}, Lcom/google/gson/JsonObject;->get(Ljava/lang/String;)Lcom/google/gson/JsonElement;\n021a: move-result-object v3\n021b: invoke-virtual {v3}, Lcom/google/gson/JsonElement;->getAsString()Ljava/lang/String;\n021e: move-result-object v3\n021f: invoke-static {v4, v3}, Lcom/orhanobut/hawk/Hawk;->put(Ljava/lang/String;Ljava/lang/Object;)Z\n0222: goto :0226\n0223: invoke-static {v4, v11}, Lcom/orhanobut/hawk/Hawk;->put(Ljava/lang/String;Ljava/lang/Object;)Z\n0226: invoke-virtual {v0, v6}, Lcom/google/gson/JsonObject;->has(Ljava/lang/String;)Z\n0229: move-result v3\n022a: const-string v4, \"live_play_type\"\n022c: if-eqz v3, :023c\n022e: invoke-virtual {v0, v6}, Lcom/google/gson/JsonObject;->get(Ljava/lang/String;)Lcom/google/gson/JsonElement;\n0231: move-result-object v3\n0232: invoke-virtual {v3}, Lcom/google/gson/JsonElement;->getAsString()Ljava/lang/String;\n0235: move-result-object v3\n0236: invoke-static {v4, v3}, Lcom/orhanobut/hawk/Hawk;->put(Ljava/lang/String;Ljava/lang/Object;)Z\n0239: move-object/from16 v3, v18\n023b: goto :024d\n023c: const-string v3, \"play_type\"\n023e: const/4 v5, 2\n023f: invoke-static {v5}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;\n0242: move-result-object v5\n0243: invoke-static {v3, v5}, Lcom/orhanobut/hawk/Hawk;->get(Ljava/lang/String;Ljava/lang/Object;)Ljava/lang/Object;\n0246: move-result-object v3\n0247: check-cast v3, Ljava/lang/Integer;\n0249: invoke-static {v4, v3}, Lcom/orhanobut/hawk/Hawk;->put(Ljava/lang/String;Ljava/lang/Object;)Z\n024c: goto :0239\n024d: invoke-virtual {v0, v3}, Lcom/google/gson/JsonObject;->has(Ljava/lang/String;)Z\n0250: move-result v4\n0251: if-eqz v4, :0274\n0253: const/16 v4, 0x1e\n0255: invoke-virtual {v0, v3}, Lcom/google/gson/JsonObject;->get(Ljava/lang/String;)Lcom/google/gson/JsonElement;\n0258: move-result-object v3\n0259: invoke-virtual {v3}, Lcom/google/gson/JsonElement;->getAsInt()I\n025c: move-result v3\n025d: invoke-static {v4, v3}, Ljava/lang/Math;->min(II)I\n0260: move-result v3\n0261: const/4 v4, 5\n0262: invoke-static {v4, v3}, Ljava/lang/Math;->max(II)I\n0265: move-result v3\n0266: const-string v5, \"live_connect_timeout\"\n0268: add-int/lit8 v3, v3, 4\n026a: div-int/2addr v3, v4\n026b: const/4 v4, -1\n026c: add-int/2addr v3, v4\n026d: invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;\n0270: move-result-object v3\n0271: invoke-static {v5, v3}, Lcom/orhanobut/hawk/Hawk;->put(Ljava/lang/String;Ljava/lang/Object;)Z\n0274: move-object/from16 v3, v17\n0276: invoke-virtual {v0, v3}, Lcom/google/gson/JsonObject;->has(Ljava/lang/String;)Z\n0279: move-result v4\n027a: const-string v5, \"live_web_header\"\n027c: if-eqz v4, :02b3\n027e: invoke-virtual {v0, v3}, Lcom/google/gson/JsonObject;->getAsJsonObject(Ljava/lang/String;)Lcom/google/gson/JsonObject;\n0281: move-result-object v0\n0282: new-instance v3, Ljava/util/HashMap;\n0284: invoke-direct {v3}, Ljava/util/HashMap;-><init>()V\n0287: invoke-virtual {v0}, Lcom/google/gson/JsonObject;->entrySet()Ljava/util/Set;\n028a: move-result-object v0\n028b: invoke-interface {v0}, Ljava/util/Set;->iterator()Ljava/util/Iterator;\n028e: move-result-object v0\n028f: invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z\n0292: move-result v4\n0293: if-eqz v4, :02af\n0295: invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;\n0298: move-result-object v4\n0299: check-cast v4, Ljava/util/Map$Entry;\n029b: invoke-interface {v4}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;\n029e: move-result-object v6\n029f: check-cast v6, Ljava/lang/String;\n02a1: invoke-interface {v4}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;\n02a4: move-result-object v4\n02a5: check-cast v4, Lcom/google/gson/JsonElement;\n02a7: invoke-virtual {v4}, Lcom/google/gson/JsonElement;->getAsString()Ljava/lang/String;\n02aa: move-result-object v4\n02ab: invoke-virtual {v3, v6, v4}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;\n02ae: goto :028f\n02af: invoke-static {v5, v3}, Lcom/orhanobut/hawk/Hawk;->put(Ljava/lang/String;Ljava/lang/Object;)Z\n02b2: goto :02d5\n02b3: move-object/from16 v3, v16\n02b5: invoke-virtual {v0, v3}, Lcom/google/gson/JsonObject;->has(Ljava/lang/String;)Z\n02b8: move-result v4\n02b9: if-eqz v4, :02d1\n02bb: invoke-virtual {v0, v3}, Lcom/google/gson/JsonObject;->get(Ljava/lang/String;)Lcom/google/gson/JsonElement;\n02be: move-result-object v0\n02bf: invoke-virtual {v0}, Lcom/google/gson/JsonElement;->getAsString()Ljava/lang/String;\n02c2: move-result-object v0\n02c3: new-instance v3, Ljava/util/HashMap;\n02c5: invoke-direct {v3}, Ljava/util/HashMap;-><init>()V\n02c8: const-string v4, \"User-Agent\"\n02ca: invoke-virtual {v3, v4, v0}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;\n02cd: invoke-static {v5, v3}, Lcom/orhanobut/hawk/Hawk;->put(Ljava/lang/String;Ljava/lang/Object;)Z\n02d0: goto :02d5\n02d1: const/4 v0, 0\n02d2: invoke-static {v5, v0}, Lcom/orhanobut/hawk/Hawk;->put(Ljava/lang/String;Ljava/lang/Object;)Z\n02d5: new-instance v0, Landroidx/base/jt;\n02d7: invoke-direct {v0}, Landroidx/base/jt;-><init>()V\n02da: iput-object v2, v0, Landroidx/base/jt;->b:Ljava/lang/String;\n02dc: iget-object v2, v1, Landroidx/base/j0;->d:Ljava/util/ArrayList;\n02de: invoke-virtual {v2}, Ljava/util/ArrayList;->clear()V\n02e1: iget-object v2, v1, Landroidx/base/j0;->d:Ljava/util/ArrayList;\n02e3: invoke-virtual {v2, v0}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z\n02e6: goto :02eb\n02e7: move-exception v0\n02e8: invoke-virtual {v0}, Ljava/lang/Throwable;->printStackTrace()V\n02eb: return-void",
+    "method": "Landroidx/base/j0;->B(Lcom/google/gson/JsonObject;)V",
+    "outs": 5,
+    "overload_index": 0,
+    "overloads": [
+      "public final void B(com.google.gson.JsonObject)"
+    ],
+    "registers": 21,
+    "signature": "public final void B(com.google.gson.JsonObject)",
+    "tries": [
+      {
+        "end": 52,
+        "handlers": [
+          {
+            "address": 743,
+            "exception": null
+          }
+        ],
+        "start": 28
+      },
+      {
+        "end": 163,
+        "handlers": [
+          {
+            "address": 743,
+            "exception": null
+          }
+        ],
+        "start": 69
+      },
+      {
+        "end": 531,
+        "handlers": [
+          {
+            "address": 743,
+            "exception": null
+          }
+        ],
+        "start": 169
+      },
+      {
+        "end": 554,
+        "handlers": [
+          {
+            "address": 743,
+            "exception": null
+          }
+        ],
+        "start": 535
+      },
+      {
+        "end": 634,
+        "handlers": [
+          {
+            "address": 743,
+            "exception": null
+          }
+        ],
+        "start": 558
+      },
+      {
+        "end": 742,
+        "handlers": [
+          {
+            "address": 743,
+            "exception": null
+          }
+        ],
+        "start": 638
+      }
+    ]
+  },
+  "summary": "Landroidx/base/j0;->B(Lcom/google/gson/JsonObject;)V (classes.dex): 373 instructions, 6 try block(s).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [],
+  "coverage": {
+    "status": "complete",
+    "examined": 373,
+    "total": 373
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "D:\\PPT\\TV点播软件\\播放器\\TVBox_q215613905_20261111-1518-java64.apk"
+    },
+    {
+      "kind": "method",
+      "value": "Landroidx/base/j0;->B(Lcom/google/gson/JsonObject;)V"
+    }
+  ],
+  "links": []
+}

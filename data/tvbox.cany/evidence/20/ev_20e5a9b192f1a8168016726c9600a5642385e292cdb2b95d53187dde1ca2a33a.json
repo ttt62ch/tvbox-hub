@@ -1,0 +1,663 @@
+{
+  "id": "ev_20e5a9b192f1a8168016726c9600a5642385e292cdb2b95d53187dde1ca2a33a",
+  "subject": {
+    "kind": "apk",
+    "sha256": "c3aee40419fe9cef88dbac99aa7aff6e26503f8fb5e3dd1dd07e46e8e28b3c02",
+    "name": "TVBox_q215613905_20261111-1518-java64.apk"
+  },
+  "operation": "android_package_show",
+  "params": {
+    "include_manifest_xml": true,
+    "path": "D:\\PPT\\TV点播软件\\播放器\\TVBox_q215613905_20261111-1518-java64.apk"
+  },
+  "result": {
+    "assets": 12,
+    "dex": [
+      {
+        "bytes": 9482648,
+        "checksum_ok": true,
+        "classes": 8920,
+        "fields": 50727,
+        "methods": 65443,
+        "name": "classes.dex",
+        "sha256": "0affb3667cbc55cfdf475e41a8a7dda42a9e9ec2f732688556c19b75c075819c",
+        "strings": 69023,
+        "version": "035"
+      },
+      {
+        "bytes": 2934140,
+        "checksum_ok": true,
+        "classes": 2917,
+        "fields": 9551,
+        "methods": 22470,
+        "name": "classes2.dex",
+        "sha256": "89e34432b19d28a76a5a3588bfe12058be562dcfd92201d3a09506506369cca6",
+        "strings": 25149,
+        "version": "035"
+      }
+    ],
+    "entries": 1139,
+    "has_resources_arsc": true,
+    "manifest": {
+      "application": {
+        "allow_backup": true,
+        "debuggable": null,
+        "enabled": null,
+        "extract_native_libs": null,
+        "label": "@0x7f11002e",
+        "name": "com.github.tvbox.osc.base.App",
+        "network_security_config": "@0x7f140001",
+        "permission": null,
+        "test_only": null,
+        "uses_cleartext_traffic": true
+      },
+      "components": [
+        {
+          "authorities": null,
+          "enabled": null,
+          "exported": true,
+          "exported_attribute": true,
+          "intent_filters": [
+            {
+              "actions": [
+                "android.intent.action.MAIN"
+              ],
+              "categories": [
+                "android.intent.category.LAUNCHER",
+                "android.intent.category.LEANBACK_LAUNCHER"
+              ],
+              "data": []
+            }
+          ],
+          "kind": "activity",
+          "name": "com.github.tvbox.osc.ui.activity.HomeActivity",
+          "permission": null,
+          "read_permission": null,
+          "write_permission": null
+        },
+        {
+          "authorities": null,
+          "enabled": null,
+          "exported": false,
+          "exported_attribute": null,
+          "intent_filters": [],
+          "kind": "activity",
+          "name": "com.github.tvbox.osc.ui.activity.LivePlayActivity",
+          "permission": null,
+          "read_permission": null,
+          "write_permission": null
+        },
+        {
+          "authorities": null,
+          "enabled": null,
+          "exported": false,
+          "exported_attribute": null,
+          "intent_filters": [],
+          "kind": "activity",
+          "name": "com.github.tvbox.osc.ui.activity.DetailActivity",
+          "permission": null,
+          "read_permission": null,
+          "write_permission": null
+        },
+        {
+          "authorities": null,
+          "enabled": null,
+          "exported": false,
+          "exported_attribute": null,
+          "intent_filters": [],
+          "kind": "activity",
+          "name": "com.github.tvbox.osc.ui.activity.PushActivity",
+          "permission": null,
+          "read_permission": null,
+          "write_permission": null
+        },
+        {
+          "authorities": null,
+          "enabled": null,
+          "exported": false,
+          "exported_attribute": null,
+          "intent_filters": [],
+          "kind": "activity",
+          "name": "com.github.tvbox.osc.ui.activity.SearchActivity",
+          "permission": null,
+          "read_permission": null,
+          "write_permission": null
+        },
+        {
+          "authorities": null,
+          "enabled": null,
+          "exported": false,
+          "exported_attribute": null,
+          "intent_filters": [],
+          "kind": "activity",
+          "name": "com.github.tvbox.osc.ui.activity.FastSearchActivity",
+          "permission": null,
+          "read_permission": null,
+          "write_permission": null
+        },
+        {
+          "authorities": null,
+          "enabled": null,
+          "exported": false,
+          "exported_attribute": null,
+          "intent_filters": [],
+          "kind": "activity",
+          "name": "com.github.tvbox.osc.ui.activity.SettingActivity",
+          "permission": null,
+          "read_permission": null,
+          "write_permission": null
+        },
+        {
+          "authorities": null,
+          "enabled": null,
+          "exported": false,
+          "exported_attribute": null,
+          "intent_filters": [],
+          "kind": "activity",
+          "name": "com.github.tvbox.osc.ui.activity.HistoryActivity",
+          "permission": null,
+          "read_permission": null,
+          "write_permission": null
+        },
+        {
+          "authorities": null,
+          "enabled": null,
+          "exported": false,
+          "exported_attribute": null,
+          "intent_filters": [],
+          "kind": "activity",
+          "name": "com.github.tvbox.osc.ui.activity.CollectActivity",
+          "permission": null,
+          "read_permission": null,
+          "write_permission": null
+        },
+        {
+          "authorities": null,
+          "enabled": null,
+          "exported": false,
+          "exported_attribute": null,
+          "intent_filters": [],
+          "kind": "activity",
+          "name": "com.github.tvbox.osc.ui.activity.LocalFileActivity",
+          "permission": null,
+          "read_permission": null,
+          "write_permission": null
+        },
+        {
+          "authorities": null,
+          "enabled": null,
+          "exported": false,
+          "exported_attribute": null,
+          "intent_filters": [],
+          "kind": "activity",
+          "name": "com.github.tvbox.osc.ui.activity.TransferActivity",
+          "permission": null,
+          "read_permission": null,
+          "write_permission": null
+        },
+        {
+          "authorities": null,
+          "enabled": null,
+          "exported": false,
+          "exported_attribute": false,
+          "intent_filters": [],
+          "kind": "service",
+          "name": "com.github.tvbox.osc.dlna.DLNACastService",
+          "permission": null,
+          "read_permission": null,
+          "write_permission": null
+        },
+        {
+          "authorities": null,
+          "enabled": null,
+          "exported": false,
+          "exported_attribute": false,
+          "intent_filters": [],
+          "kind": "service",
+          "name": "com.github.tvbox.osc.player.MusicPlaybackService",
+          "permission": null,
+          "read_permission": null,
+          "write_permission": null
+        },
+        {
+          "authorities": null,
+          "enabled": null,
+          "exported": false,
+          "exported_attribute": false,
+          "intent_filters": [
+            {
+              "actions": [
+                "android.content.movie.search.Action"
+              ],
+              "categories": [],
+              "data": []
+            }
+          ],
+          "kind": "receiver",
+          "name": "com.github.tvbox.osc.receiver.SearchReceiver",
+          "permission": null,
+          "read_permission": null,
+          "write_permission": null
+        },
+        {
+          "authorities": null,
+          "enabled": null,
+          "exported": false,
+          "exported_attribute": false,
+          "intent_filters": [
+            {
+              "actions": [
+                "android.content.movie.push.Action"
+              ],
+              "categories": [],
+              "data": []
+            }
+          ],
+          "kind": "receiver",
+          "name": "com.github.tvbox.osc.receiver.PushReceiver",
+          "permission": null,
+          "read_permission": null,
+          "write_permission": null
+        },
+        {
+          "authorities": null,
+          "enabled": null,
+          "exported": false,
+          "exported_attribute": false,
+          "intent_filters": [
+            {
+              "actions": [
+                "android.content.movie.custom.web.Action"
+              ],
+              "categories": [],
+              "data": []
+            }
+          ],
+          "kind": "receiver",
+          "name": "com.github.tvbox.osc.receiver.CustomWebReceiver",
+          "permission": null,
+          "read_permission": null,
+          "write_permission": null
+        },
+        {
+          "authorities": "com.github.tvbox.osc.jun.fileprovider",
+          "enabled": null,
+          "exported": false,
+          "exported_attribute": false,
+          "intent_filters": [],
+          "kind": "provider",
+          "name": "androidx.core.content.FileProvider",
+          "permission": null,
+          "read_permission": null,
+          "write_permission": null
+        },
+        {
+          "authorities": "com.github.tvbox.osc.jun.com.squareup.picasso",
+          "enabled": null,
+          "exported": false,
+          "exported_attribute": false,
+          "intent_filters": [],
+          "kind": "provider",
+          "name": "com.squareup.picasso.PicassoProvider",
+          "permission": null,
+          "read_permission": null,
+          "write_permission": null
+        },
+        {
+          "authorities": null,
+          "enabled": null,
+          "exported": false,
+          "exported_attribute": false,
+          "intent_filters": [],
+          "kind": "service",
+          "name": "androidx.room.MultiInstanceInvalidationService",
+          "permission": null,
+          "read_permission": null,
+          "write_permission": null
+        },
+        {
+          "authorities": "com.github.tvbox.osc.jun.autosize-init-provider",
+          "enabled": null,
+          "exported": false,
+          "exported_attribute": false,
+          "intent_filters": [],
+          "kind": "provider",
+          "name": "me.jessyan.autosize.InitProvider",
+          "permission": null,
+          "read_permission": null,
+          "write_permission": null
+        },
+        {
+          "authorities": null,
+          "enabled": null,
+          "exported": false,
+          "exported_attribute": null,
+          "intent_filters": [],
+          "kind": "activity",
+          "name": "com.obsez.android.lib.filechooser.permissions.PermissionActivity",
+          "permission": null,
+          "read_permission": null,
+          "write_permission": null
+        },
+        {
+          "authorities": "com.github.tvbox.osc.jun.lifecycle-process",
+          "enabled": null,
+          "exported": false,
+          "exported_attribute": false,
+          "intent_filters": [],
+          "kind": "provider",
+          "name": "androidx.lifecycle.ProcessLifecycleOwnerInitializer",
+          "permission": null,
+          "read_permission": null,
+          "write_permission": null
+        }
+      ],
+      "declared_permissions": [],
+      "max_sdk": null,
+      "min_sdk": "21",
+      "package": "com.github.tvbox.osc.jun",
+      "target_sdk": "28",
+      "uses_features": [
+        "android.software.leanback",
+        "android.hardware.touchscreen"
+      ],
+      "uses_libraries": [],
+      "uses_permissions": [
+        "android.permission.INTERNET",
+        "android.permission.ACCESS_NETWORK_STATE",
+        "android.permission.ACCESS_WIFI_STATE",
+        "android.permission.CHANGE_WIFI_MULTICAST_STATE",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.REQUEST_INSTALL_PACKAGES",
+        "android.permission.FOREGROUND_SERVICE",
+        "android.permission.READ_PHONE_STATE",
+        "android.permission.WAKE_LOCK",
+        "android.permission.GET_TASKS",
+        "android.permission.MOUNT_UNMOUNT_FILESYSTEMS"
+      ],
+      "version_code": "1",
+      "version_name": "20261111-1518"
+    },
+    "manifest_xml": "<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<manifest xmlns:android=\"http://schemas.android.com/apk/res/android\" android:versionCode=\"1\" android:versionName=\"20261111-1518\" android:compileSdkVersion=\"33\" android:compileSdkVersionCodename=\"13\" package=\"com.github.tvbox.osc.jun\" platformBuildVersionCode=\"33\" platformBuildVersionName=\"13\">\n  <uses-sdk android:minSdkVersion=\"21\" android:targetSdkVersion=\"28\">\n  </uses-sdk>\n  <uses-feature android:name=\"android.software.leanback\" android:required=\"false\">\n  </uses-feature>\n  <uses-feature android:name=\"android.hardware.touchscreen\" android:required=\"false\">\n  </uses-feature>\n  <uses-permission android:name=\"android.permission.INTERNET\">\n  </uses-permission>\n  <uses-permission android:name=\"android.permission.ACCESS_NETWORK_STATE\">\n  </uses-permission>\n  <uses-permission android:name=\"android.permission.ACCESS_WIFI_STATE\">\n  </uses-permission>\n  <uses-permission android:name=\"android.permission.CHANGE_WIFI_MULTICAST_STATE\">\n  </uses-permission>\n  <uses-permission android:name=\"android.permission.READ_EXTERNAL_STORAGE\">\n  </uses-permission>\n  <uses-permission android:name=\"android.permission.WRITE_EXTERNAL_STORAGE\">\n  </uses-permission>\n  <uses-permission android:name=\"android.permission.ACCESS_FINE_LOCATION\">\n  </uses-permission>\n  <uses-permission android:name=\"android.permission.REQUEST_INSTALL_PACKAGES\">\n  </uses-permission>\n  <uses-permission android:name=\"android.permission.FOREGROUND_SERVICE\">\n  </uses-permission>\n  <uses-permission android:name=\"android.permission.READ_PHONE_STATE\">\n  </uses-permission>\n  <uses-permission android:name=\"android.permission.WAKE_LOCK\">\n  </uses-permission>\n  <uses-permission android:name=\"android.permission.GET_TASKS\">\n  </uses-permission>\n  <uses-permission android:name=\"android.permission.MOUNT_UNMOUNT_FILESYSTEMS\">\n  </uses-permission>\n  <application android:theme=\"@0x7f120006\" android:label=\"@0x7f11002e\" android:icon=\"@0x7f080052\" android:name=\"com.github.tvbox.osc.base.App\" android:configChanges=\"0x4a0\" android:allowBackup=\"true\" android:hardwareAccelerated=\"true\" android:largeHeap=\"true\" android:supportsRtl=\"true\" android:banner=\"@0x7f080050\" android:usesCleartextTraffic=\"true\" android:networkSecurityConfig=\"@0x7f140001\" android:appComponentFactory=\"androidx.core.app.CoreComponentFactory\">\n    <activity android:name=\"com.github.tvbox.osc.ui.activity.HomeActivity\" android:exported=\"true\" android:screenOrientation=\"6\">\n      <intent-filter>\n        <action android:name=\"android.intent.action.MAIN\">\n        </action>\n        <category android:name=\"android.intent.category.LAUNCHER\">\n        </category>\n        <category android:name=\"android.intent.category.LEANBACK_LAUNCHER\">\n        </category>\n      </intent-filter>\n    </activity>\n    <activity android:name=\"com.github.tvbox.osc.ui.activity.LivePlayActivity\" android:screenOrientation=\"6\">\n    </activity>\n    <activity android:name=\"com.github.tvbox.osc.ui.activity.DetailActivity\" android:screenOrientation=\"6\" android:configChanges=\"0x480\">\n    </activity>\n    <activity android:name=\"com.github.tvbox.osc.ui.activity.PushActivity\" android:screenOrientation=\"6\">\n    </activity>\n    <activity android:name=\"com.github.tvbox.osc.ui.activity.SearchActivity\" android:screenOrientation=\"6\" android:windowSoftInputMode=\"0x12\">\n    </activity>\n    <activity android:name=\"com.github.tvbox.osc.ui.activity.FastSearchActivity\" android:screenOrientation=\"6\">\n    </activity>\n    <activity android:name=\"com.github.tvbox.osc.ui.activity.SettingActivity\" android:screenOrientation=\"6\">\n    </activity>\n    <activity android:name=\"com.github.tvbox.osc.ui.activity.HistoryActivity\" android:screenOrientation=\"6\">\n    </activity>\n    <activity android:name=\"com.github.tvbox.osc.ui.activity.CollectActivity\" android:screenOrientation=\"6\">\n    </activity>\n    <activity android:name=\"com.github.tvbox.osc.ui.activity.LocalFileActivity\" android:screenOrientation=\"6\">\n    </activity>\n    <activity android:name=\"com.github.tvbox.osc.ui.activity.TransferActivity\" android:screenOrientation=\"6\">\n    </activity>\n    <service android:name=\"com.github.tvbox.osc.dlna.DLNACastService\" android:exported=\"false\">\n    </service>\n    <service android:name=\"com.github.tvbox.osc.player.MusicPlaybackService\" android:exported=\"false\" android:foregroundServiceType=\"0x2\">\n    </service>\n    <receiver android:name=\"com.github.tvbox.osc.receiver.SearchReceiver\" android:exported=\"false\">\n      <intent-filter>\n        <action android:name=\"android.content.movie.search.Action\">\n        </action>\n      </intent-filter>\n    </receiver>\n    <receiver android:name=\"com.github.tvbox.osc.receiver.PushReceiver\" android:exported=\"false\">\n      <intent-filter>\n        <action android:name=\"android.content.movie.push.Action\">\n        </action>\n      </intent-filter>\n    </receiver>\n    <receiver android:name=\"com.github.tvbox.osc.receiver.CustomWebReceiver\" android:exported=\"false\">\n      <intent-filter>\n        <action android:name=\"android.content.movie.custom.web.Action\">\n        </action>\n      </intent-filter>\n    </receiver>\n    <provider android:name=\"androidx.core.content.FileProvider\" android:exported=\"false\" android:authorities=\"com.github.tvbox.osc.jun.fileprovider\" android:grantUriPermissions=\"true\">\n      <meta-data android:name=\"android.support.FILE_PROVIDER_PATHS\" android:resource=\"@0x7f140000\">\n      </meta-data>\n    </provider>\n    <meta-data android:name=\"design_width_in_dp\" android:value=\"1280\">\n    </meta-data>\n    <meta-data android:name=\"design_height_in_dp\" android:value=\"720\">\n    </meta-data>\n    <meta-data android:name=\"xwalk_enable_download_mode\" android:value=\"enable\">\n    </meta-data>\n    <meta-data android:name=\"xwalk_verify\" android:value=\"disable\">\n    </meta-data>\n    <provider android:name=\"com.squareup.picasso.PicassoProvider\" android:exported=\"false\" android:authorities=\"com.github.tvbox.osc.jun.com.squareup.picasso\">\n    </provider>\n    <service android:name=\"androidx.room.MultiInstanceInvalidationService\" android:exported=\"false\" android:directBootAware=\"true\">\n    </service>\n    <provider android:name=\"me.jessyan.autosize.InitProvider\" android:exported=\"false\" android:multiprocess=\"true\" android:authorities=\"com.github.tvbox.osc.jun.autosize-init-provider\">\n    </provider>\n    <activity android:theme=\"@0x7f120147\" android:label=\"\" android:name=\"com.obsez.android.lib.filechooser.permissions.PermissionActivity\">\n    </activity>\n    <provider android:name=\"androidx.lifecycle.ProcessLifecycleOwnerInitializer\" android:exported=\"false\" android:multiprocess=\"true\" android:authorities=\"com.github.tvbox.osc.jun.lifecycle-process\">\n    </provider>\n  </application>\n</manifest>\n",
+    "max_sdk": null,
+    "min_sdk": "21",
+    "native_libraries": {
+      "arm64-v8a": [
+        {
+          "bytes": 267928,
+          "compression": "deflate",
+          "name": "libconceal.so"
+        },
+        {
+          "bytes": 4879176,
+          "compression": "deflate",
+          "name": "libcronet.101.0.4951.41.so"
+        },
+        {
+          "bytes": 1158920,
+          "compression": "deflate",
+          "name": "libffmpegJNI.so"
+        },
+        {
+          "bytes": 12585416,
+          "compression": "deflate",
+          "name": "libijkffmpeg.so"
+        },
+        {
+          "bytes": 481352,
+          "compression": "deflate",
+          "name": "libijksdl.so"
+        },
+        {
+          "bytes": 5288528,
+          "compression": "deflate",
+          "name": "libp2p.so"
+        },
+        {
+          "bytes": 422536,
+          "compression": "deflate",
+          "name": "libplayer.so"
+        },
+        {
+          "bytes": 1288336,
+          "compression": "deflate",
+          "name": "libquickjs-android-wrapper.so"
+        },
+        {
+          "bytes": 92072,
+          "compression": "deflate",
+          "name": "librtmp-jni.so"
+        },
+        {
+          "bytes": 837976,
+          "compression": "deflate",
+          "name": "libxl_stat.so"
+        },
+        {
+          "bytes": 5607344,
+          "compression": "deflate",
+          "name": "libxl_thunder_sdk.so"
+        }
+      ]
+    },
+    "package": "com.github.tvbox.osc.jun",
+    "res_files": 1032,
+    "signing": {
+      "schemes": [
+        "v1",
+        "v2",
+        "v3"
+      ],
+      "signing_block": {
+        "entries": [
+          {
+            "id": "0x7109871a",
+            "name": "signature scheme v2",
+            "size": 1561
+          },
+          {
+            "id": "0xf05368c0",
+            "name": "signature scheme v3",
+            "size": 1561
+          },
+          {
+            "id": "0x504b4453",
+            "name": "dependency info",
+            "size": 7593
+          },
+          {
+            "id": "0x42726577",
+            "name": "verity padding",
+            "size": 1493
+          }
+        ],
+        "offset": 20695402,
+        "signers": [
+          {
+            "certificates": [
+              {
+                "bytes": 903,
+                "issuer": "C=TVBoxOSC, ST=TVBoxOSC, L=TVBoxOSC, O=TVBoxOSC, OU=TVBoxOSC, CN=TVBoxOSC",
+                "not_after": "320621035308Z",
+                "not_before": "220624035308Z",
+                "notes": [],
+                "public_key_algorithm": "rsaEncryption",
+                "serial": "4d304996",
+                "sha256": "4b9421de6d46778f6280b180179413fa6973845f0a0132c00f6800c06464e051",
+                "signature_algorithm": "sha256WithRSAEncryption",
+                "subject": "C=TVBoxOSC, ST=TVBoxOSC, L=TVBoxOSC, O=TVBoxOSC, OU=TVBoxOSC, CN=TVBoxOSC",
+                "version": 3
+              }
+            ],
+            "digests": [
+              {
+                "algorithm": "0x0103",
+                "algorithm_name": "RSASSA-PKCS1-v1_5 with SHA2-256",
+                "digest": "a413e9c343ad11728e30040932c04f81fdce0619c18c493cdf71506b97999571"
+              }
+            ],
+            "max_sdk": null,
+            "min_sdk": null,
+            "public_key_bytes": 294,
+            "scheme": "v2",
+            "signature_algorithms": [
+              "RSASSA-PKCS1-v1_5 with SHA2-256 (0x0103)"
+            ],
+            "verification": {
+              "algorithm": "RSASSA-PKCS1-v1_5 with SHA2-256",
+              "certificate_sha256": "4b9421de6d46778f6280b180179413fa6973845f0a0132c00f6800c06464e051",
+              "digest_matches": true,
+              "max_sdk": null,
+              "min_sdk": null,
+              "notes": [
+                "the APK signer has incomplete required fields"
+              ],
+              "public_key_matches_certificate": true,
+              "scheme": "v2",
+              "signature_valid": {
+                "status": "valid"
+              },
+              "verified": false
+            }
+          },
+          {
+            "certificates": [
+              {
+                "bytes": 903,
+                "issuer": "C=TVBoxOSC, ST=TVBoxOSC, L=TVBoxOSC, O=TVBoxOSC, OU=TVBoxOSC, CN=TVBoxOSC",
+                "not_after": "320621035308Z",
+                "not_before": "220624035308Z",
+                "notes": [],
+                "public_key_algorithm": "rsaEncryption",
+                "serial": "4d304996",
+                "sha256": "4b9421de6d46778f6280b180179413fa6973845f0a0132c00f6800c06464e051",
+                "signature_algorithm": "sha256WithRSAEncryption",
+                "subject": "C=TVBoxOSC, ST=TVBoxOSC, L=TVBoxOSC, O=TVBoxOSC, OU=TVBoxOSC, CN=TVBoxOSC",
+                "version": 3
+              }
+            ],
+            "digests": [
+              {
+                "algorithm": "0x0103",
+                "algorithm_name": "RSASSA-PKCS1-v1_5 with SHA2-256",
+                "digest": "a413e9c343ad11728e30040932c04f81fdce0619c18c493cdf71506b97999571"
+              }
+            ],
+            "max_sdk": 2147483647,
+            "min_sdk": 24,
+            "public_key_bytes": 294,
+            "scheme": "v3",
+            "signature_algorithms": [
+              "RSASSA-PKCS1-v1_5 with SHA2-256 (0x0103)"
+            ],
+            "verification": {
+              "algorithm": "RSASSA-PKCS1-v1_5 with SHA2-256",
+              "certificate_sha256": "4b9421de6d46778f6280b180179413fa6973845f0a0132c00f6800c06464e051",
+              "digest_matches": true,
+              "max_sdk": 2147483647,
+              "min_sdk": 24,
+              "notes": [],
+              "public_key_matches_certificate": true,
+              "scheme": "v3",
+              "signature_valid": {
+                "status": "valid"
+              },
+              "verified": true
+            }
+          }
+        ],
+        "size": 12280
+      },
+      "v1": [
+        {
+          "bytes": 1388,
+          "certificates": [
+            {
+              "bytes": 903,
+              "issuer": "C=TVBoxOSC, ST=TVBoxOSC, L=TVBoxOSC, O=TVBoxOSC, OU=TVBoxOSC, CN=TVBoxOSC",
+              "not_after": "320621035308Z",
+              "not_before": "220624035308Z",
+              "notes": [],
+              "public_key_algorithm": "rsaEncryption",
+              "serial": "4d304996",
+              "sha256": "4b9421de6d46778f6280b180179413fa6973845f0a0132c00f6800c06464e051",
+              "signature_algorithm": "sha256WithRSAEncryption",
+              "subject": "C=TVBoxOSC, ST=TVBoxOSC, L=TVBoxOSC, O=TVBoxOSC, OU=TVBoxOSC, CN=TVBoxOSC",
+              "version": 3
+            }
+          ],
+          "file": "META-INF/CERT.RSA",
+          "integrity": {
+            "files_listed": 1136,
+            "files_matched": 1136,
+            "files_mismatched": 0,
+            "files_unchecked": 0,
+            "manifest_digest_matches": true,
+            "mismatched_names": [],
+            "notes": []
+          },
+          "pkcs7": {
+            "certificate_sha256": "4b9421de6d46778f6280b180179413fa6973845f0a0132c00f6800c06464e051",
+            "chain": {
+              "fully_linked": true,
+              "links": [
+                {
+                  "issuer": "C=TVBoxOSC, ST=TVBoxOSC, L=TVBoxOSC, O=TVBoxOSC, OU=TVBoxOSC, CN=TVBoxOSC",
+                  "self_signed": true,
+                  "sha256": "4b9421de6d46778f6280b180179413fa6973845f0a0132c00f6800c06464e051",
+                  "signature_verified": {
+                    "status": "valid"
+                  },
+                  "subject": "C=TVBoxOSC, ST=TVBoxOSC, L=TVBoxOSC, O=TVBoxOSC, OU=TVBoxOSC, CN=TVBoxOSC"
+                }
+              ],
+              "notes": [
+                "chain not verified to a trusted root: the top certificate is self-signed but not a bundled Apple root"
+              ],
+              "root_sha256": "4b9421de6d46778f6280b180179413fa6973845f0a0132c00f6800c06464e051",
+              "root_subject": "C=TVBoxOSC, ST=TVBoxOSC, L=TVBoxOSC, O=TVBoxOSC, OU=TVBoxOSC, CN=TVBoxOSC",
+              "trusted_root": null
+            },
+            "notes": [],
+            "signature_valid": {
+              "status": "valid"
+            },
+            "signer_subject": "C=TVBoxOSC, ST=TVBoxOSC, L=TVBoxOSC, O=TVBoxOSC, OU=TVBoxOSC, CN=TVBoxOSC"
+          },
+          "signature_file": "META-INF/CERT.SF"
+        }
+      ]
+    },
+    "target_sdk": "28",
+    "version_code": "1",
+    "version_name": "20261111-1518",
+    "warnings": []
+  },
+  "summary": "com.github.tvbox.osc.jun (TVBox_q215613905_20261111-1518-java64.apk, version 20261111-1518, SDK 21–28): 13 permissions, 22 components (1 exported), 2 DEX file(s), native code for arm64-v8a; signed with scheme v1, v2, v3 (cryptographically VERIFIED).",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "verification_scope",
+      "message": "Signatures ARE verified cryptographically here (v2/v3 signature over the signed data plus a recomputed APK content digest; v1 PKCS#7 over the .SF plus MANIFEST.MF per-file digests). NOT checked: certificate revocation, v3 key-rotation lineage/proof-of-rotation, rollback protection, source-stamp, and whether the signing certificate is one you trust (the certificate SHA-256 fingerprint is reported so you can compare it yourself)."
+    }
+  ],
+  "coverage": {
+    "status": "complete"
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "D:\\PPT\\TV点播软件\\播放器\\TVBox_q215613905_20261111-1518-java64.apk"
+    }
+  ],
+  "links": []
+}

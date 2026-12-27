@@ -1,0 +1,315 @@
+{
+  "id": "ev_5830985f446790557411ea04bb5b1b5104f9c70381efab299c68d78b060ed9a4",
+  "subject": {
+    "kind": "apk",
+    "sha256": "2d6712d1004b94816eaa27a0ba18417ddede897e963e7d3b20095f31c2914d25",
+    "name": "影视仓 6.2.8-电视版-64位.apk"
+  },
+  "operation": "android_classes_find",
+  "params": {
+    "limit": 25,
+    "offset": 0,
+    "path": "D:\\PPT\\TV点播软件\\播放器\\影视仓 6.2.8-电视版-64位.apk",
+    "query": "Site"
+  },
+  "result": {
+    "classes": [
+      {
+        "access": [],
+        "descriptor": "Landroidx/datastore/preferences/protobuf/ManifestSchemaFactory$CompositeMessageInfoFactory;",
+        "dex": "classes2.dex",
+        "fields": 1,
+        "methods": 3,
+        "name": "androidx.datastore.preferences.protobuf.ManifestSchemaFactory$CompositeMessageInfoFactory",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [
+          "public",
+          "final"
+        ],
+        "descriptor": "Landroidx/lifecycle/CompositeGeneratedAdaptersObserver;",
+        "dex": "classes2.dex",
+        "fields": 1,
+        "methods": 2,
+        "name": "androidx.lifecycle.CompositeGeneratedAdaptersObserver",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [
+          "public",
+          "abstract"
+        ],
+        "descriptor": "Landroidx/media3/exoplayer/source/CompositeMediaSource;",
+        "dex": "classes2.dex",
+        "fields": 3,
+        "methods": 16,
+        "name": "androidx.media3.exoplayer.source.CompositeMediaSource",
+        "superclass": "androidx.media3.exoplayer.source.BaseMediaSource"
+      },
+      {
+        "access": [
+          "final"
+        ],
+        "descriptor": "Landroidx/media3/exoplayer/source/CompositeMediaSource$ForwardingEventListener;",
+        "dex": "classes2.dex",
+        "fields": 4,
+        "methods": 16,
+        "name": "androidx.media3.exoplayer.source.CompositeMediaSource$ForwardingEventListener",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [
+          "final"
+        ],
+        "descriptor": "Landroidx/media3/exoplayer/source/CompositeMediaSource$MediaSourceAndListener;",
+        "dex": "classes2.dex",
+        "fields": 3,
+        "methods": 1,
+        "name": "androidx.media3.exoplayer.source.CompositeMediaSource$MediaSourceAndListener",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [
+          "public",
+          "final"
+        ],
+        "descriptor": "Landroidx/media3/exoplayer/source/CompositeSequenceableLoader;",
+        "dex": "classes2.dex",
+        "fields": 2,
+        "methods": 7,
+        "name": "androidx.media3.exoplayer.source.CompositeSequenceableLoader",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [
+          "final"
+        ],
+        "descriptor": "Landroidx/media3/exoplayer/source/CompositeSequenceableLoader$SequenceableLoaderWithTrackTypes;",
+        "dex": "classes2.dex",
+        "fields": 2,
+        "methods": 7,
+        "name": "androidx.media3.exoplayer.source.CompositeSequenceableLoader$SequenceableLoaderWithTrackTypes",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [
+          "public",
+          "interface",
+          "abstract"
+        ],
+        "descriptor": "Landroidx/media3/exoplayer/source/CompositeSequenceableLoaderFactory;",
+        "dex": "classes2.dex",
+        "fields": 0,
+        "methods": 3,
+        "name": "androidx.media3.exoplayer.source.CompositeSequenceableLoaderFactory",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [
+          "public",
+          "final"
+        ],
+        "descriptor": "Landroidx/media3/exoplayer/source/DefaultCompositeSequenceableLoaderFactory;",
+        "dex": "classes2.dex",
+        "fields": 0,
+        "methods": 4,
+        "name": "androidx.media3.exoplayer.source.DefaultCompositeSequenceableLoaderFactory",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [
+          "final"
+        ],
+        "descriptor": "Landroidx/viewpager2/widget/CompositeOnPageChangeCallback;",
+        "dex": "classes3.dex",
+        "fields": 1,
+        "methods": 7,
+        "name": "androidx.viewpager2.widget.CompositeOnPageChangeCallback",
+        "superclass": "androidx.viewpager2.widget.ViewPager2$OnPageChangeCallback"
+      },
+      {
+        "access": [
+          "public",
+          "final"
+        ],
+        "descriptor": "Landroidx/viewpager2/widget/CompositePageTransformer;",
+        "dex": "classes3.dex",
+        "fields": 1,
+        "methods": 4,
+        "name": "androidx.viewpager2.widget.CompositePageTransformer",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [
+          "public",
+          "final"
+        ],
+        "descriptor": "Lcom/google/android/material/datepicker/CompositeDateValidator;",
+        "dex": "classes3.dex",
+        "fields": 7,
+        "methods": 12,
+        "name": "com.google.android.material.datepicker.CompositeDateValidator",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [],
+        "descriptor": "Lcom/google/android/material/datepicker/CompositeDateValidator$1;",
+        "dex": "classes3.dex",
+        "fields": 0,
+        "methods": 3,
+        "name": "com.google.android.material.datepicker.CompositeDateValidator$1",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [],
+        "descriptor": "Lcom/google/android/material/datepicker/CompositeDateValidator$2;",
+        "dex": "classes3.dex",
+        "fields": 0,
+        "methods": 3,
+        "name": "com.google.android.material.datepicker.CompositeDateValidator$2",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [],
+        "descriptor": "Lcom/google/android/material/datepicker/CompositeDateValidator$3;",
+        "dex": "classes3.dex",
+        "fields": 0,
+        "methods": 5,
+        "name": "com.google.android.material.datepicker.CompositeDateValidator$3",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [
+          "interface",
+          "abstract"
+        ],
+        "descriptor": "Lcom/google/android/material/datepicker/CompositeDateValidator$Operator;",
+        "dex": "classes3.dex",
+        "fields": 0,
+        "methods": 2,
+        "name": "com.google.android.material.datepicker.CompositeDateValidator$Operator",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [
+          "public"
+        ],
+        "descriptor": "Lcom/thoughtworks/xstream/core/util/CompositeClassLoader;",
+        "dex": "classes4.dex",
+        "fields": 4,
+        "methods": 7,
+        "name": "com.thoughtworks.xstream.core.util.CompositeClassLoader",
+        "superclass": "java.lang.ClassLoader"
+      },
+      {
+        "access": [],
+        "descriptor": "Lcom/thoughtworks/xstream/core/util/CompositeClassLoader$1;",
+        "dex": "classes4.dex",
+        "fields": 1,
+        "methods": 3,
+        "name": "com.thoughtworks.xstream.core.util.CompositeClassLoader$1",
+        "superclass": "java.util.ArrayList"
+      },
+      {
+        "access": [
+          "public"
+        ],
+        "descriptor": "Lcom/thoughtworks/xstream/persistence/AbstractFilePersistenceStrategy$XmlMapEntriesIterator;",
+        "dex": "classes4.dex",
+        "fields": 4,
+        "methods": 8,
+        "name": "com.thoughtworks.xstream.persistence.AbstractFilePersistenceStrategy$XmlMapEntriesIterator",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [],
+        "descriptor": "Lcom/thoughtworks/xstream/persistence/AbstractFilePersistenceStrategy$XmlMapEntriesIterator$1;",
+        "dex": "classes4.dex",
+        "fields": 3,
+        "methods": 5,
+        "name": "com.thoughtworks.xstream.persistence.AbstractFilePersistenceStrategy$XmlMapEntriesIterator$1",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [],
+        "descriptor": "Lorg/simpleframework/xml/core/Composite;",
+        "dex": "classes4.dex",
+        "fields": 6,
+        "methods": 51,
+        "name": "org.simpleframework.xml.core.Composite",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [
+          "synthetic"
+        ],
+        "descriptor": "Lorg/simpleframework/xml/core/Composite$1;",
+        "dex": "classes4.dex",
+        "fields": 0,
+        "methods": 0,
+        "name": "org.simpleframework.xml.core.Composite$1",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [],
+        "descriptor": "Lorg/simpleframework/xml/core/Composite$Builder;",
+        "dex": "classes4.dex",
+        "fields": 4,
+        "methods": 2,
+        "name": "org.simpleframework.xml.core.Composite$Builder",
+        "superclass": "java.lang.Object"
+      },
+      {
+        "access": [],
+        "descriptor": "Lorg/simpleframework/xml/core/Composite$Injector;",
+        "dex": "classes4.dex",
+        "fields": 1,
+        "methods": 4,
+        "name": "org.simpleframework.xml.core.Composite$Injector",
+        "superclass": "org.simpleframework.xml.core.Composite$Builder"
+      },
+      {
+        "access": [],
+        "descriptor": "Lorg/simpleframework/xml/core/CompositeArray;",
+        "dex": "classes4.dex",
+        "fields": 5,
+        "methods": 7,
+        "name": "org.simpleframework.xml.core.CompositeArray",
+        "superclass": "java.lang.Object"
+      }
+    ],
+    "classes_total": 17871,
+    "dex_files": [
+      "classes.dex",
+      "classes2.dex",
+      "classes3.dex",
+      "classes4.dex"
+    ],
+    "matches": 34,
+    "query": "Site"
+  },
+  "summary": "34 of 17871 classes match \"Site\" in 4 DEX file(s); showing 25.",
+  "confidence": "observed",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [],
+  "coverage": {
+    "status": "partial",
+    "examined": 25,
+    "total": 34,
+    "next_offset": 25
+  },
+  "locations": [
+    {
+      "kind": "path",
+      "value": "D:\\PPT\\TV点播软件\\播放器\\影视仓 6.2.8-电视版-64位.apk"
+    }
+  ],
+  "links": []
+}

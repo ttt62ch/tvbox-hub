@@ -1,0 +1,138 @@
+{
+  "id": "ev_5f064297d815f3019ef0208c6dbb799c5fd0d90d91e758c267b2f35f7efe77fd",
+  "subject": {
+    "kind": "elf",
+    "sha256": "945931186a86cdecb6d38ceadaabd2e03fb18d7e84a2bf2810af343528f46ef3",
+    "name": "libnc.so"
+  },
+  "operation": "core_overview_show",
+  "params": {},
+  "result": {
+    "architecture": "arm64",
+    "bits": 64,
+    "counts": {
+      "basic_blocks": 53835,
+      "cross_references": 76064,
+      "exports": 4985,
+      "functions": 355,
+      "functions_with_generated_names": 42,
+      "imports": 98,
+      "instructions": 451806,
+      "jump_tables": 0,
+      "strings": 10033,
+      "symbols": 7539
+    },
+    "discovered_by": {
+      "call": 32,
+      "code_pointer": 10,
+      "stub": 78,
+      "symbol": 235
+    },
+    "endianness": "little",
+    "entry_point": null,
+    "file": "libnc.so",
+    "format": "elf",
+    "image_base": "0x0",
+    "info": {
+      "compiler": "Linker: LLD 14.0.7; Android (9352603, based on r450784d1) clang version 14.0.7 (https://android.googlesource.com/toolchain/llvm-project 4c603efb0cca074e9238af8b4106c30add4418f6); clang version 14.0.6 (https://github.com/bluesadi/Pluto.git 64dcc49948f03cfa49876fd6f9823977fe50ebba)",
+      "soname": "libnc.so"
+    },
+    "kind": "shared-library",
+    "libraries": [
+      "liblog.so",
+      "libandroid.so",
+      "libdl.so",
+      "libz.so",
+      "libc++_shared.so",
+      "libm.so",
+      "libc.so"
+    ],
+    "mitigations": {
+      "canary": false,
+      "code_signature": null,
+      "control_flow_guard": null,
+      "encrypted": null,
+      "fortify": false,
+      "high_entropy_va": null,
+      "no_seh": null,
+      "nx": true,
+      "pie": false,
+      "relro": "full",
+      "stripped": false
+    },
+    "section_count": 27,
+    "segments": [
+      {
+        "end": "0x64d04",
+        "name": "LOAD0",
+        "perms": "r--",
+        "size": 412932,
+        "start": "0x0"
+      },
+      {
+        "end": "0x205bc0",
+        "name": "LOAD1",
+        "perms": "r-x",
+        "size": 1703612,
+        "start": "0x65d04"
+      },
+      {
+        "end": "0x2100c0",
+        "name": "LOAD2",
+        "perms": "rw-",
+        "size": 38144,
+        "start": "0x206bc0"
+      },
+      {
+        "end": "0x216838",
+        "name": "LOAD3",
+        "perms": "rw-",
+        "size": 22392,
+        "start": "0x2110c0"
+      }
+    ],
+    "toolchain_hints": [
+      {
+        "category": "framework",
+        "evidence": "exports JNI entry points",
+        "id": "jni",
+        "label": "Java native library (JNI)",
+        "strength": "strong"
+      },
+      {
+        "category": "compiler",
+        "evidence": ".comment: Linker: LLD 14.0.7; Android (9352603, based on r450784d1) clang version 14.0.7 (https://android.googlesource.com/toolchain/llvm-project 4c603efb0cca074e9238af8b4106c30add4418f6); clang version 14.0.6 (https://github.com/bluesadi/Pluto.git 64dcc49948f03cfa49876fd6f9823977fe50ebba)",
+        "id": "compiler",
+        "label": "Clang/LLVM",
+        "strength": "strong"
+      }
+    ],
+    "warnings": []
+  },
+  "summary": "ELF (Linux, Android, BSD) shared-library for arm64 with 355 functions, 10033 strings, 98 imports from 7 libraries.",
+  "confidence": "derived",
+  "authority": "original-files",
+  "environment": {
+    "clean_room": false,
+    "engine": "builtin",
+    "engine_version": "0.7.0",
+    "host": "windows-x86_64"
+  },
+  "limitations": [
+    {
+      "code": "indirect_jumps_unresolved",
+      "message": "17 indirect jumps could not be resolved; code they reach may be missing"
+    },
+    {
+      "code": "static_analysis_only",
+      "message": "functions reached only through computed pointers or at run time may be missing; absence is not proof"
+    }
+  ],
+  "coverage": {
+    "status": "complete",
+    "examined": 1,
+    "total": 1
+  },
+  "locations": [],
+  "links": []
+}
