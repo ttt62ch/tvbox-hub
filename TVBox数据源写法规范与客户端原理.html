@@ -1335,8 +1335,29 @@ powershell -ExecutionPolicy Bypass -File scripts\register_task.ps1 -Time 12:10
   </div>
 </section>
 
+<section id="s19">
+  <h2><span class="num">19</span>Phase 4：客户端回填、ADB 验证与聚合器看板</h2>
+  <p class="lede">服务端探活只能证明 L2（接口/载体可用），不能证明电视上真能播。这一节把客户端侧闭环补上：L3/L4 字段、ADB 探测脚本、结果回填 CLI，以及每次导出自动生成的聚合器看板。</p>
+
+  <h3>19.1 客户端回填与 ADB 验证</h3>
+  <table>
+    <thead><tr><th style="width:22%">组件</th><th>实现</th><th style="width:30%">验收</th></tr></thead>
+    <tbody>
+      <tr><td>L3/L4 字段</td><td><span class="mono-s">site</span> 增加 <span class="mono-s">runtime_ok / play_ok / runtime_at / play_at / runtime_detail</span>；旧库首次打开自动迁移</td><td>副本库字段迁移成功</td></tr>
+      <tr><td>回填 CLI</td><td><span class="mono-s">python tools/tvbox.py import-l3 --file data/device/l3-result.json</span>；支持按 <span class="mono-s">site_id / sig_v2 / sig / canonical_api / api</span> 定位</td><td>副本库目标站点 <span class="mono-s">runtime_ok=1, play_ok=1</span> 写入成功</td></tr>
+      <tr><td>ADB 探测</td><td>新增 <span class="mono-s">tools/adb_probe.py</span>：自动找 adb、连接设备、启动应用、抓 logcat、检测 <span class="mono-s">FATAL EXCEPTION</span> 与播放关键词；支持 <span class="mono-s">--check-only / --ip / --pkg / --apk / --site-id / --config-url</span></td><td>无设备时返回 <span class="mono-s">no_device</span> 并写 JSON，退出码 0</td></tr>
+      <tr><td>看板</td><td>导出时自动生成 <span class="mono-s">dist/mine/dashboard.html</span>：KPI、引擎×状态、verdict、子仓状态、来源边际收益 Top 20、风险标记、L3/L4 覆盖</td><td>副本库导出生成约 6KB 看板；校验器 <span class="mono-s">ok=true errors=0</span></td></tr>
+    </tbody>
+  </table>
+  <p>看板公网地址：<span class="mono-s">https://ttt62ch.github.io/tvbox-hub/dashboard.html</span>。ADB 验证不会自动替用户在电视端粘贴接口地址；<span class="mono-s">--config-url</span> 只写入结果提示，仍需在电视端设置里粘贴一次。</p>
+
+  <div class="callout">
+    <b>仍未自动化的边界</b>：ADB 需要真实电视/模拟器开启网络调试；L3/L4 需人工或脚本触发 <span class="mono-s">adb_probe.py</span> 后回填；<span class="mono-s">tvbox-hub</span> 每日流水线仍走全量/载体复检，<span class="mono-s">probe-due</span> 作为 CLI/计划任务入口；内容指纹只做聚类与看板，不自动删站。
+  </div>
+</section>
+
 <footer>
-  第 10 轮分析 · 数据口径 data/tvbox.db（当前 175 源 / 1133 子仓 / 8672 站点）· 客户端证据 data/clients/*.java、jadx 反编译（data/dec/）、Craft Anything 0.7.0（data/tvbox.cany，100 条证据/6 条 findings）、REA 静态取证（inspect-file-strings / hardening / elf-dependencies）· Phase 2/3 落地与 GitHub Pages 自动发布 · 2026-12-27
+  第 11 轮分析 · 数据口径 data/tvbox.db（当前 175 源 / 1133 子仓 / 8672 站点）· 客户端证据 data/clients/*.java、jadx 反编译（data/dec/）、Craft Anything 0.7.0（data/tvbox.cany，100 条证据/6 条 findings）、REA 静态取证（inspect-file-strings / hardening / elf-dependencies）· Phase 4 ADB 回填与看板 · 2026-12-27
 </footer>
 
 </div>

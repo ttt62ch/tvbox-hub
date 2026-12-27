@@ -6,6 +6,7 @@
 """
 import concurrent.futures as cf
 import collections
+import html
 import json
 import os
 import re
@@ -661,6 +662,110 @@ def _restore_export(snapshot, out_dir):
     return True
 
 
+def _dash_tbl(head, rows):
+    h = "".join("<th>%s</th>" % html.escape(str(x)) for x in head)
+    body = "".join("<tr>" + "".join("<td>%s</td>" % html.escape(str(x)) for x in r) + "</tr>"
+                   for r in rows)
+    return "<table><thead><tr>%s</tr></thead><tbody>%s</tbody></table>" % (h, body)
+
+
+def write_dashboard(c, out_dir, health=None):
+    """Phase 4 看板：KPI / 来源边际收益 / 风险 / 运行时覆盖，导出时自动生成"""
+    try:
+        one = lambda sql: c.execute(sql).fetchone()[0]
+        raw = one("SELECT COUNT(*) FROM child_site")
+        sites = one("SELECT COUNT(*) FROM site")
+        v2 = one("SELECT COUNT(DISTINCT sig_v2) FROM site WHERE sig_v2 IS NOT NULL AND sig_v2!=''")
+        sources = one("SELECT COUNT(*) FROM source")
+        children = one("SELECT COUNT(*) FROM child")
+        child_active = one("SELECT COUNT(*) FROM child WHERE status='ACTIVE'")
+        ok_sites = one("SELECT COUNT(*) FROM site WHERE verdict='OK'")
+        runtime_ok = one("SELECT COUNT(*) FROM site WHERE COALESCE(runtime_ok,0)=1")
+        play_ok = one("SELECT COUNT(*) FROM site WHERE COALESCE(play_ok,0)=1")
+        clusters = one("SELECT COUNT(*) FROM content_cluster")
+        dup_ratio = (max(0, raw - sites) / raw) if raw else 0
+        kpi = [
+            ("来源", sources), ("子仓", children), ("子仓 ACTIVE", child_active),
+            ("站点身份", sites), ("sig_v2", v2), ("verdict OK", ok_sites),
+            ("引用", raw), ("重复率", "%.1f%%" % (dup_ratio * 100)),
+            ("内容簇", clusters), ("L3 runtime", runtime_ok), ("L4 play", play_ok),
+        ]
+        cards = "".join("<div class='kpi'><div class='n'>%s</div><div class='l'>%s</div></div>" % (
+            html.escape(str(v)), html.escape(k)) for k, v in kpi)
+
+        eng_map = collections.defaultdict(collections.Counter)
+        for r in c.execute("SELECT engine,status,COUNT(*) c FROM site GROUP BY engine,status"):
+            eng_map[r["engine"] or "empty"][r["status"] or "UNKNOWN"] += r["c"]
+        eng_rows = []
+        for e, d in sorted(eng_map.items(), key=lambda kv: -sum(kv[1].values())):
+            eng_rows.append((e, sum(d.values()), d.get("ACTIVE", 0), d.get("DEGRADED", 0),
+                             d.get("DEAD", 0), d.get("UNKNOWN", 0)))
+
+        verdict_rows = [(r[0] or "UNKNOWN", r[1]) for r in c.execute(
+            "SELECT COALESCE(verdict,''),COUNT(*) FROM site GROUP BY COALESCE(verdict,'') ORDER BY 2 DESC")]
+        child_rows = [(r[0] or "UNKNOWN", r[1]) for r in c.execute(
+            "SELECT COALESCE(status,'UNKNOWN'),COUNT(*) FROM child GROUP BY COALESCE(status,'UNKNOWN') ORDER BY 2 DESC")]
+        risk_rows = [(r[0], r[1]) for r in c.execute(
+            "SELECT risk_flags,COUNT(*) FROM site WHERE COALESCE(risk_flags,'')!='' GROUP BY risk_flags ORDER BY 2 DESC")]
+        child_risk = [(r[0], r[1]) for r in c.execute(
+            "SELECT risk_flags,COUNT(*) FROM child WHERE COALESCE(risk_flags,'')!='' GROUP BY risk_flags ORDER BY 2 DESC")]
+
+        single = c.execute(
+            "SELECT cs.site_id,MIN(ch.source_id) src FROM child_site cs JOIN child ch ON ch.id=cs.child_id "
+            "GROUP BY cs.site_id HAVING COUNT(DISTINCT ch.source_id)=1").fetchall()
+        netnew = collections.Counter(r["src"] for r in single)
+        src_rows = []
+        for r in c.execute(
+                "SELECT so.id,so.label,so.url,COUNT(*) refs,COUNT(DISTINCT cs.site_id) uniq,"
+                "COUNT(DISTINCT si.sig_v2) uniq_v2 FROM child_site cs JOIN child ch ON ch.id=cs.child_id "
+                "JOIN source so ON so.id=ch.source_id JOIN site si ON si.id=cs.site_id "
+                "GROUP BY so.id ORDER BY refs DESC LIMIT 20"):
+            nn = netnew.get(r["id"], 0)
+            src_rows.append(((r["label"] or r["url"] or "")[:42], r["refs"], r["uniq"],
+                             r["uniq_v2"], nn, "%.2f" % (nn / r["refs"]) if r["refs"] else "0"))
+
+        gen = (health or {}).get("generated_at") or T.now()
+        doc = """<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TVBox 聚合器看板</title>
+<style>
+body{margin:0;background:#0b1118;color:#d8e2ee;font:14px/1.65 -apple-system,"Microsoft YaHei",sans-serif}
+.in{max-width:1180px;margin:0 auto;padding:26px 18px 50px}
+h1{font-size:23px;margin:0 0 4px}h2{font-size:16px;margin:28px 0 10px;color:#8fd3ff}
+.sub{color:#8a9bb0;font-size:12.5px;margin-bottom:18px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px}
+.kpi{background:#111b26;border:1px solid #1e3042;border-radius:10px;padding:11px 12px}
+.kpi .n{font:700 20px/1.2 Consolas,monospace;color:#7ee2b8}.kpi .l{font-size:11.5px;color:#8a9bb0;margin-top:3px}
+table{width:100%%;border-collapse:collapse;background:#111b26;border:1px solid #1e3042;border-radius:8px;overflow:hidden;font-size:12.5px}
+th,td{padding:7px 9px;border-bottom:1px solid #1a2938;text-align:left;vertical-align:top}
+th{background:#0f1a25;color:#9fc7e8;white-space:nowrap}tr:last-child td{border-bottom:0}
+a{color:#7fd0ff}.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:760px){.grid{grid-template-columns:1fr}}
+.small{color:#8a9bb0;font-size:12px}.tag{display:inline-block;background:#16283a;color:#9fd6ff;padding:1px 7px;border-radius:99px;font-size:11px}
+</style></head><body><div class="in">
+<h1>TVBox 聚合器看板</h1>
+<div class="sub">生成时间 %s · <a href="multi.json">multi.json</a> · <a href="main.json">main.json</a> · <a href="index.json">index.json</a> · 数据口径：L2 服务端探活；L3/L4 为客户端回填</div>
+<div class="kpis">%s</div>
+<h2>引擎 × 状态</h2>%s
+<div class="grid"><div><h2>站点 verdict</h2>%s</div><div><h2>子仓状态</h2>%s</div></div>
+<h2>来源边际收益 Top 20</h2>%s
+<div class="grid"><div><h2>站点风险标记</h2>%s</div><div><h2>子仓风险标记</h2>%s</div></div>
+<p class="small">风险标记来自实测与人工标注；带风险标记的子仓/站点不会进入发布。L3/L4 用 <code>tools/adb_probe.py</code> 生成结果后，执行 <code>python tools/tvbox.py import-l3 --file data/device/l3-result.json</code> 回填。</p>
+</div></body></html>""" % (
+            html.escape(str(gen)), cards,
+            _dash_tbl(["引擎", "站点", "ACTIVE", "DEGRADED", "DEAD", "UNKNOWN"], eng_rows),
+            _dash_tbl(["verdict", "数量"], verdict_rows),
+            _dash_tbl(["status", "数量"], child_rows),
+            _dash_tbl(["来源", "refs", "unique_sites", "unique_sig_v2", "net_new", "yield"], src_rows),
+            _dash_tbl(["risk_flags", "数量"], risk_rows) if risk_rows else "<p class='small'>暂无</p>",
+            _dash_tbl(["risk_flags", "数量"], child_risk) if child_risk else "<p class='small'>暂无</p>",
+        )
+        open(os.path.join(out_dir, "dashboard.html"), "w", encoding="utf-8").write(doc)
+        return True
+    except Exception:
+        return False
+
+
 def build_export(t=None, out_dir=None, shard=None, full=None, only_ok=True):
     s = load_settings()
     shard = max(1, int(shard or s["shard"]))
@@ -841,6 +946,7 @@ def build_export(t=None, out_dir=None, shard=None, full=None, only_ok=True):
         t.log_line("生成自建仓：%d 份单仓 + multi.json，站点合计 %d，跳过 %d" % (
             len(files), total, len(skipped)))
     # 健康报告（放在 mine 同级，避免被校验器当成单仓）
+    health = {}
     try:
         def cnt(sql):
             return c.execute(sql).fetchone()[0]
@@ -864,8 +970,10 @@ def build_export(t=None, out_dir=None, shard=None, full=None, only_ok=True):
                                encoding="utf-8"), ensure_ascii=False, indent=1)
     except Exception:
         pass
+    dash_ok = write_dashboard(c, out_dir, health)
     return {"files": len(files), "sites": total, "dir": out_dir, "index": index,
-            "skipped_sites": len(skipped), "warnings": warnings, "snapshot": snapshot}
+            "skipped_sites": len(skipped), "warnings": warnings, "snapshot": snapshot,
+            "dashboard": "dashboard.html" if dash_ok else ""}
 
 
 # ---------------------------------------------------------------- 5 每日流水线

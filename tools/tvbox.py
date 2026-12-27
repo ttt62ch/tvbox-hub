@@ -10,6 +10,7 @@ tvbox.py —— TVBox / 影视仓 / uz影视 数据源库与复检工具（单�
   recheck --target child|site [--engine cms] [--video-only] [--limit N]
   probe-due            按 probe_task 优先级复检到期站点/子仓（Phase 3 调度）
   dedupe-report        输出去重报表：raw/unique/duplicate/来源边际收益/重叠矩阵
+  import-l3            导入 ADB/客户端回填的 runtime_ok / play_ok 结果
   publish              生成自己的多仓 JSON（只输出复检存活项）
   stats                摘要
 
@@ -42,7 +43,7 @@ if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DB = os.path.join(ROOT, "data", "tvbox.db")
+DB = os.environ.get("TVBOX_DB") or os.path.join(ROOT, "data", "tvbox.db")
 DIST = os.path.join(ROOT, "dist")
 UA = "okhttp/3.15"
 TZ = timezone(timedelta(hours=8))
@@ -475,7 +476,8 @@ CREATE TABLE IF NOT EXISTS site(
   first_seen TEXT, last_check TEXT, last_ok TEXT, status TEXT DEFAULT 'UNKNOWN',
   ok_streak INT DEFAULT 0, fail_streak INT DEFAULT 0, latency_ms INT, detail TEXT,
   risk_flags TEXT DEFAULT '',
-  sig_v2 TEXT, canonical_api TEXT, spider_key TEXT, content_hash TEXT, content_cluster TEXT);
+  sig_v2 TEXT, canonical_api TEXT, spider_key TEXT, content_hash TEXT, content_cluster TEXT,
+  runtime_ok INT DEFAULT 0, play_ok INT DEFAULT 0, runtime_at TEXT, play_at TEXT, runtime_detail TEXT);
 CREATE TABLE IF NOT EXISTS child_site(child_id INT, site_id INT, PRIMARY KEY(child_id, site_id));
 CREATE TABLE IF NOT EXISTS check_log(
   id INTEGER PRIMARY KEY, target_kind TEXT, target_id INT, ts TEXT,
@@ -513,7 +515,10 @@ def ensure_columns(con):
             con.execute("ALTER TABLE child ADD COLUMN risk_flags TEXT DEFAULT ''")
         for col, typ in (("risk_flags", "TEXT DEFAULT ''"), ("sig_v2", "TEXT"),
                          ("canonical_api", "TEXT"), ("spider_key", "TEXT"),
-                         ("content_hash", "TEXT"), ("content_cluster", "TEXT")):
+                         ("content_hash", "TEXT"), ("content_cluster", "TEXT"),
+                         ("runtime_ok", "INT DEFAULT 0"), ("play_ok", "INT DEFAULT 0"),
+                         ("runtime_at", "TEXT"), ("play_at", "TEXT"),
+                         ("runtime_detail", "TEXT")):
             if col not in cols("site"):
                 con.execute("ALTER TABLE site ADD COLUMN %s %s" % (col, typ))
         con.executescript("""
@@ -972,6 +977,55 @@ def cmd_dedupe_report(args):
         print("写出:", args.out)
 
 
+def cmd_import_l3(args):
+    """导入 ADB/客户端回填的 L3/L4 结果：runtime_ok / play_ok / detail"""
+    con = db()
+    data = json.load(open(args.file, encoding="utf-8"))
+    if isinstance(data, dict):
+        items = data.get("results") if isinstance(data.get("results"), list) else [data]
+    elif isinstance(data, list):
+        items = data
+    else:
+        items = []
+    ts = now()
+    updated = skipped = 0
+    for x in items:
+        if not isinstance(x, dict):
+            skipped += 1
+            continue
+        sid = x.get("site_id") or x.get("id")
+        if not sid:
+            for key in ("sig_v2", "sig", "canonical_api", "api"):
+                v = x.get(key)
+                if not v:
+                    continue
+                row = con.execute("SELECT id FROM site WHERE %s=? LIMIT 1" % key, (v,)).fetchone()
+                if row:
+                    sid = row["id"]
+                    break
+        if not sid or not con.execute("SELECT 1 FROM site WHERE id=?", (sid,)).fetchone():
+            skipped += 1
+            continue
+        sets, vals = [], []
+        if "runtime_ok" in x:
+            sets += ["runtime_ok=?", "runtime_at=?"]
+            vals += [1 if x.get("runtime_ok") else 0, x.get("runtime_at") or ts]
+        if "play_ok" in x:
+            sets += ["play_ok=?", "play_at=?"]
+            vals += [1 if x.get("play_ok") else 0, x.get("play_at") or ts]
+        if "detail" in x or "runtime_detail" in x:
+            sets += ["runtime_detail=?"]
+            vals += [str(x.get("detail") or x.get("runtime_detail") or "")[:300]]
+        if not sets:
+            skipped += 1
+            continue
+        vals.append(sid)
+        con.execute("UPDATE site SET " + ",".join(sets) + " WHERE id=?", vals)
+        updated += 1
+    con.commit()
+    print("import-l3: updated=%d skipped=%d" % (updated, skipped))
+
+
 def cmd_recheck(args):
     con = db()
     t0 = time.time()
@@ -1214,7 +1268,7 @@ def main():
     ap = argparse.ArgumentParser()
     sub = ap.add_subparsers(dest="cmd", required=True)
     for name in ("init", "ingest", "ingest-uz", "ingest-multi", "recheck",
-                 "probe-due", "dedupe-report", "publish", "stats"):
+                 "probe-due", "dedupe-report", "import-l3", "publish", "stats"):
         sp = sub.add_parser(name)
         sp.add_argument("--timeout", type=int, default=8)
         sp.add_argument("--conc", type=int, default=24)
@@ -1235,11 +1289,13 @@ def main():
             sp.add_argument("--json", action="store_true")
             sp.add_argument("--top", type=int, default=15)
             sp.add_argument("--out", default="")
+        if name == "import-l3":
+            sp.add_argument("--file", required=True)
     args = ap.parse_args()
     {"init": cmd_init, "ingest": cmd_ingest, "ingest-uz": cmd_ingest_uz,
      "ingest-multi": cmd_ingest_multi, "recheck": cmd_recheck,
      "probe-due": cmd_probe_due, "dedupe-report": cmd_dedupe_report,
-     "publish": cmd_publish, "stats": cmd_stats}[args.cmd](args)
+     "import-l3": cmd_import_l3, "publish": cmd_publish, "stats": cmd_stats}[args.cmd](args)
 
 
 if __name__ == "__main__":

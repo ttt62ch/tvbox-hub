@@ -125,4 +125,7 @@ python -m tvboxhub.validate --dir dist/mine --base https://user.github.io/repo/
 - `fetch()` 内置 per-host 并发限制（默认 3，可用 `TVBOX_HOST_CONC` 调整）、5 次失败冷却 600 秒、429 遵守 `Retry-After`。
 - 到期调度：`python tools/tvbox.py probe-due --kind site --limit 200`；新站立即、DEGRADED 2h、ACTIVE 24h、DEAD 72h。
 - 内容指纹写入 `site.content_hash`，`dedupe-report` 会刷新 `content_cluster`；导出同时生成 `dist/health.json`。
-- 当前边界：`tvbox-hub` 每日流水线仍走全量/载体复检，尚未切换到 `probe-due`；Phase 4 的 L3/L4 ADB 播放验证与看板 UI 尚未实现。
+- Phase 4：`site` 增加 `runtime_ok/play_ok/runtime_at/play_at/runtime_detail`；`python tools/tvbox.py import-l3 --file data/device/l3-result.json` 回填客户端结果。
+- 客户端验证：`python tools/adb_probe.py --check-only`（无设备优雅返回）；有电视/模拟器时用 `--ip 192.168.1.50:5555 --pkg com.fongmi.android.tv --site-id <id> --wait 20`，结果 JSON 可直接 `import-l3`。
+- 看板：每次导出自动生成 `dist/mine/dashboard.html`，Pages 地址 `https://ttt62ch.github.io/tvbox-hub/dashboard.html`；含 KPI、引擎×状态、来源边际收益、风险标记、L3/L4 覆盖。
+- 当前边界：`tvbox-hub` 每日流水线仍走全量/载体复检，尚未切换到 `probe-due`；ADB 验证需真实设备且配置地址仍需在电视端手动粘贴一次。
