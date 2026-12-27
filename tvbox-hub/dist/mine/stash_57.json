@@ -1,57 +1,77 @@
 {
- "spider": "img+https://img2.gelonghui.com/library/eadaa-7cea026a-878c-484b-8904-3e1d87a69041.png",
+ "spider": "https://mpimg.cn/down.php/ea7a1ae7d5b3a88329515f918385276a.jar",
  "sites": [
   {
-   "key": "csp_Jianpian",
-   "name": "🎬┃荐片┃影视",
+   "key": "csp_Wogg",
+   "name": "玩偶｜4K",
    "type": 3,
-   "api": "csp_Jianpian",
-   "ext": "https://ev2089.zxbwv.com",
-   "searchable": 0,
+   "api": "csp_Wogg",
+   "ext": "{\"site\": [\"https://www.wogg.net\", \"https://wogg.xxooo.cf\", \"https://woggpan.xxooo.cf\"]}"
+  },
+  {
+   "key": "csp_PanWebShareHJ",
+   "name": "花卷*4K",
+   "type": 3,
+   "api": "csp_PanWebShareHJ",
+   "ext": "{\"site\": [\"https://www.hjzhencai.top\"]}"
+  },
+  {
+   "key": "csp_PanWebShareKF",
+   "name": "夸父*4K",
+   "type": 3,
+   "api": "csp_PanWebShareKF",
+   "ext": "{\"site\": [\"https://www.kfzy.net\"], \"cookie\": \"bbs_sid=qovfaruectri75sqq38blhqt7o; bbs_token=Bvf498_2FJNbnAe_2Fse39EweDe_2BlQnFYo4s_2FpFtyHueqcGKOssB\"}",
    "quickSearch": 0
   },
   {
-   "key": "csp_Czsapp",
-   "name": "🏭┃厂长┃影视",
+   "key": "csp_PanWebShare123",
+   "name": "123*4K",
    "type": 3,
-   "api": "csp_Czsapp",
-   "ext": "https://www.czzymovie.com/"
-  },
-  {
-   "key": "csp_Bili",
-   "name": "🅱┃️哔哩┃合集",
-   "type": 3,
-   "api": "csp_Bili",
-   "ext": "{\"json\": \"./bili.json\", \"cookie\": \"\"}",
-   "searchable": 0,
+   "api": "csp_PanWebShare123",
+   "ext": "{\"site\": [\"https://123panfx.com\", \"https://pan1.me\"]}",
    "quickSearch": 0
   },
   {
-   "key": "csp_Bili_2",
-   "name": "🎧┃明星┃MV",
+   "key": "csp_PanSou",
+   "name": "阿里｜盘搜",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "{\"json\": \"https://img2.gelonghui.com/library/2b4eb-8fb08a6b-f9f1-48d8-816a-1bc712a85fefnull\", \"cookie\": \"\"}",
-   "searchable": 0,
-   "quickSearch": 0
+   "api": "csp_PanSou",
+   "ext": "{\"cloudDrives\": \"aliyun\"}"
   },
   {
-   "key": "csp_MiSou",
-   "name": "🌖┃米搜┃网盘",
+   "key": "csp_PanSou_2",
+   "name": "夸克｜盘搜",
    "type": 3,
-   "api": "csp_MiSou",
-   "ext": "http://127.0.0.1:9978/file/fatcat/kk.txt",
-   "searchable": 0,
-   "quickSearch": 0
+   "api": "csp_PanSou",
+   "ext": "{\"cloudDrives\": \"quark\"}"
   },
   {
-   "key": "csp_Push",
-   "name": "QQ频道：肥猫宝贝",
+   "key": "csp_PanSou_3",
+   "name": "UC｜盘搜",
    "type": 3,
-   "api": "csp_Push",
-   "ext": ".json/txt/ken.txt",
-   "searchable": 0,
-   "quickSearch": 0
+   "api": "csp_PanSou",
+   "ext": "{\"cloudDrives\": \"uc\"}"
+  },
+  {
+   "key": "csp_PanSou_4",
+   "name": "天翼｜盘搜",
+   "type": 3,
+   "api": "csp_PanSou",
+   "ext": "{\"cloudDrives\": \"tianyi\"}"
+  },
+  {
+   "key": "csp_PanSou_5",
+   "name": "123｜盘搜",
+   "type": 3,
+   "api": "csp_PanSou",
+   "ext": "{\"cloudDrives\": \"123\"}"
+  },
+  {
+   "key": "csp_PanSou_6",
+   "name": "百度｜盘搜",
+   "type": 3,
+   "api": "csp_PanSou",
+   "ext": "{\"cloudDrives\": \"baidu\"}"
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"

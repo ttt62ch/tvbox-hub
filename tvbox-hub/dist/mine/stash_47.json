@@ -1,87 +1,153 @@
 {
- "spider": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/jar/custom_spider.jar",
+ "spider": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/pg/pg.jar",
  "sites": [
   {
-   "key": "csp_Star",
-   "name": "🛫星星┃海外",
+   "key": "csp_Youtube",
+   "name": "Youtube",
    "type": 3,
-   "api": "csp_Star",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_Wogg",
-   "name": "玩偶",
-   "type": 3,
-   "api": "csp_Wogg",
-   "ext": "{\"token\": \"影視天下第一\", \"filter\": \"./json/wogg.json\"}",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_Jianpian",
-   "name": "🧲荐片",
-   "type": 3,
-   "api": "csp_Jianpian",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/json/jianpian.json"
-  },
-  {
-   "key": "csp_XPathMacFilter",
-   "name": "獨播",
-   "type": 3,
-   "api": "csp_XPathMacFilter",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/json/duboku.json",
+   "api": "csp_Youtube",
+   "ext": "{\"token\": \"./lib/tokenm.json\", \"json\": \"./lib/youtube.json\", \"type\": \"直播#新闻#剧集#电影#综艺#纪录片#音乐#体育#动物#风光#放松#4K#HDR#movie#music#documentary#bbc documentary#national geographic documentary\", \"keywords\": \"排行榜,HOT,TRENDS,热门话题,热门趋势,热门综艺,热门电影,热门电视剧,小姐姐\", \"codecs\": \"\", \"proxy\": \"proxy\", \"danmu\": true}",
    "quickSearch": 0
   },
   {
    "key": "csp_Bili",
-   "name": "哔哩",
+   "name": "B站 | Bili[jar]",
    "type": 3,
    "api": "csp_Bili",
-   "ext": "{\"json\": \"./json/bili.json\", \"type\": \"帕梅拉#太极拳#广场舞#演唱会\", \"cookie\": \"\"}",
+   "ext": "{\"token\": \"./lib/tokenm.json\", \"type\": \"演唱会#电影#电视剧#帕梅拉#广场舞#纪录片#综艺#鬼畜#音乐#舞蹈#影视#知识#美食#风光#田园#户外#8K#徐云\", \"cookie\": \"\"}",
    "quickSearch": 0
   },
   {
-   "key": "csp_AList",
-   "name": "🅰AList",
+   "key": "csp_PingLian",
+   "name": "盘链|网盘",
    "type": 3,
-   "api": "csp_AList",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/json/alist.json",
+   "api": "csp_PingLian",
+   "ext": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/pg/lib/tokenm.json$$$https:/www.pinglian.lol$$$$$$0$$$$$$PANLIAN$$$USER$$$PASS",
    "quickSearch": 0
   },
   {
-   "key": "csp_WebDAV",
-   "name": "🙃Web┃[网络]",
+   "key": "csp_Zmi",
+   "name": "蜗牛|网盘",
    "type": 3,
-   "api": "csp_WebDAV",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/json/webdav.json",
-   "quickSearch": 0
+   "api": "csp_Zmi",
+   "ext": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/pg/lib/tokenm.json$$$https:/www.wn4k.com/$$$proxy$$$1$$$$$$WONIU$$$USER$$$PASS$$$./lib/woniu.txt"
   },
   {
-   "key": "csp_YiSo",
-   "name": "易搜┃云盘",
+   "key": "csp_Qwmp4",
+   "name": "七味|网盘|磁力",
    "type": 3,
-   "api": "csp_YiSo",
-   "quickSearch": 0
+   "api": "csp_Qwmp4",
+   "ext": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/pg/lib/tokenm.json$$$https:/www.qwmp4.com/$$$noproxy$$$0$$$$$QIWEI"
   },
   {
-   "key": "csp_UpYun",
-   "name": "云搜┃云盘",
+   "key": "csp_Mogg",
+   "name": "木偶哥哥|网盘",
    "type": 3,
-   "api": "csp_UpYun",
-   "quickSearch": 0
+   "api": "csp_Mogg",
+   "ext": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/pg/lib/tokenm.json$$$http:/123.666291.xyz/$$$noproxy$$$1$$$./lib/wogg.json$$$MOGG",
+   "searchable": 0
   },
   {
-   "key": "csp_XiaoZhiTiao",
-   "name": "紙條┃云盘",
+   "key": "csp_PanSouGo",
+   "name": "PanSouGo|网盘",
    "type": 3,
-   "api": "csp_XiaoZhiTiao",
-   "quickSearch": 0
+   "api": "csp_PanSouGo",
+   "ext": "{\"token\": \"./lib/tokenm.json\", \"siteurl\": \"\", \"proxy\": \"noproxy\", \"danmu\": \"0\", \"plugins\": \"all\", \"panlist\": \"all\", \"filters\": {\"include\": [], \"exclude\": [\"广告\", \"预告\"]}}",
+   "searchable": 0
   },
   {
-   "key": "csp_Zhaozy",
-   "name": "找資源",
+   "key": "csp_GuangYaShequ",
+   "name": "光鸭社区",
    "type": 3,
-   "api": "csp_Zhaozy",
-   "ext": "影視天下第一$$$test2$$$test2",
+   "api": "csp_GuangYaShequ",
+   "ext": "{\"token\": \"./lib/tokenm.json\", \"page_size\": 40, \"tmdb_key\": \"2894d9a1baf7812b451de03c801b0281\", \"tmdb_api\": \"https://api.tmdb.org\", \"tmdb_img\": \"https://images.tmdb.org/t/p\", \"cache_file\": \"/storage/emulated/0/TV/gy_tmdb_pic_cache.json\"}"
+  },
+  {
+   "key": "csp_HuamuCangShare",
+   "name": "聚影|网盘|磁力",
+   "type": 3,
+   "api": "csp_HuamuCangShare",
+   "ext": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/pg/lib/tokenm.json$$$https:/jying.top/$$$noproxy$$$1$$$./lib/huamucang.txt$$$HUAMUCANG$$$USER$$$PASS",
+   "searchable": 0
+  },
+  {
+   "key": "csp_Guanying",
+   "name": "观影|网盘|磁力",
+   "type": 3,
+   "api": "csp_Guanying",
+   "ext": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/pg/lib/tokenm.json$$$https:/www.xn--74qz10cqsltibh40akss.com/$$$proxy$$$1$$$./lib/guanying.txt$$$GUANYING$$$username$$$password",
+   "searchable": 0
+  },
+  {
+   "key": "csp_FourKZN",
+   "name": "4K指南|网盘|磁力",
+   "type": 3,
+   "api": "csp_FourKZN",
+   "ext": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/pg/lib/tokenm.json$$$https:/4kzn.cc/$$$noproxy$$$1$$$./lib/4kzn.txt$$$4KZN",
+   "searchable": 0
+  },
+  {
+   "key": "csp_Hjzc",
+   "name": "花卷|网盘",
+   "type": 3,
+   "api": "csp_Hjzc",
+   "ext": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/pg/lib/tokenm.json$$$https:/www.hjzhencai.top$$$noproxy$$$1$$$./lib/wogg.json$$$HJZC",
+   "searchable": 0
+  },
+  {
+   "key": "csp_Mipan",
+   "name": "觅盘|网盘搜索",
+   "type": 3,
+   "api": "csp_Mipan",
+   "ext": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/pg/lib/tokenm.json",
+   "searchable": 0
+  },
+  {
+   "key": "csp_Hdh",
+   "name": "影巢|网盘|磁力",
+   "type": 3,
+   "api": "csp_Hdh",
+   "ext": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/pg/lib/tokenm.json$$$https:/re0.me$$$proxy$$$1$$$./lib/hdhive.txt$$$HDHIVE$$$USER$$$PASS",
+   "searchable": 0
+  },
+  {
+   "key": "csp_HDHaven",
+   "name": "栖影|网盘|磁力",
+   "type": 3,
+   "api": "csp_HDHaven",
+   "ext": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/pg/lib/tokenm.json$$$https:/hdhaven.com$$$proxy$$$1$$$./lib/hdhaven.txt$$$hdhaven$$$USER$$$PASS",
+   "searchable": 0
+  },
+  {
+   "key": "csp_Wobg",
+   "name": "蜡笔|网盘",
+   "type": 3,
+   "api": "csp_Wobg",
+   "ext": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/pg/lib/tokenm.json$$$https:/xiaocgege.shop/$$$proxy$$$1$$$./lib/wogg.json$$$LABI",
+   "searchable": 0
+  },
+  {
+   "key": "csp_Libvio",
+   "name": "LIBVIO|网盘",
+   "type": 3,
+   "api": "csp_Libvio",
+   "ext": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/pg/lib/tokenm.json$$$https:/www.libvio.to/$$$noproxy$$$1",
+   "searchable": 0
+  },
+  {
+   "key": "csp_Moli",
+   "name": "HDmoli|网盘",
+   "type": 3,
+   "api": "csp_Moli",
+   "ext": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/pg/lib/tokenm.json$$$https:/www.hdmoli.com/$$$noproxy$$$1$$$./lib/moli.json",
+   "searchable": 0
+  },
+  {
+   "key": "csp_Xb6v",
+   "name": "新6V|网盘",
+   "type": 3,
+   "api": "csp_Xb6v",
+   "ext": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/pg/lib/tokenm.json$$$https:/www.xb6v.com$$$null$$$1",
    "quickSearch": 0
   }
  ],

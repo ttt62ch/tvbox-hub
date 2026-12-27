@@ -1,44 +1,55 @@
 {
- "spider": "https://zhangqun1818.serv00.net/zq/pro.jar?md5=007dddc1aedbbe022544d0fa13d11c92",
+ "spider": "img+https://img2.gelonghui.com/library/eadaa-7cea026a-878c-484b-8904-3e1d87a69041.png",
  "sites": [
   {
-   "key": "csp_ProxySpider",
-   "name": "油管jar",
+   "key": "csp_Jianpian",
+   "name": "🎬┃荐片┃影视",
    "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "{\"class\": \"YoutubeSpider\", \"ext\": {\"youtube_txt\": \"./ext/youtube0418.txt\"}}"
-  },
-  {
-   "key": "csp_ProxySpider_2",
-   "name": "捡的音乐新",
-   "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "{\"class\": \"Music1\", \"ext\": \"./ext/jdyy.json\"}"
-  },
-  {
-   "key": "csp_ProxySpider_3",
-   "name": "📚 整合小说源",
-   "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "{\"class\": \"LegadoSpider\", \"ext\": \"./ext/sources.json\"}",
+   "api": "csp_Jianpian",
+   "ext": "https://ev2089.zxbwv.com",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_ProxySpider_4",
-   "name": "虎牙合集",
+   "key": "csp_Czsapp",
+   "name": "厂长｜影视",
    "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "{\"class\": \"TxtLiveSpider\", \"ext\": \"./ext/虎牙全集.txt\"}",
+   "api": "csp_Czsapp",
+   "ext": "https://www.czzymovie.com/"
+  },
+  {
+   "key": "csp_Bili",
+   "name": "🅱┃️哔哩┃合集",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "{\"json\": \"./bili.json\", \"cookie\": \"\"}",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_ProxySpider_5",
-   "name": "哔哩lz",
+   "key": "csp_Bili_2",
+   "name": "🎧┃明星┃MV",
    "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "{\"class\": \"Bilibili\"}",
+   "api": "csp_Bili",
+   "ext": "{\"json\": \"https://img2.gelonghui.com/library/2b4eb-8fb08a6b-f9f1-48d8-816a-1bc712a85fefnull\", \"cookie\": \"\"}",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_MiSou",
+   "name": "🌖┃米搜┃网盘",
+   "type": 3,
+   "api": "csp_MiSou",
+   "ext": "http://127.0.0.1:9978/file/fatcat/kk.txt",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Push",
+   "name": "QQ频道：肥猫宝贝",
+   "type": 3,
+   "api": "csp_Push",
+   "ext": ".json/txt/ken.txt",
    "searchable": 0,
    "quickSearch": 0
   }

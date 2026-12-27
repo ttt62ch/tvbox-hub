@@ -40,7 +40,7 @@
   },
   {
    "key": "csp_BpanSoGuard",
-   "name": "盘他┃嘟嘟",
+   "name": "🐞盘他┃嘟嘟",
    "type": 3,
    "api": "csp_BpanSoGuard",
    "ext": "{\"Cloud-drive\": \"tvfan/Cloud-drive.txt\"}"
@@ -392,11 +392,9 @@
   },
   {
    "key": "csp_Qiyou",
-   "name": "🥝┃奇优┃影视",
+   "name": "奇优┃影视",
    "type": 3,
-   "api": "csp_Qiyou",
-   "searchable": 0,
-   "quickSearch": 0
+   "api": "csp_Qiyou"
   },
   {
    "key": "csp_Jianpian",
@@ -752,12 +750,10 @@
   },
   {
    "key": "csp_AppGet_7",
-   "name": "🫛┃蔬菜┃APP",
+   "name": "蔬菜┃APP",
    "type": 3,
    "api": "csp_AppGet",
-   "ext": "https://gitee.com/wmmoliill/wimg/raw/master/img/bk/9.txt|88689667dce61725",
-   "searchable": 0,
-   "quickSearch": 0
+   "ext": "https://gitee.com/wmmoliill/wimg/raw/master/img/bk/9.txt|88689667dce61725"
   },
   {
    "key": "csp_AppGet_8",
@@ -788,12 +784,10 @@
   },
   {
    "key": "csp_AppGet_11",
-   "name": "🐼┃肥猫┃APP",
+   "name": "永永┃APP",
    "type": 3,
    "api": "csp_AppGet",
-   "ext": "https://bind.315999.xyz/89.txt|#getapp@TMD@2025|120",
-   "searchable": 0,
-   "quickSearch": 0
+   "ext": "https://bind.315999.xyz/89.txt|#getapp@TMD@2025|120"
   },
   {
    "key": "csp_AppGet_12",
@@ -815,7 +809,7 @@
   },
   {
    "key": "csp_Xlys",
-   "name": "🏔️┃修罗┃磁力",
+   "name": "🎃修罗｜磁力",
    "type": 3,
    "api": "csp_Xlys",
    "ext": "https://xl01.com.de",
@@ -1023,7 +1017,7 @@
   },
   {
    "key": "csp_WexNmys",
-   "name": "[1670ms|金鹰] 🌾农民┃影视",
+   "name": "🍵农民┃影视",
    "type": 3,
    "api": "csp_WexNmys",
    "quickSearch": 0
@@ -1164,10 +1158,9 @@
   },
   {
    "key": "csp_AppXY",
-   "name": "🎀️┃星牙┃短剧",
+   "name": "🐞星芽┃短剧",
    "type": 3,
    "api": "csp_AppXY",
-   "searchable": 0,
    "quickSearch": 0
   },
   {
@@ -1468,7 +1461,7 @@
   },
   {
    "key": "csp_JustLive",
-   "name": "JustLive直播",
+   "name": "JustLive",
    "type": 3,
    "api": "csp_JustLive",
    "quickSearch": 0

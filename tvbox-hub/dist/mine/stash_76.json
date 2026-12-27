@@ -1,21 +1,45 @@
 {
- "spider": "https://gh-proxy.org/https://raw.githubusercontent.com/maoystv/6/main/分享者0.zip",
+ "spider": "https://qiniu.gongxueyun.com/upload/7297901/2026-12-15/avatar/703573052_5_1797318798742.jar",
  "sites": [
   {
-   "key": "csp_XBPQ",
-   "name": "💝分享农民",
+   "key": "csp_CZ",
+   "name": "🏭┆厂长┆影视",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/maoystv/6/refs/heads/main/XBPQ/分享农民.json",
+   "api": "csp_CZ",
+   "ext": "{\"cookie\": \"\", \"username\": \"\", \"password\": \"\", \"site\": [\"https://www.cz4k.com\", \"https://czzy.top\", \"https://www.4kcz.com\"]}"
+  },
+  {
+   "key": "csp_Guazi",
+   "name": "🍉┆瓜子┆影视",
+   "type": 3,
+   "api": "csp_Guazi",
+   "ext": "{\"site\": [\"https://sdapi.wjwyms.com\", \"https://apinew.uozvr.com\", \"https://apinew.qksov.com\", \"https://apinew.qwepe.com\"]}",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Bili",
+   "name": "🧒┆少儿┆教育",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "{\"json\": \"https://nos.netease.com/ysf/89370c8ddf36b5e1beb4d71adb921bda.txt\"}",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_2",
-   "name": "💖喵喵动漫",
+   "key": "csp_Bili_2",
+   "name": "📚┆小学┆课堂",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "{\"简介\": \"分享者提醒您请勿相信影片中的广告，以免上当受骗❗️+剧情介绍：&&</p>\", \"分类url\": \"https://www.catwcy.com/show/{cateId}/by/{by}/class/{class}/lang/{lang}/letter/{letter}/page/{catePg}/year/{year}.html\", \"分类\": \"日本动漫$1#动漫电影$2#欧美动漫$25#4K专区$26\", \"搜索url\": \"https://gh-proxy.com/search.html?wd={wd}\"}",
+   "api": "csp_Bili",
+   "ext": "{\"json\": \"https://nos.netease.com/ysf/d7a21cf34ede56f5c686ecfba5fc7e3f.txt\"}",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Bili_3",
+   "name": "📐┆初中┆课堂",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "{\"json\": \"https://nos.netease.com/ysf/8f55d520f8d70056695740ef151744a7.txt\"}",
    "searchable": 0,
    "quickSearch": 0
   }

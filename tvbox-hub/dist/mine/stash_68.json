@@ -1,44 +1,58 @@
 {
- "spider": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/huangju/jar/pg.jar",
+ "spider": "img+https://szyyds.cn/tv/x.jpg",
  "sites": [
   {
-   "key": "csp_TGYunPan",
-   "name": "TG|涩涩",
+   "key": "csp_BiliGuard",
+   "name": "📚少儿┃教育",
    "type": 3,
-   "api": "csp_TGYunPan",
-   "ext": "{\"token\": \"./ext/tokenm.json\", \"json\": \"./ext/18pan.json\", \"keywords\": \"名称,片名,推荐\", \"channellist\": \"CosMM18,avpush,ribenseyuge1,cilitu,cctav,ppg1314,avab01,SeseAnime,AVnew,jpccav,PornXOS,CCCTAV\", \"proxy\": \"noproxy\", \"danmu\": true}",
+   "api": "csp_BiliGuard",
+   "ext": "{\"json\": \"https://szyyds.cn/tv/jx/shaoer.txt\"}",
+   "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_Doll",
-   "name": "玩偶姐姐",
+   "key": "csp_BiliGuard_2",
+   "name": "📚小学┃课堂",
    "type": 3,
-   "api": "csp_Doll",
-   "ext": "proxy",
+   "api": "csp_BiliGuard",
+   "ext": "{\"json\": \"https://szyyds.cn/tv/jx/xiaoxue.txt\"}",
+   "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_Zuise",
-   "name": "最色",
+   "key": "csp_BiliGuard_3",
+   "name": "📚初中┃课堂",
    "type": 3,
-   "api": "csp_Zuise",
-   "ext": "proxy",
-   "searchable": 0
-  },
-  {
-   "key": "csp_Eighteen",
-   "name": "18AV",
-   "type": 3,
-   "api": "csp_Eighteen",
-   "ext": "proxy",
+   "api": "csp_BiliGuard",
+   "ext": "{\"json\": \"https://szyyds.cn/tv/jx/chuzhong.txt\"}",
+   "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_Netflav",
-   "name": "Netflav",
+   "key": "csp_BiliGuard_4",
+   "name": "📚高中┃课堂",
    "type": 3,
-   "api": "csp_Netflav",
-   "ext": "proxy"
+   "api": "csp_BiliGuard",
+   "ext": "{\"json\": \"https://szyyds.cn/tv/jx/gaozhong.txt\"}",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_BiliGuard_5",
+   "name": "🅱哔哔演唱会┃弹幕",
+   "type": 3,
+   "api": "csp_BiliGuard",
+   "ext": "{\"json\": \"https://szyyds.cn/tv/jx/bilibiliyanchang.txt\"}",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_BiliGuard_6",
+   "name": "🅱哔哔合集┃弹幕",
+   "type": 3,
+   "api": "csp_BiliGuard",
+   "ext": "{\"json\": \"https://szyyds.cn/tv/jx/bilibiliheji.txt\"}",
+   "quickSearch": 0
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"

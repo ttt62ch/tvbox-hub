@@ -73,10 +73,12 @@
   },
   {
    "key": "csp_XBPQ_11",
-   "name": "👨‍💼电影先生",
+   "name": "电影先生",
    "type": 3,
    "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/电影先生.json"
+   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/电影先生.json",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
    "key": "csp_XBPQ_12",
@@ -395,10 +397,12 @@
   },
   {
    "key": "csp_XBPQ_57",
-   "name": "😦白嫖影视 ",
+   "name": "白嫖影视",
    "type": 3,
    "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/白嫖影视.json"
+   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/白嫖影视.json",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
    "key": "csp_XBPQ_58",

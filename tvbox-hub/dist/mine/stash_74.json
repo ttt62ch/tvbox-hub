@@ -1,25 +1,46 @@
 {
- "spider": "http://118.89.172.248:8025/jar/tan2.php",
+ "spider": "https://file.ljcdn.com/psd-sinan-file/prod/appeal_evidence/18366CBAF5344644BE41F38794D61B3F/WFfpcP.jar",
  "sites": [
   {
-   "key": "csp_Cz4k",
-   "name": "🍂┃厂长┃秒播",
+   "key": "csp_JingCai",
+   "name": "🍒咖啡┃老剧",
    "type": 3,
-   "api": "csp_Cz4k",
-   "ext": "https://www.4kcz.com,https://www.cz4k.com,https://www.czzy.site"
+   "api": "csp_JingCai",
+   "ext": "{\"danmu_api\": \"https://dm.211.li/nonay\"}",
+   "quickSearch": 0
   },
   {
-   "key": "csp_MiNO",
-   "name": "🍂┃MiNO┃影视",
+   "key": "csp_GuaziTY",
+   "name": "⚽瓜子┃体育",
    "type": 3,
-   "api": "csp_MiNO"
+   "api": "csp_GuaziTY",
+   "ext": "{\"danmu\": true, \"danmu_api\": \"https://dm.211.li/nonay\"}",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
-   "key": "csp_AppRJ",
-   "name": "🍂┃热播┃高清",
+   "key": "csp_Bili",
+   "name": "📺哔哩┃番剧",
    "type": 3,
-   "api": "csp_AppRJ",
-   "ext": "{\"url\": \"http://v.rbotv.cn\", \"block\": [\"线路二(点击换线)\"]}"
+   "api": "csp_Bili",
+   "ext": "{\"json\": \"https://nos.netease.com/youdata-netease/public-utilUpload-mLabnZG3ucMRjjDV4Hury6.json\", \"cookie\": \"\", \"danmu\": true, \"danmu_api\": \"https://dm.211.li/nonay\"}",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_App99",
+   "name": "🌞半日┃影视",
+   "type": 3,
+   "api": "csp_App99",
+   "ext": "{\"host\": \"http://103.217.190.91:19987/app/bn\", \"appkey\": \"d1f0c269eab74d93821fffc9befdbbba\", \"versionName\": \"3.5.8\", \"name\": \"半日闲\", \"package\": \"com.yf.lelian\", \"buildNumber\": \"2001\", \"buildSignature\": \"A40DA80A59D170CAA950CF15C18C454D47A39B26989D8B640ECD745BA71BF5DC\", \"danmu\": true, \"danmu_api\": \"https://dm.211.li/nonay\"}",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Push",
+   "name": "📤推送┃授权",
+   "type": 3,
+   "api": "csp_Push",
+   "ext": "{\"danmu\": true, \"danmu_api\": \"https://dm.211.li/nonay\"}"
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"

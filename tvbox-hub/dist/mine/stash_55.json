@@ -1,55 +1,89 @@
 {
- "spider": "https://wget.la/https://raw.githubusercontent.com/yw88075/tvbox/main/HeChengChaXiu.jar",
+ "spider": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/jar/custom_spider.jar",
  "sites": [
   {
-   "key": "csp_Bili",
-   "name": "🔥哔哩┃综合🔥",
+   "key": "csp_Star",
+   "name": "星星",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "{\"json\": \"./ext/bili.json\", \"cookie\": \"\"}",
+   "api": "csp_Star",
    "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ",
-   "name": "🔥网飞TV🔥",
+   "key": "csp_Wogg",
+   "name": "玩偶",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://wget.la/https://raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/%E7%BD%91%E9%A3%9ETV.json"
+   "api": "csp_Wogg",
+   "ext": "{\"token\": \"影視天下第一\", \"filter\": \"./json/wogg.json\"}",
+   "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_2",
-   "name": "🔥电影蜜蜂🔥",
+   "key": "csp_Jianpian",
+   "name": "賤賤",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://wget.la/https://raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/%E7%94%B5%E5%BD%B1%E8%9C%9C%E8%9C%82.json"
+   "api": "csp_Jianpian",
+   "ext": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/json/jianpian.json",
+   "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_3",
-   "name": "🔥冷曦影视🔥",
+   "key": "csp_XPathMacFilter",
+   "name": "獨播",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://wget.la/https://raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/%E5%86%B7%E6%9B%A6%E5%BD%B1%E8%A7%86.json"
+   "api": "csp_XPathMacFilter",
+   "ext": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/json/duboku.json",
+   "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_4",
-   "name": "🔥美剧天堂🔥",
+   "key": "csp_Bili",
+   "name": "哔哩",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://wget.la/https://raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/%E7%BE%8E%E5%89%A7%E5%A4%A9%E5%A0%82.json"
+   "api": "csp_Bili",
+   "ext": "{\"json\": \"./json/bili.json\", \"type\": \"帕梅拉#太极拳#广场舞#演唱会\", \"cookie\": \"\"}",
+   "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_5",
-   "name": "🔥美剧窝🔥",
+   "key": "csp_AList",
+   "name": "网盘",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://wget.la/https://raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/%E7%BE%8E%E5%89%A7%E7%AA%9D.json"
+   "api": "csp_AList",
+   "ext": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/json/alist.json",
+   "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_6",
-   "name": "🔥app影院🔥",
+   "key": "csp_WebDAV",
+   "name": "云盘",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://wget.la/https://raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/app%E5%BD%B1%E9%99%A2.json"
+   "api": "csp_WebDAV",
+   "ext": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/json/webdav.json",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_YiSo",
+   "name": "易搜",
+   "type": 3,
+   "api": "csp_YiSo",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_UpYun",
+   "name": "雲搜",
+   "type": 3,
+   "api": "csp_UpYun",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_XiaoZhiTiao",
+   "name": "紙條搜",
+   "type": 3,
+   "api": "csp_XiaoZhiTiao",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Zhaozy",
+   "name": "找資源",
+   "type": 3,
+   "api": "csp_Zhaozy",
+   "ext": "影視天下第一$$$test2$$$test2",
+   "quickSearch": 0
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"

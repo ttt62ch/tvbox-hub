@@ -1,156 +1,148 @@
 {
- "spider": "http://120.46.39.251/tvbox/tvboxqq/少儿频道/spider.jar",
+ "spider": "https://gh-proxy.com/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/custom_spider.jar",
  "sites": [
   {
-   "key": "csp_Bili",
-   "name": "休闲|B站",
+   "key": "csp_DyGod",
+   "name": "🧲电影天堂",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "http://120.46.39.251/tvbox/tvboxqq/少儿频道/json/bili.json",
-   "quickSearch": 0
+   "api": "csp_DyGod"
   },
   {
-   "key": "csp_Bili_2",
-   "name": "🌏幼儿启蒙",
+   "key": "csp_QnMp4",
+   "name": "🧲七妹",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "http://120.46.39.251/tvbox/tvboxqq/少儿频道/json/幼儿启蒙.json",
-   "searchable": 0
+   "api": "csp_QnMp4"
   },
   {
-   "key": "csp_Bili_3",
-   "name": "🌏益智┃动画",
+   "key": "csp_BLSGod",
+   "name": "🧲80S影视",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "http://120.46.39.251/tvbox/tvboxqq/少儿频道/json/益智动画.json",
-   "searchable": 0,
-   "quickSearch": 0
+   "api": "csp_BLSGod"
   },
   {
-   "key": "csp_Bili_4",
-   "name": "🌏幼小衔接",
+   "key": "csp_JianPian",
+   "name": "🔨荐片",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "http://120.46.39.251/tvbox/tvboxqq/少儿频道/json/幼小衔接.json",
-   "searchable": 0
+   "api": "csp_JianPian"
   },
   {
-   "key": "csp_Bili_5",
-   "name": "🌏小灯塔",
+   "key": "csp_Ikanbot",
+   "name": "👾Ikanbot",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "http://120.46.39.251/tvbox/tvboxqq/少儿频道/json/小灯塔百科.json"
+   "api": "csp_Ikanbot",
+   "ext": "https://www2.ikanbot.com"
   },
   {
-   "key": "csp_Bili_6",
-   "name": "🌏小灯塔科学",
+   "key": "csp_XYQHiker",
+   "name": "🎻戏曲多多",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "http://120.46.39.251/tvbox/tvboxqq/少儿频道/json/小灯塔科学.json",
-   "searchable": 0
+   "api": "csp_XYQHiker",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/戏曲多多.json"
   },
   {
-   "key": "csp_Bili_7",
-   "name": "🌏小灯塔地理",
+   "key": "csp_XYQHiker_2",
+   "name": "🛎风铃动漫(XYQH)",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "http://120.46.39.251/tvbox/tvboxqq/少儿频道/json/小灯塔地理.json",
-   "searchable": 0
+   "api": "csp_XYQHiker",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/风铃动漫.json"
   },
   {
-   "key": "csp_Bili_8",
-   "name": "🌏小灯塔国学",
+   "key": "csp_XYQHiker_3",
+   "name": "🌸樱花动漫(XYQH)",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "http://120.46.39.251/tvbox/tvboxqq/少儿频道/json/小灯塔国学.json",
-   "searchable": 0
+   "api": "csp_XYQHiker",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/樱花动漫.json"
   },
   {
-   "key": "csp_Bili_9",
-   "name": "🌏小灯塔人文",
+   "key": "csp_XYQHiker_4",
+   "name": "🔭去看吧动漫(XYQH)",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "http://120.46.39.251/tvbox/tvboxqq/少儿频道/json/小灯塔人文.json",
-   "searchable": 0
+   "api": "csp_XYQHiker",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/去看吧动漫.json"
   },
   {
-   "key": "csp_Bili_10",
-   "name": "🌏儿童拼音",
+   "key": "csp_XYQHiker_5",
+   "name": "🙀嗷呜动漫(XYQH)",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "http://120.46.39.251/tvbox/tvboxqq/少儿频道/json/儿童拼音.json",
-   "searchable": 0
+   "api": "csp_XYQHiker",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/嗷呜动漫.json"
   },
   {
-   "key": "csp_Bili_11",
-   "name": "🌏儿童识字",
+   "key": "csp_XYQHiker_6",
+   "name": "🚌动漫巴士(XYQH)",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "http://120.46.39.251/tvbox/tvboxqq/少儿频道/json/儿童识字.json",
-   "searchable": 0
+   "api": "csp_XYQHiker",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/动漫巴士.json"
   },
   {
-   "key": "csp_Bili_12",
-   "name": "🌏儿童英语",
+   "key": "csp_XYQHiker_7",
+   "name": "路漫漫(XYQH)",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "http://120.46.39.251/tvbox/tvboxqq/少儿频道/json/儿童英语.json",
-   "searchable": 0
+   "api": "csp_XYQHiker",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/路漫漫.json"
   },
   {
-   "key": "csp_Bili_13",
-   "name": "🌏儿童硬笔",
+   "key": "csp_XYQHiker_8",
+   "name": "番茶动漫(XYQH)",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "http://120.46.39.251/tvbox/tvboxqq/少儿频道/json/儿童硬笔.json",
-   "searchable": 0
+   "api": "csp_XYQHiker",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/番茶动漫.json"
   },
   {
-   "key": "csp_Bili_14",
-   "name": "🌏儿童思维",
+   "key": "csp_XYQHiker_9",
+   "name": "AGE动漫(XYQH)",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "http://120.46.39.251/tvbox/tvboxqq/少儿频道/json/儿童思维.json",
-   "searchable": 0
+   "api": "csp_XYQHiker",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/age动漫.json"
   },
   {
-   "key": "csp_Bili_15",
-   "name": "🌏儿童口才",
+   "key": "csp_XYQHiker_10",
+   "name": "🎬短剧五五",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "http://120.46.39.251/tvbox/tvboxqq/少儿频道/json/儿童口才.json",
-   "searchable": 0
+   "api": "csp_XYQHiker",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/短剧五五.json"
   },
   {
-   "key": "csp_Bili_16",
-   "name": "🌏儿童编程",
+   "key": "csp_XYQHiker_11",
+   "name": "🔥骚火电影VIP(XYQH)",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "http://120.46.39.251/tvbox/tvboxqq/少儿频道/json/儿童编程.json",
-   "searchable": 0
+   "api": "csp_XYQHiker",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/骚火电影VIP.json"
   },
   {
-   "key": "csp_Bili_17",
-   "name": "🌏儿童武术",
+   "key": "csp_XYQHiker_12",
+   "name": "爱看电影(XYQH)",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "http://120.46.39.251/tvbox/tvboxqq/少儿频道/json/儿童武术.json",
-   "searchable": 0
+   "api": "csp_XYQHiker",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/爱看电影.json"
   },
   {
-   "key": "csp_Bili_18",
-   "name": "🌏兴趣培养",
+   "key": "csp_XYQHiker_13",
+   "name": "低端影视(XYQH)",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "http://120.46.39.251/tvbox/tvboxqq/少儿频道/json/兴趣培养.json"
+   "api": "csp_XYQHiker",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/低端影视.json"
   },
   {
-   "key": "csp_Bili_19",
-   "name": "🅱️央视┃经典",
+   "key": "csp_XYQHiker_14",
+   "name": "🔍看影网(XYQH)",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "http://120.46.39.251/tvbox/tvboxqq/少儿频道/json/央视经典.json",
-   "searchable": 0,
+   "api": "csp_XYQHiker",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/看影网.json"
+  },
+  {
+   "key": "csp_XYQHiker_15",
+   "name": "好影快看(XYQH)",
+   "type": 3,
+   "api": "csp_XYQHiker",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/好影快看.json"
+  },
+  {
+   "key": "csp_XYQHiker_16",
+   "name": "🐠斗鱼直播(XYQH)",
+   "type": 3,
+   "api": "csp_XYQHiker",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/斗鱼直播.json",
    "quickSearch": 0
   }
  ],

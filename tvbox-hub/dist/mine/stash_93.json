@@ -1,0 +1,15 @@
+{
+ "spider": "https://gh-proxy.com/https://github.com/lemonguo121/BoxRes/raw/main/Myuse/lib/fm.jar",
+ "sites": [
+  {
+   "key": "csp_Push",
+   "name": "🛴┃手机┃推送",
+   "type": 3,
+   "api": "csp_Push",
+   "ext": "http://127.0.0.1:9978/file/tvbox/token.txt+4k|auto|fhd",
+   "searchable": 0,
+   "quickSearch": 0
+  }
+ ],
+ "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"
+}

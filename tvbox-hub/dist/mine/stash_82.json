@@ -1,11 +1,37 @@
 {
- "spider": "img+https://file.icve.com.cn/file_doc/874/405/DAB654F794A271C3D7A33D18ACFBFA95.jpg",
+ "spider": "https://gcore.jsdelivr.net/gh/gaotianliuyun/gao@master/jar/fan.txt",
  "sites": [
   {
-   "key": "csp_HmysGuard",
-   "name": "🐬海绵┃不卡",
+   "key": "csp_Bili",
+   "name": "哔哩┃合集",
    "type": 3,
-   "api": "csp_HmysGuard"
+   "api": "csp_Bili",
+   "ext": "https://gcore.jsdelivr.net/gh/gaotianliuyun/gao@master/json/chuqiuyu.json"
+  },
+  {
+   "key": "csp_Bili_2",
+   "name": "哔哩┃课堂",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "https://gcore.jsdelivr.net/gh/gaotianliuyun/gao@master/json/xuexi.json",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Bili_3",
+   "name": "明星┃MV",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "{\"json\": \"https://notabug.org/fantaiying/ext/raw/main/MTV.json\"}",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_AppSx",
+   "name": "速播┃多线",
+   "type": 3,
+   "api": "csp_AppSx",
+   "ext": "FbjDcUxPqpfNr0QF4QvEpcoxb5sQXd8GDXUTvbqvx0peQcuZ7GvQ0UGD/a2mS238cHqYkiBgwCduCiYrTZJtbwdDUt/L2w/LOWADxikKl6I8Cqz6OD9lIxS2anA6ytO6"
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"
