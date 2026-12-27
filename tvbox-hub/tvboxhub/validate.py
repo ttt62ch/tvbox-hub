@@ -10,7 +10,7 @@
   1. 单仓/多仓结构不混写：单仓有 sites 无 urls；多仓有 urls 无 sites
   2. key/type/api 必填，key 文件内唯一
   3. api/ext 不允许残留 ./ 或 / 相对路径
-  4. 图片伪装 jar 的 spider 必须带 img+；spider 必须是 http(s)
+  4. spider 必须是 http(s) 地址（img+ 前缀只按原配置保留，不强制）
   5. multi.json 必须是公网绝对地址，且指向存在的单仓文件
   6. index.json 与真实文件、站点总数一致
 """
@@ -78,9 +78,6 @@ def validate_export(out_dir, allow_placeholder=False, base="", fetch=False):
                 raw = spider[4:] if spider.startswith("img+") else spider
                 if not _is_http(raw):
                     errors.append("%s: spider 不是 http(s) 地址: %s" % (fn, spider[:80]))
-                p = urllib.parse.urlsplit(raw).path.lower()
-                if re.search(r"\.(jpe?g|png|webp)$", p) and not spider.startswith("img+"):
-                    errors.append("%s: 图片伪装 jar 的 spider 缺少 img+ 前缀: %s" % (fn, spider[:90]))
                 if ";md5;" not in spider:
                     no_md5 += 1
 

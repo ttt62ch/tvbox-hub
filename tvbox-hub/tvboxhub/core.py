@@ -641,7 +641,11 @@ def _abs_ref(base_url, val):
 
 
 def _spider_of(car, mirror_map=None):
-    """从 carrier('jar:url') 取 spider；图片伪装 jar 自动加 img+ 前缀；支持自建资产镜像"""
+    """从 carrier('jar:url') 取 spider；支持自建资产镜像
+
+    不要按 .jpg/.png 扩展名自动加 img+：部分上游用图片扩展名伪装真实 jar，
+    而影视仓 6.2.8 的 img+ 分支会调用缺失类导致 spider 加载失败。
+    """
     jar = (car or "").split(":", 1)[1].strip() if ":" in (car or "") else ""
     if not jar:
         return ""
@@ -650,10 +654,6 @@ def _spider_of(car, mirror_map=None):
     if mirror_map and url in mirror_map:
         url = mirror_map[url]
         jar = ("img+" if img else "") + url
-    if img:
-        return jar
-    if re.search(r"\.(jpe?g|png|webp)(\?|$)", jar, re.I):
-        return "img+" + jar
     return jar
 
 

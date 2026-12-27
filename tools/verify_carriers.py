@@ -171,13 +171,18 @@ def probe(car):
     res.update(zip=iszip, dex_bytes=len(dex))
     if iszip:
         res["classes"] = n
-        if kind == "jar" and dex:
+        # 加固/加壳 jar（如 wexguard）类被加密在 .guard 资源里，静态 dex 检查会误判缺类，跳过类检查
+        protected = any(str(x).endswith(".guard") or "wexguard" in str(x).lower() for x in names) or (b"DexNative" in dex)
+        if protected:
+            res["protected"] = True
+            res["detail"] = ((res.get("detail") or "") + " protected").strip()
+        elif kind == "jar" and dex:
             clss = [site_cls(s["api"]) for s in car["sites"] if site_cls(s["api"])]
             uniq = sorted(set(clss))
             found = [c for c in uniq if dex_has_class(dex, c)]
             res["cls_total"] = len(uniq)
             res["cls_found"] = len(found)
-            res["cls_missing"] = [c for c in uniq if c not in found][:8]
+            res["cls_missing"] = [c for c in uniq if c not in found]
     # 判定
     if kind == "jar":
         ok = iszip and dex and (res["md5_ok"] is not False)
