@@ -3,7 +3,7 @@
 param(
   [int]$AssetLimit = 5
 )
-$ErrorActionPreference = 'Stop'
+$ErrorActionPreference = 'Continue'
 $hub = Split-Path -Parent $PSScriptRoot
 $proj = Split-Path -Parent $hub
 Set-Location -LiteralPath $hub
@@ -20,9 +20,8 @@ function Log($msg) {
         Out-File -FilePath $log -Append -Encoding utf8
 }
 
-$py = if (Get-Command py -ErrorAction SilentlyContinue) { 'py' } else { 'python' }
+$py = 'python'
 $pyArgs = @()
-if ($py -eq 'py') { $pyArgs += '-3' }
 
 Log 'weekly pipeline start'
 
