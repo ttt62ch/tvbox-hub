@@ -1,13 +1,21 @@
 {
- "spider": "img+https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/wangerxiao/jar/1.jpg",
+ "spider": "http://120.46.39.251/tvbox/tvboxqq/摸鱼儿/spider.jar",
  "sites": [
   {
-   "key": "csp_NewDouBanGuard",
-   "name": "🐮【更新日期:20261215】🐮",
+   "key": "csp_Local",
+   "name": "📁┆文件┆浏览",
    "type": 3,
-   "api": "csp_NewDouBanGuard",
-   "ext": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/wangerxiao/ext/2.txt",
+   "api": "csp_Local",
+   "ext": "http://120.46.39.251/tvbox/tvboxqq/摸鱼儿/json/share.json",
    "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_FishDrive",
+   "name": "🐠┆摸鱼┆媒体库",
+   "type": 3,
+   "api": "csp_FishDrive",
+   "ext": "http://120.46.39.251/tvbox/tvboxqq/摸鱼儿/json/fishdrive.json",
    "quickSearch": 0
   }
  ],

@@ -1,107 +1,147 @@
 {
- "spider": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/vox/jar/vox.jar",
+ "spider": "http://ysys.lic10.cn/ys/config/jar/jar/260831.jar",
  "sites": [
   {
-   "key": "csp_WebHome",
-   "name": "Ⓜ️网页┃首页",
+   "key": "csp_AppSxGuard",
+   "name": "💡溢彩┃秒播",
    "type": 3,
-   "api": "csp_WebHome",
-   "ext": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/vox/vox_webhome/ext.json",
+   "api": "csp_AppSxGuard",
+   "ext": "rfOb1uAWbkRHp7hdxprG9un3+TfN183v1zIyaYDoDAIaLw5L8Dp8+v88LrEL3dBzrmWbdMBX0WNm7HtkQuw0AIzUurGBVyPqCKzDmbriATuukhctJlsLo8KxCw=="
+  },
+  {
+   "key": "csp_AppTTGuard",
+   "name": "👀萌米┃多线",
+   "type": 3,
+   "api": "csp_AppTTGuard",
+   "ext": "uqGL1bNENEIVq+dC1p/Y9uWjuA=="
+  },
+  {
+   "key": "csp_XYQHiker",
+   "name": "🛳┃港口┃磁力",
+   "type": 3,
+   "api": "csp_XYQHiker",
+   "ext": "https://agit.ai/leevi/duo/raw/branch/master/libs/港口.json",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_GuanYing",
-   "name": "😂观影┃[网盘]",
+   "key": "csp_XiaoZhiTiao",
+   "name": "纸条弹幕┃🍭",
    "type": 3,
-   "api": "csp_GuanYing",
-   "ext": "{\"cookie\": \"\", \"filters\": \"./json/guanying.json\", \"sites\": \"https://www.xn--wcv59z.com,https://www.xn--74qz10cqsltibh40akss.com,https://www.xn--dpqv20e8ug6r8a.com,https://www.xn--10vr61a3xc5x3b.com,https://www.xn--kivn76b41nnhi.com\", \"proxy\": \"noproxy\"}",
+   "api": "csp_XiaoZhiTiao",
+   "ext": "{\"token\": \"http://127.0.0.1:9978/file/lxhfans/token.txt+4k|auto|fhd\", \"danmu\": true}",
    "quickSearch": 0
   },
   {
-   "key": "csp_Qsxy123",
-   "name": "🛒臻藏┃[网盘]",
+   "key": "csp_YiSo",
+   "name": "易搜弹幕┃🍭",
    "type": 3,
-   "api": "csp_Qsxy123",
-   "ext": "{\"cookie\": \"\", \"comment\": \"\"}"
-  },
-  {
-   "key": "csp_Qsxy",
-   "name": "🦆鸭臻┃[网盘]",
-   "type": 3,
-   "api": "csp_Qsxy",
-   "ext": "{\"cookie\": \"\", \"comment\": \"\"}"
-  },
-  {
-   "key": "csp_SeedHub",
-   "name": "🎳Seed┃[网盘]",
-   "type": 3,
-   "api": "csp_SeedHub",
-   "ext": "{\"host\": \"https://seedog.cc\"}",
+   "api": "csp_YiSo",
+   "ext": "{\"token\": \"http://127.0.0.1:9978/file/lxhfans/token.txt+4k|auto|fhd\", \"danmu\": true}",
    "quickSearch": 0
   },
   {
-   "key": "csp_Wogg",
-   "name": "😁玩偶┃哥哥",
+   "key": "csp_PanSearch",
+   "name": "云搜弹幕┃🍭",
    "type": 3,
-   "api": "csp_Wogg",
-   "ext": "{\"sites\": \"https://www.wogg.net,https://woggpan.888484.xyz\", \"filters\": \"./json/wogg.json\", \"proxy\": \"noproxy\"}",
+   "api": "csp_PanSearch",
+   "ext": "{\"token\": \"http://127.0.0.1:9978/file/lxhfans/token.txt+4k|auto|fhd\", \"danmu\": true}",
    "quickSearch": 0
   },
   {
-   "key": "csp_Wobg",
-   "name": "🙄木偶┃[网盘]",
+   "key": "csp_PanSou",
+   "name": "盘搜弹幕┃🍭",
    "type": 3,
-   "api": "csp_Wobg",
-   "ext": "{\"sites\": \"https://666.666291.xyz,https://www.muoua.top,https://333.333291.xyz,https://123.666291.xyz\", \"filters\": \"./json/wogg2.json\", \"proxy\": \"noproxy\"}",
+   "api": "csp_PanSou",
+   "ext": "{\"token\": \"http://127.0.0.1:9978/file/lxhfans/token.txt+4k|auto|fhd\", \"danmu\": true}",
    "quickSearch": 0
   },
   {
-   "key": "csp_Wobg_2",
-   "name": "😲蜡笔┃[网盘]",
+   "key": "csp_XBPQ",
+   "name": "宝宝┃4K",
    "type": 3,
-   "api": "csp_Wobg",
-   "ext": "{\"sites\": \"http://tvpanpan.site,https://www.mmpanpan.site\", \"filters\": \"./json/wogg2.json\", \"proxy\": \"noproxy\"}",
+   "api": "csp_XBPQ",
+   "ext": "http://ysys.lic10.cn/ys/h/6Vip.json"
+  },
+  {
+   "key": "csp_Hdhive",
+   "name": "巢巢┃4K",
+   "type": 3,
+   "api": "csp_Hdhive",
+   "ext": "http://127.0.0.1:9978/file/lxhfans/token.txt"
+  },
+  {
+   "key": "csp_AppYsV2",
+   "name": "毛毛┃4K",
+   "type": 3,
+   "api": "csp_AppYsV2",
+   "ext": "http://ys.qtw.asia/lvdou_api.php/v1.vod"
+  },
+  {
+   "key": "csp_YsjGuard",
+   "name": "🎀异界┃动漫",
+   "type": 3,
+   "api": "csp_YsjGuard"
+  },
+  {
+   "key": "csp_XPath",
+   "name": "🐧企鹅┃体育",
+   "type": 3,
+   "api": "csp_XPath",
+   "ext": "http://ysys.lic10.cn/ys/config/json/企鹅直播.json",
+   "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_Wobg_3",
-   "name": "🤑闪电┃[网盘]",
+   "key": "csp_Bili",
+   "name": "🅱哔哩哔哩┃合集",
    "type": 3,
-   "api": "csp_Wobg",
-   "ext": "{\"sites\": \"http://sd.sduc.site,http://shandian.blog\", \"filters\": \"./json/wogg2.json\", \"proxy\": \"noproxy\"}",
+   "api": "csp_Bili",
+   "ext": "http://ysys.lic10.cn/ys/config/json/bilibili.json",
    "quickSearch": 0
   },
   {
-   "key": "csp_Wobg_4",
-   "name": "😘多多┃[网盘]",
+   "key": "csp_Bili_2",
+   "name": "🅱哔哩哔哩┃歌曲",
    "type": 3,
-   "api": "csp_Wobg",
-   "ext": "{\"sites\": \"https://tv.214521.xyz,https://tv.yydsys.cc,https://pan.yydsys.de,https://yydsys.de5.net\", \"filters\": \"./json/wogg2.json\", \"proxy\": \"noproxy\"}",
+   "api": "csp_Bili",
+   "ext": "http://ysys.lic10.cn/ys/config/js/biliych.json",
    "quickSearch": 0
   },
   {
-   "key": "csp_Wobg_5",
-   "name": "🤪欧歌┃[网盘]",
+   "key": "csp_BiliGuard",
+   "name": "📚少儿┃教育",
    "type": 3,
-   "api": "csp_Wobg",
-   "ext": "{\"sites\": \"https://woog.430520.xyz,https://woog.nxog.eu.org\", \"filters\": \"./json/wogg2.json\", \"proxy\": \"noproxy\"}",
+   "api": "csp_BiliGuard",
+   "ext": "http://ysys.lic10.cn/ys/config/json/少儿教育.json",
+   "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_Jianpian",
-   "name": "🥺荐片┃[秒播]",
+   "key": "csp_BiliGuard_2",
+   "name": "📚小学┃课堂",
    "type": 3,
-   "api": "csp_Jianpian",
-   "ext": "{\"filters\": \"./json/jianpian.json\", \"imgUrl\": \"https://img.zgbkz.com\", \"sites\": \"https://api.ztcgi.com\"}",
+   "api": "csp_BiliGuard",
+   "ext": "http://ysys.lic10.cn/ys/config/js/小学课堂.json",
+   "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_BiliJs",
-   "name": "🅱️合集┃[哗哩]",
+   "key": "csp_Bili_3",
+   "name": "📚初中┃课堂",
    "type": 3,
-   "api": "csp_BiliJs",
-   "ext": "{\"type\": \"./json/bili.json\"}",
+   "api": "csp_Bili",
+   "ext": "http://ysys.lic10.cn/ys/config/json/初中课堂.json",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_BiliGuard_3",
+   "name": "📚高中┃课堂",
+   "type": 3,
+   "api": "csp_BiliGuard",
+   "ext": "http://ysys.lic10.cn/ys/config/json/高中课堂.json",
+   "searchable": 0,
    "quickSearch": 0
   }
  ],

@@ -1,46 +1,42 @@
 {
- "spider": "https://qiniu.gongxueyun.com/upload/7297901/2026-12-15/avatar/703573052_5_1797318798742.jar",
+ "spider": "https://android.lushunming.qzz.io/jar/custom_spider.jar",
  "sites": [
   {
-   "key": "csp_CZ",
-   "name": "🏭┆厂长┆影视",
+   "key": "csp_Wogg",
+   "name": "玩偶哥哥",
    "type": 3,
-   "api": "csp_CZ",
-   "ext": "{\"cookie\": \"\", \"username\": \"\", \"password\": \"\", \"site\": [\"https://www.cz4k.com\", \"https://czzy.top\", \"https://www.4kcz.com\"]}"
-  },
-  {
-   "key": "csp_Guazi",
-   "name": "🍉┆瓜子┆影视",
-   "type": 3,
-   "api": "csp_Guazi",
-   "ext": "{\"site\": [\"https://sdapi.wjwyms.com\", \"https://apinew.uozvr.com\", \"https://apinew.qksov.com\", \"https://apinew.qwepe.com\"]}",
+   "api": "csp_Wogg",
+   "ext": "{\"site\": [\"https://woggpan.888484.xyz\", \"https://www.wogg.net\", \"https://www.wogg.live\", \"https://woggpan.xxooo.cf\", \"https://wogg.xxooo.cf\"]}",
    "quickSearch": 0
   },
   {
-   "key": "csp_Bili",
-   "name": "🧒┆少儿┆教育",
+   "key": "csp_SeedHub",
+   "name": "SeedHub",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "{\"json\": \"https://nos.netease.com/ysf/89370c8ddf36b5e1beb4d71adb921bda.txt\"}",
+   "api": "csp_SeedHub",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_Bili_2",
-   "name": "📚┆小学┆课堂",
+   "key": "csp_DianYingYunJi",
+   "name": "电影云集",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "{\"json\": \"https://nos.netease.com/ysf/d7a21cf34ede56f5c686ecfba5fc7e3f.txt\"}",
-   "searchable": 0,
+   "api": "csp_DianYingYunJi",
    "quickSearch": 0
   },
   {
-   "key": "csp_Bili_3",
-   "name": "📐┆初中┆课堂",
+   "key": "csp_Libvio",
+   "name": "立播影视",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "{\"json\": \"https://nos.netease.com/ysf/8f55d520f8d70056695740ef151744a7.txt\"}",
-   "searchable": 0,
+   "api": "csp_Libvio",
+   "ext": "{        \"site\": \"https://www.libvio.app\"      }",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_PanSearch",
+   "name": "盤搜索",
+   "type": 3,
+   "api": "csp_PanSearch",
    "quickSearch": 0
   }
  ],

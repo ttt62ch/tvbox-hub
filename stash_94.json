@@ -1,12 +1,13 @@
 {
- "spider": "img+http://liucn.cc/box/dc/fan/af3693c54efdb287866bcf0349f605c1.jpg",
+ "spider": "https://gh-proxy.com/https://github.com/lemonguo121/BoxRes/raw/main/Myuse/lib/fm.jar",
  "sites": [
   {
-   "key": "csp_S_zpsGuard",
-   "name": "🎈聚盘搜┃四盘",
+   "key": "csp_Push",
+   "name": "🛴┃手机┃推送",
    "type": 3,
-   "api": "csp_S_zpsGuard",
-   "ext": "{\"siteUrl\": \"http://107.148.176.74:8383/\"}",
+   "api": "csp_Push",
+   "ext": "http://127.0.0.1:9978/file/tvbox/token.txt+4k|auto|fhd",
+   "searchable": 0,
    "quickSearch": 0
   }
  ],

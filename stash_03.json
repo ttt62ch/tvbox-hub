@@ -1,29 +1,86 @@
 {
- "spider": "img+http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg",
+ "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg",
  "sites": [
   {
    "key": "csp_XBPQ",
+   "name": "[1670ms|金鹰] 🇰🇷韩剧┃看看",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "{\"请求头\": \"User-Agent$MOBILE_UA\", \"编码\": \"UTF-8\", \"二次截取\": \"module-poster-items-base&&</div>*id=\\\"page\\\">\", \"数组\": \"<a&&no-referrer\", \"标题\": \"title=\\\"&&\\\"\", \"图片\": \"data-original=\\\"&&\\\"\", \"副标题\": \"note\\\">&&</div>\", \"链接\": \"href=\\\"&&\\\"\", \"播放数组\": \"module-play-list-content&&</div>\", \"播放列表\": \"<a&&a>\", \"播放链接\": \"href=\\\"&&\\\"\", \"播放标题\": \"title=\\\"&&\\\"\", \"跳转播放链接\": \"var player_*\\\"url\\\":\\\"&&\\\"\", \"线路数组\": \"module-tab-item&&</div>\", \"线路标题\": \"<span>&&</span>\", \"分类url\": \"https://www.hanjukankan.com/xvs{cateId}xat{area}xbt{by}xct{class}xdt{lang}xet{letter}xftxgtxht{catePg}atbtct{year}.html;;x\", \"分类\": \"韩剧$1#韩影$2#韩综$3#其他$4\"}",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_XBPQ_2",
+   "name": "[1670ms|金鹰] 🐰米兔┃影视",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "{\"分类url\": \"https://mi2ys.com/vodshow/{cateId}-{area}-{by}-{class}-{lang}-{letter}---{catePg}---{year}.html\", \"分类\": \"电影$dianying#电视剧$dianshiju#综艺$zongyi#动漫$dongman#短剧$duanju#体育$tiyu\", \"类型\": \"动作$dongzuo#惊悚$jingsong#爱情$aiqing#剧情$juqing#犯罪$fanzui#喜剧$xiju#科幻$kehuan#冒险片$maoxianpian#战争$zhanzheng#纪录片$jilupian#灾难片$zainanpian#伦理片$lunlipian#悬疑$xuanyi#恐怖片$kongbupian#其他$qita||美剧$meiju#国产剧$guochanju#日剧$riju#韩剧$hanju#其他剧$qitaju||空||精品3D$jingpin3D#国产动漫$guochandongman#欧美动漫$oumeidongman#日韩动漫$rihandongman#其他国家$qitaguojia||空||空\", \"剧情\": \"喜剧&爱情&恐怖&动作&科幻&剧情&战争&警匪&犯罪&动画&奇幻&武侠&冒险&枪战&恐怖&悬疑&惊悚&经典&青春&文艺&微电影&古装&历史&运动&农村&儿童&网络电影&伦理||古装&战争&青春偶像&喜剧&家庭&犯罪&动作&奇幻&剧情&历史&经典&乡村&情景&商战&网剧&其他||真人秀&选秀&网综&脱口秀&搞笑&竞技&情感&访谈&演唱会&晚会&其它||情感&科幻&热血&推理&搞笑&冒险&萝莉&校园&动作&机战&运动&战争&少年&少女&社会&原创&亲子&益智&励志&其他||爱情&动作&喜剧&战争&科幻&剧情&武侠&冒险&枪战&恐怖&微电影&其他||全部&足球&篮球&斯诺克&欧冠&世界杯&nba\", \"剧情值\": \"*\", \"地区\": \"大陆&香港&台湾&美国&法国&英国&日本&韩国&德国&泰国&印度&意大利&西班牙&加拿大&其他||内地&韩国&香港&台湾&日本&美国&泰国&英国&新加坡&其他||国产综艺&港台综艺&日本综艺&韩国综艺&欧美综艺&新马泰综艺&其他综艺||国产&港台&日本&韩国&欧美&其他||大陆&香港&台湾&美国&韩国&日本&泰国&新加坡&马来西亚&印度&英国&法国&加拿大&西班牙&俄罗斯&其他||大陆&香港&台湾&美国&韩国&日本&泰国&新加坡&马来西亚&印度&英国&法国&加拿大&西班牙&俄罗斯&其他\", \"地区值\": \"*\", \"语言\": \"国语&英语&粤语&闽南语&韩语&日语&法语&德语&其他||国语&英语&粤语&闽南语&韩语&日语&其他||国语&英语&粤语&闽南语&韩语&日语&其他||国语&英语&粤语&闽南语&韩语&日语&其他||国语&英语&粤语&闽南语&韩语&日语&法语&德语&其他||国语&英语&粤语&闽南语&韩语&日语&法语&德语&其他\", \"语言值\": \"*\", \"年份\": \"2000-2024\", \"年份值\": \"*\", \"字母\": \"A&B&C&D&E&F&G&H&I&J&K&L&M&N&O&P&Q&R&S&T&U&V&W&X&Y&Z&0-9\", \"字母值\": \"*\", \"排序\": \"最近更新&最多播放&最好评\", \"排序值\": \"time&hits&score\"}",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_AppYsV2",
+   "name": "[1670ms|金鹰] 💪新感觉｜APP",
+   "type": 3,
+   "api": "csp_AppYsV2",
+   "ext": "http://43.248.100.147:9892/api.php/app/"
+  },
+  {
+   "key": "csp_XBPQ_3",
+   "name": "[1670ms|金鹰] 🧛鬼片┃影视",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "{\"分类url\": \"https://www.guipian365.com/vodshow/{cateId}--{by}---{letter}---{catePg}---.html\", \"分类\": \"鬼片大全$1#电视剧$2#恐怖片$3#动漫$4\", \"类型\": \"大陆鬼片$6#日韩鬼片$7#林正英鬼片$8#港台鬼片$9#泰国鬼片$10#欧美鬼片$11||国产剧$12#美剧$13#韩剧$14#日剧$15#泰剧$16#港台剧$20#其他剧$22||空||空\"}",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_AppYsV2_2",
+   "name": "[1670ms|金鹰] 👺龙伊┃专线",
+   "type": 3,
+   "api": "csp_AppYsV2",
+   "ext": "http://影视.龙伊.top/api.php/app/"
+  },
+  {
+   "key": "csp_AppYsV2_3",
+   "name": "[1670ms|金鹰] 😈影迷┃影视",
+   "type": 3,
+   "api": "csp_AppYsV2",
+   "ext": "http://apple.xn--9kqr9lk79c.top/api.php/app/"
+  },
+  {
+   "key": "csp_XBPQ_4",
+   "name": "[1670ms|金鹰] 🫰🏻爱优┃影视",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "{\"请求头\": \"User-Agent$MOBILE_UA\", \"编码\": \"UTF-8\", \"分类url\": \"https://iuys2.cc/vodshow/{cateId}-{area}-{by}-{class}-{lang}-{letter}---{catePg}---{year}.html\", \"分类\": \"电影$2#电视剧$1#综艺$4#动漫$3\"}",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_XBPQ_5",
    "name": "[1670ms|金鹰] 😄开心┃影视",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/25175/tvyuan/master/348.json"
   },
   {
-   "key": "csp_XBPQ_2",
+   "key": "csp_XBPQ_6",
    "name": "[1670ms|金鹰] 👨‍👨‍👧一起看┃app",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "{\"首页\": \"短剧\", \"副标题\": \"🥝老胡推荐🥝\", \"线路数组\": \"#playlist*\\\">&&</a>\", \"线路标题\": \"🌽专享🌽+<span>&&</span>+线路\", \"播放数组\": \"class=\\\"playlistlink&&</ul>\", \"播放列表\": \"<li&&</li>\", \"播放标题\": \"title=\\\"&&\\\"\", \"播放链接\": \"href=\\\"&&\\\"\", \"跳转播放链接\": \"varurlDecode(var player*url\\\":\\\"&&\\\")\", \"分类url\": \"http://www.lxsgsy.com/search.php?page={catePg}&searchtype=5&order={by}&tid={cateId}&area={area}&year={year}&letter=&yuyan=&state=&money=&ver=&jq=[]\", \"分类\": \"电影$1&电视剧$2&短剧$30&综艺$3&动漫$4&都是$5&刚好$6&东方$7\"}"
   },
   {
-   "key": "csp_XBPQ_3",
+   "key": "csp_XBPQ_7",
    "name": "[1670ms|金鹰] 🍧雪糕┃影院",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "{\"数组\": \"hl-lazy&&</a\", \"标题\": \"title=\\\"&&\\\"\", \"图片\": \"data-original=\\\"&&\\\"\", \"副标题\": \"remarks\\\">&&</span>\", \"链接\": \"href=\\\"&&\\\"\", \"线路数组\": \"hl-tabs-btn&&a>\", \"线路标题\": \"&nbsp;&&</\", \"播放组数\": \"hl-plays-list\\\">&&<div\", \"播放列表\": \"<a&&/a>\", \"播放链接\": \"href=\\\"&&\\\"\", \"播放标题\": \">&&<\", \"搜索模式\": \"1\", \"搜索url\": \"https://www.xgitv.com/vsearch/{wd}----------{pg}---.html\", \"搜索数组\": \"hl-lazy&&</a\", \"搜索标题\": \"title=\\\"&&\\\"\", \"搜索图片\": \"data-original=\\\"&&\\\"\", \"搜索链接\": \"href=\\\"&&\\\"\", \"搜索副标题\": \"remarks\\\">&&</span>\", \"简介\": \"简介：&&</li>\", \"分类url\": \"https://www.xgitv.com/vshow/{cateId}-{area}-{by}-{class}-{lang}-{letter}---{catePg}---{year}.html\", \"分类\": \"电影$dianying#电视剧$dianshiju3#综艺$zongyi#动漫$dongman#动作片$zilei1#喜剧片$zilei2#爱情片$zilei3#科幻片$zilei4#恐怖片$zilei5#剧情片$zilei6#战争片$zilei7\"}"
   },
   {
-   "key": "csp_XBPQ_4",
+   "key": "csp_XBPQ_8",
    "name": "[1670ms|金鹰] 🍓纵横┃影视",
    "type": 3,
    "api": "csp_XBPQ",
@@ -32,14 +89,14 @@
    "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_5",
+   "key": "csp_XBPQ_9",
    "name": "[1670ms|金鹰] 🐘森林┃影视",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "{\"请求头\": \"User-Agent$MOBILE_UA\", \"编码\": \"UTF-8\", \"主页url\": \"https://www.ncshdxx.com/\", \"分类url\": \"https://www.ncshdxx.com/vodshow/{cateId}-{area}-{by}-{class}-{lang}-{letter}---{catePg}---{year}/\", \"分类\": \"电影$dianying#电视剧$dsj#综艺$zongyi#动漫$dongman#爽文短剧$shuangwenduanju#4k电影$4kdianying#体育赛事$tiyusaishi\", \"类型\": \"喜剧片$xijupian#动作片$dongzuopian#爱情片$aiqingpian#科幻片$kehuanpian#恐怖片$kongbupian#剧情片$juqingpian#战争片$zhanzhengpian#悬疑片$xuanyipian#犯罪片$fanzuipian#冒险片$maoxianpian#动画片$donghuapian#惊悚片$jingsongpian#奇幻片$qihuanpian#纪录片$jilupian#武侠片$wuxiapian||国产剧$guochanju#欧美剧$oumeiju#日剧$riju#韩剧$hanju#港剧$gangju#台剧$taiju#泰剧$taiju#海外剧$haiwaiju||空||国产动漫$guochandongman#日韩动漫$rihandongman#欧美动漫$oumeidongman#港台动漫$gangtaidongman#海外动漫$haiwaidongman||空||空||空\"}"
   },
   {
-   "key": "csp_XBPQ_6",
+   "key": "csp_XBPQ_10",
    "name": "[1670ms|金鹰] 🥇金牌┃影院",
    "type": 3,
    "api": "csp_XBPQ",
@@ -54,49 +111,49 @@
    "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_7",
+   "key": "csp_XBPQ_11",
    "name": "[1670ms|金鹰] 🇫Fo┃影视",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "{\"分类url\": \"https://fofoyy.tv/vodshow/{cateId}-{area}-{by}-{class}--{letter}---{catePg}---{year}.html\", \"分类\": \"电影$dianying#连续剧$lianxuju#综艺$zongyi#动漫$dongman\", \"类型\": \"动作片$dongzuopian#喜剧片$xijupian#爱情片$aiqingpian#科幻片$kehuanpian#恐怖片$kongbupian#剧情片$juqingpian#战争片$zhanzhengpian#惊悚片$jingsongpian#家庭片$jiatingpian#古装片$guzhuangpian#历史片$lishipian#悬疑片$xuanyipian#犯罪片$fanzuipian#灾难片$zainanpian#记录片$jilupian#短片$duanpian#动画片$donghuapian#伦理片$lunlipian||国产剧$guochanju#香港剧$xianggangju#韩国剧$hanguoju#欧美剧$oumeiju#台湾剧$taiwanju#日本剧$ribenju#海外剧$haiwaiju#泰国剧$taiguoju#爽文短剧$shuangwenduanju||大陆综艺$daluzongyi#港台综艺$gangtaizongyi#日韩综艺$rihanzongyi#欧美综艺$oumeizongyi||国产动漫$guochandongman#欧美动漫$oumeidongman#日本动漫$ribendongman#里番动漫$lifandongman\", \"地区\": \"大陆&香港&台湾&美国&韩国&日本&印度&英国&法国&加拿大&西班牙&德国&俄罗斯&意大利&泰国&新加坡&马来西亚&其它||大陆&香港&台湾&美国&韩国&日本&印度&英国&法国&加拿大&西班牙&德国&俄罗斯&意大利&泰国&新加坡&马来西亚&其它||大陆&香港&台湾&美国&韩国&日本&印度&英国&法国&加拿大&西班牙&德国&俄罗斯&意大利&泰国&新加坡&马来西亚&其它||大陆&香港&台湾&美国&韩国&日本&印度&英国&法国&加拿大&西班牙&德国&俄罗斯&意大利&泰国&新加坡&马来西亚&其它\", \"地区值\": \"*\"}"
   },
   {
-   "key": "csp_XBPQ_8",
+   "key": "csp_XBPQ_12",
    "name": "[1670ms|金鹰] 🐐孜然┃影视",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "{\"请求头\": \"User-Agent$MOBILE_UA\", \"编码\": \"UTF-8\", \"分类url\": \"https://zrys1.icu/index.php/vod/show/area/{area}/by/{by}/id/{cateId}/letter/{letter}/page/{catePg}/year/{year}/\", \"分类\": \"电影$1#剧集$2#综艺$3#动漫$4#短视频$47\", \"类型\": \"动作片$6#喜剧片$7#爱情片$8#科幻片$9#恐怖片$10#剧情片$11#战争片$12#记录片$29||国产剧$13#港台剧$14#韩日剧$15#欧美剧$16#海外剧$20#泰国剧$21||大陆综艺$22#港台综艺$23#日韩综艺$24#欧美综艺$25||里番动漫$46#动漫电影$30#国产动漫$26#韩日动漫$27#欧美动漫$28||网络剧$48#短剧$44\", \"地区\": \"中国大陆&香港&台湾&美国&法国&英国&日本&韩国&德国&泰国&印度&意大利&西班牙&加拿大&其他||中国大陆&韩国&香港&台湾&日本&美国&泰国&英国&新加坡&其他||空||中国大陆&日本&欧美&其他||空\", \"地区值\": \"*\", \"年份\": \"2000-2024\", \"年份值\": \"*\", \"字母\": \"A&B&C&D&E&F&G&H&I&J&K&L&M&N&O&P&Q&R&S&T&U&V&W&X&Y&Z&0-9\", \"字母值\": \"*\", \"排序\": \"时间&人气&评分\", \"排序值\": \"time&hits&score\"}"
   },
   {
-   "key": "csp_XBPQ_9",
+   "key": "csp_XBPQ_13",
    "name": "[1670ms|金鹰] 💭梦莹┃影视",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "{\"请求头\": \"User-Agent$MOBILE_UA\", \"编码\": \"UTF-8\", \"主页url\": \"https://m.yingmeng.net/\", \"分类url\": \"https://m.yingmeng.net/vodshow/{cateId}-{area}-{by}-{class}-{lang}-{letter}---{catePg}---{year}.html\", \"分类\": \"电影$1#电视剧$2#动漫$3#综艺$4#短剧$35#体育$39#预告片$60#电影解说$44\", \"类型\": \"动作片$6#喜剧片$7#科幻片$8#恐怖片$9#爱情片$10#记录片$11#灾难片$12#悬疑片$62#犯罪片$61#奇幻片$54#动画片$59#战争片$33#剧情片$34#其他$53||国产剧$14#香港剧$13#日本剧$15#泰剧$16#欧美剧$58#韩国剧$57#台湾剧$56#海外剧$21#其他$22||国产动漫$23#日本动漫$24#欧美动漫$25#港台动漫$26#其他$27||国产综艺$28#日韩综艺$29#欧美综艺$30#港台综艺$31#其他$32||重生民国$45#穿越年代$46#现代言情$47#反转爽文$48#女恋总裁$49#闪婚离婚$50#都市脑洞$51#古装仙侠$52||足球$40#篮球$41#网球$42#斯诺克$43#赛事$55||空||空\", \"剧情\": \"喜剧&爱情&动作&动画&恐怖&惊悚&枪战&悬疑&科幻&战争&犯罪&奇幻&剧情&青春&冒险&家庭&警匪&历史&武侠&儿童&灾难&传记&伦理&运动&音乐&魔幻&歌舞&戏曲&玄幻&西部&悲剧&史诗&其他||爱情&古装&悬疑&都市&家庭&喜剧&传奇&武侠&军旅&权谋&革命&现实&青春&猎奇&科幻&竞技&玄幻||交幻&科幻&武侠&冒险&战斗&搞笑&恋爱&魔幻&竞技&悬疑&日常&校园&真人&推理&历史&经典&其他||游戏&脱口秀&音乐舞台&情感&生活&职场&喜剧&美食&潮流运动&竞技&影视&电竞&推理&访谈&亲子&文化&互动&晚会&资讯&其他||空||空||空||空\", \"剧情值\": \"*\"}"
   },
   {
-   "key": "csp_XBPQ_10",
+   "key": "csp_XBPQ_14",
    "name": "[1670ms|金鹰] 🇻VIP┃影视",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "{\"请求头\": \"User-Agent$MOBILE_UA\", \"编码\": \"UTF-8\", \"分类url\": \"https://vip1280.net/frim/{cateId}/area/{area}/by/{by}/lang/{lang}/letter/{letter}/page/{catePg}/year/{year}.html;;x\", \"分类\": \"电影$index1#电视剧$index2#港台$index3#欧美$index4#日韩$index5#泰剧$index22\"}"
   },
   {
-   "key": "csp_XBPQ_11",
+   "key": "csp_XBPQ_15",
    "name": "[1670ms|金鹰] 🙀乌猫┃影视",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "{\"请求头\": \"User-Agent$MOBILE_UA\", \"编码\": \"UTF-8\", \"分类url\": \"https://www.wukamao.com/vodshow/{cateId}-{area}-{by}-{class}-{lang}-{letter}---{catePg}---{year}.html[https://www.wukamao.com/vodtype/{cateId}.html]\", \"分类\": \"电影$1#连续剧$2#综艺$3#动漫$4\", \"类型\": \"空||动作片$6#喜剧片$7#爱情片$8#科幻片$9#恐怖片$10#剧情片$11#战争片$12#悬疑片$22#记录片$21#动画片$23#奇幻片$25#犯罪片$24#灾难片$38||国产剧$13#港台剧$14#日韩剧$15#欧美剧$16#海外剧$26#泰剧$27#抖音短剧$39||大陆综艺$28#港台综艺$30#日韩综艺$29#欧美综艺$31||国产动漫$32#日韩动漫$33#欧美动漫$34\"}"
   },
   {
-   "key": "csp_XBPQ_12",
+   "key": "csp_XBPQ_16",
    "name": "[1670ms|金鹰] 🦊妖妃┃影视",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "{\"请求头\": \"User-Agent$MOBILE_UA\", \"编码\": \"UTF-8\", \"主页url\": \"https://www.midianshi.com/\", \"分类url\": \"https://www.midianshi.com/vodshow/{cateId}/area/{area}/by/{by}/class/{class}/lang/{lang}/letter/{letter}/page/{catePg}/year/{year}.html\", \"分类\": \"电影$dianying#电视剧$dsj#综艺$zongyi#动漫$dongman#热门短剧$remenduanju#体育赛事$tiyusaishi\", \"类型\": \"喜剧片$xijupian#动作片$dongzuopian#爱情片$aiqingpian#科幻片$kehuanpian#恐怖片$kongbupian#剧情片$juqingpian#战争片$zhanzhengpian#悬疑片$xuanyipian#犯罪片$fanzuipian#冒险片$maoxianpian#动画片$donghuapian#惊悚片$jingsongpian#奇幻片$qihuanpian#纪录片$jilupian||国产剧$guochanju#欧美剧$oumeiju#日剧$riju#韩剧$hanju#港剧$gangju#台剧$taiju#泰剧$taiju#海外剧$haiwaiju#爽文短剧$shuangwenduanju||空||国产动漫$guochandongman#日韩动漫$rihandongman#欧美动漫$oumeidongman#港台动漫$gangtaidongman#海外动漫$haiwaidongman||空||篮球$lanqiu#足球$zuqiu\"}"
   },
   {
-   "key": "csp_XBPQ_13",
+   "key": "csp_XBPQ_17",
    "name": "[1670ms|金鹰] 🇺🇸美剧┃看看",
    "type": 3,
    "api": "csp_XBPQ",
@@ -119,21 +176,21 @@
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/25175/tvyuan/master/lib/nfzw.json"
   },
   {
-   "key": "csp_XBPQ_14",
+   "key": "csp_XBPQ_18",
    "name": "[1670ms|金鹰] 👨‍👩‍👧邵氏┃影院",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/25175/tvyuan/master/lib/by.json"
   },
   {
-   "key": "csp_XBPQ_15",
+   "key": "csp_XBPQ_19",
    "name": "[1670ms|金鹰] 🔮全网┃短剧",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "{\"副标题\": \"公子专属\", \"线路标题\": \"公子专属\", \"分类url\": \"https://www.njshunma.com/vodtype/{cateId}/page/{catePg}.html\", \"分类\": \"全网短剧&电影&电视剧&动漫&综艺&动画片&邵氏电影&电影解说\", \"分类值\": \"41&1&2&4&3&37&38&39\"}"
   },
   {
-   "key": "csp_AppYsV2",
+   "key": "csp_AppYsV2_4",
    "name": "[1670ms|金鹰] 🐲龙儿┃短剧",
    "type": 3,
    "api": "csp_AppYsV2",
@@ -141,7 +198,7 @@
    "searchable": 0
   },
   {
-   "key": "csp_XBPQ_16",
+   "key": "csp_XBPQ_20",
    "name": "[1670ms|金鹰] 🧸好帅┃短剧",
    "type": 3,
    "api": "csp_XBPQ",
@@ -150,7 +207,7 @@
    "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_17",
+   "key": "csp_XBPQ_21",
    "name": "[1670ms|金鹰] 🆖短剧┃TV",
    "type": 3,
    "api": "csp_XBPQ",
@@ -159,21 +216,21 @@
    "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_18",
+   "key": "csp_XBPQ_22",
    "name": "[1670ms|金鹰] ♥爱你┃短剧",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/25175/tvyuan/master/lib/al.json"
   },
   {
-   "key": "csp_XBPQ_19",
+   "key": "csp_XBPQ_23",
    "name": "[1670ms|金鹰] 🥝金曼┃影视",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "{\"影片地区\": \"圥忈制作\", \"影片年代\": \"<div class=\\\"module-info-tag\\\">&&</div>\", \"影片状态\": \"备注：&&</div>\", \"影片类型\": \"module-info-tag\\\">&&立即播放\", \"简介\": \"请勿相信影片中的广告，以免上当受骗。+style=\\\"line-height: 20px;\\\"&&</div>\", \"线路数组\": \"data-dropdown-value=&&</div>[不包含:芒果(超多弹幕)#腾讯(超多弹幕)#优酷(超多弹幕)#爱奇艺(超多弹幕)]\", \"线路标题\": \"<span>&&</span>\", \"分类url\": \"https://www.jinman6.com/index.php/vod/show/id/{cateId}/area/{area}/by/{by}/class/{class}/page/{catePg}/year/{year}.html\", \"分类\": \"电影$1#电视剧$2#动漫$3#综艺$4#纪录片$5#短剧$25\"}"
   },
   {
-   "key": "csp_XBPQ_20",
+   "key": "csp_XBPQ_24",
    "name": "[1670ms|金鹰] 🎈影视┃大全",
    "type": 3,
    "api": "csp_XBPQ",
@@ -182,14 +239,14 @@
    "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_21",
+   "key": "csp_XBPQ_25",
    "name": "[1670ms|金鹰] 🍙墨点┃影视",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "{\"作者\": \"🐰兔爷🐇\", \"站名\": \"墨点影视\", \"编码\": \"UTF-8\", \"请求头\": \"User-Agent$PC_UA\", \"主页url\": \"https://www.modiandy.com\", \"首页\": \"50\", \"起始页\": \"0\", \"分类url\": \"https://www.modiandy.com/{cateId}/page/{catePg};;mrc\", \"分类\": \"电影$dianying#电视剧$dianshiju#综艺$zongyi#动漫$dongman#纪录片$jilupian#微电影$weidianying#剧情片$dianying/juqing#喜剧片$dianying/xiju#爱情片$dianying/aiqing#动作片$dianying/dongzuo#恐怖片$dianying/kongbu#科幻片$dianying/kehuan#战争片$dianying/zhanzheng#悬疑片$dianying/xuanyi#犯罪片$dianying/fanzui#冒险片$dianying/maoxian#奇幻片$dianying/qihuan#西部片$dianying/xibu#历史片$dianying/lishi#同性片$dianying/tongxing#动画片$dianying/donghua#短剧$dianshiju/duanju#大陆剧$dianshiju/dalu#港台剧$dianshiju/gangtai#日韩剧$dianshiju/rihan#美剧$dianshiju/meiju#泰剧$dianshiju/taiju#海外剧$dianshiju/haiwai#大陆综艺$zongyi/dalu#港台综艺$zongyi/gangtai#日韩综艺$zongyi/rihan#欧美综艺$zongyi/oumei#其他综艺$zongyi/qita#国漫$dongman/guoman#日漫$dongman/riman#美漫$dongman/meiman#其他动漫$dongman/qita#BBC$jilupian/bbc#美食$jilupian/meishi#动物$jilupian/dongwu#历史$jilupian/lishi#军事$jilupian/junshi#人文自然$jilupian/renwenziran#华夏文明$jilupian/huaxia#体育竞赛$jilupian/jingsai#网络大电影$weidianying/wangda#短片$weidianying/duanpian#音乐MV$weidianying/yinyue#预告花絮$weidianying/yugaohuaxu\", \"数组\": \"<li class=\\\"item&&</li\", \"图片\": \"_src=\\\"&&\\\"\", \"标题\": \"alt=\\\"&&\\\"\", \"副标题\": \"state\\\">&&</span\", \"链接\": \"href=\\\"&&\\\"\", \"影片年代\": \"年份：&&</span\", \"影片地区\": \"地区：&&</span\", \"影片类型\": \"类型：&&</span\", \"状态\": \"rstype\\\">&&</span\", \"导演\": \"导演：&&</p\", \"主演\": \"主演：&&</p\", \"简介\": \"祝您观影愉快！🐰兔爷🐇为您介绍剧情👉-+class=\\\"content\\\">&&</p>\", \"多线数组\": \"class=\\\"item-name&&_blank\", \"多线链接\": \"href=\\\"&&\\\"\", \"线路数组\": \"<li class=\\\"swiper-slide&&</li\", \"线路标题\": \"title=\\\"&&\\\"\", \"播放数组\": \"<ul class=\\\"episodes-list&&</ul\", \"播放列表\": \"<li>&&</li\", \"播放标题\": \">&&</a\", \"播放链接\": \"href=\\\"&&\\\"\", \"搜索url\": \"https://www.modiandy.com/search/{wd}/page/{pg}\", \"搜索模式\": \"1\", \"搜索数组\": \"<li class=\\\"item&&</li\", \"搜索图片\": \"_src=\\\"&&\\\"\", \"搜索标题\": \"color:red;\\\">&&<i\", \"搜索副标题\": \"rstype\\\">&&</p\", \"搜索链接\": \"href=\\\"&&\\\"\"}"
   },
   {
-   "key": "csp_XBPQ_22",
+   "key": "csp_XBPQ_26",
    "name": "[1670ms|金鹰] 🦊红狐狸┃影院",
    "type": 3,
    "api": "csp_XBPQ",
@@ -198,7 +255,7 @@
    "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_23",
+   "key": "csp_XBPQ_27",
    "name": "[1670ms|金鹰] 🐇白嫖┃影视",
    "type": 3,
    "api": "csp_XBPQ",
@@ -207,7 +264,7 @@
    "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_24",
+   "key": "csp_XBPQ_28",
    "name": "[1670ms|金鹰] ⛲️看正┃能量",
    "type": 3,
    "api": "csp_XBPQ",
@@ -239,7 +296,7 @@
    "quickSearch": 0
   },
   {
-   "key": "csp_AppYsV2_2",
+   "key": "csp_AppYsV2_5",
    "name": "[2087ms|御制(无采集)-加速] 555|CJ3",
    "type": 3,
    "api": "csp_AppYsV2",
@@ -267,140 +324,140 @@
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/25175/tvyuan/master/lib/御_大地影视.json"
   },
   {
-   "key": "csp_XBPQ_25",
+   "key": "csp_XBPQ_29",
    "name": "[2087ms|御制(无采集)-加速] 4K影视|秒播",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/25175/tvyuan/master/lib/4K影视20260402.json"
   },
   {
-   "key": "csp_XBPQ_26",
+   "key": "csp_XBPQ_30",
    "name": "[2087ms|御制(无采集)-加速] 4k影视舱|可",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/25175/tvyuan/master/lib/4k影视舱.json"
   },
   {
-   "key": "csp_XBPQ_27",
+   "key": "csp_XBPQ_31",
    "name": "[2087ms|御制(无采集)-加速] 火车太堵|app秒播",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/25175/tvyuan/master/lib/火车太堵.json"
   },
   {
-   "key": "csp_XBPQ_28",
+   "key": "csp_XBPQ_32",
    "name": "[2087ms|御制(无采集)-加速] CNN影视|秒播",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/25175/tvyuan/master/lib/CNN影视.json"
   },
   {
-   "key": "csp_XBPQ_29",
+   "key": "csp_XBPQ_33",
    "name": "[2087ms|御制(无采集)-加速] 拖布影视|秒播",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/25175/tvyuan/master/lib/拖布影视.json"
   },
   {
-   "key": "csp_XBPQ_30",
+   "key": "csp_XBPQ_34",
    "name": "[2087ms|御制(无采集)-加速] 界影视|可",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/25175/tvyuan/master/lib/界影视.json"
   },
   {
-   "key": "csp_XBPQ_31",
+   "key": "csp_XBPQ_35",
    "name": "[2087ms|御制(无采集)-加速] 多多影院|可",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/25175/tvyuan/master/lib/多多.json"
   },
   {
-   "key": "csp_XBPQ_32",
+   "key": "csp_XBPQ_36",
    "name": "[2087ms|御制(无采集)-加速] ️快影|app可",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/25175/tvyuan/master/lib/快影.json"
   },
   {
-   "key": "csp_XBPQ_33",
+   "key": "csp_XBPQ_37",
    "name": "[2087ms|御制(无采集)-加速] FreeOK追剧达人",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/25175/tvyuan/master/lib/freeok追剧达人.json"
   },
   {
-   "key": "csp_XBPQ_34",
+   "key": "csp_XBPQ_38",
    "name": "[2087ms|御制(无采集)-加速] 555影视|app可 ",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/25175/tvyuan/master/lib/555电影.json"
   },
   {
-   "key": "csp_XBPQ_35",
+   "key": "csp_XBPQ_39",
    "name": "[2087ms|御制(无采集)-加速] 爱一帆|app可 ",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/25175/tvyuan/master/lib/爱一帆影视.json"
   },
   {
-   "key": "csp_XBPQ_36",
+   "key": "csp_XBPQ_40",
    "name": "[2087ms|御制(无采集)-加速] 1080|可",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/25175/tvyuan/master/lib/1080.json"
   },
   {
-   "key": "csp_XBPQ_37",
+   "key": "csp_XBPQ_41",
    "name": "[2087ms|御制(无采集)-加速] vip影视|app秒播",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/25175/tvyuan/master/lib/VIP电影.json"
   },
   {
-   "key": "csp_XBPQ_38",
+   "key": "csp_XBPQ_42",
    "name": "[2087ms|御制(无采集)-加速] 100听书|秒播",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/25175/tvyuan/master/lib/100听书.json"
   },
   {
-   "key": "csp_XBPQ_39",
+   "key": "csp_XBPQ_43",
    "name": "[2087ms|御制(无采集)-加速] 啊哈DJ网|秒播",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/25175/tvyuan/master/lib/啊哈DJ网.json"
   },
   {
-   "key": "csp_XBPQ_40",
+   "key": "csp_XBPQ_44",
    "name": "[2087ms|御制(无采集)-加速] vs影视|可",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/25175/tvyuan/master/lib/VS影视.json"
   },
   {
-   "key": "csp_XBPQ_41",
+   "key": "csp_XBPQ_45",
    "name": "[2087ms|御制(无采集)-加速] ️如意影院|可",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/25175/tvyuan/master/lib/如意.json"
   },
   {
-   "key": "csp_XBPQ_42",
+   "key": "csp_XBPQ_46",
    "name": "[2087ms|御制(无采集)-加速] ️火火影视|可",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/25175/tvyuan/master/lib/火火影视.json"
   },
   {
-   "key": "csp_XBPQ_43",
+   "key": "csp_XBPQ_47",
    "name": "[2087ms|御制(无采集)-加速] ️飞飞影视|可",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/25175/tvyuan/master/lib/飞飞影视.json"
   },
   {
-   "key": "csp_XBPQ_44",
+   "key": "csp_XBPQ_48",
    "name": "[2087ms|御制(无采集)-加速] 03影院",
    "type": 3,
    "api": "csp_XBPQ",
@@ -457,6 +514,14 @@
    "name": "咖啡丨体育直播",
    "type": 3,
    "api": "csp_KafeiTY",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_919TY",
+   "name": " 919｜体育直播",
+   "type": 3,
+   "api": "csp_919TY",
    "searchable": 0,
    "quickSearch": 0
   },

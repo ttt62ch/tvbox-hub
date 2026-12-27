@@ -1,105 +1,124 @@
 {
- "spider": "img+https://ncstatic-file.clewm.net/rsrc/2026/0801/00/359c60089176c437e74e96d685b8a72e.jpg",
+ "spider": "https://ncstatic-file.clewm.net/rsrc/2026/1224/23/1fe47d7844b64189bbf88ccaf3cc2254.png",
  "sites": [
   {
-   "key": "csp_XBPQ",
-   "name": "🧿永乐｜影视",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "{\"副标题\": \"欧歌专属\", \"请求头\": \"User-Agent$MOBILE_UA\", \"编码\": \"UTF-8\", \"分类url\": \"https://www.ylys.tv/;;!H\"}"
-  },
-  {
-   "key": "csp_App3Q",
-   "name": "👑三秋丨APP",
-   "type": 3,
-   "api": "csp_App3Q",
-   "ext": "{\"host\": \"https://asd123sx23xdacsx.top\", \"finger\": \"SF-C3B2B41F6EFFFF9869176CF68F6790E8F07506FC88632C94B4F5F0430D5498CA\", \"updateId\": \"38b0ddfd-9aa3-8e42-5c92-a7fddd3d36e7\", \"deviceBrand\": \"vivo\", \"deviceModel\": \"V2309A\", \"pkg\": \"com.sunshine.tv\", \"sk\": \"SK-thanks\", \"ver\": \"6\"}",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_App3Q_2",
-   "name": "👑马猴丨APP",
-   "type": 3,
-   "api": "csp_App3Q",
-   "ext": "{\"host\": \"https://45.150.167.18:8000\", \"finger\": \"SF-A962FEC75DA28D7514F2A16580334272A78AC0A8429F10C94F47C1BAFC876E3F\", \"updateId\": \"43c1ef69-3748-aaeb-317f-c621c77653ee\", \"deviceBrand\": \"vivo\", \"deviceModel\": \"V2309A\", \"pkg\": \"com.damahou.tv\", \"sk\": \"SK-woniu-thanks\", \"ver\": \"1\"}",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_App3Q_3",
-   "name": "👑云朵丨APP",
-   "type": 3,
-   "api": "csp_App3Q",
-   "ext": "{\"host\": \"https://ds3xy2yunsa.xyz\", \"finger\": \"SF-F5F11CB15897115AE6BCFE063C288F730CA865588F572C780A3E8477D0DD3776\", \"updateId\": \"175070c3-075c-468b-950a-bf575769f4f1\", \"deviceBrand\": \"vivo\", \"deviceModel\": \"V2309A\", \"pkg\": \"com.tvcloud.io\", \"sk\": \"SK-sk_13oXDZ7u9j2Tk1c0cawWVFfO\", \"ver\": \"1\"}",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_AppQi",
-   "name": "👑蓝鹰｜APP",
-   "type": 3,
-   "api": "csp_AppQi",
-   "ext": "{\"site\": \"https://xinlanyinghb.oss-cn-wuhan-lr.aliyuncs.com/xly.txt\", \"dataKey\": \"ca94b06ca359d80e\", \"dataIv\": \"ca94b06ca359d80e\", \"init\": \"initV120\", \"ua\": \"okhttp/3.10.0\"}",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_AppGet",
-   "name": "👑不戳｜APP",
-   "type": 3,
-   "api": "csp_AppGet",
-   "ext": "{\"url\": \"https://appcmszbc.zbc4k.app\", \"dataKey\": \"pYrEkiWRYhBLTUTC\", \"dataIv\": \"pYrEkiWRYhBLTUTC\"}",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_JianPian",
-   "name": "💡荐片｜影视",
-   "type": 3,
-   "api": "csp_JianPian",
-   "ext": "https://api.ztcgi.com",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_QnMp4",
-   "name": "🎃七味｜磁力",
-   "type": 3,
-   "api": "csp_QnMp4",
-   "ext": "https://www.qwshow.com,https://www.qwmkv.com,https://www.qwfilm.com,https://www.qwfun.com,https://www.qnnull.com,https://www.qnnull.com"
-  },
-  {
    "key": "csp_PanWebShare",
-   "name": "❤至臻｜4K",
+   "name": "仅限测试用",
    "type": 3,
    "api": "csp_PanWebShare",
-   "ext": "{\"site\": [\"https://www.zhizhen8.click\", \"https://www.zhizhen1.top\", \"https://www.mihdr.top\", \"https://www.miqk.cc\"]}"
+   "ext": "{\"site\": [\"https://ogkk.nxog.eu.org\"]}"
   },
   {
-   "key": "csp_XBPQ_2",
-   "name": "🧿七味｜影视",
+   "key": "csp_PanWebShare_2",
+   "name": "谨防上当受骗",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "{\"副标题\": \"欧歌专属\", \"请求头\": \"User-Agent$MOBILE_UA\", \"编码\": \"UTF-8\", \"分类url\": \"https://www.pkmp4.xyz/;;!H\"}",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_App99",
-   "name": "🤣双星┃动漫",
-   "type": 3,
-   "api": "csp_App99",
-   "ext": "{\"host\": \"http://175.178.65.250:19987/app/bn\", \"LoginPath\": \"/app/log\", \"appkey\": \"f66f65db127e48449f073c2c6eb0f993\", \"versionName\": \"6.4.5\", \"name\": \"双子星动漫\", \"package\": \"com.yingfu.mobile.android.pgsp\", \"buildNumber\": \"2003\", \"buildSignature\": \"054FA8DDA4319C6B6A9B954CA5777541C993F00B1B0BD4394F7EDE48184C4594\"}",
-   "searchable": 0,
-   "quickSearch": 0
+   "api": "csp_PanWebShare",
+   "ext": "{\"site\": [\"https://woog.nxog.eu.org\"]}"
   },
   {
    "key": "csp_Market",
    "name": "🛒本地包更新",
    "type": 3,
    "api": "csp_Market",
-   "ext": "https://xn--b99b-wn6lw489o.v.nxog.top/zm/sd?b=b9装🅱9b",
+   "ext": "https://xn--tkh-mf3g9f.v.nxog.top/zm/sd?b=欧歌tkh",
    "searchable": 0,
    "quickSearch": 0
+  },
+  {
+   "key": "csp_PanWebShare_3",
+   "name": "❤八零｜4K弹幕",
+   "type": 3,
+   "api": "csp_PanWebShare",
+   "ext": "{\"site\": [\"https://ogkk.nxog.eu.org\", \"https://ogk0.nxog.eu.org\", \"https://ogkk.nxog.fun\", \"https://ogkk.430520.xyz\", \"https://ogwo.nxog.eu.org\"]}"
+  },
+  {
+   "key": "csp_AppV7",
+   "name": "💡师兄┃ 影视",
+   "type": 3,
+   "api": "csp_AppV7",
+   "ext": "{\"host\": \"http://appp.dsx.ac/ndsx.php\", \"version\": \"4.0.6\", \"version_number\": \"4006\", \"pk_id\": \"com.qdsj.zxt.hzjc\", \"build_time\": \"1790053427039\", \"sign_md5\": \"56a4bb80bd67422e9c5b48f003d445c8\", \"apk_length\": \"59954699\", \"platform\": \"\", \"platform_version\": \"TP1A.220624.014\", \"user_agent\": \"Dart/3.11(dart:io)\"}",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_PanWebShare_4",
+   "name": "❤玩偶｜4K",
+   "type": 3,
+   "api": "csp_PanWebShare",
+   "ext": "{\"site\": [\"https://ogwo.nxog.eu.org\", \"https://ogk0.nxog.eu.org\", \"https://woog.nxog.fun\"]}"
+  },
+  {
+   "key": "csp_XBPQ",
+   "name": "🧿养生｜知识",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox2@main/XBPQ/养生堂.json",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_XBPQ_2",
+   "name": "🧿韩剧｜影视",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox2@main/json/韩剧看看.json",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_XBPQ_3",
+   "name": "🧿看戏｜影视",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "{\"副标题\": \"right\\\">&&</span>\", \"搜索url\": \"http://www.kanxis.com/search/{wd}----------{pg}---.html\", \"搜索副标题\": \"right\\\">&&</span>\", \"搜索后缀\": \"/post/\", \"线路数组\": \"stui-vodlist__head&&</div>\", \"线路标题\": \"<h4>&&</h4>\", \"播放数组\": \"stui-content__playlist clearfix&&</ul>\", \"免嗅\": \"1\", \"分类\": \"电视剧$2#电影$1#动漫$4#综艺$3\", \"分类url\": \"http://www.kanxis.com/tags/{cateId}-{area}-{by}--{lang}----{catePg}---{year}.html\", \"筛选\": \"1\"}"
+  },
+  {
+   "key": "csp_XBPQ_4",
+   "name": "🧿片吧｜影视",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "{\"数组\": \"class=\\\"stui-vodlist__box&&</div>\", \"副标题\": \"class=\\\"pic-text text-right\\\">&&</span>\", \"线路数组\": \"class=\\\"stui-vodlist__head&&</h4>[排序:红牛]\", \"线路标题\": \"\\\">&&</span>\", \"播放数组\": \"class=\\\"stui-content__playlist clearfix&&</ul>\", \"搜索url\": \"https://www.pbpb.tv/index.php/ajax/suggest?mid=1&wd={wd}\", \"搜索模式\": \"0\", \"搜索链接前缀\": \"https://www.pbpb.tv/html/\", \"搜索链接后缀\": \".html\", \"简介\": \"style=\\\"display:none;\\\">&&</span>\", \"播放列表\": \"<li&&</li>\", \"播放标题\": \"html\\\">&&</a>\", \"免嗅\": \"1\", \"分类\": \"电影$1#电视剧$2#动漫$3#综艺$4\", \"分类url\": \"https://www.pbpb.tv/class/{cateId}-{area}-{by}-{全部}-{lang}----{catePg}---{year}.html\", \"筛选\": \"1\"}"
+  },
+  {
+   "key": "csp_XBPQ_5",
+   "name": "🧿APP｜影视",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "{\"免嗅\": \"1\", \"副标题\": \"class=\\\"pic-text text-right\\\">&&</span>\", \"播放数组\": \"class=\\\"stui-content__playlist clearfix&&</ul>\", \"分类\": \"电影$1#电视剧$2#综艺$3#动漫$4#国产电视剧$13\", \"分类url\": \"https://app.movie/index.php/vod/type/id/{cateId}/page/{catePg}.html\"}"
+  },
+  {
+   "key": "csp_XBPQ_6",
+   "name": "🤣哆啦┃新番社",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox2@main/json/DLXFS.json",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Market_2",
+   "name": "🛒本地包更新",
+   "type": 3,
+   "api": "csp_Market",
+   "ext": "https://xn--b-p70d.v.nxog.top/zm/sd?b=装b",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Market_3",
+   "name": "🛒本地包更新",
+   "type": 3,
+   "api": "csp_Market",
+   "ext": "https://xn--dd2-mf3g9f.v.nxog.top/zm/sd?b=欧歌dd2",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_PanWebShare_5",
+   "name": "❤玩偶｜4K",
+   "type": 3,
+   "api": "csp_PanWebShare",
+   "ext": "{\"site\": [\"https://woog.nxog.eu.org\", \"https://ogkk.nxog.eu.org\", \"https://woog.nxog.fun\"]}"
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"

@@ -1,21 +1,36 @@
 {
- "spider": "http://120.46.39.251/tvbox/tvboxqq/摸鱼儿/spider.jar",
+ "spider": "http://zhangqun1818.serv00.net/zq/pro.jar?md5=007dddc1aedbbe022544d0fa13d11c92",
  "sites": [
   {
-   "key": "csp_Local",
-   "name": "📁┆文件┆浏览",
+   "key": "csp_ProxySpider",
+   "name": "油管jar",
    "type": 3,
-   "api": "csp_Local",
-   "ext": "http://120.46.39.251/tvbox/tvboxqq/摸鱼儿/json/share.json",
+   "api": "csp_ProxySpider",
+   "ext": "{\"class\": \"YoutubeSpider\", \"ext\": {\"youtube_txt\": \"http://zhangqun1818.serv00.net/zq/youtube0418.txt\"}}"
+  },
+  {
+   "key": "csp_ProxySpider_2",
+   "name": "捡的音乐新",
+   "type": 3,
+   "api": "csp_ProxySpider",
+   "ext": "{\"class\": \"Music1\", \"ext\": \"http://zhangqun1818.serv00.net/zq/jdyy.json\"}"
+  },
+  {
+   "key": "csp_ProxySpider_3",
+   "name": "📚 整合小说源",
+   "type": 3,
+   "api": "csp_ProxySpider",
+   "ext": "{\"class\": \"LegadoSpider\", \"ext\": \"http://zhangqun1818.serv00.net/zq/sources.json\"}",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_FishDrive",
-   "name": "🐠┆摸鱼┆媒体库",
+   "key": "csp_ProxySpider_4",
+   "name": "虎牙合集",
    "type": 3,
-   "api": "csp_FishDrive",
-   "ext": "http://120.46.39.251/tvbox/tvboxqq/摸鱼儿/json/fishdrive.json",
+   "api": "csp_ProxySpider",
+   "ext": "{\"class\": \"TxtLiveSpider\", \"ext\": \"./虎牙全集.txt\"}",
+   "searchable": 0,
    "quickSearch": 0
   }
  ],

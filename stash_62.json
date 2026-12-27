@@ -1,55 +1,64 @@
 {
- "spider": "https://wget.la/https://raw.githubusercontent.com/yw88075/tvbox/main/HeChengChaXiu.jar",
+ "spider": "https://clun.top/pg.jar",
  "sites": [
   {
-   "key": "csp_Bili",
-   "name": "🔥哔哩┃综合🔥",
+   "key": "csp_Sukebei",
+   "name": "Sukebei",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "{\"json\": \"./ext/bili.json\", \"cookie\": \"\"}",
+   "api": "csp_Sukebei",
+   "ext": "null$$$https://sukebei.nyaa.si$$$proxy"
+  },
+  {
+   "key": "csp_Eighteen",
+   "name": "🔞18AV(翻）",
+   "type": 3,
+   "api": "csp_Eighteen",
+   "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ",
-   "name": "🔥网飞TV🔥",
+   "key": "csp_JavBus",
+   "name": "JavBus",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://wget.la/https://raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/%E7%BD%91%E9%A3%9ETV.json"
+   "api": "csp_JavBus",
+   "ext": "null$$$https://www.javbus.com$$$proxy"
   },
   {
-   "key": "csp_XBPQ_2",
-   "name": "🔥电影蜜蜂🔥",
+   "key": "csp_JavDb",
+   "name": "JavDb",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://wget.la/https://raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/%E7%94%B5%E5%BD%B1%E8%9C%9C%E8%9C%82.json"
+   "api": "csp_JavDb",
+   "ext": "null$$$https://www.javdb.com$$$proxy"
   },
   {
-   "key": "csp_XBPQ_3",
-   "name": "🔥冷曦影视🔥",
+   "key": "csp_Netflav",
+   "name": "㊙️┃Netflav(墙)",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://wget.la/https://raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/%E5%86%B7%E6%9B%A6%E5%BD%B1%E8%A7%86.json"
+   "api": "csp_Netflav"
   },
   {
-   "key": "csp_XBPQ_4",
-   "name": "🔥美剧天堂🔥",
+   "key": "csp_TGYunPan",
+   "name": "[92ms|https://clun.top/fun.json] TG|涩涩",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://wget.la/https://raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/%E7%BE%8E%E5%89%A7%E5%A4%A9%E5%A0%82.json"
+   "api": "csp_TGYunPan",
+   "ext": "{\"token\": \"./lib/tokenm.json\", \"json\": \"https://raw.githubusercontent.com/fish2018/lib/main/json/18pan.json\", \"keywords\": \"名称,片名,推荐\", \"channellist\": \"CosMM18,avpush,ribenseyuge1,cilitu,cctav,ppg1314,avab01,SeseAnime,AVnew,jpccav,PornXOS,CCCTAV\", \"proxy\": \"noproxy\", \"danmu\": true}",
+   "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_5",
-   "name": "🔥美剧窝🔥",
+   "key": "csp_Doll",
+   "name": "玩偶姐姐",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://wget.la/https://raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/%E7%BE%8E%E5%89%A7%E7%AA%9D.json"
+   "api": "csp_Doll",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_6",
-   "name": "🔥app影院🔥",
+   "key": "csp_Zuise",
+   "name": "[92ms|https://clun.top/fun.json] 最色",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://wget.la/https://raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/app%E5%BD%B1%E9%99%A2.json"
+   "api": "csp_Zuise",
+   "searchable": 0,
+   "quickSearch": 0
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"

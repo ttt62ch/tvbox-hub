@@ -1,64 +1,77 @@
 {
- "spider": "https://clun.top/pg.jar",
+ "spider": "https://mpimg.cn/down.php/ea7a1ae7d5b3a88329515f918385276a.jar",
  "sites": [
   {
-   "key": "csp_Sukebei",
-   "name": "Sukebei",
+   "key": "csp_Wogg",
+   "name": "玩偶｜4K",
    "type": 3,
-   "api": "csp_Sukebei",
-   "ext": "null$$$https://sukebei.nyaa.si$$$proxy"
+   "api": "csp_Wogg",
+   "ext": "{\"site\": [\"https://www.wogg.net\", \"https://wogg.xxooo.cf\", \"https://woggpan.xxooo.cf\"]}"
   },
   {
-   "key": "csp_Eighteen",
-   "name": "🔞18AV(翻）",
+   "key": "csp_PanWebShareHJ",
+   "name": "花卷*4K",
    "type": 3,
-   "api": "csp_Eighteen",
-   "searchable": 0,
+   "api": "csp_PanWebShareHJ",
+   "ext": "{\"site\": [\"https://www.hjzhencai.top\"]}"
+  },
+  {
+   "key": "csp_PanWebShareKF",
+   "name": "夸父*4K",
+   "type": 3,
+   "api": "csp_PanWebShareKF",
+   "ext": "{\"site\": [\"https://www.kfzy.net\"], \"cookie\": \"bbs_sid=qovfaruectri75sqq38blhqt7o; bbs_token=Bvf498_2FJNbnAe_2Fse39EweDe_2BlQnFYo4s_2FpFtyHueqcGKOssB\"}",
    "quickSearch": 0
   },
   {
-   "key": "csp_JavBus",
-   "name": "JavBus",
+   "key": "csp_PanWebShare123",
+   "name": "123*4K",
    "type": 3,
-   "api": "csp_JavBus",
-   "ext": "null$$$https://www.javbus.com$$$proxy"
-  },
-  {
-   "key": "csp_JavDb",
-   "name": "JavDb",
-   "type": 3,
-   "api": "csp_JavDb",
-   "ext": "null$$$https://www.javdb.com$$$proxy"
-  },
-  {
-   "key": "csp_Netflav",
-   "name": "㊙️┃Netflav(墙)",
-   "type": 3,
-   "api": "csp_Netflav"
-  },
-  {
-   "key": "csp_TGYunPan",
-   "name": "[92ms|https://clun.top/fun.json] TG|涩涩",
-   "type": 3,
-   "api": "csp_TGYunPan",
-   "ext": "{\"token\": \"./lib/tokenm.json\", \"json\": \"https://raw.githubusercontent.com/fish2018/lib/main/json/18pan.json\", \"keywords\": \"名称,片名,推荐\", \"channellist\": \"CosMM18,avpush,ribenseyuge1,cilitu,cctav,ppg1314,avab01,SeseAnime,AVnew,jpccav,PornXOS,CCCTAV\", \"proxy\": \"noproxy\", \"danmu\": true}",
+   "api": "csp_PanWebShare123",
+   "ext": "{\"site\": [\"https://123panfx.com\", \"https://pan1.me\"]}",
    "quickSearch": 0
   },
   {
-   "key": "csp_Doll",
-   "name": "玩偶姐姐",
+   "key": "csp_PanSou",
+   "name": "阿里｜盘搜",
    "type": 3,
-   "api": "csp_Doll",
-   "searchable": 0,
-   "quickSearch": 0
+   "api": "csp_PanSou",
+   "ext": "{\"cloudDrives\": \"aliyun\"}"
   },
   {
-   "key": "csp_Zuise",
-   "name": "[92ms|https://clun.top/fun.json] 最色",
+   "key": "csp_PanSou_2",
+   "name": "夸克｜盘搜",
    "type": 3,
-   "api": "csp_Zuise",
-   "searchable": 0,
-   "quickSearch": 0
+   "api": "csp_PanSou",
+   "ext": "{\"cloudDrives\": \"quark\"}"
+  },
+  {
+   "key": "csp_PanSou_3",
+   "name": "UC｜盘搜",
+   "type": 3,
+   "api": "csp_PanSou",
+   "ext": "{\"cloudDrives\": \"uc\"}"
+  },
+  {
+   "key": "csp_PanSou_4",
+   "name": "天翼｜盘搜",
+   "type": 3,
+   "api": "csp_PanSou",
+   "ext": "{\"cloudDrives\": \"tianyi\"}"
+  },
+  {
+   "key": "csp_PanSou_5",
+   "name": "123｜盘搜",
+   "type": 3,
+   "api": "csp_PanSou",
+   "ext": "{\"cloudDrives\": \"123\"}"
+  },
+  {
+   "key": "csp_PanSou_6",
+   "name": "百度｜盘搜",
+   "type": 3,
+   "api": "csp_PanSou",
+   "ext": "{\"cloudDrives\": \"baidu\"}"
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"

@@ -1,8 +1,53 @@
 {
- "spider": "img+http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg",
+ "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg",
  "sites": [
   {
+   "key": "csp_S_zpsGuard",
+   "name": "🦋易搜┃四盘",
+   "type": 3,
+   "api": "csp_S_zpsGuard",
+   "ext": "{\"siteUrl\": \"https://so.252035.xyz/\"}",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_BpanSoGuard",
+   "name": "🐞盘他┃嘟嘟",
+   "type": 3,
+   "api": "csp_BpanSoGuard",
+   "ext": "{\"Cloud-drive\": \"tvfan/Cloud-drive.txt\"}"
+  },
+  {
+   "key": "csp_Local",
+   "name": "📁┆文件┆浏览",
+   "type": 3,
+   "api": "csp_Local",
+   "ext": "https://tc-new.z.wiki/autoupload/k2fxc/20260918/VbeD/share.json",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_HonHon",
+   "name": "🍅┆红红┆短剧",
+   "type": 3,
+   "api": "csp_HonHon",
+   "ext": "{\"host\": \"https://honhon.wya6.com\", \"quality\": \"1080p\"}"
+  },
+  {
    "key": "csp_App88",
+   "name": "🤪┆摆烂┆4K",
+   "type": 3,
+   "api": "csp_App88",
+   "ext": "AUOyHczQGonJ7u/J/cvTCvsBAi753PRmFiI1cXlwtuB98gse5gpTrl8S5rVYHbc2HLrl2b96Sbj04stmBrgYp2OjQl88wEnxryLqTgVxayX9stW6PWJGFAueGwszvL5raw=="
+  },
+  {
+   "key": "csp_App88_2",
+   "name": "🍵┆煮雪┆4K",
+   "type": 3,
+   "api": "csp_App88",
+   "ext": "AdyiHfVZW5vz2z3fgTpQqZQxKLABbV63fZpTNnaOMLQ8PGMQLPhZLCroEVPN/6q0QSumdSQDTSQdm2LZvSvynFk="
+  },
+  {
+   "key": "csp_App88_3",
    "name": "🌼┆棠梨┆4K",
    "type": 3,
    "api": "csp_App88",
@@ -71,7 +116,7 @@
    "ext": "{\"site\": \"https://kanju.ai\", \"playname\": \"ly\"}"
   },
   {
-   "key": "csp_App88_2",
+   "key": "csp_App88_4",
    "name": "🦉┆夜猫┆4K",
    "type": 3,
    "api": "csp_App88",
@@ -101,7 +146,7 @@
    "quickSearch": 0
   },
   {
-   "key": "csp_App88_3",
+   "key": "csp_App88_5",
    "name": "🏞️┆长泽┆4K",
    "type": 3,
    "api": "csp_App88",
@@ -1047,6 +1092,14 @@
    "quickSearch": 0
   },
   {
+   "key": "csp_360jh",
+   "name": "🐬360",
+   "type": 3,
+   "api": "csp_360jh",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
    "key": "csp_wojh",
    "name": "玩偶聚合",
    "type": 3,
@@ -1479,63 +1532,6 @@
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "{\"请求头\": \"User-Agent$MOBILE_UA\", \"编码\": \"UTF-8\", \"简介\": \"content\\\"><p>&&</p >\", \"分类url\": \"https://yingqu.net/vodshow/{cateId}-{area}-{by}-{class}-{lang}-{letter}---{catePg}---{year}.html\", \"分类\": \"电影$1#电视剧$2#综艺$3#动漫$4#短剧$35#体育$39#电影解说$44#预告片$60\", \"类型\": \"动作片$6#喜剧片$7#科幻片$8#恐怖片$9#爱情片$10#记录片$11#灾难片$12#悬疑片$62#犯罪片$61#奇幻片$54#动画片$59#战争片$33#剧情片$34#其他$53||国产剧$14#香港剧$13#日本剧$15#泰剧$16#欧美剧$58#韩国剧$57#台湾剧$56#海外剧$21#其他$22||国产综艺$28#日韩综艺$29#欧美综艺$30#港台综艺$31#其他$32||国产动漫$23#日本动漫$24#欧美动漫$25#港台动漫$26#其他$27||重生民国$45#穿越年代$46#现代言情$47#反转爽文$48#女恋总裁$49#闪婚离婚$50#都市脑洞$51#古装仙侠$52||足球$40#篮球$41#网球$42#斯诺克$43#赛事$55||空||空\"}"
-  },
-  {
-   "key": "csp_XBPQ_48",
-   "name": "[1670ms|金鹰] 🇰🇷韩剧┃看看",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "{\"请求头\": \"User-Agent$MOBILE_UA\", \"编码\": \"UTF-8\", \"二次截取\": \"module-poster-items-base&&</div>*id=\\\"page\\\">\", \"数组\": \"<a&&no-referrer\", \"标题\": \"title=\\\"&&\\\"\", \"图片\": \"data-original=\\\"&&\\\"\", \"副标题\": \"note\\\">&&</div>\", \"链接\": \"href=\\\"&&\\\"\", \"播放数组\": \"module-play-list-content&&</div>\", \"播放列表\": \"<a&&a>\", \"播放链接\": \"href=\\\"&&\\\"\", \"播放标题\": \"title=\\\"&&\\\"\", \"跳转播放链接\": \"var player_*\\\"url\\\":\\\"&&\\\"\", \"线路数组\": \"module-tab-item&&</div>\", \"线路标题\": \"<span>&&</span>\", \"分类url\": \"https://www.hanjukankan.com/xvs{cateId}xat{area}xbt{by}xct{class}xdt{lang}xet{letter}xftxgtxht{catePg}atbtct{year}.html;;x\", \"分类\": \"韩剧$1#韩影$2#韩综$3#其他$4\"}",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_XBPQ_49",
-   "name": "[1670ms|金鹰] 🐰米兔┃影视",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "{\"分类url\": \"https://mi2ys.com/vodshow/{cateId}-{area}-{by}-{class}-{lang}-{letter}---{catePg}---{year}.html\", \"分类\": \"电影$dianying#电视剧$dianshiju#综艺$zongyi#动漫$dongman#短剧$duanju#体育$tiyu\", \"类型\": \"动作$dongzuo#惊悚$jingsong#爱情$aiqing#剧情$juqing#犯罪$fanzui#喜剧$xiju#科幻$kehuan#冒险片$maoxianpian#战争$zhanzheng#纪录片$jilupian#灾难片$zainanpian#伦理片$lunlipian#悬疑$xuanyi#恐怖片$kongbupian#其他$qita||美剧$meiju#国产剧$guochanju#日剧$riju#韩剧$hanju#其他剧$qitaju||空||精品3D$jingpin3D#国产动漫$guochandongman#欧美动漫$oumeidongman#日韩动漫$rihandongman#其他国家$qitaguojia||空||空\", \"剧情\": \"喜剧&爱情&恐怖&动作&科幻&剧情&战争&警匪&犯罪&动画&奇幻&武侠&冒险&枪战&恐怖&悬疑&惊悚&经典&青春&文艺&微电影&古装&历史&运动&农村&儿童&网络电影&伦理||古装&战争&青春偶像&喜剧&家庭&犯罪&动作&奇幻&剧情&历史&经典&乡村&情景&商战&网剧&其他||真人秀&选秀&网综&脱口秀&搞笑&竞技&情感&访谈&演唱会&晚会&其它||情感&科幻&热血&推理&搞笑&冒险&萝莉&校园&动作&机战&运动&战争&少年&少女&社会&原创&亲子&益智&励志&其他||爱情&动作&喜剧&战争&科幻&剧情&武侠&冒险&枪战&恐怖&微电影&其他||全部&足球&篮球&斯诺克&欧冠&世界杯&nba\", \"剧情值\": \"*\", \"地区\": \"大陆&香港&台湾&美国&法国&英国&日本&韩国&德国&泰国&印度&意大利&西班牙&加拿大&其他||内地&韩国&香港&台湾&日本&美国&泰国&英国&新加坡&其他||国产综艺&港台综艺&日本综艺&韩国综艺&欧美综艺&新马泰综艺&其他综艺||国产&港台&日本&韩国&欧美&其他||大陆&香港&台湾&美国&韩国&日本&泰国&新加坡&马来西亚&印度&英国&法国&加拿大&西班牙&俄罗斯&其他||大陆&香港&台湾&美国&韩国&日本&泰国&新加坡&马来西亚&印度&英国&法国&加拿大&西班牙&俄罗斯&其他\", \"地区值\": \"*\", \"语言\": \"国语&英语&粤语&闽南语&韩语&日语&法语&德语&其他||国语&英语&粤语&闽南语&韩语&日语&其他||国语&英语&粤语&闽南语&韩语&日语&其他||国语&英语&粤语&闽南语&韩语&日语&其他||国语&英语&粤语&闽南语&韩语&日语&法语&德语&其他||国语&英语&粤语&闽南语&韩语&日语&法语&德语&其他\", \"语言值\": \"*\", \"年份\": \"2000-2024\", \"年份值\": \"*\", \"字母\": \"A&B&C&D&E&F&G&H&I&J&K&L&M&N&O&P&Q&R&S&T&U&V&W&X&Y&Z&0-9\", \"字母值\": \"*\", \"排序\": \"最近更新&最多播放&最好评\", \"排序值\": \"time&hits&score\"}",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_AppYsV2_4",
-   "name": "[1670ms|金鹰] 💪新感觉｜APP",
-   "type": 3,
-   "api": "csp_AppYsV2",
-   "ext": "http://43.248.100.147:9892/api.php/app/"
-  },
-  {
-   "key": "csp_XBPQ_50",
-   "name": "[1670ms|金鹰] 🧛鬼片┃影视",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "{\"分类url\": \"https://www.guipian365.com/vodshow/{cateId}--{by}---{letter}---{catePg}---.html\", \"分类\": \"鬼片大全$1#电视剧$2#恐怖片$3#动漫$4\", \"类型\": \"大陆鬼片$6#日韩鬼片$7#林正英鬼片$8#港台鬼片$9#泰国鬼片$10#欧美鬼片$11||国产剧$12#美剧$13#韩剧$14#日剧$15#泰剧$16#港台剧$20#其他剧$22||空||空\"}",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_AppYsV2_5",
-   "name": "[1670ms|金鹰] 👺龙伊┃专线",
-   "type": 3,
-   "api": "csp_AppYsV2",
-   "ext": "http://影视.龙伊.top/api.php/app/"
-  },
-  {
-   "key": "csp_AppYsV2_6",
-   "name": "[1670ms|金鹰] 😈影迷┃影视",
-   "type": 3,
-   "api": "csp_AppYsV2",
-   "ext": "http://apple.xn--9kqr9lk79c.top/api.php/app/"
-  },
-  {
-   "key": "csp_XBPQ_51",
-   "name": "[1670ms|金鹰] 🫰🏻爱优┃影视",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "{\"请求头\": \"User-Agent$MOBILE_UA\", \"编码\": \"UTF-8\", \"分类url\": \"https://iuys2.cc/vodshow/{cateId}-{area}-{by}-{class}-{lang}-{letter}---{catePg}---{year}.html\", \"分类\": \"电影$2#电视剧$1#综艺$4#动漫$3\"}",
-   "searchable": 0,
-   "quickSearch": 0
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"

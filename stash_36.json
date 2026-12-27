@@ -1,218 +1,254 @@
 {
- "spider": "https://clun.top/jar/pro.jar",
+ "spider": "https://ttt62ch.github.io/tvbox-hub/assets/59854dd7049cc5fa.jar",
  "sites": [
   {
-   "key": "csp_ProxySpider",
-   "name": "阅读助手",
+   "key": "csp_Douban",
+   "name": "💥豆瓣排行💥",
    "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "{\"class\": \"ReaderHelper\"}",
+   "api": "csp_Douban",
+   "ext": "https://gitee.com/jiandan1232/BabyOS/raw/master/test/douban.json",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_ProxySpider_2",
-   "name": "红果",
+   "key": "csp_JianSou",
+   "name": "💖┃简搜┃4K💖",
    "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "{\"class\": \"Hgtv\"}"
+   "api": "csp_JianSou",
+   "ext": "{\"site\": \"http://118.89.172.248:8000\", \"type\": 0, \"name\": \" 简搜\"}",
+   "quickSearch": 0
   },
   {
-   "key": "csp_ProxySpider_3",
-   "name": "AI 平台",
+   "key": "csp_PanCms",
+   "name": "💖┃至臻┃4K💖",
    "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "{\"class\": \"Ai\"}",
+   "api": "csp_PanCms",
+   "ext": "{\"site\":[\"http://118.89.172.248:22776\"],\"name\":\"网盘CMS\"}",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_HjZhenCai",
+   "name": "💖┃花卷┃4K💖",
+   "type": 3,
+   "api": "csp_HjZhenCai",
+   "ext": "{\"site\":\"https://www.hjzhencai.top,https://www.huanjuanwp.shop,https://www.aihuajuan.top\"}"
+  },
+  {
+   "key": "csp_WoggSite",
+   "name": "💖┃玩偶┃4K💖",
+   "type": 3,
+   "api": "csp_WoggSite",
+   "ext": "ewogICJzaXRlX3VybHMiOiBbCiAgICAiaHR0cHM6Ly93d3cud29nZy5saXZlIiwKICAgICJodHRwczovL3dvZ2dwYW4uMzMzMjMyLnh5ei8iLAogICAgImh0dHBzOi8vd3d3LndvZ2cubmV0IgogIF0sCiAgInRva2VuIjogIiIsCiAgInVjQ29va2llIjogIiIsCiAgInF1YXJrQ29va2llIjogIiIKfQ==",
+   "searchable": 0
+  },
+  {
+   "key": "csp_PanCms_2",
+   "name": "💖┃木偶┃4K💖",
+   "type": 3,
+   "api": "csp_PanCms",
+   "ext": "{\"site\":[\"https://www.muoua.top\",\"https://666.666291.xyz\",\"https://333.333291.xyz\",\"https://www.muou.asia\"],\"name\":\"网盘CMS\"}",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_PanCms_3",
+   "name": "💖┃多多┃4K💖",
+   "type": 3,
+   "api": "csp_PanCms",
+   "ext": "{\"site\":[\"https://tv.yydsys.top\",\"https://tv.yydsys.cc\",\"https://tv.214521.xyz\"],\"name\":\"网盘CMS\"}",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_PanCms_4",
+   "name": "💖┃快映┃4K💖",
+   "type": 3,
+   "api": "csp_PanCms",
+   "ext": "{\"site\":[\"http://38.76.197.172:12521\"],\"name\":\"网盘CMS\"}",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_PanCms_5",
+   "name": "💖┃虎斑┃4K💖",
+   "type": 3,
+   "api": "csp_PanCms",
+   "ext": "{\"site\":[\"http://38.76.197.172:16969\"],\"name\":\"网盘CMS\"}",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Star2",
+   "name": "💖┃剧透┃4K💖",
+   "type": 3,
+   "api": "csp_Star2",
+   "ext": "{\"site\":[\"https://1.star2.cn\"],\"name\":\"剧透社\"}",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Gz360",
+   "name": "🍉┃瓜子┃影视",
+   "type": 3,
+   "api": "csp_Gz360",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_ProxySpider_4",
-   "name": "油管 | SO",
+   "key": "csp_AppDrama",
+   "name": "🍂┃苹果┃1080P",
    "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "{\"class\": \"Ytdl\", \"ext\": {\"youtube_txt\": \"./lib/yt2.json\"}, \"style\": {\"type\": \"rect\", \"ratio\": 1.33}}"
+   "api": "csp_AppDrama",
+   "ext": "{\"appName\": \"小苹果\", \"commonKey\": \"ed5fdsgucxumegqa\", \"publicKey\": \"MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCduNEnfxGaLuQRk5ABzXHhPV43zi00sCHjLo8BYc+Wi6xXm2b4v0i28Sq4WlNCKhseft9fz8kO/qLr6/022o1RcuOU7e4GFL3U9WnNODwRBYSYWd+K8nqpI/tAUDmZEBGRWqjrc7x6aMl3A+xpnWkLbPCLsuhbuuUE3tv09oeOpwIDAQAB\", \"dataKey\": \"S0VNDTJHOFHHCNMRAW5IV2TOS2PBPQ==\", \"dataIv\": \"OC1A06E197EF10CF3F6058CA7A803B5E\", \"pkg\": \"com.juechufsh.android.xpg1\", \"host\": \"\", \"site\": \"https://xpgandroid03-1372779881.cos.ap-beijing.myqcloud.com/app_xpg_android.txt\", \"version\": \"1.0.0.3\", \"decrypt\": \"1\", \"danmu\": true, \"danmu_api\": \"https://dm.211.li/nonay\"}"
   },
   {
-   "key": "csp_ProxySpider_5",
-   "name": "油管网页",
+   "key": "csp_AppRJ",
+   "name": "🍂┃热播┃高清",
    "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "{\"class\": \"YoutubeSpidertv\", \"ext\": \"./lib/yt2.json\"}"
+   "api": "csp_AppRJ",
+   "ext": "{\"url\": \"http://v.rbotv.cn\", \"block\": [\"线路二(点击切换)\", \"CO4K\"]}"
   },
   {
-   "key": "csp_ProxySpider_6",
-   "name": "哔哩哔哩",
+   "key": "csp_Jianpian",
+   "name": "🍂┃荐片┃1080P",
    "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "{\"class\": \"Bilibili\", \"ext\": \"./lib/bilibili.json\"}",
+   "api": "csp_Jianpian",
+   "ext": "{\"site\": \"https://api.ztcgi.com\"}",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_YunDuo",
+   "name": "🍂┃大鹅┃1080P",
+   "type": 3,
+   "api": "csp_YunDuo",
+   "ext": "{\"host\": \"https://323433ssdfd.top\", \"block\": [\"PO蓝光\", \"CO4K\", \"ZJ4k\", \"NB蓝光\"]}"
+  },
+  {
+   "key": "csp_DongPian",
+   "name": "💡懂片丨影视",
+   "type": 3,
+   "api": "csp_DongPian",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_ProxySpider_7",
-   "name": "华人视频",
+   "key": "csp_DyXia",
+   "name": "🍂┃影侠┃影视",
    "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "{\"class\": \"Hua\"}"
-  },
-  {
-   "key": "csp_ProxySpider_8",
-   "name": "爱瓜实验",
-   "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "{\"class\": \"AiguaTV\"}",
+   "api": "csp_DyXia",
+   "ext": "{\"blockedFroms\":[\"4K\"]}",
    "quickSearch": 0
   },
   {
-   "key": "csp_ProxySpider_9",
-   "name": "网页工具",
+   "key": "csp_JinPai",
+   "name": "🍂┃金牌┃秒播",
    "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "{\"class\": \"Yt\"}"
+   "api": "csp_JinPai",
+   "quickSearch": 0
   },
   {
-   "key": "csp_ProxySpider_10",
-   "name": "虎牙直播",
+   "key": "csp_Dubk",
+   "name": "🍂┃杜北┃秒播",
    "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "{\"class\": \"HuyaLive\"}",
+   "api": "csp_Dubk",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_AppDramaV5",
+   "name": "🍂┃橘子┃影视",
+   "type": 3,
+   "api": "csp_AppDramaV5",
+   "ext": "{\"appName\": \"橘汁\", \"commonKey\": \"ed5fdsgucxumegqa\", \"publicKey\": \"MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCr8SzZhjYy+rsya1K09t8d2K50pWFoBkgUqMpKOiW+3IEVKd4eTdvg9RSOjQ82kypL6R9BnsmrS1V8s4PVDwjQbUtYhTPPC9Hz16qY7rpD6m0d2vr09/UpWQ5uOy9PR0QTrsioveZ+DIe9jc3C+zBCu/kZSY/R8stwJoiitki3gwIDAQAB\", \"dataKey\": \"ZU1DSFFWNENKMDYXVUQRN0ZJDUC4PQ==\", \"dataIv\": \"OC1A06E197EF10CF3F6058CA7A803B5E\", \"pkg\": \"com.asjdhjhd.mgd.p3\", \"site\": \"https://1848463092.cdn.123clouddisk.com/1848463092/cct/az.txt\", \"version\": \"3.0.7.0\", \"decrypt\": \"1\"}"
+  },
+  {
+   "key": "csp_DaShiXiong",
+   "name": "🍂┃师兄┃影视",
+   "type": 3,
+   "api": "csp_DaShiXiong"
+  },
+  {
+   "key": "csp_Gulu",
+   "name": "🕊┃︎咕噜┃APP",
+   "type": 3,
+   "api": "csp_Gulu"
+  },
+  {
+   "key": "csp_KuKuMusic",
+   "name": "🎵┃库库┃音乐",
+   "type": 3,
+   "api": "csp_KuKuMusic",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_ProxySpider_11",
-   "name": "虎牙合集",
+   "key": "csp_AppTd",
+   "name": "💃┃糖豆┃舞蹈",
    "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "{\"class\": \"TxtLiveSpider\", \"ext\": \"./lib/虎牙全集.txt\"}",
+   "api": "csp_AppTd"
+  },
+  {
+   "key": "csp_Bili",
+   "name": "🎈┃国粹┃戏曲",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "https://z.qiqiv.cn/666/json/Blixq.json",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_ProxySpider_12",
-   "name": "采集全集",
+   "key": "csp_Bili_2",
+   "name": "🏮┃相声┃小品",
    "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "{\"class\": \"CJJH\", \"ext\": \"./lib/cj.json\"}",
+   "api": "csp_Bili",
+   "ext": "https://z.qiqiv.cn/666/json/Blixs.json",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_ProxySpider_13",
-   "name": "捡的音乐",
+   "key": "csp_Bili_3",
+   "name": "🎸┃演唱会┃MV",
    "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "{\"class\": \"Music1\", \"ext\": \"./lib/jdyy.json\"}"
-  },
-  {
-   "key": "csp_ProxySpider_14",
-   "name": "音乐实验",
-   "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "{\"class\": \"AiTingSpider\"}",
+   "api": "csp_Bili",
+   "ext": "https://z.qiqiv.cn/666/json/演唱会.json",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_ProxySpider_15",
-   "name": "听书达人",
+   "key": "csp_Bili_4",
+   "name": "🎧┃明星┃MV",
    "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "{\"class\": \"TingShu\"}",
+   "api": "csp_Bili",
+   "ext": "https://z.qiqiv.cn/666/json/MTV.json",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_ProxySpider_16",
-   "name": "三三小说",
+   "key": "csp_Bili_5",
+   "name": "🅱┃️哔哩┃大全",
    "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "{\"class\": \"SanSanNovel\"}",
+   "api": "csp_Bili",
+   "ext": "https://z.qiqiv.cn/666/json/Bili.json",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_ProxySpider_17",
-   "name": "七猫小说",
+   "key": "csp_Bili_6",
+   "name": "🅱️┃哔哩┃短剧",
    "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "{\"class\": \"NovelReader\"}",
+   "api": "csp_Bili",
+   "ext": "https://z.qiqiv.cn/666/json/Bili短剧.json",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_ProxySpider_18",
-   "name": "阅读资源",
+   "key": "csp_Bili_7",
+   "name": "🎬┃影视┃解说",
    "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "{\"class\": \"Lego\", \"ext\": \"./lib/sources.json\"}",
+   "api": "csp_Bili",
+   "ext": "https://z.qiqiv.cn/666/json/影视解说.json",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_ProxySpider_19",
-   "name": "本地小说",
+   "key": "csp_Push",
+   "name": "资源加载更新....",
    "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "{\"class\": \"NovelBd\"}",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_ProxySpider_20",
-   "name": "服务管理",
-   "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "ServerManager",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_ProxySpider_21",
-   "name": "终端窗口",
-   "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "{\"class\": \"PureTermuxSpider\"}"
-  },
-  {
-   "key": "csp_ProxySpider_22",
-   "name": "动态背景",
-   "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "{\"class\": \"Dybj\", \"ext\": \"1\"}",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_ProxySpider_23",
-   "name": "动态背景t",
-   "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "{\"class\": \"Dybjt\", \"title_scale\": 1.0, \"font_scale\": 1.0, \"tmdb_key\": \"d7040155454e7fdf547c4d889ebbcca7\"}",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_ProxySpider_24",
-   "name": "运行模块",
-   "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "{\"class\": \"PureTermuxSpider\", \"json\": \"./lib/xl.json\"}"
-  },
-  {
-   "key": "csp_ProxySpider_25",
-   "name": "管理模块",
-   "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "{\"class\": \"Ui\", \"ext\": {\"tmdb_key\": \"d7040155454e7fdf547c4d889ebbcca7\", \"theme\": \"emerald\"}}"
-  },
-  {
-   "key": "csp_ProxySpider_26",
-   "name": "实验替代UI源",
-   "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "{\"class\": \"ExperimentUiSpider\"}",
+   "api": "csp_Push",
    "searchable": 0,
    "quickSearch": 0
   }

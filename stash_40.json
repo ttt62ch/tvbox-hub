@@ -1,154 +1,171 @@
 {
- "spider": "https://yqx.zhuzhubaby.cn/yqx/tv/yqx/yqx.jar",
+ "spider": "https://play.iptv365.org/香雅情/spider.jar",
  "sites": [
   {
+   "key": "csp_Bdys",
+   "name": "🐞哔嘀影视",
+   "type": 3,
+   "api": "csp_Bdys",
+   "ext": "https://v.xlys.ltd.ua"
+  },
+  {
    "key": "csp_XYQHiker",
-   "name": "影农②",
+   "name": "🧲修罗影视(XYQH)",
    "type": 3,
    "api": "csp_XYQHiker",
-   "ext": "https://u2.fukit.cn/lib/农民影视.json"
+   "ext": "https://play.iptv365.org/香雅情/json/哔嘀影视.json"
   },
   {
-   "key": "csp_XBPQ",
-   "name": "影视⑧",
+   "key": "csp_Bili",
+   "name": "🐞哔哩幼儿",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://u2.fukit.cn/lib/厂长影视.json"
-  },
-  {
-   "key": "csp_XBPQ_2",
-   "name": "🧿大师┃影视",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "{\"分类url\": \"https://www.dsxysproo.com/dqvodshow/{cateId}-{area}--{class}-----{catePg}---{year}.html\", \"分类\": \"电视剧$2#电影$1#动漫$4#综艺$3\"}",
+   "api": "csp_Bili",
+   "ext": "https://play.iptv365.org/香雅情/json/幼儿乐园.json",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_AppYsV2",
-   "name": "555|CJ3",
+   "key": "csp_Bili_2",
+   "name": "🐞哔哩少儿",
    "type": 3,
-   "api": "csp_AppYsV2",
-   "ext": "https://wu5cn.com/api.php/app/"
+   "api": "csp_Bili",
+   "ext": "https://play.iptv365.org/香雅情/json/少儿教育.json",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Bili_3",
+   "name": "🐞哔哩小学",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "https://play.iptv365.org/香雅情/json/小学课堂.json",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Bili_4",
+   "name": "🐞哔哩初中",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "https://play.iptv365.org/香雅情/json/初中课堂.json",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Bili_5",
+   "name": "🐞哔哩高中",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "https://play.iptv365.org/香雅情/json/高中课堂.json",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
    "key": "csp_XYQHiker_2",
-   "name": "星空影院|no",
+   "name": "多多｜戏曲",
    "type": 3,
    "api": "csp_XYQHiker",
-   "ext": "https://u2.fukit.cn/lib/星空影院灬no.json"
+   "ext": "https://play.iptv365.org/香雅情/json/戏曲多多.json"
   },
   {
    "key": "csp_XYQHiker_3",
-   "name": "策驰影院网|no",
+   "name": "🎬短剧屋",
    "type": 3,
    "api": "csp_XYQHiker",
-   "ext": "https://u2.fukit.cn/lib/策驰影院网灬no.json"
+   "ext": "https://play.iptv365.org/香雅情/json/短剧屋.json"
   },
   {
    "key": "csp_XYQHiker_4",
-   "name": "策驰影院网|ad",
+   "name": "🌪风车动漫(XYQH)",
    "type": 3,
    "api": "csp_XYQHiker",
-   "ext": "https://u2.fukit.cn/lib/策驰影院网灬ad.json"
+   "ext": "https://play.iptv365.org/香雅情/json/风车动漫.json"
   },
   {
    "key": "csp_XYQHiker_5",
-   "name": "蚂蚁影院|no",
+   "name": "🔭去看吧动漫(XYQH)",
    "type": 3,
    "api": "csp_XYQHiker",
-   "ext": "https://u2.fukit.cn/lib/蚂蚁影院灬no.json"
+   "ext": "https://play.iptv365.org/香雅情/json/去看吧动漫.json"
   },
   {
    "key": "csp_XYQHiker_6",
-   "name": "剧集屋|no",
+   "name": "🙀嗷呜动漫(XYQH)",
    "type": 3,
    "api": "csp_XYQHiker",
-   "ext": "https://u2.fukit.cn/lib/剧集屋灬no.json"
+   "ext": "https://play.iptv365.org/香雅情/json/嗷呜动漫.json"
   },
   {
    "key": "csp_XYQHiker_7",
-   "name": "片库|ad",
+   "name": "🚌动漫巴士(XYQH)",
    "type": 3,
    "api": "csp_XYQHiker",
-   "ext": "https://u2.fukit.cn/lib/片库灬ad.json"
+   "ext": "https://play.iptv365.org/香雅情/json/动漫巴士.json"
   },
   {
    "key": "csp_XYQHiker_8",
-   "name": "麻花影视",
+   "name": "🔥骚火电影VIP(XYQH)",
    "type": 3,
    "api": "csp_XYQHiker",
-   "ext": "https://u2.fukit.cn/lib/麻花影视.json"
+   "ext": "https://play.iptv365.org/香雅情/json/骚火电影VIP.json"
   },
   {
    "key": "csp_XYQHiker_9",
-   "name": "界影视大全",
+   "name": "📦电影盒子",
    "type": 3,
    "api": "csp_XYQHiker",
-   "ext": "https://u2.fukit.cn/lib/界影视大全.json"
+   "ext": "https://play.iptv365.org/香雅情/json/电影盒子.json"
   },
   {
    "key": "csp_XYQHiker_10",
-   "name": "Auete|可",
+   "name": "☕️可可影视(XYQH)",
    "type": 3,
    "api": "csp_XYQHiker",
-   "ext": "https://u2.fukit.cn/lib/Auete.json"
+   "ext": "https://play.iptv365.org/香雅情/json/可可影视.json"
   },
   {
    "key": "csp_XYQHiker_11",
-   "name": "HDmoli影视|可",
+   "name": "👀爱看影视(XYQH)",
    "type": 3,
    "api": "csp_XYQHiker",
-   "ext": "https://u2.fukit.cn/lib/HDmoli影视灬御.json"
-  },
-  {
-   "key": "csp_XBPQ_3",
-   "name": "影视工厂|御-无推荐",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "{\"分类url\": \"https://www.alkywg.com/\"}"
+   "ext": "https://play.iptv365.org/香雅情/json/爱看影视.json"
   },
   {
    "key": "csp_XYQHiker_12",
-   "name": "飞快TV|御",
+   "name": "🔍看影网(XYQH)",
    "type": 3,
    "api": "csp_XYQHiker",
-   "ext": "https://u2.fukit.cn/lib/飞快TV灬御.json"
+   "ext": "https://play.iptv365.org/香雅情/json/看影网.json"
   },
   {
    "key": "csp_XYQHiker_13",
-   "name": "韩剧TV|御",
+   "name": "瓜子影院(XYQH)",
    "type": 3,
    "api": "csp_XYQHiker",
-   "ext": "https://u2.fukit.cn/lib/韩剧TV灬御.json"
+   "ext": "https://play.iptv365.org/香雅情/json/瓜子影视.json"
   },
   {
    "key": "csp_XYQHiker_14",
-   "name": "韩片网|御",
+   "name": "⛅️来看点播(XYQH)",
    "type": 3,
    "api": "csp_XYQHiker",
-   "ext": "https://u2.fukit.cn/lib/韩片网灬御.json"
+   "ext": "https://play.iptv365.org/香雅情/json/来看点播.json"
   },
   {
    "key": "csp_XYQHiker_15",
-   "name": "在线观看网|御",
+   "name": "🐯虎牙直播(XYQH)",
    "type": 3,
    "api": "csp_XYQHiker",
-   "ext": "https://u2.fukit.cn/lib/在线观看网灬御.json"
+   "ext": "https://play.iptv365.org/香雅情/json/虎牙直播.json",
+   "quickSearch": 0
   },
   {
    "key": "csp_XYQHiker_16",
-   "name": "白羊影视|御",
+   "name": "🐠斗鱼直播(XYQH)",
    "type": 3,
    "api": "csp_XYQHiker",
-   "ext": "https://u2.fukit.cn/lib/白羊影视灬御.json"
-  },
-  {
-   "key": "csp_XBPQ_4",
-   "name": "video影视|御-主页别点",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "{\"分类url\": \"http://www.zycxsw.com/\"}"
+   "ext": "https://play.iptv365.org/香雅情/json/斗鱼直播.json",
+   "quickSearch": 0
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"

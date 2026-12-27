@@ -1,5 +1,5 @@
 {
- "spider": "img+https://oss4liview.moji.com/thd_file/2026/01/15/6def70dc641374d1db3aefb74eee762c.jpg",
+ "spider": "https://oss4liview.moji.com/thd_file/2026/01/15/6def70dc641374d1db3aefb74eee762c.jpg",
  "sites": [
   {
    "key": "csp_DouDouGuard",
@@ -294,6 +294,13 @@
    "api": "csp_BiliGuard",
    "ext": "{\"json\": \"https://nos.netease.com/ysf/c66a4b5356141c49fd45ec51568017b4.txt\"}",
    "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_XPathGuard",
+   "name": "请勿相信视频中广告",
+   "type": 3,
+   "api": "csp_XPathGuard",
    "quickSearch": 0
   },
   {

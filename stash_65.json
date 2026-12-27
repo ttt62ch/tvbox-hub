@@ -1,57 +1,57 @@
 {
- "spider": "img+https://szyyds.cn/tv/x.jpg",
+ "spider": "http://oss4liview.moji.com/thd_file/2026/09/24/06cf2230c30d9c26fa46ea79147b330d.jpg",
  "sites": [
   {
-   "key": "csp_BiliGuard",
-   "name": "📚少儿┃教育",
+   "key": "csp_WexAppV7Guard",
+   "name": "💥咸鱼┃秒播💥",
    "type": 3,
-   "api": "csp_BiliGuard",
-   "ext": "{\"json\": \"https://szyyds.cn/tv/jx/shaoer.txt\"}",
-   "searchable": 0,
+   "api": "csp_WexAppV7Guard",
+   "ext": "{\"config\": \"AppV7Xy\", \"proxyImg\": false}",
    "quickSearch": 0
   },
   {
-   "key": "csp_BiliGuard_2",
-   "name": "📚小学┃课堂",
+   "key": "csp_WexAppV7Guard_2",
+   "name": "💥柠檬┃秒播💥",
    "type": 3,
-   "api": "csp_BiliGuard",
-   "ext": "{\"json\": \"https://szyyds.cn/tv/jx/xiaoxue.txt\"}",
-   "searchable": 0,
+   "api": "csp_WexAppV7Guard",
+   "ext": "{\"config\": \"AppV7Xnm\", \"proxyImg\": false}",
    "quickSearch": 0
   },
   {
-   "key": "csp_BiliGuard_3",
-   "name": "📚初中┃课堂",
+   "key": "csp_WexAppV7Guard_3",
+   "name": "💥零七┃秒播💥",
    "type": 3,
-   "api": "csp_BiliGuard",
-   "ext": "{\"json\": \"https://szyyds.cn/tv/jx/chuzhong.txt\"}",
-   "searchable": 0,
+   "api": "csp_WexAppV7Guard",
+   "ext": "{\"config\": \"AppV7Llq\", \"proxyImg\": false}",
    "quickSearch": 0
   },
   {
-   "key": "csp_BiliGuard_4",
-   "name": "📚高中┃课堂",
+   "key": "csp_WexAppV7Guard_4",
+   "name": "💥柿子┃秒播💥",
    "type": 3,
-   "api": "csp_BiliGuard",
-   "ext": "{\"json\": \"https://szyyds.cn/tv/jx/gaozhong.txt\"}",
-   "searchable": 0,
+   "api": "csp_WexAppV7Guard",
+   "ext": "{\"config\": \"AppV7Xsz\", \"proxyImg\": false}",
    "quickSearch": 0
   },
   {
-   "key": "csp_BiliGuard_5",
-   "name": "🅱哔哔演唱会┃弹幕",
+   "key": "csp_LiveAiBiLiGuard",
+   "name": "🅱️哔哩┃直播🅱️",
    "type": 3,
-   "api": "csp_BiliGuard",
-   "ext": "{\"json\": \"https://szyyds.cn/tv/jx/bilibiliyanchang.txt\"}",
-   "searchable": 0,
+   "api": "csp_LiveAiBiLiGuard",
    "quickSearch": 0
   },
   {
-   "key": "csp_BiliGuard_6",
-   "name": "🅱哔哔合集┃弹幕",
+   "key": "csp_BookAiShiJieGuard",
+   "name": "🎃‍极品┃听书🎃",
    "type": 3,
-   "api": "csp_BiliGuard",
-   "ext": "{\"json\": \"https://szyyds.cn/tv/jx/bilibiliheji.txt\"}",
+   "api": "csp_BookAiShiJieGuard",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_SoAiQuPanSheGuard",
+   "name": "🎠趣搜┃百度🎠",
+   "type": 3,
+   "api": "csp_SoAiQuPanSheGuard",
    "quickSearch": 0
   }
  ],

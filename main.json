@@ -1,5 +1,5 @@
 {
- "spider": "img+http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg",
+ "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg",
  "sites": [
   {
    "key": "csp_NewDouBanGuard",
@@ -377,6 +377,13 @@
    "quickSearch": 0
   },
   {
+   "key": "csp_ACFun",
+   "name": "🤣ACFun丨合集",
+   "type": 3,
+   "api": "csp_ACFun",
+   "quickSearch": 0
+  },
+  {
    "key": "csp_Bili",
    "name": "哔哩 • 合集",
    "type": 3,
@@ -464,6 +471,13 @@
    "api": "csp_BanYunDao"
   },
   {
+   "key": "csp_4KZhinan",
+   "name": "指南 • 4K",
+   "type": 3,
+   "api": "csp_4KZhinan",
+   "ext": "{\"site\": [\"https://4kzn.com\"]}"
+  },
+  {
    "key": "csp_HDmoli",
    "name": "茉莉 • 4K",
    "type": 3,
@@ -476,6 +490,12 @@
    "type": 3,
    "api": "csp_Pomo",
    "ext": "{\"site\": [\"https://pomo.mom\", \"https://pomo4k.mom\", \"https://www.omo1.cc\", \"https://www.omo2.cc\", \"https://www.omo3.cc\"]}"
+  },
+  {
+   "key": "csp_AiPan",
+   "name": "爱盼 • 4K",
+   "type": 3,
+   "api": "csp_AiPan"
   },
   {
    "key": "csp_Jike",
@@ -1209,6 +1229,12 @@
    "ext": "{\"site\": \"https://yvyeigh.com\", \"danmu\": true, \"danmu_api\": \"https://dm.211.li/nonay\"}"
   },
   {
+   "key": "csp_AiZj",
+   "name": "📺爱追剧┃追剧",
+   "type": 3,
+   "api": "csp_AiZj"
+  },
+  {
    "key": "csp_NiuFan",
    "name": "🐂牛番┃动漫",
    "type": 3,
@@ -1347,11 +1373,27 @@
    "quickSearch": 0
   },
   {
+   "key": "csp_AllliveGuard",
+   "name": "🎮一直播┃直播",
+   "type": 3,
+   "api": "csp_AllliveGuard",
+   "ext": "uqGL1fpJNAUN8ORQgIPD+b6l+CzC2t8=",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
    "key": "csp_SsspGuard",
    "name": "♻️爱刷┃短视",
    "type": 3,
    "api": "csp_SsspGuard",
    "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_AiDjGuard",
+   "name": "❤️AI剧┃弹幕",
+   "type": 3,
+   "api": "csp_AiDjGuard",
    "quickSearch": 0
   },
   {
@@ -1426,51 +1468,6 @@
    "api": "csp_YueTingGuard",
    "searchable": 0,
    "quickSearch": 0
-  },
-  {
-   "key": "csp_S_zpsGuard",
-   "name": "🦋易搜┃四盘",
-   "type": 3,
-   "api": "csp_S_zpsGuard",
-   "ext": "{\"siteUrl\": \"https://so.252035.xyz/\"}",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_BpanSoGuard",
-   "name": "🐞盘他┃嘟嘟",
-   "type": 3,
-   "api": "csp_BpanSoGuard",
-   "ext": "{\"Cloud-drive\": \"tvfan/Cloud-drive.txt\"}"
-  },
-  {
-   "key": "csp_Local",
-   "name": "📁┆文件┆浏览",
-   "type": 3,
-   "api": "csp_Local",
-   "ext": "https://tc-new.z.wiki/autoupload/k2fxc/20260918/VbeD/share.json",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_HonHon",
-   "name": "🍅┆红红┆短剧",
-   "type": 3,
-   "api": "csp_HonHon",
-   "ext": "{\"host\": \"https://honhon.wya6.com\", \"quality\": \"1080p\"}"
-  },
-  {
-   "key": "csp_App88",
-   "name": "🤪┆摆烂┆4K",
-   "type": 3,
-   "api": "csp_App88",
-   "ext": "AUOyHczQGonJ7u/J/cvTCvsBAi753PRmFiI1cXlwtuB98gse5gpTrl8S5rVYHbc2HLrl2b96Sbj04stmBrgYp2OjQl88wEnxryLqTgVxayX9stW6PWJGFAueGwszvL5raw=="
-  },
-  {
-   "key": "csp_App88_2",
-   "name": "🍵┆煮雪┆4K",
-   "type": 3,
-   "api": "csp_App88",
-   "ext": "AdyiHfVZW5vz2z3fgTpQqZQxKLABbV63fZpTNnaOMLQ8PGMQLPhZLCroEVPN/6q0QSumdSQDTSQdm2LZvSvynFk="
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"

@@ -1,39 +1,52 @@
 {
- "spider": "http://xhztv.top/dc/%E5%8A%A8%E6%BC%AB%E9%A2%91%E9%81%93/spider.jar",
+ "spider": "https://play.iptv365.org/白嫖/spider.jar",
  "sites": [
   {
-   "key": "csp_Ysj",
-   "name": "异界动漫",
+   "key": "csp_WebTVB",
+   "name": "影视|云播",
    "type": 3,
-   "api": "csp_Ysj"
+   "api": "csp_WebTVB",
+   "ext": "http://www.tvyb03.com",
+   "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ",
-   "name": "动漫巴士1",
+   "key": "csp_WebNM",
+   "name": "影视|农民",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "http://xhztv.top/dc/%E5%8A%A8%E6%BC%AB%E9%A2%91%E9%81%93/lib/Dm84.json"
+   "api": "csp_WebNM",
+   "ext": "https://m.wwgz.cn"
   },
   {
-   "key": "csp_XPath",
-   "name": "动漫┃直链",
+   "key": "csp_Web608",
+   "name": "影视|视觉",
    "type": 3,
-   "api": "csp_XPath",
-   "ext": "http://xhztv.top/dc/%E5%8A%A8%E6%BC%AB%E9%A2%91%E9%81%93/lib/动漫直链.json"
+   "api": "csp_Web608",
+   "ext": "https://www.6080z.com",
+   "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_2",
-   "name": "去看动漫",
+   "key": "csp_WebYJ",
+   "name": "影视|哔嘀",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "http://xhztv.top/dc/%E5%8A%A8%E6%BC%AB%E9%A2%91%E9%81%93/lib/去看吧.json"
+   "api": "csp_WebYJ",
+   "ext": "https://www.yjys01.com",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_3",
-   "name": "维奇动漫",
+   "key": "csp_Xifan",
+   "name": "动漫|稀饭",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "http://xhztv.top/dc/%E5%8A%A8%E6%BC%AB%E9%A2%91%E9%81%93/lib/维奇.json"
+   "api": "csp_Xifan",
+   "ext": "公众号:影视资源站"
+  },
+  {
+   "key": "csp_BookTing",
+   "name": "休闲|听书",
+   "type": 3,
+   "api": "csp_BookTing",
+   "ext": "https://m.365ting.com#公众号#影视资源站",
+   "quickSearch": 0
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"

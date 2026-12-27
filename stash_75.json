@@ -1,46 +1,40 @@
 {
- "spider": "https://zhangqun1818.serv00.net/zq/pro.jar?md5=007dddc1aedbbe022544d0fa13d11c92",
+ "spider": "https://gh-proxy.com/https:/raw.githubusercontent.com/mrgaoshuiquan/tvbox-config/main/jar/spider.jar",
  "sites": [
   {
-   "key": "csp_ProxySpider",
-   "name": "油管jar",
+   "key": "csp_AppSxGuard",
+   "name": "🌞光影┃多线",
    "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "{\"class\": \"YoutubeSpider\", \"ext\": {\"youtube_txt\": \"./ext/youtube0418.txt\"}}"
+   "api": "csp_AppSxGuard",
+   "ext": "rfOb1uAWbkRHp7hdxprGv+T3sSDQnNf20CkhL572CklJZUYN/js2+K5iYulIwYR+oXDNMYJMzXdzsy11CuhjOZO3s+jeWEqEX/jI1qY="
   },
   {
-   "key": "csp_ProxySpider_2",
-   "name": "捡的音乐新",
+   "key": "csp_AppSxGuard_2",
+   "name": "🍙视界┃多线",
    "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "{\"class\": \"Music1\", \"ext\": \"./ext/jdyy.json\"}"
+   "api": "csp_AppSxGuard",
+   "ext": "rfOX1voDIQhH8epBwpmIsuS1pDrb3t3j0G9nLcv9Hk5HJ1EK9mVu7apib64Gl9tN42ugKclqmXsYtX9DROtqWIyC+ajCEDTiGLA="
   },
   {
-   "key": "csp_ProxySpider_3",
-   "name": "📚 整合小说源",
+   "key": "csp_AppSxGuard_3",
+   "name": "🦊播客┃多线",
    "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "{\"class\": \"LegadoSpider\", \"ext\": \"./ext/sources.json\"}",
-   "searchable": 0,
-   "quickSearch": 0
+   "api": "csp_AppSxGuard",
+   "ext": "rfOX1voDIQhH8epBwpmIsuS1pGyZxdH63T1kep6jS1xHcE9fpWUnrqJhf/sMidJ9qDXccstMjiJz925iVqZ9QpyF"
   },
   {
-   "key": "csp_ProxySpider_4",
-   "name": "虎牙合集",
+   "key": "csp_AppSxGuard_4",
+   "name": "👀爱影┃多线",
    "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "{\"class\": \"TxtLiveSpider\", \"ext\": \"./ext/虎牙全集.txt\"}",
-   "searchable": 0,
-   "quickSearch": 0
+   "api": "csp_AppSxGuard",
+   "ext": "rfOb1uAWbkRHp7hdxprGv+T3+22cnI+1lW1gL8i1UUQeJQBMqCc2+bF/Yq4Ul9lvoCLVO51Skm9i8zNvRa47T5uA+erCUw=="
   },
   {
-   "key": "csp_ProxySpider_5",
-   "name": "哔哩lz",
+   "key": "csp_AppSxGuard_5",
+   "name": "🐟猫猫┃多线",
    "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "{\"class\": \"Bilibili\"}",
-   "searchable": 0,
-   "quickSearch": 0
+   "api": "csp_AppSxGuard",
+   "ext": "rfOX1voDIQhH8epBwtCFsub1+2malYq8nGlnJc27UEwSIhBVvSwnsuM5MP9Wy9pxq2yEJ8wa1nw5tzoyXL42Edzeou/SHng="
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"
