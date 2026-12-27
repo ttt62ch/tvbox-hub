@@ -1,179 +1,7 @@
 {
  "sites": [
   {
-   "key": "cms_naixxzy.com",
-   "name": "奶香 | 采集",
-   "type": 1,
-   "api": "https://naixxzy.com/api.php/provide/vod/",
-   "ext": "proxy"
-  },
-  {
-   "key": "cms_155api.com",
-   "name": "155 | 采集",
-   "type": 1,
-   "api": "https://155api.com/api.php/provide/vod/",
-   "ext": "proxy"
-  },
-  {
-   "key": "cms_jkunzyapi.com",
-   "name": "鸡坤 | 采集",
-   "type": 1,
-   "api": "https://jkunzyapi.com/api.php/provide/vod/",
-   "ext": "proxy"
-  },
-  {
-   "key": "cms_lbapi9.com",
-   "name": "乐播 | 采集",
-   "type": 1,
-   "api": "https://lbapi9.com/api.php/provide/vod/",
-   "ext": "proxy"
-  },
-  {
-   "key": "cms_api.ddapi.cc",
-   "name": "滴滴 | 采集",
-   "type": 1,
-   "api": "https://api.ddapi.cc/api.php/provide/vod/",
-   "ext": "proxy"
-  },
-  {
-   "key": "cms_apiyutu.com",
-   "name": "玉兔 | 采集",
-   "type": 1,
-   "api": "https://apiyutu.com/api.php/provide/vod/",
-   "ext": "proxy"
-  },
-  {
-   "key": "cms_slapibf.com",
-   "name": "森林 | 采集",
-   "type": 1,
-   "api": "https://slapibf.com/api.php/provide/vod/",
-   "ext": "proxy"
-  },
-  {
-   "key": "cms_api.huosuapi.cc",
-   "name": "火速 | 采集",
-   "type": 1,
-   "api": "https://api.huosuapi.cc/api.php/provide/vod/",
-   "ext": "proxy"
-  },
-  {
-   "key": "cms_api.heiapi.cc",
-   "name": "嘿嘿 | 采集",
-   "type": 1,
-   "api": "https://api.heiapi.cc/api.php/provide/vod/",
-   "ext": "proxy"
-  },
-  {
-   "key": "cms_api.ffzyapi.com",
-   "name": "🛝非凡┃采集🛝",
-   "type": 1,
-   "api": "http://api.ffzyapi.com/api.php/provide/vod",
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_www.hongniuzy2.com",
-   "name": "❤红牛资源",
-   "type": 1,
-   "api": "https://www.hongniuzy2.com/api.php/provide/vod",
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_caiji.kuaichezy.org",
-   "name": "快车｜采集",
-   "type": 1,
-   "api": "https://caiji.kuaichezy.org/api.php/provide/vod/"
-  },
-  {
-   "key": "cms_jyzyapi.com",
-   "name": "金鹰|CJ",
-   "type": 1,
-   "api": "https://jyzyapi.com/provide/vod"
-  },
-  {
-   "key": "cms_subocj.com",
-   "name": "速播|CJ",
-   "type": 1,
-   "api": "https://subocj.com/api.php/provide/vod"
-  },
-  {
-   "key": "cms_caiji.dyttzyapi.com",
-   "name": "电影天堂|CJ",
-   "type": 1,
-   "api": "https://caiji.dyttzyapi.com/api.php/provide/vod/"
-  },
-  {
-   "key": "cms_ddmf.net",
-   "name": "蛋蛋|CJ",
-   "type": 1,
-   "api": "https://ddmf.net/api.php/provide/vod"
-  },
-  {
-   "key": "cms_api.zuidapi.com",
-   "name": "最大|CJ",
-   "type": 1,
-   "api": "https://api.zuidapi.com/api.php/provide/vod/json"
-  },
-  {
-   "key": "cms_api.ukuapi88.com",
-   "name": "U酷|CJ",
-   "type": 1,
-   "api": "https://api.ukuapi88.com/api.php/provide/vod/json"
-  },
-  {
-   "key": "cms_ty.tyyszy5.com",
-   "name": "天涯|CJ",
-   "type": 0,
-   "api": "https://ty.tyyszy5.com/api.php/provide/vod/"
-  },
-  {
    "key": "cms_cdn.jsdmirror.com",
-   "name": "🥇永乐｜影视",
-   "type": 3,
-   "api": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox@main/js/永乐视频.js",
-   "searchable": 0
-  },
-  {
-   "key": "cms_cdn.jsdmirror.com_2",
-   "name": "🥇金牌｜影视",
-   "type": 3,
-   "api": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox@main/js/金牌影院.js",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_cdn.jsdmirror.com_3",
-   "name": "🥇海龟｜影视",
-   "type": 3,
-   "api": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox@main/js/海龟.js",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_cdn.jsdmirror.com_4",
-   "name": "🥇鬼片｜影视",
-   "type": 3,
-   "api": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox@main/js/鬼片之家.js",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_cdn.jsdmirror.com_5",
-   "name": "🥇爱看┃影视",
-   "type": 3,
-   "api": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox@main/js/爱看机器人.js",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_cdn.jsdmirror.com_6",
-   "name": "🥇月光┃影视",
-   "type": 3,
-   "api": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox@main/js/月光影视.js",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_cdn.jsdmirror.com_7",
    "name": "🥇星辰┃影视",
    "type": 3,
    "api": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox@main/js/星辰影院.js",
@@ -181,7 +9,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_cdn.jsdmirror.com_8",
+   "key": "cms_cdn.jsdmirror.com_2",
    "name": "🥇耐看┃影视",
    "type": 3,
    "api": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox@main/js/耐看.js",
@@ -189,14 +17,14 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_cdn.jsdmirror.com_9",
+   "key": "cms_cdn.jsdmirror.com_3",
    "name": "🥇播库┃影视",
    "type": 3,
    "api": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox@main/js/VmOlRys8_vip.js",
    "searchable": 0
   },
   {
-   "key": "cms_cdn.jsdmirror.com_10",
+   "key": "cms_cdn.jsdmirror.com_4",
    "name": "🥇枫叶┃影视",
    "type": 3,
    "api": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox@main/js/FY.js",
@@ -218,7 +46,7 @@
    "api": "https://5sbxmjnw9n.coze.site/api/files/preview?name=jhdj.js"
   },
   {
-   "key": "cms_cdn.jsdmirror.com_11",
+   "key": "cms_cdn.jsdmirror.com_5",
    "name": "🐢采集｜合集",
    "type": 3,
    "api": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox@main/js/drpy2.min.js",
@@ -1580,6 +1408,211 @@
    "ext": "https://play.iptv365.org/天天开心/js/博看听书.js",
    "searchable": 0,
    "quickSearch": 0
+  },
+  {
+   "key": "cms_play.iptv365.org_59",
+   "name": "📚️听书┃六月",
+   "type": 3,
+   "api": "https://play.iptv365.org/天天开心/api/drpy2.min.js",
+   "ext": "https://play.iptv365.org/天天开心/js/六月听书.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_play.iptv365.org_60",
+   "name": "🎤KTV歌厅(drpy_t3)",
+   "type": 3,
+   "api": "https://play.iptv365.org/天天开心/api/drpy2.min.js",
+   "ext": "https://play.iptv365.org/天天开心/js/KTV歌厅[听].js"
+  },
+  {
+   "key": "cms_play.iptv365.org_61",
+   "name": "🎤酷奇┃MV",
+   "type": 3,
+   "api": "https://play.iptv365.org/天天开心/api/drpy2.min.js",
+   "ext": "https://play.iptv365.org/天天开心/js/酷奇MV.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_play.iptv365.org_62",
+   "name": "🎸A8音乐",
+   "type": 3,
+   "api": "https://play.iptv365.org/天天开心/api/drpy2.min.js",
+   "ext": "https://play.iptv365.org/天天开心/js/a8yy.js"
+  },
+  {
+   "key": "cms_ysys.lic10.cn",
+   "name": "TV121.js",
+   "type": 3,
+   "api": "http://ysys.lic10.cn/ys/config/api/drpy2.min.js",
+   "ext": "http://ysys.lic10.cn/ys/config/js/TV121.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_ysys.lic10.cn_2",
+   "name": "🧲世界磁力┃4KHDR",
+   "type": 3,
+   "api": "http://ysys.lic10.cn/ys/config/api/drpy2.min.js",
+   "ext": "http://ysys.lic10.cn/ys/config/js/4khdr.js"
+  },
+  {
+   "key": "cms_jihulab.com",
+   "name": "✡️┃六维┃磁力",
+   "type": 3,
+   "api": "https://jihulab.com/iduoduo/xduo/-/raw/main/libs/drpy2.min.js",
+   "ext": "https://jihulab.com/iduoduo/xduo/-/raw/main/libs/6V.js"
+  },
+  {
+   "key": "cms_jihulab.com_2",
+   "name": "😎┃酷吧┃磁力",
+   "type": 3,
+   "api": "https://jihulab.com/iduoduo/xduo/-/raw/main/libs/drpy2.min.js",
+   "ext": "https://jihulab.com/iduoduo/xduo/-/raw/main/libs/kuba.js"
+  },
+  {
+   "key": "cms_ysys.lic10.cn_3",
+   "name": "🛜 影视 | 网飞.TV[js]",
+   "type": 3,
+   "api": "http://ysys.lic10.cn/ys/config/api/drpy2.min.js",
+   "ext": "http://ysys.lic10.cn/ys/config/js/网飞.TV.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_ysys.lic10.cn_4",
+   "name": "🦆┃耐菲┃影视",
+   "type": 3,
+   "api": "http://ysys.lic10.cn/ys/config/api/drpy2.min.js",
+   "ext": "http://ysys.lic10.cn/ys/config/js/鸭奈飞.js"
+  },
+  {
+   "key": "cms_ysys.lic10.cn_5",
+   "name": "影视 | 奈飞中文[js]",
+   "type": 3,
+   "api": "http://ysys.lic10.cn/ys/config/api/drpy2.min.js",
+   "ext": "http://ysys.lic10.cn/ys/config/js/奈飞中文.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_ysys.lic10.cn_6",
+   "name": "影视 | 奈飞狗[V2]",
+   "type": 3,
+   "api": "http://ysys.lic10.cn/ys/config/api/drpy2.min.js",
+   "ext": "http://ysys.lic10.cn/ys/config/js/奈飞狗[V2].js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_ysys.lic10.cn_7",
+   "name": "影视 | 思古影视[V2]",
+   "type": 3,
+   "api": "http://ysys.lic10.cn/ys/config/api/drpy2.min.js",
+   "ext": "http://ysys.lic10.cn/ys/config/js/思古影视[V2].js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_ysys.lic10.cn_8",
+   "name": "⚽ Jrs┃球迷",
+   "type": 3,
+   "api": "http://ysys.lic10.cn/ys/config/api/drpy2.min.js",
+   "ext": "http://ysys.lic10.cn/ys/config/js/jrk.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_ysys.lic10.cn_9",
+   "name": "⚽310┃看球",
+   "type": 3,
+   "api": "http://ysys.lic10.cn/ys/config/api/drpy2.min.js",
+   "ext": "http://ysys.lic10.cn/ys/config/js/310直播.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_fanty.run.goorm.site",
+   "name": "🐯虎牙┃直播",
+   "type": 3,
+   "api": "https://fanty.run.goorm.site/ext/js/drpy2.min.js",
+   "ext": "https://fanty.run.goorm.site/ext/虎牙直播.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_fanty.run.goorm.site_2",
+   "name": "🐟斗鱼┃直播",
+   "type": 3,
+   "api": "https://fanty.run.goorm.site/ext/js/drpy2.min.js",
+   "ext": "https://fanty.run.goorm.site/ext/斗鱼直播.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_ysys.lic10.cn_10",
+   "name": "📗 听书 | 喜马拉雅[js]",
+   "type": 3,
+   "api": "http://ysys.lic10.cn/ys/config/api/drpy2.min.js",
+   "ext": "http://ysys.lic10.cn/ys/config/js/喜马拉雅.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_ysys.lic10.cn_11",
+   "name": "🎧有声┃小说",
+   "type": 3,
+   "api": "http://ysys.lic10.cn/ys/config/api/drpy2.min.js",
+   "ext": "http://ysys.lic10.cn/ys/config/js/有声小说吧.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_agit.ai",
+   "name": "📽️聚短┃视频",
+   "type": 3,
+   "api": "https://agit.ai/fantaiying/fty/raw/branch/master/ext/drpy2.min.js",
+   "ext": "https://agit.ai/fantaiying/dr_py/raw/branch/main/js/短视频.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_ysys.lic10.cn_12",
+   "name": "📚儿童┃启蒙",
+   "type": 3,
+   "api": "http://ysys.lic10.cn/ys/config/api/drpy2.min.js",
+   "ext": "http://ysys.lic10.cn/ys/config/js/%E5%85%94%E5%B0%8F%E8%B4%9D.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_cdn.jsdmirror.com_6",
+   "name": "🥇荐片｜影视",
+   "type": 3,
+   "api": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox@main/js/荐片.js",
+   "searchable": 0
+  },
+  {
+   "key": "cms_cdn.jsdmirror.com_7",
+   "name": "🥇极影｜影视",
+   "type": 3,
+   "api": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox@main/js/极影.js",
+   "ext": "http://cmsyun2.qijiyun.vip/api.php/app/"
+  },
+  {
+   "key": "cms_cdn.jsdmirror.com_8",
+   "name": "🥇毒舌｜影视",
+   "type": 3,
+   "api": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox@main/js/毒舌影视.js",
+   "searchable": 0
+  },
+  {
+   "key": "cms_cdn.jsdmirror.com_9",
+   "name": "🥇瓜子｜影视",
+   "type": 3,
+   "api": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox@main/py/GZYS.py",
+   "searchable": 0
   }
  ],
  "notice": "自建仓 · cms/js/py（无需 spider） · 第 11/13 片"

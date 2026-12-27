@@ -1127,12 +1127,6 @@
    "api": "https://apibfzy.com/api.php/provide/vod/"
   },
   {
-   "key": "cms_www.lovedan.net",
-   "name": "艾旦|CJ",
-   "type": 1,
-   "api": "https://www.lovedan.net/api.php/provide/vod/"
-  },
-  {
    "key": "cms_api.juliang.live_2",
    "name": "影视 • 巨量",
    "type": 1,
@@ -1572,6 +1566,12 @@
    "type": 1,
    "api": "https://suoniapi.com/api.php/provide/vod",
    "quickSearch": 0
+  },
+  {
+   "key": "cms_suoniapi.com_3",
+   "name": "影视 | 率率[直连]",
+   "type": 1,
+   "api": "https://suoniapi.com/api.php/provide/vod/?ac=list"
   }
  ],
  "notice": "自建仓 · cms/js/py（无需 spider） · 第 1/13 片"

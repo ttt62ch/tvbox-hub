@@ -1,48 +1,52 @@
 {
- "spider": "https://jihulab.com/jyqhkd/kd/-/raw/main/fan.txt",
+ "spider": "https://play.iptv365.org/白嫖/spider.jar",
  "sites": [
   {
-   "key": "csp_WoGG",
-   "name": "🎈玩偶┃4K弹幕",
+   "key": "csp_WebTVB",
+   "name": "影视|云播",
    "type": 3,
-   "api": "csp_WoGG",
-   "ext": "http://127.0.0.1:9978/file/tvbox/token.txt"
-  },
-  {
-   "key": "csp_AppMao",
-   "name": "☀南坊┃App",
-   "type": 3,
-   "api": "csp_AppMao",
-   "ext": "FbjCcU1KqpC5pkRX4Q3D+NciPclIFs4EHzRV89m3pENRS6PivxPrlXvH/4efUSWwUCWwwk8srkIDSXN9RIJkSCZPJqnRikLRakBH0XBB6uNlX6XgMjhUKBTbBXopnsWdvXX6OowIBLQ78wghs3yRbgJxOYvrglBVIeI4cTcDGxixtMJ+yL0zE9g1d+N2RH4JERZh3CoYXSO1hH420ARbjt08lerroREmfGoT8JEGfTFW3MrK3hWueIyRsyOllsj/P87VXSxEVLnwNm4fos8lCFL74+azvs61n89svqg="
-  },
-  {
-   "key": "csp_Auete",
-   "name": "🏂奥特┃直连",
-   "type": 3,
-   "api": "csp_Auete",
-   "ext": "https://haozhansou.com/"
-  },
-  {
-   "key": "csp_AList",
-   "name": "🍰小鸭┃网盘",
-   "type": 3,
-   "api": "csp_AList",
-   "ext": "{\"vodPic\": \"https://s1.imagehub.cc/images/2023/11/13/98b4ce8284509da2525ddb9d8aac83a0.th.jpeg\", \"drives\": [{\"name\": \"🦆托盘\", \"server\": \"https://pan.mediy.cn/\"}]}",
+   "api": "csp_WebTVB",
+   "ext": "http://www.tvyb03.com",
    "quickSearch": 0
   },
   {
-   "key": "csp_YiSo",
-   "name": "☁️易搜┃4K搜",
+   "key": "csp_WebNM",
+   "name": "影视|农民",
    "type": 3,
-   "api": "csp_YiSo",
-   "ext": "http://127.0.0.1:9978/file/tvbox/token.txt"
+   "api": "csp_WebNM",
+   "ext": "https://m.wwgz.cn"
   },
   {
-   "key": "csp_Zhaozy",
-   "name": "🐺资源┃搜索",
+   "key": "csp_Web608",
+   "name": "影视|视觉",
    "type": 3,
-   "api": "csp_Zhaozy",
-   "ext": "http://127.0.0.1:9978/file/tvbox/token.txt"
+   "api": "csp_Web608",
+   "ext": "https://www.6080z.com",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_WebYJ",
+   "name": "影视|哔嘀",
+   "type": 3,
+   "api": "csp_WebYJ",
+   "ext": "https://www.yjys01.com",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Xifan",
+   "name": "动漫|稀饭",
+   "type": 3,
+   "api": "csp_Xifan",
+   "ext": "公众号:影视资源站"
+  },
+  {
+   "key": "csp_BookTing",
+   "name": "休闲|听书",
+   "type": 3,
+   "api": "csp_BookTing",
+   "ext": "https://m.365ting.com#公众号#影视资源站",
+   "quickSearch": 0
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"

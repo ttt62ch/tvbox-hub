@@ -329,6 +329,13 @@
    "quickSearch": 0
   },
   {
+   "key": "cms_ffzy.tv",
+   "name": "影视 | 非凡[直连]",
+   "type": 1,
+   "api": "http://ffzy.tv/api.php/provide/vod/",
+   "quickSearch": 0
+  },
+  {
    "key": "cms_cj.lziapi.com",
    "name": "量子",
    "type": 1,
@@ -399,14 +406,6 @@
   },
   {
    "key": "cms_so.yinpai.xyz_4",
-   "name": "👊夸克┃推送",
-   "type": 4,
-   "api": "https://so.yinpai.xyz/api.php?type=quark",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_so.yinpai.xyz_5",
    "name": "✌️123┃推送",
    "type": 4,
    "api": "https://so.yinpai.xyz/api.php?type=123",
@@ -414,7 +413,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_so.yinpai.xyz_6",
+   "key": "cms_so.yinpai.xyz_5",
    "name": "👍移动┃推送",
    "type": 4,
    "api": "https://so.yinpai.xyz/api.php?type=mobile",
@@ -422,7 +421,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_so.yinpai.xyz_7",
+   "key": "cms_so.yinpai.xyz_6",
    "name": "迅雷|推送",
    "type": 4,
    "api": "https://so.yinpai.xyz/api.php?type=xunlei",
@@ -578,6 +577,13 @@
    "api": "https://suoniapi.com/api.php/provide/vod/from/snm3u8/"
   },
   {
+   "key": "cms_360zy.com",
+   "name": "360 | 采集",
+   "type": 1,
+   "api": "https://360zy.com/api.php/provide/vod",
+   "quickSearch": 0
+  },
+  {
    "key": "cms_ikunzyapi.com",
    "name": "💥丨爱看2k丨微广",
    "type": 1,
@@ -699,6 +705,12 @@
    "quickSearch": 0
   },
   {
+   "key": "cms_iqiyizyapi.com",
+   "name": "爱奇艺资源",
+   "type": 1,
+   "api": "https://iqiyizyapi.com/api.php/provide/vod"
+  },
+  {
    "key": "cms_360zyzz.com",
    "name": "360|CJ",
    "type": 0,
@@ -748,12 +760,6 @@
    "type": 1,
    "api": "https://api.apibdzy.com/api.php/provide/vod?ac=list",
    "quickSearch": 0
-  },
-  {
-   "key": "cms_lovedan.net",
-   "name": "爱蛋资源",
-   "type": 1,
-   "api": "https://lovedan.net/api.php/provide/vod"
   },
   {
    "key": "cms_api.apibdzy.com_3",
@@ -1537,13 +1543,6 @@
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/25175/tvyuan/master/liba/apiv999drpy2.min.js",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/25175/tvyuan/master/lib/djtt.js"
-  },
-  {
-   "key": "cms_gh-proxy.com_65",
-   "name": "[1670ms|金鹰] 🥥木耳┃资源",
-   "type": 3,
-   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/25175/tvyuan/master/liba/apiv999drpy2.min.js",
-   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/25175/tvyuan/master/lib/hei.js"
   }
  ],
  "notice": "自建仓 · cms/js/py（无需 spider） · 第 3/13 片"

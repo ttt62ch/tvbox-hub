@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27 13:50:44",
+ "generated_at": "2026-12-27 14:11:50",
  "files": [
   {
    "file": "main.json",
@@ -29,97 +29,97 @@
   {
    "file": "stash_06.json",
    "sites": 92,
-   "jar": "http://120.46.39.251/tvbox/tvboxqq/小虎斑/spider.jar"
-  },
-  {
-   "file": "stash_07.json",
-   "sites": 92,
    "jar": "https://gh-proxy.com/https:/raw.githubusercontent.com/xmbjm/svip/refs/heads/main/svip.jar"
   },
   {
-   "file": "stash_08.json",
+   "file": "stash_07.json",
    "sites": 88,
    "jar": "img+https://nos.netease.com/vcloud-statistic/nrtc/e9f0b09b-f21d-4da7-935d-5c23f864a50b.png"
   },
   {
-   "file": "stash_09.json",
+   "file": "stash_08.json",
    "sites": 79,
    "jar": "img+http://oss4liview.moji.com/thd_file/2026/01/26/0e8629c873fea38d04bc58cbeb28c3c5.jpg"
   },
   {
-   "file": "stash_10.json",
+   "file": "stash_09.json",
    "sites": 70,
    "jar": "https://play.iptv365.org/OK/spider.jar"
   },
   {
-   "file": "stash_11.json",
+   "file": "stash_10.json",
    "sites": 69,
    "jar": "https://gitee.com/starlinkapi/pan/raw/master/jar/wxb.jar?v=1"
   },
   {
-   "file": "stash_12.json",
+   "file": "stash_11.json",
    "sites": 68,
    "jar": "https://play.iptv365.org/潇洒/spider.jar"
   },
   {
-   "file": "stash_13.json",
+   "file": "stash_12.json",
    "sites": 67,
    "jar": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/jar/pg.jar"
   },
   {
-   "file": "stash_14.json",
+   "file": "stash_13.json",
    "sites": 64,
    "jar": "https://gh-proxy.com/https:/raw.githubusercontent.com/HeChengChaXiu/tvbox/main/hccx/HeChengChaXiu.jar"
   },
   {
-   "file": "stash_15.json",
+   "file": "stash_14.json",
    "sites": 58,
    "jar": "http://xhztv.top/dc/%E7%A5%9E%E4%BB%99/sx.jar"
   },
   {
-   "file": "stash_16.json",
+   "file": "stash_15.json",
    "sites": 54,
    "jar": "https://www.252035.xyz/p/pg.jar"
   },
   {
-   "file": "stash_17.json",
+   "file": "stash_16.json",
    "sites": 53,
    "jar": "https://jihulab.com/z-blog/xh2/raw/main/lib/HeChengChaXiu.jar"
   },
   {
-   "file": "stash_18.json",
+   "file": "stash_17.json",
    "sites": 52,
    "jar": "img+http://oss4liview.moji.com/thd_file/2026/09/24/558a139ef7cb6b9a1f8400749c5cd59c.jpg"
   },
   {
-   "file": "stash_19.json",
+   "file": "stash_18.json",
    "sites": 52,
    "jar": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/pangmao/jar/aidaox-20260911-111534.jar"
   },
   {
-   "file": "stash_20.json",
+   "file": "stash_19.json",
    "sites": 51,
    "jar": "https://play.iptv365.org/%E5%8D%97%E9%A3%8E/spider.jar"
   },
   {
-   "file": "stash_21.json",
+   "file": "stash_20.json",
    "sites": 47,
    "jar": "img+https://ncstatic-file.clewm.net/rsrc/2026/0406/21/5b2f258907bc956ee3538c9f5cdf4b83.jpg"
   },
   {
-   "file": "stash_22.json",
+   "file": "stash_21.json",
    "sites": 46,
    "jar": "img+https://oss4liview.moji.com/thd_file/2026/01/15/6def70dc641374d1db3aefb74eee762c.jpg"
   },
   {
-   "file": "stash_23.json",
+   "file": "stash_22.json",
    "sites": 45,
    "jar": "https://play.iptv365.org/天天开心/spider.jar"
   },
   {
-   "file": "stash_24.json",
+   "file": "stash_23.json",
    "sites": 44,
    "jar": "https://bitbucket.org/guot55/ygbh/raw/main/pro/jar/vox.jar"
+  },
+  {
+   "file": "stash_24.json",
+   "sites": 43,
+   "jar": "https://jijietvbox.lol/jietvbox/spider.jar"
   },
   {
    "file": "stash_25.json",
@@ -173,8 +173,8 @@
   },
   {
    "file": "stash_35.json",
-   "sites": 30,
-   "jar": "https://d.kstore.dev/download/4127/Jar/分享者0.zip"
+   "sites": 32,
+   "jar": "http://118.89.172.248:8025/jar/tan.php"
   },
   {
    "file": "stash_36.json",
@@ -309,82 +309,82 @@
   {
    "file": "stash_62.json",
    "sites": 8,
-   "jar": "http://ysys.lic10.cn/ys/config/jar/jar/260831.jar"
+   "jar": "img+https://s1.tuoguanyun.cn/autoupload/f/0s7l7/20261227/SwXQ/0X0/easy12.26.png"
   },
   {
    "file": "stash_63.json",
-   "sites": 7,
-   "jar": "https://wget.la/https://raw.githubusercontent.com/yw88075/tvbox/main/HeChengChaXiu.jar"
+   "sites": 8,
+   "jar": "http://ysys.lic10.cn/ys/config/jar/jar/260831.jar"
   },
   {
    "file": "stash_64.json",
    "sites": 7,
-   "jar": "img+http://oss4liview.moji.com/thd_file/2026/09/24/06cf2230c30d9c26fa46ea79147b330d.jpg"
+   "jar": "https://wget.la/https://raw.githubusercontent.com/yw88075/tvbox/main/HeChengChaXiu.jar"
   },
   {
    "file": "stash_65.json",
    "sites": 7,
-   "jar": "https://gitlab.com/test7652843/tvbox/-/raw/main/D%E4%BD%AC/nzk0722.jar"
+   "jar": "img+http://oss4liview.moji.com/thd_file/2026/09/24/06cf2230c30d9c26fa46ea79147b330d.jpg"
   },
   {
    "file": "stash_66.json",
-   "sites": 6,
-   "jar": "img+https://img2.gelonghui.com/library/eadaa-7cea026a-878c-484b-8904-3e1d87a69041.png"
+   "sites": 7,
+   "jar": "https://gitlab.com/test7652843/tvbox/-/raw/main/D%E4%BD%AC/nzk0722.jar"
   },
   {
    "file": "stash_67.json",
    "sites": 6,
-   "jar": "img+https://szyyds.cn/tv/x.jpg"
+   "jar": "img+https://img2.gelonghui.com/library/eadaa-7cea026a-878c-484b-8904-3e1d87a69041.png"
   },
   {
    "file": "stash_68.json",
    "sites": 6,
-   "jar": "https://yqx.zhuzhubaby.cn/yqx/tv/xhb/custom_spider_cat.jar"
+   "jar": "img+https://szyyds.cn/tv/x.jpg"
   },
   {
    "file": "stash_69.json",
    "sites": 6,
-   "jar": "https://play.iptv365.org/白嫖/spider.jar"
+   "jar": "https://yqx.zhuzhubaby.cn/yqx/tv/xhb/custom_spider_cat.jar"
   },
   {
    "file": "stash_70.json",
    "sites": 6,
-   "jar": "https://jihulab.com/jyqhkd/kd/-/raw/main/fan.txt"
+   "jar": "https://play.iptv365.org/白嫖/spider.jar"
   },
   {
    "file": "stash_71.json",
-   "sites": 5,
-   "jar": "http://xhztv.top/dc/%E5%8A%A8%E6%BC%AB%E9%A2%91%E9%81%93/spider.jar"
+   "sites": 6,
+   "jar": "https://jihulab.com/jyqhkd/kd/-/raw/main/fan.txt"
   },
   {
    "file": "stash_72.json",
    "sites": 5,
-   "jar": "https://android.lushunming.qzz.io/jar/custom_spider.jar"
+   "jar": "http://xhztv.top/dc/%E5%8A%A8%E6%BC%AB%E9%A2%91%E9%81%93/spider.jar"
   },
   {
    "file": "stash_73.json",
    "sites": 5,
-   "jar": "https://file.ljcdn.com/psd-sinan-file/prod/appeal_evidence/18366CBAF5344644BE41F38794D61B3F/WFfpcP.jar"
+   "jar": "https://android.lushunming.qzz.io/jar/custom_spider.jar"
   },
   {
    "file": "stash_74.json",
    "sites": 5,
-   "jar": "https://gh-proxy.com/https:/raw.githubusercontent.com/mrgaoshuiquan/tvbox-config/main/jar/spider.jar"
+   "jar": "https://file.ljcdn.com/psd-sinan-file/prod/appeal_evidence/18366CBAF5344644BE41F38794D61B3F/WFfpcP.jar"
   },
   {
    "file": "stash_75.json",
    "sites": 5,
-   "jar": "https://qiniu.gongxueyun.com/upload/7297901/2026-12-15/avatar/703573052_5_1797318798742.jar"
+   "jar": "https://gh-proxy.com/https:/raw.githubusercontent.com/mrgaoshuiquan/tvbox-config/main/jar/spider.jar"
   },
   {
    "file": "stash_76.json",
    "sites": 5,
-   "jar": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/xiaosa/spider.jar"
+   "jar": "https://qiniu.gongxueyun.com/upload/7297901/2026-12-15/avatar/703573052_5_1797318798742.jar"
   },
   {
    "file": "stash_77.json",
    "sites": 5,
-   "jar": "https://zhangqun1818.serv00.net/zq/pro.jar?md5=007dddc1aedbbe022544d0fa13d11c92"
+   "jar": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/xiaosa/spider.jar"
   },
   {
    "file": "stash_78.json",
@@ -424,12 +424,12 @@
   {
    "file": "stash_85.json",
    "sites": 4,
-   "jar": "http://zhangqun1818.serv00.net/zq/pro.jar?md5=007dddc1aedbbe022544d0fa13d11c92"
+   "jar": "http://150.158.52.248/tgyg/spider.jar"
   },
   {
    "file": "stash_86.json",
-   "sites": 4,
-   "jar": "http://150.158.52.248/tgyg/spider.jar"
+   "sites": 3,
+   "jar": "http://118.89.172.248:8025/jar/tan2.php"
   },
   {
    "file": "stash_87.json",
@@ -558,11 +558,11 @@
   },
   {
    "file": "loose_13.json",
-   "sites": 37,
+   "sites": 13,
    "jar": ""
   }
  ],
- "total_sites": 5309,
+ "total_sites": 5240,
  "shard": 200,
  "full": false,
  "public_base": "https://ttt62ch.github.io/tvbox-hub",

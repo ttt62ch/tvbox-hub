@@ -1,12 +1,6 @@
 {
  "sites": [
   {
-   "key": "cms_suoniapi.com",
-   "name": "影视 | 率率[直连]",
-   "type": 1,
-   "api": "https://suoniapi.com/api.php/provide/vod/?ac=list"
-  },
-  {
    "key": "cms_jszyapi.com",
    "name": "影视 | 极速[直连]",
    "type": 1,
@@ -24,6 +18,13 @@
    "name": "🦊火狐采集",
    "type": 1,
    "api": "https://hhzyapi.com/api.php/provide/vod",
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_360zy.com",
+   "name": "🦚360┃采集",
+   "type": 1,
+   "api": "https://360zy.com/api.php/provide/vod?",
    "quickSearch": 0
   },
   {

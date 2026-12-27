@@ -2,196 +2,6 @@
  "sites": [
   {
    "key": "cms_cnb.cool",
-   "name": "🐬[追剧]星河影视.py",
-   "type": 3,
-   "api": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/haitun/ext/星河影视.py",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_cnb.cool_2",
-   "name": "🐬[追剧]观风影视.py(关梯)",
-   "type": 3,
-   "api": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/haitun/ext/观风影视.py",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_cnb.cool_3",
-   "name": "🐬[追剧]七猫影视.py",
-   "type": 3,
-   "api": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/haitun/ext/七猫影视.py",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_cnb.cool_4",
-   "name": "🐬[追剧]农民影视.py",
-   "type": 3,
-   "api": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/haitun/ext/农民影视.py",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_cnb.cool_5",
-   "name": "🐬[追剧]星辰影院.py(关梯)",
-   "type": 3,
-   "api": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/haitun/ext/星辰影院.py",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_cnb.cool_6",
-   "name": "🐬[追剧]华数TV.py(关梯)",
-   "type": 3,
-   "api": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/haitun/ext/华数TV.py",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_cnb.cool_7",
-   "name": "🐬[追剧]蛋挞TV.py",
-   "type": 3,
-   "api": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/haitun/ext/蛋挞TV.py",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_cnb.cool_8",
-   "name": "🐬[追剧]威视TV.py",
-   "type": 3,
-   "api": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/haitun/ext/威视TV.py",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_cnb.cool_9",
-   "name": "🐬[追剧]毒舌影视.py(关梯)",
-   "type": 3,
-   "api": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/haitun/ext/毒舌影视.py",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_cnb.cool_10",
-   "name": "🐬[追剧]456电影网.py",
-   "type": 3,
-   "api": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/haitun/ext/456电影网.py",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_cnb.cool_11",
-   "name": "🐬[追剧]七味.py(关梯)",
-   "type": 3,
-   "api": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/haitun/ext/七味.py",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_cnb.cool_12",
-   "name": "🐬[追剧]八天电影.py",
-   "type": 3,
-   "api": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/haitun/ext/八天电影.py",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_cnb.cool_13",
-   "name": "🐬[追剧]映像星球.py(关梯)",
-   "type": 3,
-   "api": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/haitun/ext/映像星球.py",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_cnb.cool_14",
-   "name": "🐬[追剧]采集聚合.py",
-   "type": 3,
-   "api": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/haitun/ext/采集聚合.py",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_cj.rycjapi.com",
-   "name": "🐬[追剧]如意影视",
-   "type": 1,
-   "api": "https://cj.rycjapi.com/api.php/provide/vod"
-  },
-  {
-   "key": "cms_cnb.cool_15",
-   "name": "🐬[直播]咖啡体育直播.py",
-   "type": 3,
-   "api": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/haitun/ext/咖啡直播.py",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_cnb.cool_16",
-   "name": "🐬[直播]熊猫直播",
-   "type": 3,
-   "api": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/haitun/ext/熊猫直播.py",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_cnb.cool_17",
-   "name": "🐬[直播]哔哩直播.py",
-   "type": 3,
-   "api": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/haitun/ext/哔哩直播.py",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_cnb.cool_18",
-   "name": "🐬[直播]聚合直播.py",
-   "type": 3,
-   "api": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/haitun/ext/聚合直播.py",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_cnb.cool_19",
-   "name": "🐬[直播]油管直播,py",
-   "type": 3,
-   "api": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/haitun/ext/油管直播.py",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_cnb.cool_20",
-   "name": "🐬[动漫]动漫啦.py(羊壳观看)",
-   "type": 3,
-   "api": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/haitun/ext/动漫啦.py",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_cnb.cool_21",
-   "name": "🐬[动漫]樱之空动漫.py",
-   "type": 3,
-   "api": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/haitun/ext/樱之空动漫.py",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_cnb.cool_22",
-   "name": "🐬[动漫]MiFun动漫.py",
-   "type": 3,
-   "api": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/haitun/ext/MiFun动漫.py",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_cnb.cool_23",
-   "name": "🐬[动漫]动漫巴士.py",
-   "type": 3,
-   "api": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/haitun/ext/动漫巴士.py",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_cnb.cool_24",
    "name": "🐬[动漫]青空次元.py",
    "type": 3,
    "api": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/haitun/ext/青空次元.py",
@@ -199,7 +9,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_cnb.cool_25",
+   "key": "cms_cnb.cool_2",
    "name": "🐬[动漫]共和国动漫.py(关梯)",
    "type": 3,
    "api": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/haitun/ext/共和国动漫.py",
@@ -207,7 +17,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_cnb.cool_26",
+   "key": "cms_cnb.cool_3",
    "name": "🐬[短剧]短剧巴士.py(关梯)",
    "type": 3,
    "api": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/haitun/ext/短剧巴士.py",
@@ -215,7 +25,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_cnb.cool_27",
+   "key": "cms_cnb.cool_4",
    "name": "🐬[短剧]映刻短剧.py",
    "type": 3,
    "api": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/haitun/ext/映刻短剧.py",
@@ -223,7 +33,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_cnb.cool_28",
+   "key": "cms_cnb.cool_5",
    "name": "🐬[短剧]悟圣短剧.py",
    "type": 3,
    "api": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/haitun/ext/悟圣短剧.py",
@@ -231,7 +41,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_cnb.cool_29",
+   "key": "cms_cnb.cool_6",
    "name": "🐬[短剧]喜福短剧.py",
    "type": 3,
    "api": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/haitun/ext/喜福短剧.py",
@@ -239,7 +49,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_cnb.cool_30",
+   "key": "cms_cnb.cool_7",
    "name": "🐬[短剧]星芽短剧.py",
    "type": 3,
    "api": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/haitun/ext/星芽短剧.py",
@@ -247,7 +57,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_cnb.cool_31",
+   "key": "cms_cnb.cool_8",
    "name": "🐬[短剧]河马剧场.py",
    "type": 3,
    "api": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/haitun/ext/河马剧场.py",
@@ -255,7 +65,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_cnb.cool_32",
+   "key": "cms_cnb.cool_9",
    "name": "🐬[短剧]短剧聚合.py",
    "type": 3,
    "api": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/haitun/ext/短剧聚合.py",
@@ -263,7 +73,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_cnb.cool_33",
+   "key": "cms_cnb.cool_10",
    "name": "🐬[短剧]糯米短剧.py",
    "type": 3,
    "api": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/haitun/ext/糯米短剧.py",
@@ -271,7 +81,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_cnb.cool_34",
+   "key": "cms_cnb.cool_11",
    "name": "🐬[短剧]毒舌短剧.py(关梯)",
    "type": 3,
    "api": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/haitun/ext/毒舌短剧.py",
@@ -279,7 +89,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_cnb.cool_35",
+   "key": "cms_cnb.cool_12",
    "name": "🐬[短剧]百度短剧",
    "type": 3,
    "api": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/haitun/ext/百度短剧.js",
@@ -287,7 +97,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_cnb.cool_36",
+   "key": "cms_cnb.cool_13",
    "name": "🐬[短剧]石榴短剧",
    "type": 3,
    "api": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/haitun/ext/石榴短剧.py",
@@ -295,7 +105,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_cnb.cool_37",
+   "key": "cms_cnb.cool_14",
    "name": "🐬[短剧]在线短剧(关梯)",
    "type": 3,
    "api": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/haitun/ext/在线短剧.py",
@@ -303,7 +113,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_cnb.cool_38",
+   "key": "cms_cnb.cool_15",
    "name": "🐬[短剧]短剧大全(关梯)",
    "type": 3,
    "api": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/haitun/ext/短剧大全.py",
@@ -311,7 +121,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_cnb.cool_39",
+   "key": "cms_cnb.cool_16",
    "name": "🐬[短剧]蚕驰短剧网(关梯)",
    "type": 3,
    "api": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/haitun/ext/蚕驰短剧网.py",
@@ -319,7 +129,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_cnb.cool_40",
+   "key": "cms_cnb.cool_17",
    "name": "🐬[听书]听书网456.py",
    "type": 3,
    "api": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/haitun/ext/听书网456.py",
@@ -327,7 +137,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_cnb.cool_41",
+   "key": "cms_cnb.cool_18",
    "name": "🐬[听书]悦听吧.py",
    "type": 3,
    "api": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/haitun/ext/悦听吧.py",
@@ -335,7 +145,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_cnb.cool_42",
+   "key": "cms_cnb.cool_19",
    "name": "🐬[听书]275听书.py",
    "type": 3,
    "api": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/haitun/ext/275听书.py",
@@ -343,7 +153,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_cnb.cool_43",
+   "key": "cms_cnb.cool_20",
    "name": "🐬[听书]易听书网(关梯).py",
    "type": 3,
    "api": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/haitun/ext/易听书网.py",
@@ -351,7 +161,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_cnb.cool_44",
+   "key": "cms_cnb.cool_21",
    "name": "🐬[音乐]音乐聚合.py",
    "type": 3,
    "api": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/haitun/ext/音乐聚合.py",
@@ -359,7 +169,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_cnb.cool_45",
+   "key": "cms_cnb.cool_22",
    "name": "🐬[音乐]影子音乐",
    "type": 3,
    "api": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/haitun/ext/影子音乐.py",
@@ -367,7 +177,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_cnb.cool_46",
+   "key": "cms_cnb.cool_23",
    "name": "🐬[音乐]千千音乐.py",
    "type": 3,
    "api": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/haitun/ext/千千音乐.py",
@@ -375,7 +185,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_cnb.cool_47",
+   "key": "cms_cnb.cool_24",
    "name": "🐬[音乐]枫叶音乐.py",
    "type": 3,
    "api": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/haitun/ext/枫叶音乐.py",
@@ -383,7 +193,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_cnb.cool_48",
+   "key": "cms_cnb.cool_25",
    "name": "🐬[音乐]酷我音乐.py",
    "type": 3,
    "api": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/haitun/ext/酷我音乐.py",
@@ -391,7 +201,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_cnb.cool_49",
+   "key": "cms_cnb.cool_26",
    "name": "🐬[音乐]DJ呦呦.py",
    "type": 3,
    "api": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/haitun/ext/DJ呦呦.py",
@@ -1301,6 +1111,150 @@
    "name": "偷乐短剧[py]",
    "type": 3,
    "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/偷乐短剧.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_146",
+   "name": "嗨皮影视[py]",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/嗨皮影视.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_147",
+   "name": "云端｜APP",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/云端影视.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_148",
+   "name": "云速｜APP",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/云速影视.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_149",
+   "name": "农牧影视[py]",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/农民影视_2.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_150",
+   "name": "🥇文才｜影视",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/文才影视.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_151",
+   "name": "4KAV[py]",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/4KAV.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_152",
+   "name": "YYMP3[py]",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/yymp3.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_153",
+   "name": "CliCli｜动漫",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/CliCli动漫.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_154",
+   "name": "山木",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/山有木兮.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_155",
+   "name": "应该可以",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/4K影视.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_156",
+   "name": "爱影",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/whaleapp.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_157",
+   "name": "高清点播",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/323eba3848f29250c407a014113c784a.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_158",
+   "name": "♨️下饭｜4K线路",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/jxf.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_159",
+   "name": "咕噜",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/2542f809bfd6602273ad747965ce77f9.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_160",
+   "name": "青麦",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/ae21421b9e2ae3f513f4518db5ca030c.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_161",
+   "name": "橘汁",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/9a77fbfdf66962bb95202e05bc5d551f.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_162",
+   "name": "♨️漫闪｜4K线路",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/ms.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_163",
+   "name": "还行",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/58019eaac174bc33efa304e43e2898fb.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_164",
+   "name": "云播",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/50044f29473ab3d13de5d21fdf224154.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_165",
+   "name": "♨️巴卜｜4K线路",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/yb.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_166",
+   "name": "雪落",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/f729b5a1d215a4cbaa147d67f85a410e.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_167",
+   "name": "4k-av",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/0c67ff200a5ff8b2a2e95a14d3b80563.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_168",
+   "name": "山楂",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/393b1f31b4e5525ff2b9a73878a646ee.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_169",
+   "name": "Acfun",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/Acfun.py"
   }
  ],
  "notice": "自建仓 · cms/js/py（无需 spider） · 第 9/13 片"

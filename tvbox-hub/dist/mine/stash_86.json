@@ -1,41 +1,25 @@
 {
- "spider": "http://150.158.52.248/tgyg/spider.jar",
+ "spider": "http://118.89.172.248:8025/jar/tan2.php",
  "sites": [
   {
-   "key": "csp_Bili",
-   "name": "少儿 • 教育",
+   "key": "csp_Cz4k",
+   "name": "🍂┃厂长┃秒播",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "{\"json\": \"./lib/SEJY.json\", \"cookie\": \"http://127.0.0.1:9978/file/TVBox/bili_cookie.txt\"}",
-   "searchable": 0,
-   "quickSearch": 0
+   "api": "csp_Cz4k",
+   "ext": "https://www.4kcz.com,https://www.cz4k.com,https://www.czzy.site"
   },
   {
-   "key": "csp_Bili_2",
-   "name": "小学 • 课堂",
+   "key": "csp_MiNO",
+   "name": "🍂┃MiNO┃影视",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "{\"json\": \"./lib/XXKT.json\", \"cookie\": \"http://127.0.0.1:9978/file/TVBox/bili_cookie.txt\"}",
-   "searchable": 0,
-   "quickSearch": 0
+   "api": "csp_MiNO"
   },
   {
-   "key": "csp_Bili_3",
-   "name": "初中 • 课堂",
+   "key": "csp_AppRJ",
+   "name": "🍂┃热播┃高清",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "{\"json\": \"./lib/CZKT.json\", \"cookie\": \"http://127.0.0.1:9978/file/TVBox/bili_cookie.txt\"}",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_Bili_4",
-   "name": "高中 • 课堂",
-   "type": 3,
-   "api": "csp_Bili",
-   "ext": "{\"json\": \"./lib/GZKT.json\", \"cookie\": \"http://127.0.0.1:9978/file/TVBox/bili_cookie.txt\"}",
-   "searchable": 0,
-   "quickSearch": 0
+   "api": "csp_AppRJ",
+   "ext": "{\"url\": \"http://v.rbotv.cn\", \"block\": [\"线路二(点击换线)\"]}"
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"
