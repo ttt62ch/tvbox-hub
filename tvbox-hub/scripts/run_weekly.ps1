@@ -4,6 +4,8 @@ param(
   [int]$AssetLimit = 20
 )
 $ErrorActionPreference = 'Continue'
+# PowerShell 5.1 管道默认按 GBK 解码，设为 UTF-8 避免日志中文乱码
+[Console]::OutputEncoding = [System.Text.Encoding]::UTF8
 $hub = (Split-Path -Parent $PSScriptRoot).Trim()
 $proj = Split-Path -Parent $hub
 Set-Location -LiteralPath $hub
@@ -16,6 +18,18 @@ if (-not $env:TVBOX_PUBLIC_BASE) { $env:TVBOX_PUBLIC_BASE = 'https://ttt62ch.git
 $logDir = Join-Path $hub 'logs'
 if (-not (Test-Path $logDir)) { New-Item -ItemType Directory -Path $logDir | Out-Null }
 $log = Join-Path $logDir ('weekly-' + (Get-Date -Format 'yyyy-MM-dd') + '.log')
+
+# 日志轮转：单日日志超过 10MB 轮转为 .old（只保留 1 份）；清理 30 天前日志
+$maxLogBytes = 10MB
+if ((Test-Path -LiteralPath $log) -and ((Get-Item -LiteralPath $log).Length -gt $maxLogBytes)) {
+    $old = $log + '.old'
+    if (Test-Path -LiteralPath $old) { Remove-Item -LiteralPath $old -Force }
+    Move-Item -LiteralPath $log -Destination $old -Force
+}
+$cutoff = (Get-Date).AddDays(-30)
+Get-ChildItem -LiteralPath $logDir -File -ErrorAction SilentlyContinue |
+    Where-Object { $_.Name -like 'weekly-*.log*' -and $_.LastWriteTime -lt $cutoff } |
+    Remove-Item -Force -ErrorAction SilentlyContinue
 
 function Log($msg) {
     ('[' + (Get-Date -Format 'yyyy-MM-dd HH:mm:ss') + '] ' + $msg) |
