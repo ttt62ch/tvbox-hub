@@ -1,0 +1,91 @@
+{
+ "spider": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/jar/custom_spider.jar",
+ "sites": [
+  {
+   "key": "csp_Star",
+   "name": "星星",
+   "type": 3,
+   "api": "csp_Star",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Wogg",
+   "name": "玩偶",
+   "type": 3,
+   "api": "csp_Wogg",
+   "ext": "{\"token\": \"影視天下第一\", \"filter\": \"./json/wogg.json\"}",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Jianpian",
+   "name": "賤賤",
+   "type": 3,
+   "api": "csp_Jianpian",
+   "ext": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/json/jianpian.json",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_XPathMacFilter",
+   "name": "獨播",
+   "type": 3,
+   "api": "csp_XPathMacFilter",
+   "ext": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/json/duboku.json",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Bili",
+   "name": "哔哩",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "{\"json\": \"./json/bili.json\", \"type\": \"帕梅拉#太极拳#广场舞#演唱会\", \"cookie\": \"\"}",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_AList",
+   "name": "AList",
+   "type": 3,
+   "api": "csp_AList",
+   "ext": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/json/alist.json",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_WebDAV",
+   "name": "WebDAV",
+   "type": 3,
+   "api": "csp_WebDAV",
+   "ext": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/json/webdav.json",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_YiSo",
+   "name": "易搜",
+   "type": 3,
+   "api": "csp_YiSo",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_UpYun",
+   "name": "雲搜",
+   "type": 3,
+   "api": "csp_UpYun",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_XiaoZhiTiao",
+   "name": "紙條搜",
+   "type": 3,
+   "api": "csp_XiaoZhiTiao",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Zhaozy",
+   "name": "找資源",
+   "type": 3,
+   "api": "csp_Zhaozy",
+   "ext": "影視天下第一$$$test2$$$test2",
+   "quickSearch": 0
+  }
+ ],
+ "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"
+}

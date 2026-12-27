@@ -1,0 +1,320 @@
+{
+ "spider": "https://raw.githubusercontent.com/XiaoYiChaHang/tvbox/main/JAR/XiaoYiChaHang.jar",
+ "sites": [
+  {
+   "key": "csp_XBPQ",
+   "name": "🅱️荷城量子|T追剧",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "https://raw.githubusercontent.com/XiaoYiChaHang/tvbox/main/xBPQ/量子资源网.json"
+  },
+  {
+   "key": "csp_XBPQ_2",
+   "name": "🅱️茶秀非凡|T追剧",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "https://raw.githubusercontent.com/XiaoYiChaHang/tvbox/main/xBPQ/非凡资源网.json"
+  },
+  {
+   "key": "csp_XBPQ_3",
+   "name": "🅱️端木蓝光|T追剧",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "https://raw.githubusercontent.com/XiaoYiChaHang/tvbox/main/xBPQ/端木蓝光.json"
+  },
+  {
+   "key": "csp_XBPQ_4",
+   "name": "🅱️魔力影视|T追剧",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "https://raw.githubusercontent.com/XiaoYiChaHang/tvbox/main/xBPQ/魔力影视.json"
+  },
+  {
+   "key": "csp_XBPQ_5",
+   "name": "🅱️明帝影视|T追剧",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "https://raw.githubusercontent.com/XiaoYiChaHang/tvbox/main/xBPQ/明帝影视.json"
+  },
+  {
+   "key": "csp_XBPQ_6",
+   "name": "🅱️落攻影视|T追剧",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "https://raw.githubusercontent.com/XiaoYiChaHang/tvbox/main/xBPQ/落攻阁影视.json"
+  },
+  {
+   "key": "csp_XBPQ_7",
+   "name": "🅱️奇优影视|T追剧",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "https://raw.githubusercontent.com/XiaoYiChaHang/tvbox/main/xBPQ/奇优影视.json"
+  },
+  {
+   "key": "csp_XBPQ_8",
+   "name": "🅱️慈盟影视|T追剧",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "https://raw.githubusercontent.com/XiaoYiChaHang/tvbox/main/xBPQ/二次萌影视.json"
+  },
+  {
+   "key": "csp_XBPQ_9",
+   "name": "🅱️无名小站|T追剧",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "https://raw.githubusercontent.com/XiaoYiChaHang/tvbox/main/xBPQ/无名小站.json"
+  },
+  {
+   "key": "csp_XBPQ_10",
+   "name": "🅱️墨图影视|T追剧",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "https://raw.githubusercontent.com/XiaoYiChaHang/tvbox/main/xBPQ/莫扎兔.json"
+  },
+  {
+   "key": "csp_XBPQ_11",
+   "name": "🅱️农民影视|T追剧",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "https://raw.githubusercontent.com/XiaoYiChaHang/tvbox/main/xBPQ/农民影视.json"
+  },
+  {
+   "key": "csp_XBPQ_12",
+   "name": "🅱️西瓜影视|T追剧",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "https://raw.githubusercontent.com/XiaoYiChaHang/tvbox/main/xBPQ/西瓜影视.json"
+  },
+  {
+   "key": "csp_XBPQ_13",
+   "name": "🅱️我爱看剧|T追剧",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "https://raw.githubusercontent.com/XiaoYiChaHang/tvbox/main/xBPQ/52看剧.json"
+  },
+  {
+   "key": "csp_XBPQ_14",
+   "name": "🅱️视觉影视|T追剧",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "https://raw.githubusercontent.com/XiaoYiChaHang/tvbox/main/xBPQ/新视觉影视.json"
+  },
+  {
+   "key": "csp_XBPQ_15",
+   "name": "🅱️玖摇影视|T追剧",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "https://raw.githubusercontent.com/XiaoYiChaHang/tvbox/main/xBPQ/91影视.json"
+  },
+  {
+   "key": "csp_XBPQ_16",
+   "name": "🅱️Free影视|T追剧",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "https://raw.githubusercontent.com/XiaoYiChaHang/tvbox/main/xBPQ/Free影视.json"
+  },
+  {
+   "key": "csp_XBPQ_17",
+   "name": "🅱️神马影视|T追剧",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "https://raw.githubusercontent.com/XiaoYiChaHang/tvbox/main/xBPQ/神马影视.json"
+  },
+  {
+   "key": "csp_XBPQ_18",
+   "name": "🅱️看看影视|T追剧",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "https://raw.githubusercontent.com/XiaoYiChaHang/tvbox/main/xBPQ/看看剧.json"
+  },
+  {
+   "key": "csp_XBPQ_19",
+   "name": "🅱️土豪影视|T追剧",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "https://raw.githubusercontent.com/XiaoYiChaHang/tvbox/main/xBPQ/土豪影视.json"
+  },
+  {
+   "key": "csp_XBPQ_20",
+   "name": "🅱️蛋蛋影视|T追剧",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "https://raw.githubusercontent.com/XiaoYiChaHang/tvbox/main/xBPQ/蛋蛋影视.json"
+  },
+  {
+   "key": "csp_XBPQ_21",
+   "name": "🅱️荷塘影视|T追剧",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "https://raw.githubusercontent.com/XiaoYiChaHang/tvbox/main/xBPQ/野荷塘影视.json"
+  },
+  {
+   "key": "csp_XBPQ_22",
+   "name": "🅱️思古影视|T追剧",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "https://raw.githubusercontent.com/XiaoYiChaHang/tvbox/main/xBPQ/思古影视.json"
+  },
+  {
+   "key": "csp_XBPQ_23",
+   "name": "🅱️花猫影视|T追剧",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "https://raw.githubusercontent.com/XiaoYiChaHang/tvbox/main/xBPQ/花猫影视.json"
+  },
+  {
+   "key": "csp_XBPQ_24",
+   "name": "🅱️鎏琉影视|T追剧",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "https://raw.githubusercontent.com/XiaoYiChaHang/tvbox/main/xBPQ/66影视.json"
+  },
+  {
+   "key": "csp_XBPQ_25",
+   "name": "🅱️油壶影视|T追剧",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "https://raw.githubusercontent.com/XiaoYiChaHang/tvbox/main/xBPQ/油壶影视.json"
+  },
+  {
+   "key": "csp_XBPQ_26",
+   "name": "🅱️口袋影视|T追剧",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "https://raw.githubusercontent.com/XiaoYiChaHang/tvbox/main/xBPQ/口袋影视.json"
+  },
+  {
+   "key": "csp_XBPQ_27",
+   "name": "🅱️大米星球|T追剧",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "https://raw.githubusercontent.com/XiaoYiChaHang/tvbox/main/xBPQ/大米星球.json"
+  },
+  {
+   "key": "csp_XBPQ_28",
+   "name": "🅱️爱看影视|T追剧",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "https://raw.githubusercontent.com/XiaoYiChaHang/tvbox/main/xBPQ/爱看影视.json"
+  },
+  {
+   "key": "csp_XBPQ_29",
+   "name": "🅱️王者影视|T追剧",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "https://raw.githubusercontent.com/XiaoYiChaHang/tvbox/main/xBPQ/王者影视.json"
+  },
+  {
+   "key": "csp_XBPQ_30",
+   "name": "🅱️段友影视|T追剧",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "https://raw.githubusercontent.com/XiaoYiChaHang/tvbox/main/xBPQ/段友影视.json"
+  },
+  {
+   "key": "csp_XBPQ_31",
+   "name": "🅱️大豆高清|T追剧",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "https://raw.githubusercontent.com/XiaoYiChaHang/tvbox/main/xBPQ/大豆高清.json"
+  },
+  {
+   "key": "csp_YiSo",
+   "name": "🔍阿里|易搜索",
+   "type": 3,
+   "api": "csp_YiSo",
+   "ext": "https://agit.ai/hkyh/ysm/raw/branch/master/token/alitoken.txt"
+  },
+  {
+   "key": "csp_PanSou",
+   "name": "🔍阿里|盘搜索",
+   "type": 3,
+   "api": "csp_PanSou",
+   "ext": "https://agit.ai/hkyh/ysm/raw/branch/master/token/alitoken.txt"
+  },
+  {
+   "key": "csp_UpYun",
+   "name": "🔍阿里|优盘搜",
+   "type": 3,
+   "api": "csp_UpYun",
+   "ext": "https://agit.ai/hkyh/ysm/raw/branch/master/token/alitoken.txt"
+  },
+  {
+   "key": "csp_Zhaozy",
+   "name": "🔍阿里|找资源",
+   "type": 3,
+   "api": "csp_Zhaozy",
+   "ext": "https://agit.ai/hkyh/ysm/raw/branch/master/token/alitoken.txt",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_XBPQ_32",
+   "name": "动漫丨巴士",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "https://raw.githubusercontent.com/XiaoYiChaHang/tvbox/main/xBPQ/动漫巴士.json"
+  },
+  {
+   "key": "csp_XBPQ_33",
+   "name": "维奇丨动漫",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "https://raw.githubusercontent.com/XiaoYiChaHang/tvbox/main/xBPQ/维奇动漫.json"
+  },
+  {
+   "key": "csp_Bili",
+   "name": "👀看演唱会",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "https://raw.githubusercontent.com/XiaoYiChaHang/tvbox/main/xBPQ/看演唱会.json",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Bili_2",
+   "name": "👀相声小品",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "https://raw.githubusercontent.com/XiaoYiChaHang/tvbox/main/xBPQ/相声小品.json",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Bili_3",
+   "name": "️🅱天下美食",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "https://raw.githubusercontent.com/XiaoYiChaHang/tvbox/main/xBPQ/天下美食.json",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Bili_4",
+   "name": "🅱儿童乐园",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "https://raw.githubusercontent.com/XiaoYiChaHang/tvbox/main/xBPQ/儿童乐园.json",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Bili_5",
+   "name": "🅱学习课堂",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "https://raw.githubusercontent.com/XiaoYiChaHang/tvbox/main/xBPQ/学习课堂.json",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Bili_6",
+   "name": "🅱戏曲杂苑",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "https://raw.githubusercontent.com/XiaoYiChaHang/tvbox/main/xBPQ/戏曲杂苑.json",
+   "searchable": 0,
+   "quickSearch": 0
+  }
+ ],
+ "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"
+}

@@ -1,0 +1,275 @@
+{
+ "spider": "http://home.jundie.top:81/TVBox/0712.jar",
+ "sites": [
+  {
+   "key": "csp_BBB",
+   "name": "csp_BBB",
+   "type": 3,
+   "api": "csp_BBB"
+  },
+  {
+   "key": "csp_CZSPP",
+   "name": "厂长资源",
+   "type": 3,
+   "api": "csp_CZSPP"
+  },
+  {
+   "key": "csp_DiDuan",
+   "name": "低端影视",
+   "type": 3,
+   "api": "csp_DiDuan"
+  },
+  {
+   "key": "csp_Bttoo",
+   "name": "两个BT",
+   "type": 3,
+   "api": "csp_Bttoo"
+  },
+  {
+   "key": "csp_DY1990",
+   "name": "九零影视",
+   "type": 3,
+   "api": "csp_DY1990"
+  },
+  {
+   "key": "csp_AliPanSou",
+   "name": "盘搜",
+   "type": 3,
+   "api": "csp_AliPanSou"
+  },
+  {
+   "key": "csp_Kmys",
+   "name": "🐱酷猫影视",
+   "type": 3,
+   "api": "csp_Kmys"
+  },
+  {
+   "key": "csp_XBiubiu",
+   "name": "💎厂长资源(XB)",
+   "type": 3,
+   "api": "csp_XBiubiu",
+   "ext": "http://home.jundie.top:81/TVBox/MaooXB/czzy2.json",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_XBiubiu_2",
+   "name": "🔷LIBVIO(XB)",
+   "type": 3,
+   "api": "csp_XBiubiu",
+   "ext": "http://home.jundie.top:81/TVBox/MaooXB/LIBVIO.json"
+  },
+  {
+   "key": "csp_AppYs",
+   "name": "🐞美剧虫(V1)",
+   "type": 3,
+   "api": "csp_AppYs",
+   "ext": "https://meijuchong.com/api.php/v1.vod"
+  },
+  {
+   "key": "csp_XBiubiu_3",
+   "name": "🏠在线之家(XB)",
+   "type": 3,
+   "api": "csp_XBiubiu",
+   "ext": "http://home.jundie.top:81/TVBox/MaooXB/zxzj.json"
+  },
+  {
+   "key": "csp_Mjxq",
+   "name": "🌏美剧星球(SP)",
+   "type": 3,
+   "api": "csp_Mjxq"
+  },
+  {
+   "key": "csp_If101",
+   "name": "💿If101(需海外线)",
+   "type": 3,
+   "api": "csp_If101"
+  },
+  {
+   "key": "csp_Xiaoh",
+   "name": "⛄️小宝影院(需海外线)",
+   "type": 3,
+   "api": "csp_Xiaoh"
+  },
+  {
+   "key": "csp_XBiubiu_4",
+   "name": "💥真不卡1(NS)",
+   "type": 3,
+   "api": "csp_XBiubiu",
+   "ext": "http://home.jundie.top:81/TVBox/MaooXB/zhenbuka3.json"
+  },
+  {
+   "key": "csp_XBiubiu_5",
+   "name": "🐷乐猪影视(XB)",
+   "type": 3,
+   "api": "csp_XBiubiu",
+   "ext": "http://home.jundie.top:81/TVBox/MaooXB/lzys.json"
+  },
+  {
+   "key": "csp_XBiubiu_6",
+   "name": "🍉瓜皮TV(XB)",
+   "type": 3,
+   "api": "csp_XBiubiu",
+   "ext": "http://home.jundie.top:81/TVBox/MaooXB/guapiTV.json"
+  },
+  {
+   "key": "csp_XBiubiu_7",
+   "name": "5️⃣555电影(XB)",
+   "type": 3,
+   "api": "csp_XBiubiu",
+   "ext": "http://home.jundie.top:81/TVBox/MaooXB/555dy.json"
+  },
+  {
+   "key": "csp_XBiubiu_8",
+   "name": "🔥骚火电影(XB)",
+   "type": 3,
+   "api": "csp_XBiubiu",
+   "ext": "http://home.jundie.top:81/TVBox/MaooXB/shdy.json"
+  },
+  {
+   "key": "csp_XBiubiu_9",
+   "name": "⭐️大米星球(XB)",
+   "type": 3,
+   "api": "csp_XBiubiu",
+   "ext": "http://home.jundie.top:81/TVBox/MaooXB/dmxq.json"
+  },
+  {
+   "key": "csp_XBiubiu_10",
+   "name": "🎯影视工厂(XB)",
+   "type": 3,
+   "api": "csp_XBiubiu",
+   "ext": "http://home.jundie.top:81/TVBox/MaooXB/ysgc2.json"
+  },
+  {
+   "key": "csp_XPath",
+   "name": "📀片库(XP)",
+   "type": 3,
+   "api": "csp_XPath",
+   "ext": "http://home.jundie.top:81/TVBox/MaooXP/pianku.json"
+  },
+  {
+   "key": "csp_XBiubiu_11",
+   "name": "❄️天空资源(XB)",
+   "type": 3,
+   "api": "csp_XBiubiu",
+   "ext": "http://home.jundie.top:81/TVBox/MaooXB/tkzy.json"
+  },
+  {
+   "key": "csp_XPathMacFilter",
+   "name": "🎁剧白白(XPF)",
+   "type": 3,
+   "api": "csp_XPathMacFilter",
+   "ext": "http://home.jundie.top:81/TVBox/MaooXP/jubaibai.json"
+  },
+  {
+   "key": "csp_XBiubiu_12",
+   "name": "📮哔嘀影视(XB)",
+   "type": 3,
+   "api": "csp_XBiubiu",
+   "ext": "http://home.jundie.top:81/TVBox/MaooXB/bdys.json"
+  },
+  {
+   "key": "csp_XPathMacFilter_2",
+   "name": "🀄️奈飞中文(XPF)",
+   "type": 3,
+   "api": "csp_XPathMacFilter",
+   "ext": "http://home.jundie.top:81/TVBox/MaooXP/naifeiorg.json"
+  },
+  {
+   "key": "csp_XPath_2",
+   "name": "🔥骚火电影(XP)",
+   "type": 3,
+   "api": "csp_XPath",
+   "ext": "http://home.jundie.top:81/TVBox/MaooXP/saohuotv2.json"
+  },
+  {
+   "key": "csp_XBiubiu_13",
+   "name": "🐬斗鱼",
+   "type": 3,
+   "api": "csp_XBiubiu",
+   "ext": "http://home.jundie.top:81/TVBox/MaooXB/douyu.json"
+  },
+  {
+   "key": "csp_XPathMacFilter_3",
+   "name": "🐯虎牙(XPF)",
+   "type": 3,
+   "api": "csp_XPathMacFilter",
+   "ext": "http://home.jundie.top:81/TVBox/MaooXP/huya2.json"
+  },
+  {
+   "key": "csp_XPath_3",
+   "name": "🎤酷奇MV(XP)",
+   "type": 3,
+   "api": "csp_XPath",
+   "ext": "http://home.jundie.top:81/TVBox/MaooXP/kuqimv.json",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_XPath_4",
+   "name": "❤️爱看影视(XP)",
+   "type": 3,
+   "api": "csp_XPath",
+   "ext": "http://home.jundie.top:81/TVBox/MaooXP/ikan6.json"
+  },
+  {
+   "key": "csp_XBiubiu_14",
+   "name": "🐶特狗影视(XB)",
+   "type": 3,
+   "api": "csp_XBiubiu",
+   "ext": "http://home.jundie.top:81/TVBox/MaooXB/tgys.json"
+  },
+  {
+   "key": "csp_XPathFilter",
+   "name": "🍙蛋蛋赞(电影)(XPF)",
+   "type": 3,
+   "api": "csp_XPathFilter",
+   "ext": "http://home.jundie.top:81/TVBox/MaooXP/dandanzan10.json",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_GitCafe",
+   "name": "📜小纸条",
+   "type": 3,
+   "api": "csp_GitCafe"
+  },
+  {
+   "key": "csp_XPathFilter_2",
+   "name": "⚽️球迷",
+   "type": 3,
+   "api": "csp_XPathFilter",
+   "ext": "http://home.jundie.top:81/TVBox/MaooXB/qiumi.json",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_XPath_5",
+   "name": "🎸MTV",
+   "type": 3,
+   "api": "csp_XPath",
+   "ext": "http://home.jundie.top:81/TVBox/MaooXB/mtv.json",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_AppYsV2",
+   "name": "9️⃣ 9E03",
+   "type": 3,
+   "api": "csp_AppYsV2",
+   "ext": "https://vod.9e03.com/lvdou_api.php/v1.vod"
+  },
+  {
+   "key": "csp_XPathMac",
+   "name": "🔑独播库(XPMac)",
+   "type": 3,
+   "api": "csp_XPathMac",
+   "ext": "http://home.jundie.top:81/TVBox/MaooXP/duboku2.json"
+  },
+  {
+   "key": "csp_IKan",
+   "name": "✨爱看",
+   "type": 3,
+   "api": "csp_IKan"
+  }
+ ],
+ "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"
+}

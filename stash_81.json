@@ -1,0 +1,44 @@
+{
+ "spider": "https://raw.githubusercontent.com/cyao2q/files/master/jar/Rabbit.jar",
+ "sites": [
+  {
+   "key": "csp_AweSomeGuard",
+   "name": "🌈七味┃弹幕",
+   "type": 3,
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"QiWei\", \"danmu\": true}"
+  },
+  {
+   "key": "csp_AweSomeGuard_2",
+   "name": "⭐我的┃迅雷",
+   "type": 3,
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"MyXunLei\"}",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_AweSomeGuard_3",
+   "name": "🎞️天堂┃弹幕",
+   "type": 3,
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"Caiji\", \"api\": \"http://dyttzy5.tv/api.php/provide/vod/from/dyttm3u8/at/m3u8/\", \"exclude\": \"34\", \"danmu\": true}"
+  },
+  {
+   "key": "csp_AweSomeGuard_4",
+   "name": "📷量子┃弹幕",
+   "type": 3,
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"Caiji\", \"api\": \"https://cj.lziapi.com/api.php/provide/vod/from/lzm3u8/at/m3u8/\", \"exclude\": \"34\", \"danmu\": true}"
+  },
+  {
+   "key": "csp_AweSomeGuard_5",
+   "name": "🎤听悠┃听书",
+   "type": 3,
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"TingYou\"}",
+   "quickSearch": 0
+  }
+ ],
+ "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"
+}
