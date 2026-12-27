@@ -12,14 +12,50 @@
   - 默认只 dry-run 列出待镜像载体，--apply 才真正下载写库。
 """
 import argparse
+import datetime
 import hashlib
+import io
 import json
 import os
 import re
 import sys
+import zipfile
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import tvbox as T
+
+
+def _check_asset(body):
+    """轻量安全检查：图片封装 / zip+classes.dex，拒绝空文件/伪 jar"""
+    if not body:
+        return False, "empty body"
+    if body[:3] == b"\xff\xd8\xff":
+        return True, "image/jpeg"
+    if body[:4] == b"\x89PNG":
+        return True, "image/png"
+    if body[:4] != b"PK\x03\x04":
+        return False, "not jar/zip/image"
+    try:
+        with zipfile.ZipFile(io.BytesIO(body)) as z:
+            names = z.namelist()
+            if not any(n.endswith("classes.dex") for n in names):
+                return False, "jar missing classes.dex"
+            bad = z.testzip()
+            if bad:
+                return False, "jar corrupt: %s" % bad
+        return True, "jar+dex"
+    except Exception as e:
+        return False, "bad jar: %s" % str(e)[:80]
+
+
+def _is_fresh(ts, days):
+    if not ts:
+        return False
+    try:
+        t = datetime.datetime.strptime(str(ts)[:19], "%Y-%m-%d %H:%M:%S")
+        return (datetime.datetime.now() - t).total_seconds() < days * 86400
+    except Exception:
+        return False
 
 
 def main():
@@ -31,6 +67,9 @@ def main():
                     help="镜像清单 JSON（提交到仓库后云端导出也会改写 spider）")
     ap.add_argument("--apply", action="store_true")
     ap.add_argument("--skip-existing", action="store_true", help="跳过 asset 表里已 OK 且已有 mirror_url 的载体")
+    ap.add_argument("--refresh-days", type=int, default=0,
+                    help="已镜像载体超过 N 天后重新下载校验；0 表示不刷新")
+    ap.add_argument("--max-mb", type=int, default=50, help="单个载体最大体积(MB)，超过跳过")
     ap.add_argument("--timeout", type=int, default=20)
     a = ap.parse_args()
 
@@ -45,12 +84,16 @@ def main():
             continue
         seen.add(car)
         urls.append(car)
-    if a.skip_existing:
-        done = {r["origin_url"] for r in con.execute(
-            "SELECT origin_url FROM asset WHERE status='OK' AND COALESCE(mirror_url,'')!=''")}
+    if a.skip_existing or a.refresh_days > 0:
+        done = set()
+        for r in con.execute("SELECT origin_url,last_check FROM asset WHERE status='OK' AND COALESCE(mirror_url,'')!=''"):
+            if a.refresh_days > 0 and not _is_fresh(r["last_check"], a.refresh_days):
+                continue
+            done.add(r["origin_url"])
         urls = [u for u in urls if u not in done]
     urls = urls[:max(0, a.limit)] if a.limit else urls
-    print("asset-mirror: carriers=%d apply=%s base=%s" % (len(urls), a.apply, a.base or "(empty)"))
+    print("asset-mirror: carriers=%d apply=%s base=%s refresh_days=%d max_mb=%d" % (
+        len(urls), a.apply, a.base or "(empty)", a.refresh_days, a.max_mb))
     if not a.apply:
         for u in urls[:10]:
             print("  ", u)
@@ -66,6 +109,19 @@ def main():
             con.execute("INSERT INTO asset(origin_url,kind,status,last_check,detail) VALUES(?,?,?,?,?) "
                         "ON CONFLICT(origin_url) DO UPDATE SET status='FAIL',last_check=excluded.last_check,detail=excluded.detail",
                         (u, "jar", "FAIL", T.now(), str(err)[:200]))
+            continue
+        if a.max_mb and len(body) > a.max_mb * 1024 * 1024:
+            fail += 1
+            con.execute("INSERT INTO asset(origin_url,kind,status,last_check,detail) VALUES(?,?,?,?,?) "
+                        "ON CONFLICT(origin_url) DO UPDATE SET status='FAIL',last_check=excluded.last_check,detail=excluded.detail",
+                        (u, "jar", "FAIL", T.now(), "too large %dB > %dMB" % (len(body), a.max_mb)))
+            continue
+        ok_body, why = _check_asset(body)
+        if not ok_body:
+            fail += 1
+            con.execute("INSERT INTO asset(origin_url,kind,status,last_check,detail) VALUES(?,?,?,?,?) "
+                        "ON CONFLICT(origin_url) DO UPDATE SET status='FAIL',last_check=excluded.last_check,detail=excluded.detail",
+                        (u, "jar", "FAIL", T.now(), str(why)[:200]))
             continue
         md5 = hashlib.md5(body).hexdigest()
         sha = hashlib.sha256(body).hexdigest()

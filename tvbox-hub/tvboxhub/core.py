@@ -442,6 +442,18 @@ def verify_sites(t=None):
             if t and i % 30 == 0:
                 t.progress(i, len(todo), "已校验 %d/%d" % (i, len(todo)))
     car2res = {(r["kind"], r.get("url")): r for r in res}
+    T.ensure_columns(c)
+    ts = T.now()
+    for r in res:
+        ck = "%s:%s" % (r.get("kind") or "", r.get("url") or "")
+        c.execute(
+            "INSERT INTO carrier(carrier_key,kind,url,verdict,detail,last_check,fail_streak,sites_n,classes_n,md5_ok,fp) "
+            "VALUES(?,?,?,?,?,?,?,?,?,?,?) ON CONFLICT(carrier_key) DO UPDATE SET "
+            "verdict=excluded.verdict,detail=excluded.detail,last_check=excluded.last_check,"
+            "sites_n=excluded.sites_n,classes_n=excluded.classes_n,md5_ok=excluded.md5_ok,fp=excluded.fp",
+            (ck, r.get("kind"), r.get("url"), r.get("verdict"), str(r.get("detail") or "")[:200], ts,
+             r.get("fail_streak", 0), r.get("sites", 0), r.get("classes", 0),
+             1 if r.get("md5_ok") is not False else 0, r.get("fp") or ""))
     for sid, key in site2car.items():
         r = car2res.get((key[0], key[1]))
         if not r:
@@ -452,8 +464,12 @@ def verify_sites(t=None):
             cls = VC.site_cls(api or "")
             if cls and cls in (r.get("cls_missing") or []):
                 v = "FAIL"
-        c.execute("UPDATE site SET carrier=?, verdict=? WHERE id=?",
-                  (key[0] + ":" + (key[1] or ""), v, sid))
+        c.execute(
+            "UPDATE site SET carrier=?, verdict=?, verdict_l2=?, verdict_at=?, "
+            "last_success_at=CASE WHEN ?='OK' THEN ? ELSE last_success_at END, "
+            "last_fail_at=CASE WHEN ?!='OK' THEN ? ELSE last_fail_at END, "
+            "content_hash=COALESCE(NULLIF(content_hash,''), ?) WHERE id=?",
+            (key[0] + ":" + (key[1] or ""), v, v, ts, v, ts, v, ts, r.get("fp") or "", sid))
     c.commit()
     agg = collections.Counter(r.get("verdict") for r in res)
     ok_sites = sum(r.get("sites", 0) for r in res if r.get("verdict") == "OK")

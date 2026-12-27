@@ -176,6 +176,9 @@ python -m tvboxhub.validate --dir dist/mine --base https://user.github.io/repo/
 - `publish_pages.py` 只推送 `dist/mine`（JSON、assets、dashboard、`.nojekyll`）到 `gh-pages`，不改 `main`，不推送数据库
 - 电脑关机时不会更新；可手动执行 `Start-ScheduledTask -TaskName 'TVBox-Hub-Weekly'`
 - 电视端地址不变：`https://ttt62ch.github.io/tvbox-hub/multi.json`
+- 周任务顺序：统一流水线 → jar 镜像（默认 20 个、`--refresh-days 30`）→ 重新导出 → 校验 → 发布；镜像新增大小/zip+dex 校验
+- 界面常驻时周任务通过 `TVBOX_AUTO_FORCE=1` 仍可运行；若有任务正在执行则跳过
+- 发布后自动抽查公网多仓/看板/单仓/镜像资产，并同步 `assets.json` 清单到 gh-pages
 
 ## L3/L4 真机验证操作步骤
 

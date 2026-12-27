@@ -7,6 +7,8 @@
   python -m tvboxhub --run probe     → 命令行跑单个任务（daily/ingest/probe/verify/repair/export）
 """
 import argparse
+import json
+import os
 import sys
 import threading
 import time
@@ -51,6 +53,18 @@ def main():
     a = ap.parse_args()
 
     ok, pid = engine.acquire_lock()
+    owned = ok
+    if not ok and (a.auto or a.run) and os.environ.get("TVBOX_AUTO_FORCE") == "1":
+        # 本地每周计划任务：界面常驻时允许无人值守运行；若已有任务在跑则仍跳过
+        busy = False
+        try:
+            st = json.load(open(engine.STATE, encoding="utf-8")).get("task") or {}
+            busy = st.get("state") == "running"
+        except Exception:
+            busy = False
+        if not busy:
+            ok = True
+            engine.log("auto-force 忽略界面实例锁（PID %s），继续执行" % pid)
     if not ok:
         msg = "已有一个实例在运行（PID %s）" % pid
         engine.log(msg, "WARN")
@@ -89,7 +103,8 @@ def main():
         server.serve(port)
         return 0
     finally:
-        engine.release_lock()
+        if owned:
+            engine.release_lock()
 
 
 if __name__ == "__main__":
