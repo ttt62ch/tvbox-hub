@@ -20,15 +20,37 @@
 | 来源 | 数量 | 说明 |
 |---|---|---|
 | ① 内置常青入口 | 11 条 | 写在设置里的兜底清单（tv2022 / noimank / 应用多多 / 大佬多仓 / 安忆 / 老刘备 / qist / 分享者0 / Clun / jk9 / uz 扩展索引），即使库被清空也能冷启动 |
-| ② 库内已登记入口 | 74 条 | `source` 表里历次采集过的入口，每天重新抓一遍，看有没有新子仓、新站点 |
+| ② 库内已登记入口 | 174 条 | `source` 表里历次采集过的入口，每天重新抓一遍，看有没有新子仓、新站点 |
 | ③ 深挖入口（`deep_ingest`） | 动态 | 把库中**仍在 ACTIVE 的多仓**本身当成下一层入口再抓一遍，能发现二、三层的新仓。关掉它采集量会明显变小 |
 
-当前 74 条入口的家族分布：`tvbox-r2` 31 / `tvbox` 17 / `tvbox-r5` 16 / `tvbox-desktop` 7 / `zyfun` 2 / `uz` 1。
+当前 174 条入口的家族分布：`hub` 100 / `tvbox-r2` 31 / `tvbox` 17 / `tvbox-r5` 16 / `tvbox-desktop` 7 / `zyfun` 2 / `uz` 1。
 
-**还有其他来源吗？有，但都要你自己加进清单**（程序不主动去这些地方爬，避免不可控）：
-- GitHub / Gitee / GitLab / Codeberg / cnb.cool 上 TVBox 配置仓库的 raw 地址（生态主力，也是唯一"完整"的）
+**还有其他来源吗？有。** 除了你手工往清单里加，程序还带一个**入口主动发现**：`tools\discover_entries.py` 会去 GitHub / GitLab / Codeberg 搜 TVBox 仓库，把仓库里的候选 json 抓下来真分类验真，只把能解析出 sites/urls 的地址并进清单（每月 1 日自动跑，详见下一节）。目前清单 33 条：`raw.githubusercontent` 13 / `gitlab.com` 12 / jsDelivr 2 / jihulab 1 / gitee 1 / cnb.cool 1 / 自建站 3。
+
+只能手工加的：
+- cnb.cool、Gitee：搜索接口要授权或直接给 JS 挑战页，无法自动发现（技术原因见报告 17.11）
 - 影视仓、TVBoxOS、OK影视、ZYFUN 客户端里的默认接口与"自定义多仓"历史（本机 APK/桌面版已解析入库）
 - 公众号 / 网盘 / 论坛分享页里的多仓短链（稳定性差，适合一次性捞，不适合每天抓）
+
+## 入口主动发现（每月 1 日 09:30）
+
+`tools\discover_entries.py` 负责"发现新入口"，和每日流水线是两个节奏：
+
+| 项 | 值 |
+|---|---|
+| 跑什么 | `--hosts github,gitlab,codeberg --repos 12 --per-repo 2 --merge` |
+| 做什么 | 搜索仓库 → 列 json → 三通道下载（raw/代理/jsDelivr）→ `classify()` 验真 → 每仓限 2 条并进清单 |
+| 多宿主 raw 规则 | GitHub `raw.githubusercontent`；GitLab `/-/raw/`（+ jihulab 镜像）；Codeberg `/raw/branch/` |
+| 落盘 | `data\discovered.json` 本轮快照；`data\discovered_pool.json` **累积池（只增不减）** |
+| 月度任务 | `TVBox-Hub-Discover`，脚本 `scripts\run_discover.ps1`，每月 1 日 09:30，跑完只做采集+探活/补抽，导出交给每日任务 |
+
+- 池子机制的意义：某轮被 429 全线限流时，上一轮的战果不会被冲掉；`--merge-only` 可以离线只把池子并进清单。
+- 宿主的现实：GitLab 可用且量大（本轮 18 条已验证入口、其中一份 `0825.json` 就有 135 站），Codeberg 长期 429（本轮 0 命中，保留通道失败不算错），cnb.cool / Gitee 无法自动发现。
+- 注册用 `schtasks`（`New-ScheduledTaskTrigger` **没有** `-Monthly` 参数）：
+
+```
+schtasks /Create /TN "TVBox-Hub-Discover" /TR "powershell.exe -NoProfile -ExecutionPolicy Bypass -File \"D:\PPT\TV点播软件\tvbox-hub\scripts\run_discover.ps1\"" /SC MONTHLY /D 1 /ST 09:30 /F
+```
 
 ## 六个动作 + 归档
 
@@ -93,3 +115,14 @@ python -m tvboxhub.validate --dir dist/mine --base https://user.github.io/repo/
 - 站点分三态：`UNKNOWN` = jar/js/py 这类**站点是代码**、没法单独 GET 的，不算死也不算活
 - 子仓/入口的存活才是判活的唯一可靠层
 - 修复死链只治得了"同一份仓换了地址"。**整站跑路（域名不解析、站点关闭）修不了**——这类靠归档下架 + 新采集补进等价站点
+
+## 去重与测活 Phase 2/3（`tools/tvbox.py`）
+
+- 站点身份升级为 `sig_v2`（engine + canonical_api + spider_key + ext），旧 `sig` 保留兼容；旧库首次打开自动回填。
+- `canonical_url()` 统一大小写/IDNA/默认端口/尾斜杠/中文编码/跟踪参数；`site_alias` 让同一 API 的变体命中同一站点。
+- 去重报表：`python tools/tvbox.py dedupe-report --top 15`（可加 `--json` / `--out`）。
+- 状态机：429 与瞬时失败不计 fail；`DEAD` 先降级为 `DEGRADED`，连续 2 次成功才恢复 `ACTIVE`。
+- `fetch()` 内置 per-host 并发限制（默认 3，可用 `TVBOX_HOST_CONC` 调整）、5 次失败冷却 600 秒、429 遵守 `Retry-After`。
+- 到期调度：`python tools/tvbox.py probe-due --kind site --limit 200`；新站立即、DEGRADED 2h、ACTIVE 24h、DEAD 72h。
+- 内容指纹写入 `site.content_hash`，`dedupe-report` 会刷新 `content_cluster`；导出同时生成 `dist/health.json`。
+- 当前边界：`tvbox-hub` 每日流水线仍走全量/载体复检，尚未切换到 `probe-due`；Phase 4 的 L3/L4 ADB 播放验证与看板 UI 尚未实现。

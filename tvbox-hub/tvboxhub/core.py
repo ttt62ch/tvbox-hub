@@ -110,6 +110,10 @@ _COLS_READY = [False]
 def ensure_cols(c):
     if _COLS_READY[0]:
         return
+    try:
+        T.ensure_columns(c)   # Phase 1/2：risk_flags + sig_v2/site_alias/probe_task + 回填
+    except Exception:
+        pass
     for table, col in (("site", "carrier"), ("site", "verdict"),
                        ("site", "risk_flags"), ("child", "risk_flags")):
         try:
@@ -836,6 +840,30 @@ def build_export(t=None, out_dir=None, shard=None, full=None, only_ok=True):
     if t:
         t.log_line("生成自建仓：%d 份单仓 + multi.json，站点合计 %d，跳过 %d" % (
             len(files), total, len(skipped)))
+    # 健康报告（放在 mine 同级，避免被校验器当成单仓）
+    try:
+        def cnt(sql):
+            return c.execute(sql).fetchone()[0]
+        health = {
+            "generated_at": T.now(), "export_dir": out_dir, "files": len(files),
+            "sites": total, "skipped_sites": len(skipped), "warnings": warnings,
+            "gates": {"min_ok_sites": min_ok, "prev_total": prev_total, "drop_guard": 0.7},
+            "db": {
+                "source": cnt("SELECT COUNT(*) FROM source"),
+                "child": cnt("SELECT COUNT(*) FROM child"),
+                "child_status": {r[0]: r[1] for r in c.execute(
+                    "SELECT status,COUNT(*) FROM child GROUP BY status")},
+                "site": cnt("SELECT COUNT(*) FROM site"),
+                "site_status": {r[0]: r[1] for r in c.execute(
+                    "SELECT status,COUNT(*) FROM site GROUP BY status")},
+                "site_verdict": {r[0]: r[1] for r in c.execute(
+                    "SELECT COALESCE(verdict,''),COUNT(*) FROM site GROUP BY COALESCE(verdict,'')")},
+            },
+        }
+        json.dump(health, open(os.path.join(os.path.dirname(out_dir), "health.json"), "w",
+                               encoding="utf-8"), ensure_ascii=False, indent=1)
+    except Exception:
+        pass
     return {"files": len(files), "sites": total, "dir": out_dir, "index": index,
             "skipped_sites": len(skipped), "warnings": warnings, "snapshot": snapshot}
 

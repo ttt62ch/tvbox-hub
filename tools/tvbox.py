@@ -8,6 +8,8 @@ tvbox.py —— TVBox / 影视仓 / uz影视 数据源库与复检工具（单�
   ingest-uz            uzAio.json 作为独立数据源入库，标出视频源
   ingest-multi         任意多仓 URL 入库：抓根→子仓探测 3 次→提取站点→只复检新子仓关联站点
   recheck --target child|site [--engine cms] [--video-only] [--limit N]
+  probe-due            按 probe_task 优先级复检到期站点/子仓（Phase 3 调度）
+  dedupe-report        输出去重报表：raw/unique/duplicate/来源边际收益/重叠矩阵
   publish              生成自己的多仓 JSON（只输出复检存活项）
   stats                摘要
 
@@ -20,6 +22,7 @@ tvbox.py —— TVBox / 影视仓 / uz影视 数据源库与复检工具（单�
 """
 import argparse
 import base64
+import collections
 import concurrent.futures as cf
 import hashlib
 import json
@@ -28,6 +31,7 @@ import re
 import sqlite3
 import ssl
 import sys
+import threading
 import time
 import urllib.error
 import urllib.parse
@@ -46,6 +50,71 @@ CTX = ssl.create_default_context()
 CTX.check_hostname = False
 CTX.verify_mode = ssl.CERT_NONE
 UZ_URL = "https://cdn.jsdelivr.net/gh/ouhaibo1980/uzVideo-extensions@main/uzAio.json"
+
+# Phase 2：URL 规范化时剔除的跟踪参数（不影响资源身份）
+TRACK_PARAMS = {
+    "utm_source", "utm_medium", "utm_campaign", "utm_term", "utm_content",
+    "spm", "from", "ref", "referrer", "share", "_t", "timestamp", "ts",
+    "fbclid", "gclid", "yclid", "mc_cid", "mc_eid",
+}
+
+# Phase 3：per-host 并发 / 熔断
+HOST_CONC = max(1, int(os.environ.get("TVBOX_HOST_CONC", "3") or 3))
+HOST_FAIL_LIMIT = 5
+HOST_COOLDOWN = 600
+_HOST_LOCK = threading.Lock()
+_HOST_SEMS = {}
+_HOST_STATE = {}   # host -> [fail_count, cooldown_until]
+
+
+def _host_of(url):
+    try:
+        return (urllib.parse.urlsplit(ascii_url(url)).hostname or "").lower()
+    except Exception:
+        return ""
+
+
+def _host_sem(host):
+    if not host:
+        return None
+    with _HOST_LOCK:
+        sem = _HOST_SEMS.get(host)
+        if sem is None:
+            sem = _HOST_SEMS[host] = threading.Semaphore(HOST_CONC)
+        return sem
+
+
+def _host_fail(host):
+    if not host:
+        return
+    with _HOST_LOCK:
+        st = _HOST_STATE.setdefault(host, [0, 0.0])
+        st[0] += 1
+        if st[0] >= HOST_FAIL_LIMIT:
+            st[0] = 0
+            st[1] = time.time() + HOST_COOLDOWN
+
+
+def _host_ok(host):
+    if host:
+        with _HOST_LOCK:
+            _HOST_STATE.pop(host, None)
+
+
+def _host_cooldown_left(host):
+    if not host:
+        return 0
+    with _HOST_LOCK:
+        st = _HOST_STATE.get(host)
+        return max(0, int(st[1] - time.time())) if st else 0
+
+
+def _host_cooldown(host, seconds):
+    if not host:
+        return
+    with _HOST_LOCK:
+        st = _HOST_STATE.setdefault(host, [0, 0.0])
+        st[1] = max(st[1], time.time() + max(1, int(seconds)))
 
 
 def now():
@@ -90,19 +159,42 @@ def fetch(url, timeout=8, ua=UA):
     url = ascii_url(url)
     if not re.match(r"^https?://", url or "", re.I):
         return 0, b"", "", 0, "非 http 地址（本地文件/自定义协议），跳过"
+    host = _host_of(url)
+    left = _host_cooldown_left(host)
+    if left > 0:
+        return 0, b"", "", 0, "host 熔断冷却中 %ds" % left
+    sem = _host_sem(host)
+    if sem:
+        sem.acquire()
     t0 = time.time()
-    req = urllib.request.Request(url, headers={"User-Agent": ua, "Accept": "*/*"})
     try:
-        with urllib.request.urlopen(req, timeout=timeout, context=CTX) as r:
-            return r.status, r.read(), r.headers.get("Content-Type", ""), int((time.time() - t0) * 1000), ""
-    except urllib.error.HTTPError as e:
+        req = urllib.request.Request(url, headers={"User-Agent": ua, "Accept": "*/*"})
         try:
-            body = e.read()
-        except Exception:
-            body = b""
-        return e.code, body, "", int((time.time() - t0) * 1000), "HTTP %s" % e.code
-    except Exception as e:
-        return 0, b"", "", int((time.time() - t0) * 1000), "%s: %s" % (type(e).__name__, str(e)[:70])
+            with urllib.request.urlopen(req, timeout=timeout, context=CTX) as r:
+                body = r.read()
+                _host_ok(host)
+                return r.status, body, r.headers.get("Content-Type", ""), int((time.time() - t0) * 1000), ""
+        except urllib.error.HTTPError as e:
+            try:
+                body = e.read()
+            except Exception:
+                body = b""
+            if e.code == 429:
+                ra = e.headers.get("Retry-After") if e.headers else None
+                try:
+                    secs = int(str(ra).strip()) if ra else 60
+                except Exception:
+                    secs = 60
+                _host_cooldown(host, secs)
+            elif e.code >= 500:
+                _host_fail(host)
+            return e.code, body, "", int((time.time() - t0) * 1000), "HTTP %s" % e.code
+        except Exception as e:
+            _host_fail(host)
+            return 0, b"", "", int((time.time() - t0) * 1000), "%s: %s" % (type(e).__name__, str(e)[:70])
+    finally:
+        if sem:
+            sem.release()
 
 
 def decode(body):
@@ -301,6 +393,68 @@ def sig_of(api, ext):
     return hashlib.md5(("%s|%s" % (api or "", e)).encode("utf-8")).hexdigest()[:16]
 
 
+def canonical_url(u):
+    """Phase 2 URL 规范化：小写 scheme/host、IDNA、默认端口、路径编码统一、去跟踪参数、去 fragment/尾斜杠"""
+    u = (u or "").strip()
+    if not u:
+        return ""
+    if not re.match(r"^https?://", u, re.I):
+        return u
+    try:
+        p = urllib.parse.urlsplit(u)
+        scheme = p.scheme.lower()
+        host = (p.hostname or "").lower()
+        if host:
+            try:
+                host = host.encode("idna").decode("ascii")
+            except Exception:
+                pass
+        port = p.port
+        netloc = host
+        if port and not ((scheme == "http" and port == 80) or (scheme == "https" and port == 443)):
+            netloc = "%s:%d" % (host, port)
+        path = re.sub(r"/+", "/", p.path or "/")
+        if path != "/" and path.endswith("/"):
+            path = path.rstrip("/")
+        path = urllib.parse.quote(path, safe="/:@!$&'()*+,;=-._~%")
+        path = re.sub(r"%[0-9a-fA-F]{2}", lambda m: m.group(0).upper(), path)
+        q = urllib.parse.parse_qsl(p.query, keep_blank_values=True)
+        q = [(k, v) for k, v in q if k.lower() not in TRACK_PARAMS]
+        q.sort(key=lambda kv: (kv[0].lower(), kv[1]))
+        query = urllib.parse.urlencode(q, doseq=True)
+        return urllib.parse.urlunsplit((scheme, netloc, path, query, ""))
+    except Exception:
+        return u
+
+
+def canonical_ext(ext):
+    if ext is None:
+        return ""
+    if isinstance(ext, (dict, list)):
+        return json.dumps(ext, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
+    s = str(ext).strip()
+    if s.lower() in ("null", "undefined", "none", "[]", "{}"):
+        return ""
+    if s.startswith(("{", "[")):
+        try:
+            return json.dumps(json.loads(s), ensure_ascii=False, sort_keys=True, separators=(",", ":"))
+        except Exception:
+            pass
+    if re.match(r"^https?://", s, re.I):
+        return canonical_url(s)
+    return s
+
+
+def sig_v2_of(api, ext):
+    """Phase 2 身份：engine + canonical_api + spider_key + ext 变体；返回 (sig_v2, canonical_api, spider_key, canonical_ext)"""
+    api_c = canonical_url((api or "").strip())
+    eng = engine_of(api_c or api)
+    spider_key = api_c if api_c.startswith(("csp_", "py_")) else ""
+    ext_c = canonical_ext(ext)
+    raw = "|".join([eng, api_c, spider_key, ext_c])
+    return hashlib.md5(raw.encode("utf-8")).hexdigest()[:16], api_c, spider_key, ext_c
+
+
 # ------------------------------------------------------------------ 建库
 
 SCHEMA = """
@@ -320,24 +474,71 @@ CREATE TABLE IF NOT EXISTS site(
   uz_type INT, uz_version TEXT, uz_codeid TEXT, uz_env TEXT,
   first_seen TEXT, last_check TEXT, last_ok TEXT, status TEXT DEFAULT 'UNKNOWN',
   ok_streak INT DEFAULT 0, fail_streak INT DEFAULT 0, latency_ms INT, detail TEXT,
-  risk_flags TEXT DEFAULT '');
+  risk_flags TEXT DEFAULT '',
+  sig_v2 TEXT, canonical_api TEXT, spider_key TEXT, content_hash TEXT, content_cluster TEXT);
 CREATE TABLE IF NOT EXISTS child_site(child_id INT, site_id INT, PRIMARY KEY(child_id, site_id));
 CREATE TABLE IF NOT EXISTS check_log(
   id INTEGER PRIMARY KEY, target_kind TEXT, target_id INT, ts TEXT,
   ok INT, status INT, latency_ms INT, kind TEXT, result TEXT);
+CREATE TABLE IF NOT EXISTS site_alias(
+  alias TEXT PRIMARY KEY, site_id INT, kind TEXT, created_at TEXT);
+CREATE TABLE IF NOT EXISTS probe_task(
+  id INTEGER PRIMARY KEY, target_kind TEXT, target_id INT, due_at TEXT,
+  priority INT DEFAULT 3, reason TEXT, created_at TEXT, done_at TEXT,
+  UNIQUE(target_kind, target_id));
+CREATE TABLE IF NOT EXISTS content_cluster(
+  cluster_id TEXT PRIMARY KEY, sample TEXT, sites_n INT DEFAULT 0, updated_at TEXT);
 CREATE INDEX IF NOT EXISTS ix_log ON check_log(target_kind, target_id, ts);
 CREATE INDEX IF NOT EXISTS ix_site_engine ON site(engine);
+CREATE INDEX IF NOT EXISTS ix_site_sigv2 ON site(sig_v2);
+CREATE INDEX IF NOT EXISTS ix_probe_due ON probe_task(due_at, priority);
 """
 
 
+def add_alias(con, alias, site_id, kind="api"):
+    if not alias or not site_id:
+        return
+    try:
+        con.execute("INSERT OR IGNORE INTO site_alias(alias,site_id,kind,created_at) VALUES(?,?,?,?)",
+                    (alias, site_id, kind, now()))
+    except Exception:
+        pass
+
+
 def ensure_columns(con):
-    """兼容旧库：补 Phase 1 新增列（只加不删）"""
+    """兼容旧库：补 Phase 1/2 新增列与表（只加不删），并回填 sig_v2 身份"""
     try:
         cols = lambda t: {r[1] for r in con.execute("PRAGMA table_info(%s)" % t)}
         if "risk_flags" not in cols("child"):
             con.execute("ALTER TABLE child ADD COLUMN risk_flags TEXT DEFAULT ''")
-        if "risk_flags" not in cols("site"):
-            con.execute("ALTER TABLE site ADD COLUMN risk_flags TEXT DEFAULT ''")
+        for col, typ in (("risk_flags", "TEXT DEFAULT ''"), ("sig_v2", "TEXT"),
+                         ("canonical_api", "TEXT"), ("spider_key", "TEXT"),
+                         ("content_hash", "TEXT"), ("content_cluster", "TEXT")):
+            if col not in cols("site"):
+                con.execute("ALTER TABLE site ADD COLUMN %s %s" % (col, typ))
+        con.executescript("""
+CREATE TABLE IF NOT EXISTS site_alias(
+  alias TEXT PRIMARY KEY, site_id INT, kind TEXT, created_at TEXT);
+CREATE TABLE IF NOT EXISTS probe_task(
+  id INTEGER PRIMARY KEY, target_kind TEXT, target_id INT, due_at TEXT,
+  priority INT DEFAULT 3, reason TEXT, created_at TEXT, done_at TEXT,
+  UNIQUE(target_kind, target_id));
+CREATE TABLE IF NOT EXISTS content_cluster(
+  cluster_id TEXT PRIMARY KEY, sample TEXT, sites_n INT DEFAULT 0, updated_at TEXT);
+CREATE INDEX IF NOT EXISTS ix_site_sigv2 ON site(sig_v2);
+CREATE INDEX IF NOT EXISTS ix_probe_due ON probe_task(due_at, priority);
+""")
+        todo = con.execute("SELECT id,sig,api,ext FROM site "
+                           "WHERE sig_v2 IS NULL OR sig_v2='' OR canonical_api IS NULL").fetchall()
+        if todo:
+            for r in todo:
+                sv2, api_c, sk, ext_c = sig_v2_of(r["api"], r["ext"])
+                con.execute("UPDATE site SET sig_v2=?,canonical_api=?,spider_key=?,engine=? WHERE id=?",
+                            (sv2, api_c, sk, engine_of(api_c or r["api"]), r["id"]))
+                if api_c:
+                    add_alias(con, "api:%s|%s" % (api_c, ext_c), r["id"], "canonical_api")
+                if r["sig"]:
+                    add_alias(con, "sig:" + r["sig"], r["id"], "old_sig")
         con.commit()
     except Exception:
         pass
@@ -372,21 +573,43 @@ def type_int(t):
 
 
 def upsert_site(con, s):
-    sig = sig_of(s.get("api"), s.get("ext"))
+    api = (s.get("api") or "").strip()
     ext = s.get("ext")
     ext_s = ext if isinstance(ext, str) else json.dumps(ext, ensure_ascii=False)
+    sig = sig_of(api, ext_s)
+    sv2, api_c, spider_key, ext_c = sig_v2_of(api, ext_s)
+    api_alias = "api:%s|%s" % (api_c, ext_c) if api_c else ""
     row = con.execute("SELECT id FROM site WHERE sig=?", (sig,)).fetchone()
+    if not row:
+        row = con.execute("SELECT id FROM site WHERE sig_v2=?", (sv2,)).fetchone()
+    if not row and api_alias:
+        a = con.execute("SELECT site_id FROM site_alias WHERE alias=?", (api_alias,)).fetchone()
+        if a:
+            row = con.execute("SELECT id FROM site WHERE id=?", (a["site_id"],)).fetchone()
     if row:
-        con.execute("UPDATE site SET name=?,type=?,engine=?,searchable=?,quicksearch=? WHERE id=?",
-                    (s.get("name") or "", type_int(s.get("type")), engine_of(s.get("api")),
-                     int(s.get("searchable") or 0), int(s.get("quickSearch") or 0), row["id"]))
+        con.execute("UPDATE site SET name=?,type=?,engine=?,searchable=?,quicksearch=?,"
+                    "sig_v2=COALESCE(NULLIF(sig_v2,''),?),canonical_api=?,spider_key=? WHERE id=?",
+                    (s.get("name") or "", type_int(s.get("type")), engine_of(api_c or api),
+                     int(s.get("searchable") or 0), int(s.get("quickSearch") or 0),
+                     sv2, api_c, spider_key, row["id"]))
+        if api_alias:
+            add_alias(con, api_alias, row["id"], "canonical_api")
         return row["id"]
     cur = con.execute(
-        "INSERT INTO site(sig,name,api,ext,type,engine,searchable,quicksearch,first_seen,status) "
-        "VALUES(?,?,?,?,?,?,?,?,?,'UNKNOWN')",
-        (sig, s.get("name") or "", s.get("api") or "", ext_s, type_int(s.get("type")),
-         engine_of(s.get("api")), int(s.get("searchable") or 0), int(s.get("quickSearch") or 0), now()))
-    return cur.lastrowid
+        "INSERT INTO site(sig,sig_v2,canonical_api,spider_key,name,api,ext,type,engine,searchable,quicksearch,first_seen,status) "
+        "VALUES(?,?,?,?,?,?,?,?,?,?,?,?,'UNKNOWN')",
+        (sig, sv2, api_c, spider_key, s.get("name") or "", api, ext_s, type_int(s.get("type")),
+         engine_of(api_c or api), int(s.get("searchable") or 0), int(s.get("quickSearch") or 0), now()))
+    sid = cur.lastrowid
+    if api_alias:
+        add_alias(con, api_alias, sid, "canonical_api")
+    add_alias(con, "sig:" + sig, sid, "old_sig")
+    try:
+        con.execute("INSERT OR IGNORE INTO probe_task(target_kind,target_id,due_at,priority,reason,created_at) "
+                    "VALUES('site',?,?,0,'new',?)", (sid, now(), now()))
+    except Exception:
+        pass
+    return sid
 
 
 def cmd_ingest(args):
@@ -487,20 +710,41 @@ def cmd_ingest_uz(args):
 
 # ------------------------------------------------------------------ 复检
 
-def bump(con, table, tid, ok, status, ms, kind, result, target_kind):
-    r = con.execute("SELECT ok_streak,fail_streak FROM %s WHERE id=?" % table, (tid,)).fetchone()
-    oks, fails = r["ok_streak"], r["fail_streak"]
+def bump(con, table, tid, ok, status, ms, kind, result, target_kind, transient=False):
+    """状态机 v2：429 不计 fail；瞬时失败不计 fail；DEAD 恢复先 DEGRADED，连续 2 次成功才 ACTIVE"""
+    r = con.execute("SELECT status,ok_streak,fail_streak FROM %s WHERE id=?" % table, (tid,)).fetchone()
+    old = (r["status"] or "UNKNOWN") if r else "UNKNOWN"
+    oks, fails = (r["ok_streak"] or 0, r["fail_streak"] or 0) if r else (0, 0)
+    ts = now()
+    if status == 429:
+        con.execute("UPDATE %s SET last_check=?,detail=? WHERE id=?" % table,
+                    (ts, ("429 限流，不计失败：" + result)[:200], tid))
+        con.execute("INSERT INTO check_log(target_kind,target_id,ts,ok,status,latency_ms,kind,result) "
+                    "VALUES(?,?,?,?,?,?,?,?)", (target_kind, tid, ts, 0, status, ms, kind, result[:200]))
+        return
+    if transient and not ok:
+        con.execute("UPDATE %s SET last_check=?,detail=? WHERE id=?" % table,
+                    (ts, ("瞬时失败，不计失败：" + result)[:200], tid))
+        con.execute("INSERT INTO check_log(target_kind,target_id,ts,ok,status,latency_ms,kind,result) "
+                    "VALUES(?,?,?,?,?,?,?,?)", (target_kind, tid, ts, 0, status, ms, kind, result[:200]))
+        return
     if ok:
-        oks, fails, st, lo = oks + 1, 0, "ACTIVE", now()
+        if old == "DEAD":
+            if oks >= 1:
+                st, oks, fails, lo = "ACTIVE", oks + 1, 0, ts
+            else:
+                st, oks, fails, lo = "DEGRADED", 1, 0, ts
+        else:
+            st, oks, fails, lo = "ACTIVE", oks + 1, 0, ts
     else:
         fails, oks = fails + 1, 0
         st, lo = ("DEAD" if fails >= 3 else "DEGRADED"), None
     con.execute(
         "UPDATE %s SET status=?,ok_streak=?,fail_streak=?,last_check=?,"
         "last_ok=COALESCE(?,last_ok),latency_ms=?,detail=? WHERE id=?" % table,
-        (st, oks, fails, now(), lo, ms, result[:200], tid))
+        (st, oks, fails, ts, lo, ms, result[:200], tid))
     con.execute("INSERT INTO check_log(target_kind,target_id,ts,ok,status,latency_ms,kind,result) "
-                "VALUES(?,?,?,?,?,?,?,?)", (target_kind, tid, now(), 1 if ok else 0, status, ms, kind, result[:200]))
+                "VALUES(?,?,?,?,?,?,?,?)", (target_kind, tid, ts, 1 if ok else 0, status, ms, kind, result[:200]))
 
 
 def check_child(row, timeout):
@@ -528,7 +772,10 @@ def check_cms(row, timeout):
         return row["id"], False, st, ms, "cms", "非JSON(%s)%s" % (i["kind"], i.get("detail", "")[:50]), None
     if isinstance(j, dict) and int(j.get("code") or 0) == 1:
         n = len(j.get("list") or [])
-        return row["id"], n > 0, st, ms, "cms", "code=1 list=%d total=%s" % (n, j.get("total")), n
+        sample = [(x.get("vod_id"), x.get("vod_name")) for x in (j.get("list") or [])[:5]
+                  if isinstance(x, dict)]
+        fp = hashlib.md5(json.dumps(sample, ensure_ascii=False, sort_keys=True).encode("utf-8")).hexdigest()[:16]
+        return row["id"], n > 0, st, ms, "cms", "code=1 list=%d total=%s" % (n, j.get("total")), {"fp": fp, "n": n}
     return row["id"], False, st, ms, "cms", "code=%s %s" % (
         (j.get("code") if isinstance(j, dict) else "?"),
         str((j.get("msg") if isinstance(j, dict) else "") or "")[:40]), 0
@@ -538,12 +785,13 @@ def check_asset(row, timeout, want):
     st, body, ct, ms, err = fetch(row["api"], timeout=timeout)
     if not body:
         return row["id"], False, st, ms, want, "请求失败 " + err, None
+    fp = hashlib.sha256(body).hexdigest()[:16]
     if want == "jar":
         ok = body[:4] == PK
-        return row["id"], ok, st, ms, want, ("PK jar" if ok else "非jar") + " %dB" % len(body), None
+        return row["id"], ok, st, ms, want, ("PK jar" if ok else "非jar") + " %dB" % len(body), {"fp": fp}
     txt = decode(body)
     ok = len(txt) > 200 and ("(" in txt or "function" in txt)
-    return row["id"], ok, st, ms, want, "js %dB %s" % (len(body), "ok" if ok else "内容可疑"), None
+    return row["id"], ok, st, ms, want, "js %dB %s" % (len(body), "ok" if ok else "内容可疑"), {"fp": fp}
 
 
 def check_live(row, timeout):
@@ -552,7 +800,8 @@ def check_live(row, timeout):
         return row["id"], False, st, ms, "live", "请求失败 " + err, None
     txt = decode(body)
     n = txt.count("#EXTINF") or len([x for x in txt.splitlines() if "," in x])
-    return row["id"], n > 0, st, ms, "live", "频道≈%d" % n, n
+    fp = hashlib.md5(("\n".join(x for x in txt.splitlines() if "#EXTINF" in x or "," in x)[:4000]).encode("utf-8")).hexdigest()[:16]
+    return row["id"], n > 0, st, ms, "live", "频道≈%d" % n, {"fp": fp, "n": n}
 
 
 def probe_site(row, timeout):
@@ -568,6 +817,159 @@ def probe_site(row, timeout):
     if e == "live":
         return check_live(row, timeout)
     return row["id"], None, 0, 0, e, "跳过：需要执行引擎，无 HTTP 可验", None
+
+
+PRIORITY = {"UNKNOWN": 0, "DEGRADED": 1, "ACTIVE": 3, "DEAD": 5}
+DUE_HOURS = {"UNKNOWN": 0, "DEGRADED": 2, "ACTIVE": 24, "DEAD": 72}
+
+
+def schedule_probe(con, kind, tid, status="UNKNOWN", reason="auto"):
+    hrs = DUE_HOURS.get(status, 24)
+    due = (datetime.now(TZ) + timedelta(hours=hrs)).strftime("%Y-%m-%d %H:%M:%S")
+    try:
+        con.execute("INSERT OR REPLACE INTO probe_task(target_kind,target_id,due_at,priority,reason,created_at,done_at) "
+                    "VALUES(?,?,?,?,?,?,NULL)",
+                    (kind, tid, due, PRIORITY.get(status, 3), reason, now()))
+    except Exception:
+        pass
+
+
+def cmd_probe_due(args):
+    """按 probe_task 优先级复检到期目标；新站立即、DEGRADED 2h、ACTIVE 24h、DEAD 72h"""
+    con = db()
+    kind = getattr(args, "kind", "site") or "site"
+    if con.execute("SELECT COUNT(*) c FROM probe_task").fetchone()["c"] == 0:
+        for r in con.execute("SELECT id,status FROM site").fetchall():
+            schedule_probe(con, "site", r["id"], r["status"] or "UNKNOWN", "backfill")
+        for r in con.execute("SELECT id,status FROM child").fetchall():
+            schedule_probe(con, "child", r["id"], r["status"] or "UNKNOWN", "backfill")
+        con.commit()
+    lim = int(getattr(args, "limit", 0) or 200)
+    q = ("SELECT target_kind,target_id FROM probe_task WHERE done_at IS NULL AND due_at<=? "
+         "AND (?='all' OR target_kind=?) ORDER BY priority,due_at LIMIT ?")
+    tasks = con.execute(q, (now(), kind, kind, lim)).fetchall()
+    sites = [t["target_id"] for t in tasks if t["target_kind"] == "site"]
+    childs = [t["target_id"] for t in tasks if t["target_kind"] == "child"]
+    done = 0
+    if sites:
+        rows = []
+        for i in range(0, len(sites), 400):
+            ch = sites[i:i + 400]
+            rows += con.execute("SELECT id,name,api,engine FROM site WHERE id IN (%s)" % ",".join("?" * len(ch)), ch).fetchall()
+        with cf.ThreadPoolExecutor(max_workers=args.conc) as ex:
+            for sid, ok, st, ms, k, res, info in ex.map(lambda r: probe_site(r, args.timeout), rows):
+                if ok is None:
+                    con.execute("UPDATE site SET last_check=?,detail=? WHERE id=?", (now(), res[:200], sid))
+                    newst = con.execute("SELECT status FROM site WHERE id=?", (sid,)).fetchone()["status"]
+                else:
+                    bump(con, "site", sid, ok, st, ms, k, res, "site")
+                    if ok and isinstance(info, dict) and info.get("fp"):
+                        con.execute("UPDATE site SET content_hash=? WHERE id=?", (info["fp"], sid))
+                    newst = con.execute("SELECT status FROM site WHERE id=?", (sid,)).fetchone()["status"]
+                con.execute("UPDATE probe_task SET done_at=? WHERE target_kind='site' AND target_id=?", (now(), sid))
+                schedule_probe(con, "site", sid, newst or "UNKNOWN", "due")
+                done += 1
+        con.commit()
+    if childs:
+        rows = []
+        for i in range(0, len(childs), 400):
+            ch = childs[i:i + 400]
+            rows += con.execute("SELECT id,url,name FROM child WHERE id IN (%s)" % ",".join("?" * len(ch)), ch).fetchall()
+        with cf.ThreadPoolExecutor(max_workers=args.conc) as ex:
+            for cid, ok, st, ms, k, res, info in ex.map(lambda r: check_child(r, args.timeout), rows):
+                bump(con, "child", cid, ok, st, ms, k, res, "child")
+                if ok:
+                    con.execute("UPDATE child SET sites_n=?,lives_n=?,parses_n=? WHERE id=?",
+                                (info.get("sites", 0), info.get("lives", 0), info.get("parses", 0), cid))
+                newst = con.execute("SELECT status FROM child WHERE id=?", (cid,)).fetchone()["status"]
+                con.execute("UPDATE probe_task SET done_at=? WHERE target_kind='child' AND target_id=?", (now(), cid))
+                schedule_probe(con, "child", cid, newst or "UNKNOWN", "due")
+                done += 1
+        con.commit()
+    print("probe-due: 到期任务 %d，完成 %d" % (len(tasks), done))
+
+
+def refresh_clusters(con):
+    """按 content_hash 归并同内容站点（CMS 样本/jar/js 字节哈希）"""
+    try:
+        con.execute("DELETE FROM content_cluster")
+        rows = con.execute("SELECT content_hash,COUNT(*) c,MIN(name) sample FROM site "
+                           "WHERE content_hash IS NOT NULL AND content_hash!='' "
+                           "GROUP BY content_hash HAVING c>=2").fetchall()
+        for r in rows:
+            con.execute("INSERT INTO content_cluster(cluster_id,sample,sites_n,updated_at) VALUES(?,?,?,?)",
+                        (r["content_hash"], r["sample"] or "", r["c"], now()))
+        con.execute("UPDATE site SET content_cluster=NULL WHERE content_cluster IS NOT NULL")
+        con.execute("UPDATE site SET content_cluster=content_hash WHERE content_hash IN "
+                    "(SELECT cluster_id FROM content_cluster)")
+        con.commit()
+    except Exception:
+        pass
+
+
+def cmd_dedupe_report(args):
+    con = db()
+    refresh_clusters(con)
+    raw = con.execute("SELECT COUNT(*) c FROM child_site").fetchone()["c"]
+    sites = con.execute("SELECT COUNT(*) c FROM site").fetchone()["c"]
+    v2 = con.execute("SELECT COUNT(DISTINCT sig_v2) c FROM site WHERE sig_v2 IS NOT NULL AND sig_v2!=''").fetchone()["c"]
+    rows = con.execute(
+        "SELECT so.id,so.label,so.url,COUNT(*) refs,COUNT(DISTINCT cs.site_id) uniq,"
+        "COUNT(DISTINCT si.sig_v2) uniq_v2 "
+        "FROM child_site cs JOIN child ch ON ch.id=cs.child_id JOIN source so ON so.id=ch.source_id "
+        "JOIN site si ON si.id=cs.site_id GROUP BY so.id ORDER BY refs DESC").fetchall()
+    srcmap = collections.defaultdict(set)
+    for r in con.execute("SELECT cs.site_id,ch.source_id FROM child_site cs JOIN child ch ON ch.id=cs.child_id"):
+        srcmap[r["site_id"]].add(r["source_id"])
+    netnew = collections.defaultdict(int)
+    for sid, srcs in srcmap.items():
+        if len(srcs) == 1:
+            netnew[next(iter(srcs))] += 1
+    topn = int(getattr(args, "top", 0) or 15)
+    srcs = []
+    sets = {}
+    for r in rows:
+        sets[r["id"]] = {x["site_id"] for x in con.execute(
+            "SELECT DISTINCT cs.site_id FROM child_site cs JOIN child ch ON ch.id=cs.child_id WHERE ch.source_id=?",
+            (r["id"],))}
+        srcs.append({"source_id": r["id"], "label": r["label"], "url": r["url"],
+                     "refs": r["refs"], "unique_sites": r["uniq"], "unique_sig_v2": r["uniq_v2"],
+                     "net_new_sites": netnew.get(r["id"], 0),
+                     "marginal_yield": round(netnew.get(r["id"], 0) / r["refs"], 3) if r["refs"] else 0})
+    pairs = []
+    tops = rows[:topn]
+    for i in range(len(tops)):
+        for j in range(i + 1, len(tops)):
+            a, b = sets[tops[i]["id"]], sets[tops[j]["id"]]
+            inter = len(a & b)
+            if inter:
+                pairs.append({"a": tops[i]["label"], "b": tops[j]["label"], "overlap": inter,
+                              "jaccard": round(inter / max(1, len(a | b)), 3)})
+    pairs.sort(key=lambda x: -x["overlap"])
+    out = {"generated": now(), "raw_refs": raw, "unique_sites": sites, "unique_sig_v2": v2,
+           "duplicate_refs": max(0, raw - sites),
+           "duplicate_ratio": round(max(0, raw - sites) / raw, 4) if raw else 0,
+           "content_clusters": con.execute("SELECT COUNT(*) c FROM content_cluster").fetchone()["c"],
+           "clustered_sites": con.execute("SELECT COALESCE(SUM(sites_n),0) c FROM content_cluster").fetchone()["c"],
+           "sources": srcs, "top_overlap": pairs[:30]}
+    if getattr(args, "json", False):
+        print(json.dumps(out, ensure_ascii=False, indent=1))
+    else:
+        print("raw_refs=%d unique_sites=%d unique_sig_v2=%d duplicate_ratio=%.1f%%" % (
+            raw, sites, v2, out["duplicate_ratio"] * 100))
+        print("Top 来源边际收益:")
+        for x in srcs[:topn]:
+            print("  %-32s refs=%-5d uniq=%-5d net_new=%-5d yield=%.2f" % (
+                (x["label"] or x["url"] or "")[:32], x["refs"], x["unique_sites"],
+                x["net_new_sites"], x["marginal_yield"]))
+        if pairs:
+            print("Top 重叠:")
+            for p in pairs[:10]:
+                print("  %-24s ∩ %-24s = %d (jaccard %.2f)" % (
+                    (p["a"] or "")[:24], (p["b"] or "")[:24], p["overlap"], p["jaccard"]))
+    if getattr(args, "out", ""):
+        json.dump(out, open(args.out, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        print("写出:", args.out)
 
 
 def cmd_recheck(args):
@@ -600,11 +1002,13 @@ def cmd_recheck(args):
         print("复检站点 %d 条 (engine=%s)" % (len(rows), args.engine or "全部"))
 
         with cf.ThreadPoolExecutor(max_workers=args.conc) as ex:
-            for sid, ok, st, ms, kind, res, _ in ex.map(lambda r: probe_site(r, args.timeout), rows):
+            for sid, ok, st, ms, kind, res, info in ex.map(lambda r: probe_site(r, args.timeout), rows):
                 if ok is None:
                     con.execute("UPDATE site SET last_check=?,detail=? WHERE id=?", (now(), res, sid))
                 else:
                     bump(con, "site", sid, ok, st, ms, kind, res, "site")
+                    if ok and isinstance(info, dict) and info.get("fp"):
+                        con.execute("UPDATE site SET content_hash=? WHERE id=?", (info["fp"], sid))
         con.commit()
     print("耗时 %.1fs" % (time.time() - t0))
     cmd_stats(args)
@@ -738,12 +1142,14 @@ def cmd_ingest_multi(args):
 
     if site_rows and not getattr(args, "skip_sites", False):
         with cf.ThreadPoolExecutor(max_workers=args.conc) as ex:
-            for site_id, ok, st4, ms4, kind, res, _ in ex.map(
+            for site_id, ok, st4, ms4, kind, res, info in ex.map(
                     lambda r: probe_site(r, args.timeout), site_rows):
                 if ok is None:
                     con.execute("UPDATE site SET last_check=?,detail=? WHERE id=?", (now(), res[:200], site_id))
                 else:
                     bump(con, "site", site_id, ok, st4, ms4, kind, res, "site")
+                    if ok and isinstance(info, dict) and info.get("fp"):
+                        con.execute("UPDATE site SET content_hash=? WHERE id=?", (info["fp"], site_id))
         con.commit()
 
     print("ingest-multi 完成: source=%s(%d) 子仓=%d 关联站点=%d 风险=%s" % (
@@ -807,7 +1213,8 @@ def cmd_stats(_):
 def main():
     ap = argparse.ArgumentParser()
     sub = ap.add_subparsers(dest="cmd", required=True)
-    for name in ("init", "ingest", "ingest-uz", "ingest-multi", "recheck", "publish", "stats"):
+    for name in ("init", "ingest", "ingest-uz", "ingest-multi", "recheck",
+                 "probe-due", "dedupe-report", "publish", "stats"):
         sp = sub.add_parser(name)
         sp.add_argument("--timeout", type=int, default=8)
         sp.add_argument("--conc", type=int, default=24)
@@ -822,9 +1229,16 @@ def main():
             sp.add_argument("--label", default="")
             sp.add_argument("--family", default="tvbox")
             sp.add_argument("--skip-sites", action="store_true")
+        if name == "probe-due":
+            sp.add_argument("--kind", default="site", choices=["site", "child", "all"])
+        if name == "dedupe-report":
+            sp.add_argument("--json", action="store_true")
+            sp.add_argument("--top", type=int, default=15)
+            sp.add_argument("--out", default="")
     args = ap.parse_args()
     {"init": cmd_init, "ingest": cmd_ingest, "ingest-uz": cmd_ingest_uz,
      "ingest-multi": cmd_ingest_multi, "recheck": cmd_recheck,
+     "probe-due": cmd_probe_due, "dedupe-report": cmd_dedupe_report,
      "publish": cmd_publish, "stats": cmd_stats}[args.cmd](args)
 
 

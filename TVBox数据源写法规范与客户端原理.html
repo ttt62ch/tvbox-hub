@@ -1248,11 +1248,95 @@ powershell -ExecutionPolicy Bypass -File scripts\register_task.ps1 -Time 12:10
     ① <b>GitHub 搜索接口会 403</b>（未认证 10 次/分钟，且公网 NAT 下是共享额度）。第一版直接失败 4 条查询；改成"每条查询退避 12 秒、最多重试 3 次、查询之间间隔 7 秒"后稳定跑通。仓库级 tree 接口是 60 次/小时，所以 <b>--repos 别超过 40</b>。<br>
     ② <b><span class="mono-s">ThreadPoolExecutor.map</span> 会让整轮探活永久冻结</b>。map 按提交顺序返回结果，只要有一两个 URL 卡在 DNS 解析或半开连接上（urllib 的 timeout <b>不覆盖 DNS</b>），后面即使全跑完也拿不到结果——实测 1,012 条只写了 200 条记录就不动了，界面永远显示"运行中"。改成<b>分批提交 + <span class="mono-s">cf.wait(timeout)</span> 硬超时</b>：一批 2×并发数，超时未返回的直接标"探活超时（DNS/连接卡住），本轮跳过"，保证一轮必定收敛。顺带还踩到自己的 <span class="mono-s">NameError</span>（改循环变量漏改一行，异常发生在任务线程里，任务状态仍停在 running，看起来完全像"卡住"）——所以本地工具的任务状态必须有"心跳/最后进度时间"，不能只信 running。
   </div>
-  <p class="small">用法：<span class="mono-s">python tools/discover_entries.py --repos 30 --merge</span>（不加 --merge 只出 <span class="mono-s">data/discovered.json</span> 报告，不动清单）。建议每周跑一次，别每天——搜索额度有限，而且新仓出现速度远低于每日探活频率。</p>
+  <p class="small">用法：<span class="mono-s">python tools/discover_entries.py --repos 30 --merge</span>（不加 --merge 只出 <span class="mono-s">data/discovered.json</span> 报告，不动清单）。频率上已改为<b>每月跑一次</b>（见 17.11），不每天也不每周——搜索额度有限，且新仓出现速度远低于每日探活频率。</p>
+  <h3 id="s17-11">17.11 扩大发现面：GitLab/Codeberg 上真的还有货，cnb.cool 与 Gitee 认输</h3>
+  <p>17.10 只扫了 GitHub，但 TVBox 配置仓并不只住在那儿。这版把 <span class="mono-s">discover_entries.py</span> 改成<b>多站点适配</b>，一个 <span class="mono-s">--hosts</span> 参数就能换宿主，raw 地址按各家规矩拼（GitHub <span class="mono-s">raw.githubusercontent</span>/gh-proxy/jsDelivr、GitLab <span class="mono-s">/-/raw/</span> 与 jihulab 镜像、Codeberg <span class="mono-s">/raw/branch/</span>）。</p>
+  <table>
+    <thead><tr><th style="width:16%">宿主</th><th style="width:30%">搜索接口</th><th>实测结论</th></tr></thead>
+    <tbody>
+      <tr><td>GitHub</td><td><span class="mono-s">api.github.com/search/repositories</span></td><td>可用。未认证 10 次/分钟，公网 NAT 下额度共享，必须退避重试。生态主力</td></tr>
+      <tr><td>GitLab</td><td><span class="mono-s">gitlab.com/api/v4/projects?search=</span></td><td><b>可用，是本轮最大增量</b>。限流（429）比 GitHub 更凶，加 3×15 秒退避后才稳</td></tr>
+      <tr><td>Codeberg</td><td><span class="mono-s">codeberg.org/api/v1/repos/search?q=</span></td><td>接口存在但长期 429，本轮实际有效命中 <b>0</b>。保留通道、失败不算错</td></tr>
+      <tr><td>cnb.cool</td><td><span class="mono-s">api.cnb.cool/…/search</span></td><td><b>认输</b>：搜索要授权（401），网页版是 SPA 抓不到结果，只能手工贴地址进清单</td></tr>
+      <tr><td>Gitee</td><td><span class="mono-s">gitee.com/api/v5/search/repositories</span></td><td><b>认输</b>：接口 400，网页 200 但只回 747 字节的 JS 挑战页。只能手工加</td></tr>
+    </tbody>
+  </table>
+  <p><b>本轮从 GitLab 捞到的真货</b>（18 条已验证入口，均已写进累积池）：<span class="mono-s">lzsystem-group/tvbox</span> 多仓 15 子仓、<span class="mono-s">noimank/tvbox</span> 多仓 15、<span class="mono-s">WWOIVES/tvbox-t</span> 的一份 0825.json 就有 <b>135 个站点</b>（0821/0826/0827 各 86/54/33）、<span class="mono-s">he7lam/yingshitv</span> 78 站、<span class="mono-s">jixiejishu/tvboxmarket</span> 四份 43~61 站、<span class="mono-s">gao777520/tvbox-config</span> 52 站 ×2。这些都是 GitHub 那 30 个仓库里没有的。</p>
+
+  <h4>防"这次被限流、上次战果被冲掉"：累积池</h4>
+  <p>第一版的问题是：每次扫描直接覆写 <span class="mono-s">data/discovered.json</span>，一旦这轮全线 429，上一次辛苦验真的结果就没了。改成<b>双层落盘</b>：</p>
+  <table>
+    <thead><tr><th style="width:26%">文件</th><th style="width:20%">语义</th><th>规则</th></tr></thead>
+    <tbody>
+      <tr><td><span class="mono-s">data/discovered.json</span></td><td>本轮快照</td><td>每轮覆写，用来看"这次扫到什么"</td></tr>
+      <tr><td><span class="mono-s">data/discovered_pool.json</span></td><td><b>累积池</b></td><td>只增不减，按 url 去重；<span class="mono-s">--merge-only</span> 可离线只并清单，不需要联网</td></tr>
+    </tbody>
+  </table>
+  <p>并清单时读的是"池 + 本轮"的并集，按子仓数/站点数从多到少排，<b>每仓限 2 条</b>，避免一个大仓把清单刷满。清单于是从 21 涨到 <b>33 条</b>（raw.githubusercontent 13 / gitlab.com 12 / jsDelivr 2 / jihulab 1 / gitee 1 / cnb.cool 1 / 其余自建站 3）。</p>
+
+  <h4>33 条清单入库后，一轮实测（2026-12-27 11:41，只跑增量，不动老数据）</h4>
+  <table>
+    <thead><tr><th style="width:30%">阶段</th><th>结果</th></tr></thead>
+    <tbody>
+      <tr><td>采集 ingest</td><td>入口 187 条 → 新增源 50、新增子仓 <b>90</b></td></tr>
+      <tr><td>探活 probe（只探新入库的 91 条）</td><td>ACTIVE <b>61</b>（67%），超时跳过 0 —— GitLab 仓的存活率明显高于平均水平</td></tr>
+      <tr><td>补抽 extract</td><td>49 个子仓抽出 <b>3,723</b> 条站点关联（大量被已有 sig 去重吸收，站点总数只从 7,898 涨到 8,670）</td></tr>
+      <tr><td>载体验证 verify</td><td>1,055 个载体 / 覆盖 8,536 站 → OK 509、DEAD 477、FAIL 64、WARN 5，可用站 <b>5,094</b></td></tr>
+      <tr><td>导出 export</td><td><b>111 份单仓 + multi.json，4,876 站</b>（上一版 89 份 / 3,943 站）</td></tr>
+      <tr><td>库内最终</td><td>source 174 / child 1,132（ACTIVE 560 · DEAD 69 · ARCHIVED 29）/ site 8,670（OK 4,880）</td></tr>
+    </tbody>
+  </table>
+  <p class="small">家族分布随之变化：<span class="mono-s">hub</span> 从 50 涨到 <b>100</b>（GitLab 多仓基本都是多仓格式），其余 <span class="mono-s">tvbox-r2</span> 31 / <span class="mono-s">tvbox</span> 17 / <span class="mono-s">tvbox-r5</span> 16 / <span class="mono-s">tvbox-desktop</span> 7 / <span class="mono-s">zyfun</span> 2 / <span class="mono-s">uz</span> 1 不变。结论很直接：<b>换一个代码托管去扫，比在 GitHub 里多翻十页关键词有效</b>。</p>
+
+  <h4>频率：发现改成每月一次，探活仍每天</h4>
+  <p>用户要求"更新频率没那么高，每月跑一次"。这两件事的量级完全不同，必须分开定时：</p>
+  <table>
+    <thead><tr><th style="width:20%">任务</th><th style="width:22%">频率</th><th>做什么 / 为什么</th></tr></thead>
+    <tbody>
+      <tr><td><span class="mono-s">TVBox-Hub-Daily</span></td><td>每天 12:10</td><td>daily 全流程：采集→探活→补抽→验证→修死链→归档→导出。站点会天天死，这一层不能降频</td></tr>
+      <tr><td><span class="mono-s">TVBox-Hub-Discover</span></td><td><b>每月 1 日 09:30</b></td><td>只做"发现入口 → 并清单 → 采集 → 探活/补抽"，导出交给每日任务。新仓出现速度远低于站点死亡速度，且搜索额度有限</td></tr>
+      <tr><td>GitHub Actions（云端）</td><td>每月 1 日 12:00</td><td>本机不开机也能跑完整流水线并发布 Pages，作为本机之外的备份通道</td></tr>
+    </tbody>
+  </table>
+  <p>实现坑：<span class="mono-s">New-ScheduledTaskTrigger -Monthly</span> 在 Windows PowerShell 5.1 / pwsh 7 里<b>没有这个参数</b>（只有 Once/Daily/Weekly/AtStartup 等），硬写会直接报 "A parameter cannot be found that matches parameter name 'Monthly'"。要真按月就用 <span class="mono-s">schtasks</span>：</p>
+  <pre class="code">schtasks /Create /TN "TVBox-Hub-Discover" /TR "powershell.exe -NoProfile -ExecutionPolicy Bypass -File "D:\PPT\TV点播软件\tvbox-hub\scripts\run_discover.ps1"" /SC MONTHLY /D 1 /ST 09:30 /F</pre>
+  <p>注册后 <span class="mono-s">NextRunTime = 2027-01-01 09:30</span>，确认是"每月 1 日"而不是"每 4 周一"。另外 <span class="mono-s">-Weekly -WeeksInterval 4</span> 看着像月度，实际从 StartBoundary 那一周算起，会给出"明天就跑"的下次时间，别被它骗。</p>
+  <div class="callout">
+    <b>月度脚本还有个坑（已修）</b>：<span class="mono-s">run_discover.ps1</span> 里原来用 <span class="mono-s">$root = Split-Path -Parent $PSScriptRoot</span> 当工作目录，但 <span class="mono-s">tools/discover_entries.py</span> 在<b>项目根</b>而不是 <span class="mono-s">tvbox-hub\</span> 下，计划任务一跑就是 exit code 2（Python 找不到脚本）。改成脚本里写死项目根 <span class="mono-s">D:\PPT\TV点播软件</span>、两个不同工作目录分别 <span class="mono-s">Set-Location</span>。顺带把日志从 <span class="mono-s">*&gt;&gt;</span> 改成逐行 <span class="mono-s">Out-File -Encoding utf8</span>，否则计划任务里的中文日志会变成一堆乱码方块。
+  </div>
+  <p class="small">用法：<span class="mono-s">python tools/discover_entries.py --hosts github,gitlab,codeberg --repos 12 --per-repo 2 --merge</span>。日常只跑月度任务即可；想立刻补货就手动执行一次，或 <span class="mono-s">--merge-only</span> 离线把池子里已验证的并进清单。</p>
+</section>
+
+<section id="s18">
+  <h2><span class="num">18</span>聚合器 Phase 2/3 落地与云端自动发布</h2>
+  <p class="lede">前 17 节解决“怎么写得对、怎么自动跑”。这一节记录聚合器架构从“建议”落到代码与云端的实际状态：去重身份、URL 规范化、测活状态机、限流熔断、到期调度、内容指纹，以及 GitHub Pages 自动发布。</p>
+
+  <h3>18.1 已落地的去重与测活能力</h3>
+  <table>
+    <thead><tr><th style="width:22%">能力</th><th>实现</th><th style="width:28%">验收</th></tr></thead>
+    <tbody>
+      <tr><td>URL 规范化</td><td><span class="mono-s">canonical_url()</span>：小写 scheme/host、IDNA、去默认端口/重复斜杠/尾斜杠、中文路径与已编码路径统一、剔除 <span class="mono-s">utm_*/spm/from/ref</span> 等跟踪参数、query 排序、去 fragment</td><td>中文路径与 <span class="mono-s">%E5%93%88…</span> 归一为同一 URL</td></tr>
+      <tr><td>身份 sig_v2</td><td><span class="mono-s">engine + canonical_api + spider_key + ext</span>；保留旧 <span class="mono-s">sig</span> 兼容</td><td>副本库 8,670 站点全部回填；<span class="mono-s">unique_sig_v2=8,530</span></td></tr>
+      <tr><td>别名与 upsert</td><td><span class="mono-s">site_alias</span> 表；<span class="mono-s">upsert_site()</span> 依次按旧 sig → sig_v2 → api alias 命中复用</td><td>带跟踪参数与不带参数的同一 API 命中同一站点 id</td></tr>
+      <tr><td>去重报表</td><td><span class="mono-s">dedupe-report</span>：raw/unique/duplicate/来源边际收益/top 重叠矩阵/内容聚类</td><td>副本库 raw=32,882 → unique=8,670，重复率 73.6%</td></tr>
+      <tr><td>状态机 v2</td><td>429 不计失败；瞬时失败不计失败；<span class="mono-s">DEAD</span> 先回 <span class="mono-s">DEGRADED</span>，连续 2 次成功才 <span class="mono-s">ACTIVE</span></td><td>单测：3 次失败→DEAD→DEGRADED→ACTIVE；429/瞬时失败不增 fail_streak</td></tr>
+      <tr><td>限流熔断</td><td><span class="mono-s">fetch()</span> per-host 并发 3；5 次失败冷却 600s；429 读 <span class="mono-s">Retry-After</span></td><td>冷却期内直接返回“host 熔断冷却中”，成功后清零</td></tr>
+      <tr><td>到期调度</td><td><span class="mono-s">probe_task</span>：新站立即、DEGRADED 2h、ACTIVE 24h、DEAD 72h；<span class="mono-s">probe-due</span> 按优先级领取</td><td>非 HTTP jar 正确跳过且不改状态，任务自动重排</td></tr>
+      <tr><td>内容指纹</td><td>CMS 取前 5 条 <span class="mono-s">vod_id/vod_name</span> 样本哈希；jar/js 字节 SHA256；live 频道行哈希；<span class="mono-s">content_cluster</span> 聚类</td><td><span class="mono-s">probe_site</span> 返回 fp；jar/CMS 单测通过</td></tr>
+      <tr><td>健康报告</td><td>导出时生成 <span class="mono-s">dist/health.json</span>（文件数/站点数/跳过/warnings/DB 状态/门禁）</td><td>副本库导出 111 单仓 / 4,876 站点，校验 <span class="mono-s">ok=true errors=0</span></td></tr>
+    </tbody>
+  </table>
+
+  <h3>18.2 云端自动发布</h3>
+  <p>公开仓库：<span class="mono-s">https://github.com/ttt62ch/tvbox-hub</span>；Pages：<span class="mono-s">https://ttt62ch.github.io/tvbox-hub/</span>；电视端多仓地址：<span class="mono-s">https://ttt62ch.github.io/tvbox-hub/multi.json</span>。首次 <span class="mono-s">tvbox-monthly</span> 已成功（build 约 7 分 54 秒、deploy 10 秒），公网 <span class="mono-s">multi.json</span> 返回 113 个单仓地址，<span class="mono-s">main.json</span> 可正常拉取，<span class="mono-s">spider</span> 自动带 <span class="mono-s">img+</span>。之后每月 1 日北京时间 12:00 自动运行，无需本机开机或提供 GitHub 密码。</p>
+
+  <div class="callout">
+    <b>还没做的边界</b>：Phase 4 的 L3/L4 客户端/ADB 播放验证与看板 UI 尚未实现；<span class="mono-s">tvbox-hub</span> 每日流水线目前仍走全量/载体复检，<span class="mono-s">probe-due</span> 已可作为手动/定时调度入口；内容指纹目前用于聚类与报表，不自动删站。详见 <span class="mono-s">聚合器去重与测活架构设计.md</span> 第 15 节。
+  </div>
 </section>
 
 <footer>
-  第 8 轮分析 · 数据口径 data/tvbox.db（74 源 / 534 子仓 / 7879 站点）· 客户端证据 data/clients/*.java、jadx 反编译（data/dec/）、Craft Anything 0.7.0（data/tvbox.cany，100 条证据/6 条 findings）、REA 静态取证（inspect-file-strings / hardening / elf-dependencies）· 2026-12-27
+  第 10 轮分析 · 数据口径 data/tvbox.db（当前 175 源 / 1133 子仓 / 8672 站点）· 客户端证据 data/clients/*.java、jadx 反编译（data/dec/）、Craft Anything 0.7.0（data/tvbox.cany，100 条证据/6 条 findings）、REA 静态取证（inspect-file-strings / hardening / elf-dependencies）· Phase 2/3 落地与 GitHub Pages 自动发布 · 2026-12-27
 </footer>
 
 </div>
