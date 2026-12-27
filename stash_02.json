@@ -2,6 +2,20 @@
  "spider": "https://jijietvbox.lol/jietvbox/spider.jar",
  "sites": [
   {
+   "key": "csp_HDmoli",
+   "name": "茉莉 • 4K",
+   "type": 3,
+   "api": "csp_HDmoli",
+   "ext": "{\"site\": [\"https://www.hdmoli.me\", \"https://www.hdmoli.org\"]}"
+  },
+  {
+   "key": "csp_PanWebShare",
+   "name": "闪电 • 4K",
+   "type": 3,
+   "api": "csp_PanWebShare",
+   "ext": "{\"site\": [\"http://oo.sduc.site\", \"http://sd.sduc.site\"]}"
+  },
+  {
    "key": "csp_XBPQ",
    "name": "飞快影视",
    "type": 3,
@@ -81,6 +95,13 @@
    "ext": "https://clun.top/js/s/狐狸君.json",
    "searchable": 0,
    "quickSearch": 0
+  },
+  {
+   "key": "csp_XBPQ_10",
+   "name": "去看动漫",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "https://www.yingm.cc/dm/json/去看吧.json"
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"

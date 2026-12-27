@@ -1,30 +1,47 @@
 {
- "spider": "https://ncstatic-file.clewm.net/rsrc/2026/1224/23/1fe47d7844b64189bbf88ccaf3cc2254.png",
+ "spider": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/pangmao/jar/aidaox-20260911-111534.jar",
  "sites": [
   {
-   "key": "csp_XBPQ",
-   "name": "🧿韩剧｜影视",
+   "key": "csp_FishCloud",
+   "name": "📂木偶[4K]",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox2@main/json/韩剧看看.json",
-   "searchable": 0,
-   "quickSearch": 0
+   "api": "csp_FishCloud",
+   "ext": "{\"site\": [\"https://123.666291.xyz\", \"https://666.666291.xyz\", \"https://www.muou.site\", \"https://www.muou.asia\"], \"classes\": [{\"id\": \"1\", \"name\": \"电影\"}, {\"id\": \"2\", \"name\": \"剧集\"}, {\"id\": \"3\", \"name\": \"动漫\"}, {\"id\": \"4\", \"name\": \"综艺\"}, {\"id\": \"5\", \"name\": \"短剧\"}, {\"id\": \"26\", \"name\": \"高分精选\"}]}"
   },
   {
-   "key": "csp_XBPQ_2",
-   "name": "🧿片吧｜影视",
+   "key": "csp_FishCloud_2",
+   "name": "🤑闪电[4K]",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "{\"数组\": \"class=\\\"stui-vodlist__box&&</div>\", \"副标题\": \"class=\\\"pic-text text-right\\\">&&</span>\", \"线路数组\": \"class=\\\"stui-vodlist__head&&</h4>[排序:红牛]\", \"线路标题\": \"\\\">&&</span>\", \"播放数组\": \"class=\\\"stui-content__playlist clearfix&&</ul>\", \"搜索url\": \"https://www.pbpb.tv/index.php/ajax/suggest?mid=1&wd={wd}\", \"搜索模式\": \"0\", \"搜索链接前缀\": \"https://www.pbpb.tv/html/\", \"搜索链接后缀\": \".html\", \"简介\": \"style=\\\"display:none;\\\">&&</span>\", \"播放列表\": \"<li&&</li>\", \"播放标题\": \"html\\\">&&</a>\", \"免嗅\": \"1\", \"分类\": \"电影$1#电视剧$2#动漫$3#综艺$4\", \"分类url\": \"https://www.pbpb.tv/class/{cateId}-{area}-{by}-{全部}-{lang}----{catePg}---{year}.html\", \"筛选\": \"1\"}"
+   "api": "csp_FishCloud",
+   "ext": "{\"site\": [\"http://sduc.cloud\", \"https://sduc.cloud\", \"https://sd.sduc.site\", \"https://shandian.blog\", \"http://shandian.blog\"], \"cate\": \"type\", \"classes\": [{\"id\": \"1\", \"name\": \"电影\"}, {\"id\": \"2\", \"name\": \"剧集\"}, {\"id\": \"3\", \"name\": \"综艺\"}, {\"id\": \"4\", \"name\": \"动漫\"}, {\"id\": \"30\", \"name\": \"短剧\"}]}"
   },
   {
-   "key": "csp_XBPQ_3",
-   "name": "🤣哆啦┃新番社",
+   "key": "csp_PanWebShareKF",
+   "name": "📂夸父[4K]",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox2@main/json/DLXFS.json",
-   "searchable": 0,
-   "quickSearch": 0
+   "api": "csp_PanWebShareKF",
+   "ext": "{\"site\": [\"https://www.kfzy.net\", \"https://www.kfzys.net\"], \"cookie\": \"bbs_sid=p5mugcm9r147o1d3qpi0su1ucm; bbs_token=gDMAOehNUQetTJv9Lnet0J_2FnO0_3D\"}"
+  },
+  {
+   "key": "csp_WoNiu",
+   "name": "🐌蜗牛[4K]",
+   "type": 3,
+   "api": "csp_WoNiu",
+   "ext": "{\"site\": \"https://wn4k.com\"}"
+  },
+  {
+   "key": "csp_AiNewPianKu",
+   "name": "📂盘库[4K]",
+   "type": 3,
+   "api": "csp_AiNewPianKu",
+   "ext": "{\"site\": [\"https://4k01.pianku.online\"]}"
+  },
+  {
+   "key": "csp_Kan90",
+   "name": "😇最全[短剧]",
+   "type": 3,
+   "api": "csp_Kan90",
+   "ext": "{\"sites\": \"https://20.90kan.cc\"}"
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"

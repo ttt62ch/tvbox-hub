@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27 21:37:15",
+ "generated_at": "2026-12-27 22:22:32",
  "files": [
   {
    "file": "main.json",
@@ -8,28 +8,98 @@
   },
   {
    "file": "stash_02.json",
-   "sites": 9,
+   "sites": 12,
    "jar": "https://jijietvbox.lol/jietvbox/spider.jar"
   },
   {
    "file": "stash_03.json",
    "sites": 9,
-   "jar": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/HeChengChaXiu.jar"
+   "jar": "https://ncstatic-file.clewm.net/rsrc/2026/1224/23/1fe47d7844b64189bbf88ccaf3cc2254.png"
   },
   {
    "file": "stash_04.json",
+   "sites": 8,
+   "jar": "https://ttt62ch.github.io/tvbox-hub/assets/66c1cd3f1652033b.jar"
+  },
+  {
+   "file": "stash_05.json",
+   "sites": 8,
+   "jar": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/HeChengChaXiu.jar"
+  },
+  {
+   "file": "stash_06.json",
+   "sites": 6,
+   "jar": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/pangmao/jar/aidaox-20260911-111534.jar"
+  },
+  {
+   "file": "stash_07.json",
+   "sites": 6,
+   "jar": "https://ttt62ch.github.io/tvbox-hub/assets/59854dd7049cc5fa.jar"
+  },
+  {
+   "file": "stash_08.json",
+   "sites": 5,
+   "jar": "https://gh-proxy.com/https:/raw.githubusercontent.com/xmbjm/svip/refs/heads/main/svip.jar"
+  },
+  {
+   "file": "stash_09.json",
+   "sites": 5,
+   "jar": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/vox/jar/vox.jar"
+  },
+  {
+   "file": "stash_10.json",
+   "sites": 4,
+   "jar": "https://jihulab.com/z-blog/xh2/raw/main/lib/HeChengChaXiu.jar"
+  },
+  {
+   "file": "stash_11.json",
+   "sites": 4,
+   "jar": "http://home.jundie.top:81/TVBox/0712.jar"
+  },
+  {
+   "file": "stash_12.json",
+   "sites": 4,
+   "jar": "https://mpimg.cn/down.php/ea7a1ae7d5b3a88329515f918385276a.jar"
+  },
+  {
+   "file": "stash_13.json",
+   "sites": 4,
+   "jar": "https://ncstatic-file.clewm.net/rsrc/2026/0406/21/5b2f258907bc956ee3538c9f5cdf4b83.jpg"
+  },
+  {
+   "file": "stash_14.json",
+   "sites": 3,
+   "jar": "https://ttt62ch.github.io/tvbox-hub/assets/edf3229dc786131c.jar"
+  },
+  {
+   "file": "stash_15.json",
+   "sites": 3,
+   "jar": "http://xhztv.top/dc/%E7%A5%9E%E4%BB%99/sx.jar"
+  },
+  {
+   "file": "stash_16.json",
+   "sites": 3,
+   "jar": "https://play.iptv365.org/%E5%8D%97%E9%A3%8E/spider.jar"
+  },
+  {
+   "file": "stash_17.json",
    "sites": 3,
    "jar": "https://play.iptv365.org/天微/spider.jar"
   },
   {
-   "file": "stash_05.json",
+   "file": "stash_18.json",
+   "sites": 3,
+   "jar": "https://bitbucket.org/guot55/ygbh/raw/main/pro/jar/vox.jar"
+  },
+  {
+   "file": "stash_19.json",
    "sites": 3,
    "jar": "https://raw.giteeusercontent.com/KYSY1/dyy/raw/master/BH1116.jar"
   },
   {
-   "file": "stash_06.json",
+   "file": "stash_20.json",
    "sites": 3,
-   "jar": "https://ncstatic-file.clewm.net/rsrc/2026/1224/23/1fe47d7844b64189bbf88ccaf3cc2254.png"
+   "jar": "http://liucn.cc/box/dc/ou/5b2f258907bc956ee3538c9f5cdf4b83.jpg"
   },
   {
    "file": "loose.json",
@@ -37,7 +107,7 @@
    "jar": ""
   }
  ],
- "total_sites": 124,
+ "total_sites": 193,
  "shard": 200,
  "full": false,
  "public_base": "https://ttt62ch.github.io/tvbox-hub",

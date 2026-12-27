@@ -1,0 +1,34 @@
+{
+ "spider": "http://home.jundie.top:81/TVBox/0712.jar",
+ "sites": [
+  {
+   "key": "csp_XBiubiu",
+   "name": "🔷LIBVIO(XB)",
+   "type": 3,
+   "api": "csp_XBiubiu",
+   "ext": "http://home.jundie.top:81/TVBox/MaooXB/LIBVIO.json"
+  },
+  {
+   "key": "csp_XBiubiu_2",
+   "name": "⭐️大米星球(XB)",
+   "type": 3,
+   "api": "csp_XBiubiu",
+   "ext": "http://home.jundie.top:81/TVBox/MaooXB/dmxq.json"
+  },
+  {
+   "key": "csp_XBiubiu_3",
+   "name": "📮哔嘀影视(XB)",
+   "type": 3,
+   "api": "csp_XBiubiu",
+   "ext": "http://home.jundie.top:81/TVBox/MaooXB/bdys.json"
+  },
+  {
+   "key": "csp_XPathMacFilter",
+   "name": "🐯虎牙(XPF)",
+   "type": 3,
+   "api": "csp_XPathMacFilter",
+   "ext": "http://home.jundie.top:81/TVBox/MaooXP/huya2.json"
+  }
+ ],
+ "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"
+}

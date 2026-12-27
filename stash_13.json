@@ -1,0 +1,36 @@
+{
+ "spider": "https://ncstatic-file.clewm.net/rsrc/2026/0406/21/5b2f258907bc956ee3538c9f5cdf4b83.jpg",
+ "sites": [
+  {
+   "key": "csp_PanWebShare",
+   "name": "❤夸快｜4K",
+   "type": 3,
+   "api": "csp_PanWebShare",
+   "ext": "{\"site\": [\"https://ogkk.nxog.eu.org\", \"https://ogkk.nxog.fun\", \"https://woog.歌.de5.net\"]}"
+  },
+  {
+   "key": "csp_QnMp4",
+   "name": "🎃七味｜磁力",
+   "type": 3,
+   "api": "csp_QnMp4",
+   "ext": "{\"url\": \"https://www.pkmp4.xyz,https://www.qwnull.com,https://www.qwmkv.com,https://www.qwfilm.com,https://www.qnmp4.com,https://www.qnnull.com,https://www.qnhot.com\"}"
+  },
+  {
+   "key": "csp_PanWebShare_2",
+   "name": "❤玩偶｜4K",
+   "type": 3,
+   "api": "csp_PanWebShare",
+   "ext": "{\"site\": [\"https://woog.nxog.eu.org\", \"https://woog.nxog.fun\", \"https://ogkk.nxog.de5.net\"]}"
+  },
+  {
+   "key": "csp_XBPQ",
+   "name": "🧿布卡｜影视",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "{\"副标题\": \"专属\", \"请求头\": \"User-Agent$MOBILE_UA\", \"编码\": \"UTF-8\", \"分类url\": \"https://m.ycblcw.com/;;!H\"}",
+   "searchable": 0,
+   "quickSearch": 0
+  }
+ ],
+ "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"
+}

@@ -1,0 +1,27 @@
+{
+ "spider": "http://xhztv.top/dc/%E7%A5%9E%E4%BB%99/sx.jar",
+ "sites": [
+  {
+   "key": "csp_XBPQ",
+   "name": "影视 | 老王影视",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "{\"分类url\": \"https://laowang.lol/vodshow/{cateId}-{area}-{by}-{class}-{lang}----{catePg}---{year}.html\", \"分类\": \"电影$movie#电视剧$tv#综艺$tvshow#动漫$animation\"}"
+  },
+  {
+   "key": "csp_XBPQ_2",
+   "name": "影视 | 可可影视",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "{\"分类url\": \"https://www.keke6.app/show/{cateId}-{class}-{area}-{lang}-{year}--{catePg}.html\", \"分类\": \"电影$1#电视剧$2#综艺$3#动漫$4#短剧$6\"}"
+  },
+  {
+   "key": "csp_XBPQ_3",
+   "name": "影视 | 萌猫影视",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "http://xhztv.top/dc/%E7%A5%9E%E4%BB%99/lib/萌猫影视.json"
+  }
+ ],
+ "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"
+}

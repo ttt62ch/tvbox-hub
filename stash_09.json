@@ -1,0 +1,46 @@
+{
+ "spider": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/vox/jar/vox.jar",
+ "sites": [
+  {
+   "key": "csp_Wogg",
+   "name": "😁玩偶┃哥哥",
+   "type": 3,
+   "api": "csp_Wogg",
+   "ext": "{\"sites\": \"https://www.wogg.net,https://woggpan.888484.xyz\", \"filters\": \"./json/wogg.json\", \"proxy\": \"noproxy\"}",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Wobg",
+   "name": "😲蜡笔┃[网盘]",
+   "type": 3,
+   "api": "csp_Wobg",
+   "ext": "{\"sites\": \"http://tvpanpan.site,https://www.mmpanpan.site\", \"filters\": \"./json/wogg2.json\", \"proxy\": \"noproxy\"}",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Wobg_2",
+   "name": "🤑闪电┃[网盘]",
+   "type": 3,
+   "api": "csp_Wobg",
+   "ext": "{\"sites\": \"http://sd.sduc.site,http://shandian.blog\", \"filters\": \"./json/wogg2.json\", \"proxy\": \"noproxy\"}",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Wobg_3",
+   "name": "😘多多┃[网盘]",
+   "type": 3,
+   "api": "csp_Wobg",
+   "ext": "{\"sites\": \"https://tv.214521.xyz,https://tv.yydsys.cc,https://pan.yydsys.de,https://yydsys.de5.net\", \"filters\": \"./json/wogg2.json\", \"proxy\": \"noproxy\"}",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Wobg_4",
+   "name": "🤪欧歌┃[网盘]",
+   "type": 3,
+   "api": "csp_Wobg",
+   "ext": "{\"sites\": \"https://woog.430520.xyz,https://woog.nxog.eu.org\", \"filters\": \"./json/wogg2.json\", \"proxy\": \"noproxy\"}",
+   "quickSearch": 0
+  }
+ ],
+ "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"
+}
