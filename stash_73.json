@@ -1,39 +1,42 @@
 {
- "spider": "http://xhztv.top/dc/%E5%8A%A8%E6%BC%AB%E9%A2%91%E9%81%93/spider.jar",
+ "spider": "https://android.lushunming.qzz.io/jar/custom_spider.jar",
  "sites": [
   {
-   "key": "csp_Ysj",
-   "name": "异界动漫",
+   "key": "csp_Wogg",
+   "name": "玩偶哥哥",
    "type": 3,
-   "api": "csp_Ysj"
+   "api": "csp_Wogg",
+   "ext": "{\"site\": [\"https://woggpan.888484.xyz\", \"https://www.wogg.net\", \"https://www.wogg.live\", \"https://woggpan.xxooo.cf\", \"https://wogg.xxooo.cf\"]}",
+   "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ",
-   "name": "动漫巴士1",
+   "key": "csp_SeedHub",
+   "name": "SeedHub",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "http://xhztv.top/dc/%E5%8A%A8%E6%BC%AB%E9%A2%91%E9%81%93/lib/Dm84.json"
+   "api": "csp_SeedHub",
+   "quickSearch": 0
   },
   {
-   "key": "csp_XPath",
-   "name": "动漫┃直链",
+   "key": "csp_DianYingYunJi",
+   "name": "电影云集",
    "type": 3,
-   "api": "csp_XPath",
-   "ext": "http://xhztv.top/dc/%E5%8A%A8%E6%BC%AB%E9%A2%91%E9%81%93/lib/动漫直链.json"
+   "api": "csp_DianYingYunJi",
+   "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_2",
-   "name": "去看动漫",
+   "key": "csp_Libvio",
+   "name": "立播影视",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "http://xhztv.top/dc/%E5%8A%A8%E6%BC%AB%E9%A2%91%E9%81%93/lib/去看吧.json"
+   "api": "csp_Libvio",
+   "ext": "{        \"site\": \"https://www.libvio.app\"      }",
+   "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_3",
-   "name": "维奇动漫",
+   "key": "csp_PanSearch",
+   "name": "盤搜索",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "http://xhztv.top/dc/%E5%8A%A8%E6%BC%AB%E9%A2%91%E9%81%93/lib/维奇.json"
+   "api": "csp_PanSearch",
+   "quickSearch": 0
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"

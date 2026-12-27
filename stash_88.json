@@ -1,25 +1,26 @@
 {
- "spider": "https://ttt62ch.github.io/tvbox-hub/assets/59854dd7049cc5fa.jar",
+ "spider": "https://gh-proxy.org/https:/raw.githubusercontent.com/apei583/ysc/refs/heads/main/jar/367b30616fb382b237c4b9105e41d5f2.zip",
  "sites": [
   {
-   "key": "csp_Cz4k",
-   "name": "🍂┃厂长┃秒播",
+   "key": "csp_AppGet",
+   "name": "👑世界丨APP",
    "type": 3,
-   "api": "csp_Cz4k",
-   "ext": "https://www.4kcz.com,https://www.cz4k.com,https://www.czzy.site"
+   "api": "csp_AppGet",
+   "ext": "{\"url\": \"https://appcms.4ksj.app\", \"dataKey\": \"O3K6rYx75Q4xtiIE\", \"dataIv\": \"O3K6rYx75Q4xtiIE\"}"
   },
   {
-   "key": "csp_MiNO",
-   "name": "🍂┃MiNO┃影视",
+   "key": "csp_XBPQ",
+   "name": "🧿韩剧｜影视",
    "type": 3,
-   "api": "csp_MiNO"
+   "api": "csp_XBPQ",
+   "ext": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox@main/json/韩剧看看.json"
   },
   {
-   "key": "csp_AppRJ",
-   "name": "🍂┃热播┃高清",
+   "key": "csp_XYQHiker",
+   "name": "🤣AEG┃动漫",
    "type": 3,
-   "api": "csp_AppRJ",
-   "ext": "{\"url\": \"http://v.rbotv.cn\", \"block\": [\"线路二(点击换线)\"]}"
+   "api": "csp_XYQHiker",
+   "ext": "https://yydsys.top/duo/json/age.json"
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"

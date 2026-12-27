@@ -1,43 +1,33 @@
 {
- "spider": "https://raw.githubusercontent.com/cyao2q/files/master/jar/Rabbit.jar",
+ "spider": "https://jihulab.com/clear1/yingmi/-/raw/main/jar/fan.jar",
  "sites": [
   {
-   "key": "csp_AweSomeGuard",
-   "name": "🌈七味┃弹幕",
+   "key": "csp_XBPQ",
+   "name": "动漫巴士1",
    "type": 3,
-   "api": "csp_AweSomeGuard",
-   "ext": "{\"sp\": \"QiWei\", \"danmu\": true}"
+   "api": "csp_XBPQ",
+   "ext": "https://www.yingm.cc/dm/json/Dm84.json"
   },
   {
-   "key": "csp_AweSomeGuard_2",
-   "name": "⭐我的┃迅雷",
+   "key": "csp_XPath",
+   "name": "动漫┃直链",
    "type": 3,
-   "api": "csp_AweSomeGuard",
-   "ext": "{\"sp\": \"MyXunLei\"}",
-   "searchable": 0,
-   "quickSearch": 0
+   "api": "csp_XPath",
+   "ext": "https://www.yingm.cc/dm/json/动漫直链.json"
   },
   {
-   "key": "csp_AweSomeGuard_3",
-   "name": "🎞️天堂┃弹幕",
+   "key": "csp_XBPQ_2",
+   "name": "去看动漫",
    "type": 3,
-   "api": "csp_AweSomeGuard",
-   "ext": "{\"sp\": \"Caiji\", \"api\": \"http://dyttzy5.tv/api.php/provide/vod/from/dyttm3u8/at/m3u8/\", \"exclude\": \"34\", \"danmu\": true}"
+   "api": "csp_XBPQ",
+   "ext": "https://www.yingm.cc/dm/json/去看吧.json"
   },
   {
-   "key": "csp_AweSomeGuard_4",
-   "name": "📷量子┃弹幕",
+   "key": "csp_XBPQ_3",
+   "name": "维奇动漫",
    "type": 3,
-   "api": "csp_AweSomeGuard",
-   "ext": "{\"sp\": \"Caiji\", \"api\": \"https://cj.lziapi.com/api.php/provide/vod/from/lzm3u8/at/m3u8/\", \"exclude\": \"34\", \"danmu\": true}"
-  },
-  {
-   "key": "csp_AweSomeGuard_5",
-   "name": "🎤听悠┃听书",
-   "type": 3,
-   "api": "csp_AweSomeGuard",
-   "ext": "{\"sp\": \"TingYou\"}",
-   "quickSearch": 0
+   "api": "csp_XBPQ",
+   "ext": "https://www.yingm.cc/dm/json/维奇.json"
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"

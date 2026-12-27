@@ -1,23 +1,19 @@
 {
- "spider": "https://gh-proxy.org/https://raw.githubusercontent.com/maoystv/6/main/分享者0.zip",
+ "spider": "img+https://file.icve.com.cn/file_doc/213/397/357636F9E5ADD95F79FC7DE2E84A2517.jpg",
  "sites": [
   {
-   "key": "csp_XBPQ",
-   "name": "💝分享农民",
+   "key": "csp_T4Guard",
+   "name": "光影┃不卡",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/maoystv/6/refs/heads/main/XBPQ/分享农民.json",
-   "searchable": 0,
-   "quickSearch": 0
+   "api": "csp_T4Guard",
+   "ext": "rfOIzPkSUkANv6AT2prC8en3+Trbx4j10CIoZMv3Ag4bdEYQqTMqu/Z3YPtC2NJv6n6YeZdgyWlo4WJjBL5gUt6B7LvCEDT4CLrWka31GRq7jwVkfQRB/Jy9HkG7E8xUBIJi5DdVFk3qAuGnwUWqQNRblRxzHW+tdSm6zoFcG/QkZ97bzWOXn0fzbgwjBDkBHgcPIYjlULlctCNKgJ9DzGNSl+zMZDZgmxczsZeeahRS38Cst3qvaHn1T2lmLBGVGXPaRovi77LPRRDOJSNRrdpvCHdRikYwgar0MU56hXMGeGBiKp/OmGTIYR8dFRGvZ/m8xGOqs8U13h6wvADOGlYoP9VaQBqTcDnz9Q0Urhw3oFXWyvIlUrDhX9la5L2NYzagbyk3afqhxeSXXp07nAFsNy2CojHRTbmz4eohLoIJTSi2DzPpheVx1DAapfgRdTc7Ax5ddYpN338GiDAa0GnEgLe04a1pZ5jF+/Q7HJswqlSO+DXCQ3FjRbb/ZPQcozcCWwzhUHE1QUAt799V9DPMuiHGyudIcZarGQmezB+Lb45RdHIRy0PXD+NRVPJlfDFD5FMGSqsiVklibvuwlVHT8J5vHgh/1nEZoI1RlYYLrkjTts2EeQmrpB/sgLyo1vnjFw=="
   },
   {
-   "key": "csp_XBPQ_2",
-   "name": "💖喵喵动漫",
+   "key": "csp_LibvioGuard",
+   "name": "🌟立播┃不卡",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "{\"简介\": \"分享者提醒您请勿相信影片中的广告，以免上当受骗❗️+剧情介绍：&&</p>\", \"分类url\": \"https://www.catwcy.com/show/{cateId}/by/{by}/class/{class}/lang/{lang}/letter/{letter}/page/{catePg}/year/{year}.html\", \"分类\": \"日本动漫$1#动漫电影$2#欧美动漫$25#4K专区$26\", \"搜索url\": \"https://gh-proxy.com/search.html?wd={wd}\"}",
-   "searchable": 0,
-   "quickSearch": 0
+   "api": "csp_LibvioGuard",
+   "ext": "{\"Cloud-drive\": \"tvfan/Cloud-drive.txt\", \"siteUrl\": \"https://www.libvio.pw/\"}"
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"

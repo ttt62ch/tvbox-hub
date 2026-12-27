@@ -1,55 +1,57 @@
 {
- "spider": "https://wget.la/https://raw.githubusercontent.com/yw88075/tvbox/main/HeChengChaXiu.jar",
+ "spider": "img+https://img2.gelonghui.com/library/eadaa-7cea026a-878c-484b-8904-3e1d87a69041.png",
  "sites": [
   {
-   "key": "csp_Bili",
-   "name": "🔥哔哩┃综合🔥",
+   "key": "csp_Jianpian",
+   "name": "🎬┃荐片┃影视",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "{\"json\": \"./ext/bili.json\", \"cookie\": \"\"}",
+   "api": "csp_Jianpian",
+   "ext": "https://ev2089.zxbwv.com",
+   "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ",
-   "name": "🔥网飞TV🔥",
+   "key": "csp_Czsapp",
+   "name": "厂长｜影视",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://wget.la/https://raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/%E7%BD%91%E9%A3%9ETV.json"
+   "api": "csp_Czsapp",
+   "ext": "https://www.czzymovie.com/"
   },
   {
-   "key": "csp_XBPQ_2",
-   "name": "🔥电影蜜蜂🔥",
+   "key": "csp_Bili",
+   "name": "🅱┃️哔哩┃合集",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://wget.la/https://raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/%E7%94%B5%E5%BD%B1%E8%9C%9C%E8%9C%82.json"
+   "api": "csp_Bili",
+   "ext": "{\"json\": \"./bili.json\", \"cookie\": \"\"}",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_3",
-   "name": "🔥冷曦影视🔥",
+   "key": "csp_Bili_2",
+   "name": "🎧┃明星┃MV",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://wget.la/https://raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/%E5%86%B7%E6%9B%A6%E5%BD%B1%E8%A7%86.json"
+   "api": "csp_Bili",
+   "ext": "{\"json\": \"https://img2.gelonghui.com/library/2b4eb-8fb08a6b-f9f1-48d8-816a-1bc712a85fefnull\", \"cookie\": \"\"}",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_4",
-   "name": "🔥美剧天堂🔥",
+   "key": "csp_MiSou",
+   "name": "🌖┃米搜┃网盘",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://wget.la/https://raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/%E7%BE%8E%E5%89%A7%E5%A4%A9%E5%A0%82.json"
+   "api": "csp_MiSou",
+   "ext": "http://127.0.0.1:9978/file/fatcat/kk.txt",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_5",
-   "name": "🔥美剧窝🔥",
+   "key": "csp_Push",
+   "name": "关注公众号：肥猫宝贝",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://wget.la/https://raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/%E7%BE%8E%E5%89%A7%E7%AA%9D.json"
-  },
-  {
-   "key": "csp_XBPQ_6",
-   "name": "🔥app影院🔥",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://wget.la/https://raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/app%E5%BD%B1%E9%99%A2.json"
+   "api": "csp_Push",
+   "ext": ".json/txt/ken.txt",
+   "searchable": 0,
+   "quickSearch": 0
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"
