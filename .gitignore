@@ -20,3 +20,8 @@ __pycache__/
 tvbox-hub/data/hub.lock
 tvbox-hub/logs/
 tvbox-hub/data/snapshots/
+
+# 清理后：本地产物/逆向证据不进入 main（保留本地文件）
+/data/tvbox.cany/
+/tvbox-hub/dist/
+/dist/
