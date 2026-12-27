@@ -1,39 +1,33 @@
 {
- "spider": "https://tv.菜妮丝.top/jar/fty0903.jar",
+ "spider": "https://jihulab.com/clear1/yingmi/-/raw/main/jar/fan.jar",
  "sites": [
   {
-   "key": "csp_S_zpsGuard",
-   "name": "聚盘搜┃四盘",
+   "key": "csp_XBPQ",
+   "name": "动漫巴士1",
    "type": 3,
-   "api": "csp_S_zpsGuard",
-   "ext": "{\"siteUrl\": \"https://ps.i3ei.com/\"}"
+   "api": "csp_XBPQ",
+   "ext": "https://www.yingm.cc/dm/json/Dm84.json"
   },
   {
-   "key": "csp_AppGet",
-   "name": "行动┃APP",
+   "key": "csp_XPath",
+   "name": "动漫┃直链",
    "type": 3,
-   "api": "csp_AppGet",
-   "ext": "http://165.99.42.137:5432|1234567890987654"
+   "api": "csp_XPath",
+   "ext": "https://www.yingm.cc/dm/json/动漫直链.json"
   },
   {
-   "key": "csp_AppGet_2",
-   "name": "一碗┃APP",
+   "key": "csp_XBPQ_2",
+   "name": "去看动漫",
    "type": 3,
-   "api": "csp_AppGet",
-   "ext": "https://vv.229d.cn|8888888888888888"
+   "api": "csp_XBPQ",
+   "ext": "https://www.yingm.cc/dm/json/去看吧.json"
   },
   {
-   "key": "csp_AppGet_3",
-   "name": "猫抓┃APP",
+   "key": "csp_XBPQ_3",
+   "name": "维奇动漫",
    "type": 3,
-   "api": "csp_AppGet",
-   "ext": "https://app.95112475.xyz|5a9w6x58dsq6z3a6"
-  },
-  {
-   "key": "csp_App3Q",
-   "name": "3Q┃APP",
-   "type": 3,
-   "api": "csp_App3Q"
+   "api": "csp_XBPQ",
+   "ext": "https://www.yingm.cc/dm/json/维奇.json"
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"

@@ -189,12 +189,6 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_api.apibdzy.com",
-   "name": "百度资源",
-   "type": 1,
-   "api": "https://api.apibdzy.com/api.php/provide/vod/"
-  },
-  {
    "key": "cms_bfzy2.tv",
    "name": "暴风┃镜像",
    "type": 1,
@@ -340,12 +334,6 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_api.apibdzy.com_2",
-   "name": "❤百度",
-   "type": 1,
-   "api": "https://api.apibdzy.com/api.php/provide/vod/?ac=list"
-  },
-  {
    "key": "cms_ffzy.tv",
    "name": "影视 | 非凡[直连]",
    "type": 1,
@@ -420,6 +408,12 @@
    "type": 1,
    "api": "https://api.wujinapi.net/api.php/provide/vod",
    "quickSearch": 0
+  },
+  {
+   "key": "cms_iqiyizyapi.com",
+   "name": "爱奇艺",
+   "type": 1,
+   "api": "https://iqiyizyapi.com/api.php/provide/vod"
   },
   {
    "key": "cms_360zyzz.com",
@@ -964,6 +958,69 @@
    "quickSearch": 0
   },
   {
+   "key": "cms_notabug.org",
+   "name": "88",
+   "type": 3,
+   "api": "https://notabug.org/fantaiying/ext/raw/main/drpy2.min.js",
+   "ext": "https://raw.kkgithub.com/2hacc/TVBox/main/drpy/88看球.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_notabug.org_2",
+   "name": "310",
+   "type": 3,
+   "api": "https://notabug.org/fantaiying/ext/raw/main/drpy2.min.js",
+   "ext": "https://raw.kkgithub.com/2hacc/TVBox/main/drpy/310直播.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_notabug.org_3",
+   "name": "Jrs",
+   "type": 3,
+   "api": "https://notabug.org/fantaiying/ext/raw/main/drpy2.min.js",
+   "ext": "https://raw.kkgithub.com/2hacc/TVBox/main/drpy/jrk.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_notabug.org_4",
+   "name": "酷奇",
+   "type": 3,
+   "api": "https://notabug.org/fantaiying/ext/raw/main/drpy2.min.js",
+   "ext": "https://raw.kkgithub.com/2hacc/TVBox/main/drpy/酷奇MV.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_notabug.org_5",
+   "name": "虎牙",
+   "type": 3,
+   "api": "https://notabug.org/fantaiying/ext/raw/main/drpy2.js",
+   "ext": "https://raw.kkgithub.com/2hacc/TVBox/main/drpy/huya2.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_notabug.org_6",
+   "name": "斗鱼",
+   "type": 3,
+   "api": "https://notabug.org/fantaiying/ext/raw/main/drpy2.min.js",
+   "ext": "https://raw.kkgithub.com/2hacc/TVBox/main/drpy/斗鱼直播.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_notabug.org_7",
+   "name": "儿童",
+   "type": 3,
+   "api": "https://notabug.org/fantaiying/ext/raw/main/drpy2.min.js",
+   "ext": "https://raw.kkgithub.com/2hacc/TVBox/main/drpy/%E5%85%94%E5%B0%8F%E8%B4%9D.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
    "key": "cms_api.ddapi.cc",
    "name": "[92ms|https://clun.top/fun.json] 滴滴 | 采集",
    "type": 1,
@@ -1196,12 +1253,6 @@
    "type": 1,
    "api": "https://api.ukuapi88.com/api.php/provide/vod/?ac=list",
    "quickSearch": 0
-  },
-  {
-   "key": "cms_api.okzyw.net_2",
-   "name": "OK资源┃刺桐",
-   "type": 1,
-   "api": "https://api.okzyw.net/api.php/provide/vod/?ac=list"
   },
   {
    "key": "cms_api.zuidapi.com_3",
@@ -1496,46 +1547,7 @@
    "ext": "http://xn--z7x900a.net/js/兔小贝.js",
    "searchable": 0,
    "quickSearch": 0
-  },
-  {
-   "key": "cms_cdn.jsdmirror.com",
-   "name": "🥇永乐｜影视",
-   "type": 3,
-   "api": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox@main/js/永乐视频.js",
-   "searchable": 0
-  },
-  {
-   "key": "cms_cdn.jsdmirror.com_2",
-   "name": "🥇金牌｜影视",
-   "type": 3,
-   "api": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox@main/js/金牌影院.js",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_cdn.jsdmirror.com_3",
-   "name": "🥇海龟｜影视",
-   "type": 3,
-   "api": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox@main/js/海龟.js",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_cdn.jsdmirror.com_4",
-   "name": "🥇鬼片｜影视",
-   "type": 3,
-   "api": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox@main/js/鬼片之家.js",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_cdn.jsdmirror.com_5",
-   "name": "🥇爱看┃影视",
-   "type": 3,
-   "api": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox@main/js/爱看机器人.js",
-   "searchable": 0,
-   "quickSearch": 0
   }
  ],
- "notice": "自建仓 · cms/js/py（无需 spider） · 第 1/9 片"
+ "notice": "自建仓 · cms/js/py（无需 spider） · 第 1/10 片"
 }

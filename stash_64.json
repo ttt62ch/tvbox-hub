@@ -2,15 +2,6 @@
  "spider": "https://szyyds.cn/tv/x.jpg",
  "sites": [
   {
-   "key": "csp_AweSomeGuard",
-   "name": "手机┃推送",
-   "type": 3,
-   "api": "csp_AweSomeGuard",
-   "ext": "{\"sp\": \"Push\"}",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
    "key": "csp_BiliGuard",
    "name": "📚少儿┃教育",
    "type": 3,

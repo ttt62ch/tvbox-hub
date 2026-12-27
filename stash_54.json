@@ -1,108 +1,77 @@
 {
- "spider": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/vox/jar/vox.jar",
+ "spider": "https://mpimg.cn/down.php/ea7a1ae7d5b3a88329515f918385276a.jar",
  "sites": [
   {
-   "key": "csp_WebHome",
-   "name": "Ⓜ️网页┃首页",
-   "type": 3,
-   "api": "csp_WebHome",
-   "ext": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/vox/vox_webhome/ext.json",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_GuanYing",
-   "name": "😂观影┃[网盘]",
-   "type": 3,
-   "api": "csp_GuanYing",
-   "ext": "{\"cookie\": \"\", \"filters\": \"./json/guanying.json\", \"sites\": \"https://www.xn--wcv59z.com,https://www.xn--74qz10cqsltibh40akss.com,https://www.xn--dpqv20e8ug6r8a.com,https://www.xn--10vr61a3xc5x3b.com,https://www.xn--kivn76b41nnhi.com\", \"proxy\": \"noproxy\"}",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_Qsxy123",
-   "name": "🛒臻藏┃[网盘]",
-   "type": 3,
-   "api": "csp_Qsxy123",
-   "ext": "{\"cookie\": \"\", \"comment\": \"\"}"
-  },
-  {
-   "key": "csp_Qsxy",
-   "name": "🦆鸭臻┃[网盘]",
-   "type": 3,
-   "api": "csp_Qsxy",
-   "ext": "{\"cookie\": \"\", \"comment\": \"\"}"
-  },
-  {
-   "key": "csp_SeedHub",
-   "name": "🎳Seed┃[网盘]",
-   "type": 3,
-   "api": "csp_SeedHub",
-   "ext": "{\"host\": \"https://seedog.cc\"}",
-   "quickSearch": 0
-  },
-  {
    "key": "csp_Wogg",
-   "name": "😁玩偶┃哥哥",
+   "name": "玩偶｜4K",
    "type": 3,
    "api": "csp_Wogg",
-   "ext": "{\"sites\": \"https://www.wogg.net,https://woggpan.888484.xyz\", \"filters\": \"./json/wogg.json\", \"proxy\": \"noproxy\"}",
+   "ext": "{\"site\": [\"https://www.wogg.net\", \"https://wogg.xxooo.cf\", \"https://woggpan.xxooo.cf\"]}"
+  },
+  {
+   "key": "csp_PanWebShareHJ",
+   "name": "花卷*4K",
+   "type": 3,
+   "api": "csp_PanWebShareHJ",
+   "ext": "{\"site\": [\"https://www.hjzhencai.top\"]}"
+  },
+  {
+   "key": "csp_PanWebShareKF",
+   "name": "夸父*4K",
+   "type": 3,
+   "api": "csp_PanWebShareKF",
+   "ext": "{\"site\": [\"https://www.kfzy.net\"], \"cookie\": \"bbs_sid=qovfaruectri75sqq38blhqt7o; bbs_token=Bvf498_2FJNbnAe_2Fse39EweDe_2BlQnFYo4s_2FpFtyHueqcGKOssB\"}",
    "quickSearch": 0
   },
   {
-   "key": "csp_Wobg",
-   "name": "🙄木偶┃[网盘]",
+   "key": "csp_PanWebShare123",
+   "name": "123*4K",
    "type": 3,
-   "api": "csp_Wobg",
-   "ext": "{\"sites\": \"https://666.666291.xyz,https://www.muoua.top,https://333.333291.xyz,https://123.666291.xyz\", \"filters\": \"./json/wogg2.json\", \"proxy\": \"noproxy\"}",
+   "api": "csp_PanWebShare123",
+   "ext": "{\"site\": [\"https://123panfx.com\", \"https://pan1.me\"]}",
    "quickSearch": 0
   },
   {
-   "key": "csp_Wobg_2",
-   "name": "😲蜡笔┃[网盘]",
+   "key": "csp_PanSou",
+   "name": "阿里｜盘搜",
    "type": 3,
-   "api": "csp_Wobg",
-   "ext": "{\"sites\": \"http://tvpanpan.site,https://www.mmpanpan.site\", \"filters\": \"./json/wogg2.json\", \"proxy\": \"noproxy\"}",
-   "quickSearch": 0
+   "api": "csp_PanSou",
+   "ext": "{\"cloudDrives\": \"aliyun\"}"
   },
   {
-   "key": "csp_Wobg_3",
-   "name": "🤑闪电┃[网盘]",
+   "key": "csp_PanSou_2",
+   "name": "夸克｜盘搜",
    "type": 3,
-   "api": "csp_Wobg",
-   "ext": "{\"sites\": \"http://sd.sduc.site,http://shandian.blog\", \"filters\": \"./json/wogg2.json\", \"proxy\": \"noproxy\"}",
-   "quickSearch": 0
+   "api": "csp_PanSou",
+   "ext": "{\"cloudDrives\": \"quark\"}"
   },
   {
-   "key": "csp_Wobg_4",
-   "name": "😘多多┃[网盘]",
+   "key": "csp_PanSou_3",
+   "name": "UC｜盘搜",
    "type": 3,
-   "api": "csp_Wobg",
-   "ext": "{\"sites\": \"https://tv.214521.xyz,https://tv.yydsys.cc,https://pan.yydsys.de,https://yydsys.de5.net\", \"filters\": \"./json/wogg2.json\", \"proxy\": \"noproxy\"}",
-   "quickSearch": 0
+   "api": "csp_PanSou",
+   "ext": "{\"cloudDrives\": \"uc\"}"
   },
   {
-   "key": "csp_Wobg_5",
-   "name": "🤪欧歌┃[网盘]",
+   "key": "csp_PanSou_4",
+   "name": "天翼｜盘搜",
    "type": 3,
-   "api": "csp_Wobg",
-   "ext": "{\"sites\": \"https://woog.430520.xyz,https://woog.nxog.eu.org\", \"filters\": \"./json/wogg2.json\", \"proxy\": \"noproxy\"}",
-   "quickSearch": 0
+   "api": "csp_PanSou",
+   "ext": "{\"cloudDrives\": \"tianyi\"}"
   },
   {
-   "key": "csp_Jianpian",
-   "name": "🥺荐片┃[秒播]",
+   "key": "csp_PanSou_5",
+   "name": "123｜盘搜",
    "type": 3,
-   "api": "csp_Jianpian",
-   "ext": "{\"filters\": \"./json/jianpian.json\", \"imgUrl\": \"https://img.zgbkz.com\", \"sites\": \"https://api.ztcgi.com\"}",
-   "quickSearch": 0
+   "api": "csp_PanSou",
+   "ext": "{\"cloudDrives\": \"123\"}"
   },
   {
-   "key": "csp_BiliJs",
-   "name": "🅱️合集┃[哗哩]",
+   "key": "csp_PanSou_6",
+   "name": "百度｜盘搜",
    "type": 3,
-   "api": "csp_BiliJs",
-   "ext": "{\"type\": \"./json/bili.json\"}",
-   "quickSearch": 0
+   "api": "csp_PanSou",
+   "ext": "{\"cloudDrives\": \"baidu\"}"
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"

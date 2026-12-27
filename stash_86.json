@@ -1,38 +1,19 @@
 {
- "spider": "http://liucn.cc/box/dc/fan/af3693c54efdb287866bcf0349f605c1.jpg",
+ "spider": "https://file.icve.com.cn/file_doc/213/397/357636F9E5ADD95F79FC7DE2E84A2517.jpg",
  "sites": [
   {
-   "key": "csp_Duopan",
-   "name": "🐲玩歌｜4K弹幕",
+   "key": "csp_T4Guard",
+   "name": "光影┃不卡",
    "type": 3,
-   "api": "csp_Duopan",
-   "ext": "{\"site_urls\": [\"https://woog.nxog.fun\", \"https://woog.nxog.eu.org\", \"https://woog.430520.xyz\", \"https://woog.歌.de5.net\", \"https://ogkk.nxog.fun\"], \"url_key\": \"wogg1\", \"threadinfo\": {\"chunksize\": 443, \"threads\": 16}}",
-   "searchable": 0,
-   "quickSearch": 0
+   "api": "csp_T4Guard",
+   "ext": "rfOIzPkSUkANv6AT2prC8en3+Trbx4j10CIoZMv3Ag4bdEYQqTMqu/Z3YPtC2NJv6n6YeZdgyWlo4WJjBL5gUt6B7LvCEDT4CLrWka31GRq7jwVkfQRB/Jy9HkG7E8xUBIJi5DdVFk3qAuGnwUWqQNRblRxzHW+tdSm6zoFcG/QkZ97bzWOXn0fzbgwjBDkBHgcPIYjlULlctCNKgJ9DzGNSl+zMZDZgmxczsZeeahRS38Cst3qvaHn1T2lmLBGVGXPaRovi77LPRRDOJSNRrdpvCHdRikYwgar0MU56hXMGeGBiKp/OmGTIYR8dFRGvZ/m8xGOqs8U13h6wvADOGlYoP9VaQBqTcDnz9Q0Urhw3oFXWyvIlUrDhX9la5L2NYzagbyk3afqhxeSXXp07nAFsNy2CojHRTbmz4eohLoIJTSi2DzPpheVx1DAapfgRdTc7Ax5ddYpN338GiDAa0GnEgLe04a1pZ5jF+/Q7HJswqlSO+DXCQ3FjRbb/ZPQcozcCWwzhUHE1QUAt799V9DPMuiHGyudIcZarGQmezB+Lb45RdHIRy0PXD+NRVPJlfDFD5FMGSqsiVklibvuwlVHT8J5vHgh/1nEZoI1RlYYLrkjTts2EeQmrpB/sgLyo1vnjFw=="
   },
   {
-   "key": "csp_PanWebShare",
-   "name": "❤夸快｜4K弹幕",
+   "key": "csp_LibvioGuard",
+   "name": "🌟立播┃不卡",
    "type": 3,
-   "api": "csp_PanWebShare",
-   "ext": "{\"site\": [\"https://woog.430520.xyz\", \"https://ogkk.nxog.fun\", \"https://woog.nxog.fun\", \"https://ogkk.nxog.de5.net\"]}"
-  },
-  {
-   "key": "csp_Duopan_2",
-   "name": "🐲装歌｜4K弹幕",
-   "type": 3,
-   "api": "csp_Duopan",
-   "ext": "{\"site_urls\": [\"https://ogkk.nxog.fun\", \"https://ogkk.nxog.eu.org\", \"https://ogkk.430520.xyz\", \"https://ogkk.歌.de5.net\", \"https://woog.430520.xyz\"], \"url_key\": \"woog2\", \"threadinfo\": {\"chunksize\": 430, \"threads\": 16}}",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_S_zpsGuard",
-   "name": "🎈聚盘搜┃四盘",
-   "type": 3,
-   "api": "csp_S_zpsGuard",
-   "ext": "{\"siteUrl\": \"http://107.148.176.74:8383/\"}",
-   "quickSearch": 0
+   "api": "csp_LibvioGuard",
+   "ext": "{\"Cloud-drive\": \"tvfan/Cloud-drive.txt\", \"siteUrl\": \"https://www.libvio.pw/\"}"
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"

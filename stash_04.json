@@ -1,1215 +1,613 @@
 {
- "spider": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/jar/xyq.jar",
+ "spider": "https://nos.netease.com/vcloud-statistic/nrtc/e9f0b09b-f21d-4da7-935d-5c23f864a50b.png",
  "sites": [
   {
-   "key": "csp_XBPQ",
-   "name": "✨水果派✨",
+   "key": "csp_DoubanAmns",
+   "name": "🔥┃豆瓣┃主页",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/水果派.json"
-  },
-  {
-   "key": "csp_XBPQ_2",
-   "name": "✨Aries|爱污传媒✨",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/爱污传媒.json"
-  },
-  {
-   "key": "csp_XBPQ_3",
-   "name": "✨Aries|51短剧✨",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/51短剧.json"
-  },
-  {
-   "key": "csp_XBPQ_4",
-   "name": "✨Aries|爱色吧✨",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/爱色吧.json"
-  },
-  {
-   "key": "csp_XBPQ_5",
-   "name": "✨Aries|91视频✨",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/91视频.json"
-  },
-  {
-   "key": "csp_XBPQ_6",
-   "name": "✨SAOO✨",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/SAOO.json"
-  },
-  {
-   "key": "csp_XBPQ_7",
-   "name": "✨果冻✨",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/果冻.json"
-  },
-  {
-   "key": "csp_XBPQ_8",
-   "name": "✨百草✨",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/百草.json"
-  },
-  {
-   "key": "csp_XBPQ_9",
-   "name": "✨风流✨",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/风流.json"
-  },
-  {
-   "key": "csp_XBPQ_10",
-   "name": "✨Aries|精工厂✨",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/精工厂.json"
-  },
-  {
-   "key": "csp_XBPQ_11",
-   "name": "✨Aries|国产麻豆✨",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/国产麻豆.json"
-  },
-  {
-   "key": "csp_XBPQ_12",
-   "name": "✨Aries|文件夹✨",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/文件夹.json"
-  },
-  {
-   "key": "csp_XBPQ_13",
-   "name": "✨Aries|四区✨",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/四区.json"
-  },
-  {
-   "key": "csp_XBPQ_14",
-   "name": "✨Aries|三区✨",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/三区.json"
-  },
-  {
-   "key": "csp_XBPQ_15",
-   "name": "✨Aries|一区✨",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/一区.json"
-  },
-  {
-   "key": "csp_XBPQ_16",
-   "name": "✨Aries|自排偷拍✨",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/自排偷拍.json"
-  },
-  {
-   "key": "csp_XBPQ_17",
-   "name": "✨Aries|一个纯粹的x站✨",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/一个纯粹的x站.json"
-  },
-  {
-   "key": "csp_XBPQ_18",
-   "name": "✨Aries|玫瑰TV✨",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/玫瑰TV.json"
-  },
-  {
-   "key": "csp_XBPQ_19",
-   "name": "✨Aries|SOAV✨",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/SOAV.json"
-  },
-  {
-   "key": "csp_XBPQ_20",
-   "name": "✨Aries|旺仔小乔✨",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/旺仔小乔.json"
-  },
-  {
-   "key": "csp_XBPQ_21",
-   "name": "✨Aries|高端外泄✨",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/高端外泄.json"
-  },
-  {
-   "key": "csp_XBPQ_22",
-   "name": "✨Aries|初の体验✨",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/初の体验.json"
-  },
-  {
-   "key": "csp_XBPQ_23",
-   "name": "✨Aries|溏心次元✨",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/溏心次元.json"
-  },
-  {
-   "key": "csp_XBPQ_24",
-   "name": "✨Aries|醉奶吧✨",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/醉奶吧.json"
-  },
-  {
-   "key": "csp_XBPQ_25",
-   "name": "✨Aries|麻豆视频✨",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/麻豆视频.json"
-  },
-  {
-   "key": "csp_XBPQ_26",
-   "name": "✨Aries|偷拍自拍✨",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/偷拍自拍.json"
-  },
-  {
-   "key": "csp_XBPQ_27",
-   "name": "✨Aries|美人吹箫✨",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/美人吹箫.json"
-  },
-  {
-   "key": "csp_XBPQ_28",
-   "name": "✨Aries|55视频✨",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/55视频.json"
-  },
-  {
-   "key": "csp_XBPQ_29",
-   "name": "✨Aries|18XXX✨",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/18XXX.json"
-  },
-  {
-   "key": "csp_XBPQ_30",
-   "name": "✨Aries|窜天猴✨",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/窜天猴.json"
-  },
-  {
-   "key": "csp_XBPQ_31",
-   "name": "✨Aries|GDD视频✨",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/GDD视频.json"
-  },
-  {
-   "key": "csp_XBPQ_32",
-   "name": "✨Aries|桃花浪✨",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/桃花浪.json"
-  },
-  {
-   "key": "csp_XBPQ_33",
-   "name": "✨Aries|3Q✨",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/3Q.json"
-  },
-  {
-   "key": "csp_XBPQ_34",
-   "name": "✨Aries|百灵鸟在线✨",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/百灵鸟在线.json"
-  },
-  {
-   "key": "csp_XBPQ_35",
-   "name": "✨Aries|樱樱女子✨",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/樱樱女子.json"
-  },
-  {
-   "key": "csp_XBPQ_36",
-   "name": "✨Aries|激动网✨",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/激动网.json"
-  },
-  {
-   "key": "csp_XBPQ_37",
-   "name": "✨Aries|成鸡思汉✨",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/成鸡思汉.json"
-  },
-  {
-   "key": "csp_XBPQ_38",
-   "name": "👊【撸到出血為止！-麻豆】👊",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "{\"发布url\": \"www.njav.sbs\", \"搜索url\": \"http://gcmd.cc/index.php/vod/search/page/{pg}/wd/{wd}.html\", \"分类\": \"日本视频$1#麻豆视频$2#国产视频$3\", \"分类url\": \"http://gcmd.cc/index.php/vod/show/class/{class}/id/{cateId}/page/{catePg}.html\", \"直接播放\": \"1\"}",
+   "api": "csp_DoubanAmns",
+   "ext": "Douban",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_XYQHiker",
-   "name": "🔞GGJAV",
+   "key": "csp_Y360Amns",
+   "name": "更新日期:【侏罗纪】",
    "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/ggjav.json",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_XBPQ_39",
-   "name": "pornpinoy",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "{\"请求头\": \"User-Agent$MOBILE_UA\", \"编码\": \"UTF-8\", \"主页url\": \"https://pornpinoy.com/\", \"直接播放\": \"\", \"数组\": \"list-bj\\\"&&</a>\", \"标题\": \"alt=\\\"&&\\\"\", \"图片\": \"data-srcl=\\\"&&\\\"\", \"链接\": \"href=\\\"&&\\\"\", \"线路数组\": \"id=\\\"detail_over\\\"&&</div>\", \"线路标题\": \"</i>&&</\", \"播放二次截取\": \"\", \"播放数组\": \"anthology-list-play&&</ul>\", \"倒序\": \"0\", \"播放列表\": \"<a&&/a>\", \"播放标题\": \">&&</\", \"播放链接\": \"href=\\\"&&\\\"\", \"嗅探词\": \".mp4#.m3u8#.flv#index.m3u8\", \"简介\": \"content=\\\"pornpinoy&&\\\"\", \"分类url\": \"https://pornpinoy.com/vod/list.html?page={catePg}&type_id={cateId}\", \"分类\": \"日本无码&国产&有码&中文字幕&国产传媒&AI换脸&动漫精品\", \"分类值\": \"39&42&44&46&48&50&126\"}",
+   "api": "csp_Y360Amns",
+   "ext": "Y360",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_40",
-   "name": "测试",
+   "key": "csp_AAConfigAmns",
+   "name": "⚙️┃配置┃中心",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "{\"分类url\": \"https://996624.xyz/{cateId}/page/{catePg}/;;z\", \"简介\": \"🍁🍁水印广告勿信，谨防诈骗🍁\"}",
+   "api": "csp_AAConfigAmns",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_41",
-   "name": "🏆五马抖音",
+   "key": "csp_MyAllAmns",
+   "name": "📂┃资源┃中心",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "{\"作者\": \"\", \"站名\": \"\", \"请求头\": \"User-Agent$MOBILE_UA\", \"编码\": \"UTF-8\", \"图片代理\": \"0\", \"主页url\": \"https://douyin.wmdy34.fun/douyin/\", \"首页\": \"120\", \"起始页\": \"1\", \"分类url\": \"https://douyin.wmdy34.fun/douyin/vodtype/{cateId}-{catePg}.html;;mrcd0\", \"分类\": \"国产精品$13#网曝吃瓜$6#自拍偷拍$7#传媒出品$8#网红主播$9#大神探花$10#抖阴视频$11#国产其它$12#日韩精品$14#日韩无码$15#日韩有码$16#中文字幕$20#萝莉少女$21#人妻熟妇$22#韩国主播$23#日韩其它$24#欧美精品$5#欧美无码$25#欧美另类$26#欧美其它$27#AI换脸$28#AV解说$29#三级伦理$30#成人动漫$31#国产视频$1#无码中文$2#3$3#4$4\", \"二次截取\": \"\", \"数组\": \"lazyload\\\"&&</a>\", \"标题\": \"title=\\\"&&\\\"\", \"图片\": \"data-original=\\\"&&\\\"\", \"副标题\": \"+text-right\\\">&&<\", \"链接\": \"href=\\\"&&\\\"\", \"导演\": \"导演：&&</p >\", \"主演\": \"主演：&&</p >\", \"简介\": \"\", \"线路二次截取\": \"tab-top play-tab&&</ul\", \"线路数组\": \"<li>&&</li>\", \"线路标题\": \"+>&&</a>\", \"播放二次截取\": \"\", \"播放数组\": \"<ul class=\\\"stui-play__list&&</ul\", \"播放列表\": \"<a&&/a>\", \"播放标题\": \">&&<[不包含:收藏]\", \"播放链接\": \"href=\\\"&&\\\"\", \"直接播放\": \"0\", \"播放请求头\": \"\", \"嗅探词\": \".mp4#.m3u8\", \"过滤词\": \"\", \"跳转播放链接\": \"var player_*url\\\":\\\"&&\\\"\", \"跳转解析\": \"\", \"搜索请求头\": \"手机\", \"搜索url\": \"https://douyin.wmdy34.fun/douyin/vodsearch/{wd}-------------{pg}.html\", \"搜索模式\": \"1\", \"搜索后缀\": \"\", \"搜索二次截取\": \"\", \"搜索数组\": \"lazyload\\\"&&</a>\", \"搜索标题\": \"title=\\\"&&\\\"\", \"搜索图片\": \"data-original=\\\"&&\\\"\", \"搜索副标题\": \"text-right\\\">&&<\", \"搜索链接\": \"href=\\\"&&\\\"\", \"剧情\": \"\"}"
-  },
-  {
-   "key": "csp_XBPQ_42",
-   "name": "溏心女优二",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "{\"分类url\": \"https://txcy-7oo1.txcy-pu.buzz/index.php/actordetail/{cateId}\", \"直接播放\": 1, \"数组\": \"item-box\\\">&&</a\", \"链接\": \"href=\\\"&&\\\"\", \"图片\": \"src=\\\"&&\\\"\", \"标题\": \"alt=\\\"&&\\\"\", \"分类\": \"斑斑$73#孟若羽$74#米亚$75#蜜苏$76#莫夕慈$77#莫潇潇$78#慕非非$79#穆雪$80#南芊允$81#倪哇哇$82#宁洋子$83#欧美玲$84#欧妮$85#潘雨曦$86#秦可欣$87#沈芯语$88#舒可芯$89#宋南伊$90#宋妮可$91#颂潮$92#苏畅$93#苏念瑾$94#苏清歌$95#苏小新$96#苏娅$97#苏语棠$98#孙缇娜$99#谭瑛瑛$100#檀雅$101#唐霏$102#唐雨婕$103#陶白白$104#陶子$105#娃诺$106#王茜$107#温芮欣$108#文冰冰$109#翁雨澄$110#娃娃$111#吴茜茜$112#吴芮瑜$113#夏晴子$114#夏瀅$115#夏禹熙$116#仙儿媛$117#项子宁$118#徐蕾$119#徐韻珊$120#许安妮$121#许书曼$122#许依然$123#宣萱$124#璇元$125#雪莉$126#雪千夏$127#寻小小$128#杨玉环$129#叶如梦$130#叶一涵$131#苡若$132#尹媚$133#袁采菱$134#袁子仪$135#玥可岚$136#张妮妮$137#张婉妍$138#张小九$139#张娅庭$140#张芸熙$141#赵佳美$142#赵一曼$143#赵颖儿$144#锺丽琪$145#锺宛冰$146#STACY$147#玖玖$148#乐奈子$149#黎娜$150#吴芳宜$151#夜夜$152#尤莉$153#羽芮$154\"}",
+   "api": "csp_MyAllAmns",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_43",
-   "name": "小姨子",
+   "key": "csp_HgdhAmns",
+   "name": "🔥┃短剧┃推荐",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "{\"链接\": \"href=\\\"&&\\\"[替换:detail>>play#.html>>/sid/1/nid/1.html]\", \"分类url\": \"https://thchp.top/index.php/vod/type/id/{cateId}/page/{catePg}.html;;z\", \"分类\": \"国产视频$1#日制服诱惑$6#中文字幕$2#网曝黑料$7#色国产主播$3#日本无码$8#激情动漫$4#伦理三级$5#国产传媒$13#抖阴视频$14#强奸伦理$15#欧美无码$9#韩国主播$16#少女萝莉$10#SM调教$11#网红头条$12\"}"
+   "api": "csp_HgdhAmns",
+   "ext": "Hgdh"
   },
   {
-   "key": "csp_XBPQ_44",
-   "name": "痴迷视频",
+   "key": "csp_XxxgAmns",
+   "name": "🔥┃经典┃推荐",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "{\"分类url\": \"https://www.chimi60.cc/index.php/vod/type/id/{cateId}/page/{catePg}.html;;z\", \"数组\": \"<ul&&</ul>\", \"标题\": \"title=\\\"&&\\\"\", \"图片\": \"img=\\\"&&\\\"\", \"副标题\": \"<p&&/p>\", \"链接\": \"href=\\\"&&\\\"\", \"分类数组\": \"<a&&/a>\", \"分类标题\": \">&&<\", \"分类ID\": \"/index.php/vod/type/id/&&.html\", \"简介\": \"description\\\" content=\\\"&&\\\"\"}",
+   "api": "csp_XxxgAmns",
+   "ext": "Xxxg",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_45",
-   "name": "领头羊",
+   "key": "csp_XfdhAmns",
+   "name": "🔥┃下饭┃推荐",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "{\"分类url\": \"https://t4vebhhjvwbig4vgkgghh3rv85.lingtouyang1.top/index.php/vod/type/id/{cateId}/page/{catePg}.html\"}"
-  },
-  {
-   "key": "csp_XBPQ_46",
-   "name": "快递🔞",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "{\"请求头\": \"User-Agent$MOBILE_UA\", \"编码\": \"UTF-8\", \"主页url\": \"https://www.xjjkdfw.sbs/\", \"数组\": \"thumbnail-group clearfix&&</li\", \"标题\": \">&&<\", \"图片\": \"original=\\\"&&\\\"\", \"链接\": \"href=\\\"&&\\\"[替换:voddetail>>vodplay#.html>>-1-1.html]\", \"分类url\": \"https://www.xjjkdfw.sbs/vodtype/{cateId}/page/{catePg}.html\", \"分类二次截取\": \"<div class=\\\"area\\\">&&</div\", \"分类数组\": \"<a&&/a>\", \"分类标题\": \">&&<\", \"分类ID\": \"/vodtype/&&.html\"}"
-  },
-  {
-   "key": "csp_XBPQ_47",
-   "name": "夜魅",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "{\"分类url\": \"https://ymyh9.cfd/frim/{cateId}/page/{catePg}.html\"}"
-  },
-  {
-   "key": "csp_XYQHiker_2",
-   "name": "🔞Bad.news(XYQHiker)",
-   "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/bad.json",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_XYQHiker_3",
-   "name": "🔞Bad.news搜索AV(XYQHiker)",
-   "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/bad搜索1.json",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_XYQHiker_4",
-   "name": "🔞52av论坛(XYQHiker)",
-   "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/52av2.json",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_XYQHiker_5",
-   "name": "🔞JAVDAYTV(XYQHiker)",
-   "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/javday.json",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_XYQHiker_6",
-   "name": "🔞18jtv(XYQHiker)",
-   "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/18jtv.json"
-  },
-  {
-   "key": "csp_XYQHiker_7",
-   "name": "🔞XNXX(XYQHiker)",
-   "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/xnxx.json",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_XYQHiker_8",
-   "name": "🔞Njavtv(XYQHiker)",
-   "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/njavtv.json",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_XYQHiker_9",
-   "name": "🔞Njavtv.com(XYQHiker)",
-   "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/爱妻艺.json",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_XYQHiker_10",
-   "name": "🔞MissAV.app",
-   "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/missav.app.json",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_XYQHiker_11",
-   "name": "🔞NOWAVTV",
-   "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/nowavtv.json",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_XBPQ_48",
-   "name": "🔞爱豆传媒",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "{\"主页url\": \"https://rourou.co/\", \"直接播放\": \"1\", \"嗅探词\": \"index.m3u8#.mp4#m3u8#.m3u8#/tos/#.flv#video/tos\", \"数组\": \"class=\\\"myui-vodlist__box\\\">&&</div>\", \"图片\": \"data-original=\\\"&&\\\"\", \"标题\": \"title=\\\"&&\\\"\", \"链接\": \"href=\\\"&&\\\"\", \"分类url\": \"https://rourou.co/index.php/vod/type/id/{cateId}/page/{carePg}.html\", \"分类\": \"麻豆视频$1#中文字幕$2#日本无码$3#日本有码$4#童颜巨乳$5#校园萝莉$6#女优明星$7#角色扮演$8#制服诱惑$9#强奸乱伦$31#AI换脸$32#黑料泄密$33#主播直播$34#国产精品$35#探花视频$36#女同性恋$37#SM调教$38#人妻熟女$40\"}",
+   "api": "csp_XfdhAmns",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_XYQHiker_12",
-   "name": "🔞91porn_asia",
+   "key": "csp_WoggAmns",
+   "name": "🌟┃玩偶┃4 K",
    "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/91porn_asia.json",
-   "quickSearch": 0
+   "api": "csp_WoggAmns",
+   "ext": "woWogg"
   },
   {
-   "key": "csp_XYQHiker_13",
-   "name": "🔞Jable④",
+   "key": "csp_WobgAmns",
+   "name": "🌟┃木偶┃4 K",
    "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/jable.json",
-   "quickSearch": 0
+   "api": "csp_WobgAmns",
+   "ext": "moWobg"
   },
   {
-   "key": "csp_XBPQ_49",
-   "name": "🔞JAVDAY",
+   "key": "csp_AppPtbAmns",
+   "name": "🍿┃橘汁┃4K",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "{\"主页url\": \"https://javday.tv/\", \"直接播放\": \"1\", \"数组\": \"lazy loaded\\\"&&</a>\", \"图片\": \"style=\\\"background-image: url(&&);\\\"\", \"标题\": \"class=\\\"title\\\"&&</span>\", \"副标题\": \"class=\\\"number\\\">&&</span>\", \"简介\": \"title\\\"&&</span>\", \"链接\": \"href=\\\"&&\\\"\", \"分类url\": \"https://javday.tv/category/{cateId}/page/{catePg}/\", \"分类\": \"新作上市$new-release#有碼$censored#國產AV$chinese-av#無碼流出$uncensored-leaked#糖心VLOG$txvlog#蘿莉社$luolisheus#HongKongDoll$hongkongdoll\"}",
+   "api": "csp_AppPtbAmns",
+   "ext": "Juzhi"
+  },
+  {
+   "key": "csp_AppMqAmns",
+   "name": "🍿┃梦栖┃4K",
+   "type": 3,
+   "api": "csp_AppMqAmns"
+  },
+  {
+   "key": "csp_AppV7Amns",
+   "name": "📦┃师兄┃APP",
+   "type": 3,
+   "api": "csp_AppV7Amns",
+   "ext": "AppV7Dsx"
+  },
+  {
+   "key": "csp_AppV7Amns_2",
+   "name": "📦┃浮舟┃APP",
+   "type": 3,
+   "api": "csp_AppV7Amns",
+   "ext": "AppV7Fz"
+  },
+  {
+   "key": "csp_AppV7Amns_3",
+   "name": "📦┃星野┃APP",
+   "type": 3,
+   "api": "csp_AppV7Amns",
+   "ext": "AppV7Xy"
+  },
+  {
+   "key": "csp_AppV7Amns_4",
+   "name": "📦┃织锦┃APP",
+   "type": 3,
+   "api": "csp_AppV7Amns",
+   "ext": "AppV7Zjdr"
+  },
+  {
+   "key": "csp_AppV7Amns_5",
+   "name": "📦┃玄珠┃APP",
+   "type": 3,
+   "api": "csp_AppV7Amns",
+   "ext": "AppV7Xyz"
+  },
+  {
+   "key": "csp_AppV7Amns_6",
+   "name": "📦┃衔梦┃APP",
+   "type": 3,
+   "api": "csp_AppV7Amns",
+   "ext": "AppV7Xnm"
+  },
+  {
+   "key": "csp_AppV7Amns_7",
+   "name": "📦┃鸣泉┃APP",
+   "type": 3,
+   "api": "csp_AppV7Amns",
+   "ext": "AppV7Mtq"
+  },
+  {
+   "key": "csp_AppV7Amns_8",
+   "name": "📦┃琳琅┃APP",
+   "type": 3,
+   "api": "csp_AppV7Amns",
+   "ext": "AppV7Llq"
+  },
+  {
+   "key": "csp_AppV7Amns_9",
+   "name": "📦┃衔石┃APP",
+   "type": 3,
+   "api": "csp_AppV7Amns",
+   "ext": "AppV7Xsz"
+  },
+  {
+   "key": "csp_AppV7Amns_10",
+   "name": "📦┃星海┃APP",
+   "type": 3,
+   "api": "csp_AppV7Amns",
+   "ext": "AppV7Xhr"
+  },
+  {
+   "key": "csp_PanHjAmns",
+   "name": "💎┃花卷┃4 K",
+   "type": 3,
+   "api": "csp_PanHjAmns",
+   "ext": "PanHj"
+  },
+  {
+   "key": "csp_WobgAmns_2",
+   "name": "💎┃多多┃4 K",
+   "type": 3,
+   "api": "csp_WobgAmns",
+   "ext": "ddWobg"
+  },
+  {
+   "key": "csp_WobgAmns_3",
+   "name": "💎┃虎斑┃4 K",
+   "type": 3,
+   "api": "csp_WobgAmns",
+   "ext": "hbWobg"
+  },
+  {
+   "key": "csp_WobgAmns_4",
+   "name": "💎┃蜡笔┃4 K",
+   "type": 3,
+   "api": "csp_WobgAmns",
+   "ext": "lbWobg"
+  },
+  {
+   "key": "csp_WobgAmns_5",
+   "name": "💎️┃闪电┃4 K",
+   "type": 3,
+   "api": "csp_WobgAmns",
+   "ext": "sdWobg"
+  },
+  {
+   "key": "csp_SeedHubAmns",
+   "name": "💎┃Sed┃4 K",
+   "type": 3,
+   "api": "csp_SeedHubAmns",
+   "ext": "SeedHub"
+  },
+  {
+   "key": "csp_GyingAmns",
+   "name": "💎┃观影┃4 K",
+   "type": 3,
+   "api": "csp_GyingAmns"
+  },
+  {
+   "key": "csp_QiweiAmns",
+   "name": "💎┃七味┃4 K",
+   "type": 3,
+   "api": "csp_QiweiAmns",
+   "ext": "Qiwei"
+  },
+  {
+   "key": "csp_ZhinanAmns",
+   "name": "💎┃原盘┃4 K",
+   "type": 3,
+   "api": "csp_ZhinanAmns",
+   "ext": "Zhinan"
+  },
+  {
+   "key": "csp_SheQuydAmns",
+   "name": "💎┃逸动┃4 K",
+   "type": 3,
+   "api": "csp_SheQuydAmns"
+  },
+  {
+   "key": "csp_SheQu123Amns",
+   "name": "💎┃123┃4 K",
+   "type": 3,
+   "api": "csp_SheQu123Amns"
+  },
+  {
+   "key": "csp_SheQuwonAmns",
+   "name": "💎┃蜗牛┃4 K",
+   "type": 3,
+   "api": "csp_SheQuwonAmns"
+  },
+  {
+   "key": "csp_HxqAmns",
+   "name": "🚀┃韩剧┃秒播",
+   "type": 3,
+   "api": "csp_HxqAmns"
+  },
+  {
+   "key": "csp_GuaziAmns",
+   "name": "🚀┃瓜子┃秒播",
+   "type": 3,
+   "api": "csp_GuaziAmns",
+   "ext": "Guazi"
+  },
+  {
+   "key": "csp_JinPaiAmns",
+   "name": "🚀┃金牌┃秒播",
+   "type": 3,
+   "api": "csp_JinPaiAmns"
+  },
+  {
+   "key": "csp_NewGrV2Amns",
+   "name": "🚀┃冬天┃秒播",
+   "type": 3,
+   "api": "csp_NewGrV2Amns",
+   "ext": "NewGrV2"
+  },
+  {
+   "key": "csp_DMlmmAmns",
+   "name": "🐱┃嗷嗚┃动漫",
+   "type": 3,
+   "api": "csp_DMlmmAmns"
+  },
+  {
+   "key": "csp_DMxifanAmns",
+   "name": "🐱┃新帆┃动漫",
+   "type": 3,
+   "api": "csp_DMxifanAmns"
+  },
+  {
+   "key": "csp_DMoxAmns",
+   "name": "🐱┃牛来┃动漫",
+   "type": 3,
+   "api": "csp_DMoxAmns"
+  },
+  {
+   "key": "csp_DMbusAmns",
+   "name": "🐱┃贝斯┃动漫",
+   "type": 3,
+   "api": "csp_DMbusAmns"
+  },
+  {
+   "key": "csp_DMxiguaAmns",
+   "name": "🐱┃冬瓜┃动漫",
+   "type": 3,
+   "api": "csp_DMxiguaAmns"
+  },
+  {
+   "key": "csp_DMmoduAmns",
+   "name": "🐱┃魔都┃动漫",
+   "type": 3,
+   "api": "csp_DMmoduAmns"
+  },
+  {
+   "key": "csp_CzzyAmns",
+   "name": "🛸┃厂长┃蓝光",
+   "type": 3,
+   "api": "csp_CzzyAmns",
+   "ext": "Czzy"
+  },
+  {
+   "key": "csp_LibvioAmns",
+   "name": "🛸┃LBV┃蓝光",
+   "type": 3,
+   "api": "csp_LibvioAmns",
+   "ext": "Libvio"
+  },
+  {
+   "key": "csp_HgggAmns",
+   "name": "📽️┃嗷嗚┃短剧",
+   "type": 3,
+   "api": "csp_HgggAmns",
+   "ext": "DjHggg",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_50",
-   "name": "911爆料网",
+   "key": "csp_XfdjAmns",
+   "name": "📽️┃欢喜┃短剧",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "{\"作者\": \"✨集✨\", \"发布地址\": \"https://hljdh.co/,https://bean.hbmkuelb.com/homeway.html\", \"站名\": \"911爆料网\", \"编码\": \"UTF-8\", \"请求头\": \"User-Agent$MOBILE_UA\", \"主页url\": \"https://argue.hbmkuelb.com\", \"首页\": \"200\", \"起始页\": \"1\", \"分类url\": \"/category/{cateId}/{catePg}/;;mrcRA\", \"分类\": \"最新爆料$jrgb#精选大瓜$rmgb#猎奇吃瓜$blqw#TOP5大瓜$rlph#社会热点$ssdbl#海角社区$hjsq#每日大赛$mrds#校园吃瓜$xyss#明星吃瓜$mxhl#网红爆料$whbl#反差爆料$bgzq#网黄福利$fljq#午夜剧场$crfys#探花经典$thjx#禁漫天堂$dmhv#吃瓜精选$slec#重口调教$zksr#精选连载$crlz\", \"数组\": \"dateModified&&</a\", \"图片\": \"https://v2.api-m.com/api/meinvpic?return=302\", \"标题\": \"headline\\\">&&<\", \"副标题\": \"datePublished*>&&<\", \"链接\": \"href=\\\"&&\\\"\", \"简介\": \"og:description\\\" content=\\\"&&\\\"\", \"线路二次截取\": \"\", \"线路数组\": \"data-config='&&</div\", \"线路标题\": \"爆料\", \"播放数组\": \"data-config='&&</div\", \"播放列表\": \"{&&}}\", \"播放标题\": \"\\\"&&\\\"\", \"播放链接\": \"url\\\":\\\"&&\\\"\", \"搜索url\": \"/search/{wd}/{pg}/\", \"搜索模式\": \"1\"}",
+   "api": "csp_XfdjAmns"
+  },
+  {
+   "key": "csp_HHkkAmns",
+   "name": "📽️┃豪堪┃短剧",
+   "type": 3,
+   "api": "csp_HHkkAmns",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_51",
-   "name": "幸福加油站",
+   "key": "csp_HemaAmns",
+   "name": "📽️┃盒马┃短剧",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "{\"发布地址\": \"557888.XYZ\", \"请求头\": \"User-Agent$MOBILE_UA\", \"主页url\": \"https://887808.xyz\", \"数组\": \"thumb\\\"&&</span>\", \"图片\": \"data-src=\\\"&&\\\"\", \"标题\": \"title=\\\"&&\\\"\", \"简介\": \"display: none;\\\">&&<\", \"链接\": \"href=\\\"&&\\\"\", \"影片年代\": \"年份：&&</a\", \"影片地区\": \"地区：&&</a\", \"影片类型\": \"分类：</span>&&</span\", \"状态\": \"更新：&&</p\", \"导演\": \"导演：&&</p\", \"主演\": \"主演：&&</p\", \"搜索模式\": \"1\", \"搜索url\": \"https://887808.xyz/page/{pg}/?s={wd}\", \"分类url\": \"https://887808.xyz/{cateId}/page/{catePg}/;;z\", \"分类\": \"91大神$91%e5%a4%a7%e7%a5%9e#FC2无码$fc2%e6%97%a0%e7%a0%81#国产传媒$%e5%9b%bd%e4%ba%a7%e4%bc%a0%e5%aa%92#国产自拍$%e5%9b%bd%e4%ba%a7%e8%87%aa%e6%8b%8d#成人动漫$chengrendongman#探花約炮$%e6%8e%a2%e8%8a%b1#无码中字$wumazhongzi#日本有码$ribenyouma#有码中字$youmazhongzi#有码二区$%e6%9c%89%e7%a0%81%e4%ba%8c%e5%8c%ba#欧美中字$%e6%ac%a7%e7%be%8e%e4%b8%ad%e5%ad%97#网曝吃瓜$%e7%bd%91%e6%9b%9d%e5%90%83%e7%93%9c#美女裸聊$%e7%be%8e%e5%a5%b3%e8%a3%b8%e8%81%8a#萝莉少女$%e8%90%9d%e8%8e%89%e5%b0%91%e5%a5%b3\"}"
+   "api": "csp_HemaAmns"
   },
   {
-   "key": "csp_XBPQ_52",
-   "name": "🔞影片库🪜",
+   "key": "csp_BddjAmns",
+   "name": "📽️┃拜拜┃短剧",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "{\"站名\": \"影片库lugiao.top\", \"主页url\": \"https://you.lugiao12.top/\", \"分类\": \"国产片商$42#麻豆传媒$43#兔子先生$44#蜜桃传媒$45#精东影业$46#天美传媒$47#星空无限$48#果冻传媒$49#葫芦影业$50#杏吧传媒$51#扣扣传媒$53#SA国际传媒$54#起点传媒$55#中文字幕$56#精品素人$57#高清无码$58#日本有码$59#怀旧AV$60#VR专区$61#AV解说$62#SWAG$63#国产精品$64#网曝门事件$77#国产探花$65#JVID$66#绿帽淫妻$67#国产乱伦$68#美女主播$69#明星淫梦$70#香港三级$71#性世界$73#欧美专区$83#TS人妖$84#日本乱伦$86#精品动漫$74\", \"分类url\": \"https://you.lugiao12.top/27wt/index.php/vod/show/by/{by}/id/{cateId}/page/{catePg}.html\"}",
+   "api": "csp_BddjAmns"
+  },
+  {
+   "key": "csp_WgdjAmns",
+   "name": "📽️┃围观┃短剧",
+   "type": 3,
+   "api": "csp_WgdjAmns"
+  },
+  {
+   "key": "csp_QmdjAmns",
+   "name": "📽️┃喵喵┃短剧",
+   "type": 3,
+   "api": "csp_QmdjAmns"
+  },
+  {
+   "key": "csp_XydjAmns",
+   "name": "📽️┃星星┃短剧",
+   "type": 3,
+   "api": "csp_XydjAmns"
+  },
+  {
+   "key": "csp_AppPtbAmns_2",
+   "name": "🔆┃雪梨┃快速",
+   "type": 3,
+   "api": "csp_AppPtbAmns",
+   "ext": "Xpguo"
+  },
+  {
+   "key": "csp_RbysAmns",
+   "name": "🔆┃热播┃快速",
+   "type": 3,
+   "api": "csp_RbysAmns",
+   "ext": "Rbys"
+  },
+  {
+   "key": "csp_DubkAmns",
+   "name": "🔆┃杜北┃快速",
+   "type": 3,
+   "api": "csp_DubkAmns",
+   "ext": "Dubk"
+  },
+  {
+   "key": "csp_JPianAmns",
+   "name": "🔆┃荐片┃快速",
+   "type": 3,
+   "api": "csp_JPianAmns",
+   "ext": "JPian"
+  },
+  {
+   "key": "csp_AiBotAmns",
+   "name": "🔆┃爱看┃采集",
+   "type": 3,
+   "api": "csp_AiBotAmns"
+  },
+  {
+   "key": "csp_AiGuaAmns",
+   "name": "🌍┃爱瓜┃墙外",
+   "type": 3,
+   "api": "csp_AiGuaAmns"
+  },
+  {
+   "key": "csp_YspAmns",
+   "name": "🌍┃U视┃墙外",
+   "type": 3,
+   "api": "csp_YspAmns"
+  },
+  {
+   "key": "csp_OlyyAmns",
+   "name": "🌍┃欧乐┃墙外",
+   "type": 3,
+   "api": "csp_OlyyAmns"
+  },
+  {
+   "key": "csp_AiyfAmns",
+   "name": "🌍┃壹帆┃墙外",
+   "type": 3,
+   "api": "csp_AiyfAmns"
+  },
+  {
+   "key": "csp_BiliveAmns",
+   "name": "📡┃哔哩┃Live",
+   "type": 3,
+   "api": "csp_BiliveAmns"
+  },
+  {
+   "key": "csp_HuyaLiveAmns",
+   "name": "📡┃虎牙┃Live",
+   "type": 3,
+   "api": "csp_HuyaLiveAmns"
+  },
+  {
+   "key": "csp_GuaziLiveAmns",
+   "name": "🏆┃瓜子┃体育",
+   "type": 3,
+   "api": "csp_GuaziLiveAmns",
+   "ext": "GuaziLive",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_53",
-   "name": "黑炮视频",
+   "key": "csp_FeiqLiveAmns",
+   "name": "🏆┃飞球┃体育",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "{\"分类url\": \"https://heifengjingline.live/index.php/vod/type/id/{cateId}/page/{catePg}.html\"}"
+   "api": "csp_FeiqLiveAmns"
   },
   {
-   "key": "csp_XBPQ_54",
-   "name": "爱 AV",
+   "key": "csp_BbkqLiveAmns",
+   "name": "🏆┃叭叭┃体育",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "{\"请求头\": \"User-Agent@Mozilla/5.0 (Linux；； Android 12；； PEHM00 Build/SKQ1.210216.001；； wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/127.0.6533.103 Mobile Safari/537.36&&Cookie@c6s_RobotVerify=1；； gg_iscookie=1；； _ga=GA1.1.1482105610.1729155635；； c6s_uv=21e3094d1ded55b9be44364d1d0ac6ec；； gg_show_number3644=3\", \"编码\": \"UTF-8\", \"主页url\": \"https://xn--ieu270c.mnrj0z53.xyz\", \"数组\": \"默认--<div class=\\\"gal\\\">&&</a||搜索--<div class=\\\"gal\\\">&&</a\", \"图片\": \"original=\\\"&&\\\"\", \"标题\": \"title=\\\"&&\\\"\", \"副标题\": \"</i>&&<\", \"简介\": \"description\\\" content=\\\"&&\\\"\", \"链接\": \"href=\\\"&&\\\"\", \"跳转播放链接\": \"\\\"url\\\": \\\"&&\\\"\", \"搜索模式\": \"1\", \"搜索url\": \"/index.php?m=vod-search-wd-{wd}-pg-{pg}.htm\", \"分类url\": \"/index.php?m=vod-type-id-{cateId}-pg-{catePg}.htm;;z\", \"分类\": \"国产视频$495#国产传媒$496#中文字幕$497#日本有码$498#日本无码$499#强奸乱伦$500#制服诱惑$501#激情欧美$502#成人动漫$503#抖阴视频$504#人妖伪娘$505#萝莉少女$1116#SM调教$1117#三级片$1118\"}"
+   "api": "csp_BbkqLiveAmns",
+   "ext": "BbkqLive"
   },
   {
-   "key": "csp_XBPQ_55",
-   "name": "㊙️PornLuLu",
+   "key": "csp_KafLiveAmns",
+   "name": "🏆┃咖啡┃体育",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/PornLuLu.json"
-  },
-  {
-   "key": "csp_XBPQ_56",
-   "name": "㊙️┃941c",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/941c.json"
-  },
-  {
-   "key": "csp_XBPQ_57",
-   "name": "㊙️18j",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/18j.json"
-  },
-  {
-   "key": "csp_XBPQ_58",
-   "name": "㊙️83视频",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/83视频.json"
-  },
-  {
-   "key": "csp_XBPQ_59",
-   "name": "㊙️免费影院",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/免费影院.json"
-  },
-  {
-   "key": "csp_XBPQ_60",
-   "name": "㊙️魔法少女",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/魔法少女.json"
-  },
-  {
-   "key": "csp_XBPQ_61",
-   "name": "㊙️奶妃",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/奶妃.json"
-  },
-  {
-   "key": "csp_XBPQ_62",
-   "name": "㊙️七色谷",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/七色谷.json"
-  },
-  {
-   "key": "csp_XBPQ_63",
-   "name": "㊙️桃花",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/桃花.json"
-  },
-  {
-   "key": "csp_XBPQ_64",
-   "name": "㊙️淘精岁月",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/淘精岁月.json"
-  },
-  {
-   "key": "csp_XBPQ_65",
-   "name": "㊙️醉奶吧",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/醉奶吧_2.json"
-  },
-  {
-   "key": "csp_XBPQ_66",
-   "name": "㊙️超级精品",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/超级精品.json"
-  },
-  {
-   "key": "csp_XBPQ_67",
-   "name": "㊙️公子别走",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/公子别走.json"
-  },
-  {
-   "key": "csp_XBPQ_68",
-   "name": "㊙️金陵撸铁汉",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/金陵撸铁汉.json"
-  },
-  {
-   "key": "csp_XBPQ_69",
-   "name": "㊙️路漫漫",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/路漫漫动漫.json"
-  },
-  {
-   "key": "csp_XBPQ_70",
-   "name": "㊙️麦田",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/麦田.json"
-  },
-  {
-   "key": "csp_XBPQ_71",
-   "name": "㊙️咪咪女孩",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/咪咪女孩.json"
-  },
-  {
-   "key": "csp_XBPQ_72",
-   "name": "㊙️PandaAV",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/PandaAV.json"
-  },
-  {
-   "key": "csp_XBPQ_73",
-   "name": "㊙️91速播",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/91速播.json"
-  },
-  {
-   "key": "csp_XBPQ_74",
-   "name": "㊙️69超级影院",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/69超级影院.json"
-  },
-  {
-   "key": "csp_XBPQ_75",
-   "name": "🈲🔞淫岛专场",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "{\"请求头\": \"User-Agent$MOBILE_UA\", \"编码\": \"UTF-8\", \"主页url\": \"https://epy.sxbd2.yachts/cn/home/web/\", \"数组\": \"默认--cat\\\"&&thumb||首页--最新发布&&thumb\", \"标题\": \"默认--title=\\\"&&\\\"||首页--title=\\\"&&\\\"\", \"图片\": \"默认--data-original=\\\"&&\\\"||首页--data-src=\\\"&&\\\"\", \"链接\": \"默认--href=\\\"&&\\\"||首页--href=\\\"&&\\\"\", \"简介\": \"description\\\" content=\\\"&&\\\"\", \"搜索模式\": \"1\", \"搜索url\": \"https://epy.sxbd2.yachts/s/{wd}/page/{pg}.html\", \"搜索数组\": \"image-container&&</header>\", \"搜索标题\": \"title=\\\"&&\\\"\", \"搜索图片\": \"data-src=\\\"&&\\\"\", \"搜索链接\": \"href=\\\"&&\\\"\", \"分类url\": \"https://epy.sxbd2.yachts/vodtype/{cateId}-{catePg}.html;;z\", \"分类二次截取\": \"hulian\\\">&&</div>\", \"分类数组\": \"<a&&/a>\", \"分类标题\": \">&&<\", \"分类ID\": \"/vodtype/&&.html\"}"
-  },
-  {
-   "key": "csp_XBPQ_76",
-   "name": "㊙️404xsvc",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/404xav.json"
-  },
-  {
-   "key": "csp_XBPQ_77",
-   "name": "㊙️Aress",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/Aress.json"
-  },
-  {
-   "key": "csp_XBPQ_78",
-   "name": "㊙️淫妻录",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/淫妻录.json"
-  },
-  {
-   "key": "csp_XBPQ_79",
-   "name": "㊙️Aries",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/Aries.json"
-  },
-  {
-   "key": "csp_XBPQ_80",
-   "name": "魔法少女",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "{\"作者\": \"魔法少女\", \"站名\": \"\", \"请求头\": \"User-Agent$MOBILE_UA\", \"编码\": \"UTF-8\", \"分类url\": \"https://618970.xyz/index.php/vod/type/id/{cateId}/page/{catePg}.html\", \"分类\": \"香蕉精品$13#动漫中字$53#日本无码$52#中文字幕$33#国产自拍$32\", \"数组\": \"vodbox\\\"&&</a>\", \"标题\": \"多吃枸杞啊\", \"图片\": \"data-original=\\\"&&\\\"\", \"链接\": \"?v=&&\\\\&\", \"嗅探词\": \".m3u8\", \"直接播放\": 1, \"搜索url\": \"https://618970.xyz/index.php/vod/type/id/2/wd/{wd}/page/{pg}.html\"}"
-  },
-  {
-   "key": "csp_XBPQ_81",
-   "name": "魔法少女1",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "{\"作者\": \"魔法少女\", \"站名\": \"\", \"请求头\": \"User-Agent$MOBILE_UA\", \"编码\": \"UTF-8\", \"分类url\": \"https://6181006.xyz/index.php/vod/type/id/{cateId}/page/{catePg}.html\", \"分类\": \"FC2$9#中文$7#无码$8#国产$6#国S-CUTE$11#PREST$12#GANA$26#一本道$10#国播$61#LUXU$27#HeyZo$28#人妻斩$60#韩播$62\", \"数组\": \"vodbox\\\"&&</a>\", \"标题\": \"多吃枸杞啊\", \"副标题\": \"🍵\", \"图片\": \"data-original=\\\"&&\\\"\", \"播放链接\": \"https://6181006.xyz/html/abou.html?url=&&\", \"直接播放\": 1, \"搜索url\": \"https://6181006.xyz/index.php/vod/type/id/{cateId}/page/{catePg}.html\"}"
-  },
-  {
-   "key": "csp_XBPQ_82",
-   "name": "魔法少女2",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "{\"作者\": \"魔法少女\", \"站名\": \"\", \"请求头\": \"User-Agent$MOBILE_UA\", \"编码\": \"UTF-8\", \"分类url\": \"https://6180130.xyz/index.php/vod/type/id/{cateId}/page/{catePg}.html\", \"分类\": \"国产AV$37#探花AV$43#黑料吃瓜$24#网黄UP主$40#绿帽淫妻$49#国产传媒$44#福利姬$41#字幕$39#水果π$45#主播直播$42#欧美$38#FC2$66#性爱教学$46#三级$48#动漫$47\", \"数组\": \"thumbnail\\\"&&<li\", \"标题\": \"多吃枸杞啊\", \"副标题\": \"🍵\", \"图片\": \"data-original=\\\"&&\\\"\", \"链接\": \"?v=&&\\\\&\", \"嗅探词\": \".m3u8\", \"直接播放\": 1, \"搜索url\": \"https://6180130.xyz/index.php/vod/type/id/{cateId}/page/{catePg}.html\"}"
-  },
-  {
-   "key": "csp_XBPQ_83",
-   "name": "花都影视🔞",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "{\"请求头\": \"User-Agent$MOBILE_UA\", \"编码\": \"UTF-8\", \"分类url\": \"https://cn.huaduys.org/;;!\", \"简介\": \"🍁凯少爷🍁水印广告勿信，谨防诈骗🍁\"}",
+   "api": "csp_KafLiveAmns",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_84",
-   "name": "㊙️色岛",
+   "key": "csp_BiliYsAmns",
+   "name": "🎉┃影视┃哔哩",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/色岛.json"
+   "api": "csp_BiliYsAmns"
   },
   {
-   "key": "csp_XBPQ_85",
-   "name": "游击队",
+   "key": "csp_BiliAmns",
+   "name": "🎉┃合集┃哔哩",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "{\"分类url\": \"https://bledwh.qsyjd8.yachts/cn/home/web/index.php/vod/type/{area}/id/{cateId}/page/{catePg}/{year}.html\", \"分类\": \"最近更新$19#亚洲情色$20#制服师生$21#卡通动漫$22#三级伦理$23#强奸乱伦$24#偷拍自拍$25#中文字幕$26#欧美性爱$27#人妻熟女$28#无码专区$29#\"}",
+   "api": "csp_BiliAmns",
+   "ext": "{\"home\": \"1\", \"json\": \"https://file.icve.com.cn/file_doc/299/797/4AFC77E563EDEDB37F18BA6458610E16.aowu\", \"cookie\": \"\"}"
+  },
+  {
+   "key": "csp_BiliAmns_2",
+   "name": "🎉┃歌曲┃哔哩",
+   "type": 3,
+   "api": "csp_BiliAmns",
+   "ext": "{\"json\": \"https://cdn.waimaimingtang.com/file/images/bwc/20260527100843-9aefe070b5.aowu\", \"cookie\": \"\"}",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_86",
-   "name": "㊙️四虎新网",
+   "key": "csp_BiliAmns_3",
+   "name": "🎉┃戏曲┃哔哩",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/四虎新网.json"
-  },
-  {
-   "key": "csp_XBPQ_87",
-   "name": "㊙️┃农夫┃少妇",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/农夫与少妇.json"
-  },
-  {
-   "key": "csp_XBPQ_88",
-   "name": "㊙️线上看女优",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/线上看女优.json"
-  },
-  {
-   "key": "csp_XBPQ_89",
-   "name": "㊙️AV帝国",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/AV帝国.json"
-  },
-  {
-   "key": "csp_XBPQ_90",
-   "name": "午夜y院",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "{\"请求头\": \"User-Agent$MOBILE_UA\", \"主页url\": \"https://www.btgfu1.sbs/?link=www.diyi02.icu\", \"数组\": \"item&&</a>\", \"标题\": \"title=\\\"&&\\\"\", \"图片\": \"data-original=\\\"&&\\\"\", \"副标题\": \"icoplay\\\">&&</\", \"链接\": \"href=\\\"&&\\\"[替换:detail>>play#.html>>/sid/1/nid/1.html]\", \"简介\": \"description\\\"content=\\\"&&\\\"\", \"分类url\": \"https://www.btgfu1.sbs/index.php/vod/type/id/{cateId}/page/{catePg}.html;;z\", \"分类数组\": \"<a&&/a>\", \"分类标题\": \">&&<[不包含:独家推荐#精品资源#特色专区]\", \"分类ID\": \"index.php/vod/type/id/&&.html\"}"
-  },
-  {
-   "key": "csp_XBPQ_91",
-   "name": "㊙️|Free",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/Free.json"
-  },
-  {
-   "key": "csp_XBPQ_92",
-   "name": "㊙️jav",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/jav.json"
-  },
-  {
-   "key": "csp_XBPQ_93",
-   "name": "JAVSB",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/JAVSB.json"
-  },
-  {
-   "key": "csp_XBPQ_94",
-   "name": "比卡",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/比卡.json"
-  },
-  {
-   "key": "csp_XBPQ_95",
-   "name": "一根逼毛",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/一根逼毛.json"
-  },
-  {
-   "key": "csp_XBPQ_96",
-   "name": "NOWAV",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/NOWAV.json"
-  },
-  {
-   "key": "csp_XBPQ_97",
-   "name": "肉视频",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/肉视频.json"
-  },
-  {
-   "key": "csp_XBPQ_98",
-   "name": "insta直播",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/insta直播.json"
-  },
-  {
-   "key": "csp_XBPQ_99",
-   "name": "KISSAV",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/KISSAV.json"
-  },
-  {
-   "key": "csp_XBPQ_100",
-   "name": "222cou",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "{\"主页url\": \"http://224cuo.com/\", \"直接播放\": \"1\", \"嗅探词\": \"index.m3u8#.mp4#m3u8#.m3u8#/tos/#.flv#video/tos\", \"跳转播放链接\": \"var playUrl=\\\"&&\\\"\", \"图片\": \"data-original=\\\"&&\\\"\", \"标题\": \"title=\\\"&&\\\"\", \"链接\": \"href=\\\"&&\\\"\", \"分类url\": \"http://224cuo.com/{cateId}/list_{catePg}.html;;RC\", \"分类\": \"亚洲AV$yazhouav#自拍偷拍$zipaitoupai#欧美AV$oumeiav#3D动画$3ddonghua#熟女人妻$shunvrenqi#丝袜制服$siwazhifu#主播直播$zhubozhibo#SM另类$smlinglei#亚洲性爱$yazhouxingai#偷拍自拍$toupaizipai#成人卡通$chengrenkatong#欧美性爱$oumeixingai#制服丝袜$zhifusiwa#经典三级$sanjijingdian#乱伦熟女$luanlunshunv#另类变态$lingleibiantai\"}",
+   "api": "csp_BiliAmns",
+   "ext": "{\"json\": \"https://cdn.waimaimingtang.com/file/images/bwc/20260527100913-7601517540.aowu\", \"cookie\": \"\"}",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_101",
-   "name": "榨汁姐",
+   "key": "csp_BiliAmns_4",
+   "name": "📚┃少儿┃教育",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "{\"主页url\": \"https://u1v2w3x4.zhazhijie66.buzz/\", \"数组\": \"/voddetail/&&</div></div>\", \"标题\": \"<a*>&&</a>\", \"副标题\": \"色色才是第一生产力\", \"链接\": \"/vodplay/+&&\\\"+-1-1.html\", \"直接播放\": \"1\", \"简介\": \"description\\\" content=\\\"&&\\\"\", \"分类url\": \"https://u1v2w3x4.zhazhijie66.buzz/vodtype/{cateId}/page/{catePg}.html\", \"分类\": \"麻豆视频$21#精东影业$27#天美传媒$23#糖心Vlog$37#性视界$39#杏吧原创$31#强奸乱伦$46#国产传媒$42#日本有码$43#明星换脸$50#国产主播$48#激情动漫$49#极品媚黑$58#网红头条$60#韩国主播$62#黑料吃瓜$171#禁漫天堂$173#乱伦专区$175\", \"搜索url\": \"https://u1v2w3x4.zhazhijie66.buzz/vodsearch/-------------.html?wd={wd}\"}"
-  },
-  {
-   "key": "csp_XBPQ_102",
-   "name": "花都影视",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "{\"站名\": \"花都影视\", \"主页url\": \"https://rb.huaduys.org\", \"数组\": \"w-thumb img-shadow&&/a>\", \"图片\": \"data-original=\\\"&&\\\"\", \"标题\": \"title=\\\"&&\\\"\", \"副标题\": \"💞\", \"链接\": \"href=\\\"&&\\\"[替换:voddetail>>vodplay#.html>>-1-1.html]\", \"跳转播放链接\": \"var playUrl = '&&'\", \"直接播放\": \"1\", \"嗅探词\": \"index.m3u8\", \"分类\": \"有码$1#中字有码$6#骑兵有码$7#无码$2#中字无码$8#步兵无码$9#国产$3#糖心$13#国产传媒$11#国产精品$10#欧美$4#动漫$5#中字动漫$14#3D动漫$15\", \"分类url\": \"/vodshow/{cateId}-----{letter}---{catePg}---.html\"}"
-  },
-  {
-   "key": "csp_XBPQ_103",
-   "name": "小黄书",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "{\"请求头\": \"User-Agent$MOBILE_UA\", \"过滤词\": \"https://upload.xchina.io\", \"主页url\": \"https://xchina.fit/categories.html\", \"数组\": \"item video\\\">&&</a\", \"图片\": \"background-image:url('&&')\", \"标题\": \"title=\\\"&&\\\"\", \"简介\": \"twitter:title\\\" content=\\\"&&\\\"\", \"链接\": \"href=\\\"&&\\\"\", \"搜索模式\": \"1\", \"搜索url\": \"https://xchina.fit/videos/series-id/{pg}.html?wd={wd}\", \"分类数组\": \"<a&&</a\", \"分类标题\": \"title\\\">&&<\", \"分类ID\": \"/videos/series-&&.html\", \"分类url\": \"https://xchina.fit/videos/series-{cateId}/{catePg}.html;;z\"}"
-  },
-  {
-   "key": "csp_XBPQ_104",
-   "name": "🍁辣味视频🍁",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "{\"分类url\": \"https://xsese.com/;;!\", \"简介\": \"description\\\" content=\\\"&&\\\"\"}",
+   "api": "csp_BiliAmns",
+   "ext": "{\"json\": \"https://nos.netease.com/youdata-netease/public-utilUpload-7y79ukN4TsLcdydmg5TFRj.gz\", \"cookie\": \"\"}",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_105",
-   "name": "野鸡🐔TV",
+   "key": "csp_BiliAmns_5",
+   "name": "📚┃小学┃教育",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "{\"请求头\": \"User-Agent$MOBILE_UA\", \"主页url\": \"https://wap.yejiav2.cc/yj/\", \"数组\": \"vod-img&&/div></div>\", \"标题\": \"🐔+vod-txt*\\\">&&</a\", \"图片\": \"data-original=\\\"&&\\\"\", \"副标题\": \"<p&&/p>\", \"链接\": \"href=\\\"&&\\\"\", \"简介\": \"description\\\" content=\\\"&&\\\"\", \"分类url\": \"https://4g.yejiav16.cc/yj/index.php/vod/type/id/{cateId}/page/{catePg}.html\", \"线路标题\": \"你就是个老色痞\", \"播放数组\": \"<div class=\\\"group-box\\\"&&</div>\", \"播放列表\": \"<a&&/a>\", \"播放标题\": \">&&</\", \"播放链接\": \"href=\\\"&&\\\"\", \"分类\": \"奥斯卡资源$119#野鸡资源$86#仓库资源$206#155资源$244#小鸡资源$225#国产精品$87#国产乱伦$90#日本无码$228#日本有码$109\", \"类型\": \"国产视频$120#中文字幕$121#国产传媒$122#日本有码$123#日本无码$124#欧美无码$125#强干乱伦$126#制服诱惑$127#国产主播$128#激情动漫$129#明星换脸$130#抖阴视频$131#女优明星$132#网曝黑料$133#伦理三级$134#SM调教$135#极品魅黑$136#网红头条$137#韩国主播$138||兔子先生$96#杏吧传媒$95#麻豆传媒$94#香港三级$93#明星淫梦$92#美女主播$91#国产乱伦$90#国产探花$89#绿帽淫妻$88#国产精品$87#天美传媒$97#SA国际传媒$98#其他片商$99#中文字幕$100#性世界$101#扣扣传媒$102#果冻传媒$103#星空无线$104#精东影业$105#葫芦影业$106#蜜桃传媒$107#起点传媒$108#日本有码$109#高清无码$110#精品素人$111#精品动漫$112#欧美专区$113#怀旧av$114#SWAG$115#特色专区$116#网曝门事件$117#日本乱伦$118||日本有码$207#无码中文字幕$208#有码中文字幕$209#日本无码$210#国产视频$211#欧美高清$212#动漫剧情$213||AV解说$266#国产自拍$254#熟女人妻$255#萝莉少女$256#百合剧情$257#美乳巨乳$258#强歼乱伦$259#抖音视频$260#韩国主播$261#网红头条$262#网曝黑料$263#欧美无码$264#女优明星$265#欧美系列$252#卡通动漫$251#中文字幕$250#AI换脸$249#三级伦理$248#制服诱惑$247#麻豆传媒$246#无码专区$245#美女主播$253||男男$226#女女$227#日本无码$228#中文有码$229#黑人无码$230#欧美无码$231#海外主播$232#国产视频$233#明星换脸$234#萝莉少女$235#网红主播$236#探花系列$237#传媒拍摄$238#伦理三级$239#网曝黑料$240#激情动漫$241#VR视角$242#解说类$243||空||空||空||空\"}"
-  },
-  {
-   "key": "csp_XBPQ_106",
-   "name": "🔞SOAV",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "{\"主页url\": \"https://www.wantav.co/\", \"搜索url\": \"https://wantav.com/search/index/keyword/{wd}\", \"数组\": \"data-video-uid=&&</div>\", \"图片\": \"data-src=\\\"&&\\\"\", \"标题\": \"alt=\\\"&&\\\"\", \"副标题\": \"</i>&&</span>\", \"链接\": \"href=\\\"&&\\\"\", \"分类url\": \"https://777080.xyz/category/{cateId}/page/{catePg}/;;z\", \"分类\": \"國產精選$國產精選#探花約炮$探花约炮\"}",
+   "api": "csp_BiliAmns",
+   "ext": "{\"json\": \"https://nos.netease.com/youdata-netease/public-utilUpload-4VMpA5z1erwuRYyDVSkc9T.gz\", \"cookie\": \"\"}",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_XYQHiker_14",
-   "name": "🔞JAV6K",
+   "key": "csp_BiliAmns_6",
+   "name": "📚┃初中┃教育",
    "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/av6k.json",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_XYQHiker_15",
-   "name": "🔞JAVFFM",
-   "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/javffm.json",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_XYQHiker_16",
-   "name": "🔞javtsunami",
-   "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/javtsunami.json",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_XBPQ_107",
-   "name": "🔞色花堂",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/色花堂1.json",
+   "api": "csp_BiliAmns",
+   "ext": "{\"json\": \"https://file.icve.com.cn/file_doc/281/941/466EB55404EAB8AD6EC37A5F73444B27.aowu\", \"cookie\": \"\"}",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_XYQHiker_17",
-   "name": "🔞苹果av",
+   "key": "csp_BiliAmns_7",
+   "name": "📚┃高中┃教育",
    "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/苹果av.json",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_XBPQ_108",
-   "name": "🔞13AV",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "{\"主页url\": \"https://13av.com/\", \"过滤词\": \".mp4\", \"数组\": \"\\\"col-6 col-sm-4 col-lg-3\\\"&&\\\"col-6 col-sm-4 col-lg-3\\\"\", \"图片\": \"data-src=\\\"&&\\\"\", \"标题\": \"href=\\\"*\\\">&&</a>\", \"副标题\": \"class=\\\"label\\\">&&</span>\", \"链接\": \"href=\\\"&&\\\"\", \"简介\": \"⚠️慢点撸，皮要掉了！！！\", \"分类url\": \"https://13av.com/type/{cateId}/{catePg}.html;;z\", \"分类\": \"角色剧情$5#直接开啪$6#主奴调教$7#\"}",
+   "api": "csp_BiliAmns",
+   "ext": "{\"json\": \"https://nos.netease.com/youdata-netease/public-utilUpload-vsfDQmE86Ei5LCTWJ2X6Nv.gz\", \"cookie\": \"\"}",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_109",
-   "name": "🔞18j.tv",
+   "key": "csp_TSaowuAmns",
+   "name": "📖┃嗷嗚┃听书",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "{\"主页url\": \"https://18j.tv/\", \"直接播放\": \"1\", \"嗅探词\": \"index.m3u8#.mp4#m3u8#.m3u8#/tos/#.flv#video/tos\", \"图片\": \"data-original=\\\"&&\\\"\", \"标题\": \"title=\\\"&&\\\"\", \"链接\": \"href=\\\"&&\\\"\", \"分类url\": \"https://18j.tv/show/{cateId}/nid/1/page/{catePg}/sid/1/\", \"分类\": \"国产$1#日韩$2#欧美$3#伦理$4#动漫$16\"}",
+   "api": "csp_TSaowuAmns"
+  },
+  {
+   "key": "csp_TStyAmns",
+   "name": "📖┃富强┃听书",
+   "type": 3,
+   "api": "csp_TStyAmns"
+  },
+  {
+   "key": "csp_TStzgAmns",
+   "name": "📖┃文明┃听书",
+   "type": 3,
+   "api": "csp_TStzgAmns"
+  },
+  {
+   "key": "csp_CzyyAmns",
+   "name": "🎸┃橙子┃音乐",
+   "type": 3,
+   "api": "csp_CzyyAmns"
+  },
+  {
+   "key": "csp_KuGouAmns",
+   "name": "🎸┃酷狗┃音乐",
+   "type": 3,
+   "api": "csp_KuGouAmns"
+  },
+  {
+   "key": "csp_KuwoAmns",
+   "name": "🎸┃酷听┃音乐",
+   "type": 3,
+   "api": "csp_KuwoAmns"
+  },
+  {
+   "key": "csp_QTfmAmns",
+   "name": "🎸┃蜻蜓┃电台",
+   "type": 3,
+   "api": "csp_QTfmAmns"
+  },
+  {
+   "key": "csp_StoreAmns",
+   "name": "🏪┃应用┃商店",
+   "type": 3,
+   "api": "csp_StoreAmns",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_XYQHiker_18",
-   "name": "🔞18AV",
+   "key": "csp_WPbzmAmns",
+   "name": "🏪┃壁纸┃商店",
    "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/18av.json",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_XYQHiker_19",
-   "name": "🔞170av",
-   "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/170av.json",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_XYQHiker_20",
-   "name": "🔞300分类",
-   "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/300分类.json",
+   "api": "csp_WPbzmAmns",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_XYQHiker_21",
-   "name": "🔞444咖啡",
+   "key": "csp_PSfishAmns",
+   "name": "🔍┃飞鱼┃盘搜",
    "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/444咖啡.json",
-   "quickSearch": 0
+   "api": "csp_PSfishAmns"
   },
   {
-   "key": "csp_XYQHiker_22",
-   "name": "🔞AirAV",
+   "key": "csp_PSdjuAmns",
+   "name": "🔍┃觅寻┃盘搜",
    "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/airav.json",
-   "quickSearch": 0
+   "api": "csp_PSdjuAmns"
   },
   {
-   "key": "csp_XYQHiker_23",
-   "name": "🔞HOHOJ(XYQHiker)",
+   "key": "csp_PushAmns",
+   "name": "🛴┃推送┃播放",
    "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/hohoj.json",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_XYQHiker_24",
-   "name": "🔞KANAV",
-   "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/kanav.json",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_XYQHiker_25",
-   "name": "🔞MOTV",
-   "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/motv.json",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_XYQHiker_26",
-   "name": "🔞OWOAV",
-   "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/owoav.json",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_XBPQ_110",
-   "name": "🔞ppp",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "{\"直接播放\": \"1\", \"图片\": \"data-src=\\\"&&\\\"\", \"分类\": \"中國AV$china-av#日本片商$japan-producer#素人自拍$amateur#中國$china#台灣$taiwan#日本$japan#東南亞$se-asia#韓國$korea#香港$hongkon#Cosplay$cosplay#主播$streamer#主觀視角$first-person-pov#凌辱$bdsm#劇情$drama#多P$threesome#探花$91-tanhua#流出$released#無碼$uncensored#百合$lesbian#野外露出$exhibitionists#OL$office-lady#動漫$ac#古裝$costume#女僕$maid#學生$student#旗袍$cheongsam#獸耳$kemonomimi#瑜伽褲$yoga-pants#真理褲$dolfin-shorts#空姐$flight-attendant#絲襪$pantyhose#護士$nurse#過膝襪$knee-socks\", \"分类url\": \"https://ppp.porn/categories/{cateId}/{catePg}/\"}",
+   "api": "csp_PushAmns",
    "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_XBPQ_111",
-   "name": "🔞pronlulu",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "{\"直接播放\": \"1\", \"嗅探词\": \".m3u8#.mp4\", \"分类url\": \"https://www.pornlulu.com/cat/{cateId}?page={catePg}\", \"分类\": \"國產自拍$263#中文字幕$48#日本有碼$269國產情色460#日本無碼$270#國產精品$249強姦亂倫$13#歐美精品$260#制服誘惑$92#蘿莉少女$103#成人動漫$274#美女主播$264#亞洲有碼$105#國產主播$268#國產視頻$304#巨乳美乳$93#歐美極品$266#自拍偷拍$28#騎兵有碼$261#無碼專區$254#抖陰視頻$25\"}",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_XYQHiker_27",
-   "name": "🔞porn87",
-   "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/porn87.json",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_XYQHiker_28",
-   "name": "🔞pornhub",
-   "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/pornhub.json",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_XYQHiker_29",
-   "name": "🔞PornLuLu",
-   "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/pornlulu.json",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_XYQHiker_30",
-   "name": "🔞Qinav",
-   "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/qinav.json",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_XYQHiker_31",
-   "name": "🔞xHamster",
-   "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/xHamster.json",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_XYQHiker_32",
-   "name": "🔞Xvideos",
-   "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/xvideos.json",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_XYQHiker_33",
-   "name": "🔞18JAV(XYQHiker)",
-   "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/18jav.json",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_XBPQ_112",
-   "name": "🔞伊人",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "{\"分类url\": \"https://yiren96.cc/index.php/vod/type/id/{cateId}/page/{catePg}.html;;z\", \"直接播放\": \"1\", \"图片\": \"src=\\\"&&\\\"\", \"分类\": \"中文字幕$11#国产视频$4#91精选$33#无码视频$8#欧美视频$5#动漫视频$30#伦理视频$9#精品AV$34#黑料吃瓜$35#AV解说$26#素人搭讪$7#JAV字幕$29#JAV丝袜$28#国产色情$39#高清日本$53#高清国产$54#高清传媒$55#情趣综艺$57#在线短剧$58#精选福利$87\"}",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_XBPQ_113",
-   "name": "🔞癢癢",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "{\"分类url\": \"https://guochan.yangyangtv13.top/index.php/vod/show/id/{cateId}/page/{catePg}.html\", \"直接播放\": \"1\", \"图片\": \"data-original=\\\"&&\\\"\", \"分类\": \"自拍偷拍$58#绿帽淫妻$59#国产视频$51#主播大秀$52#抖阴视频$41#网红头条$37#网曝黑料$36#AI换脸$32#女优明星$53#日本无码$39#中文字幕$40#日本有码$38#葫芦影业$48#蜜桃传媒$49#杏吧传媒$50#天美传媒$44\"}",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_XBPQ_114",
-   "name": "🔞看AV",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "{\"分类url\": \"https://kanav.info/index.php/vod/type/id/{cateId}.html\", \"分类\": \"中文字幕$1#日韩有码$2#日韩无码$3#国产AV$4#流出自拍$22#动漫番剧$20\"}",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_XBPQ_115",
-   "name": "🔞女优色库",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/女优.json",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_XYQHiker_34",
-   "name": "🔞日日撸",
-   "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/日日撸.json",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_XYQHiker_35",
-   "name": "🔞台湾kiss",
-   "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/台湾kiss.json",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_XYQHiker_36",
-   "name": "🔞正妹AV",
-   "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/正妹av.json",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_XYQHiker_37",
-   "name": "🔞亚色影库",
-   "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/亚色影库.json",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_XYQHiker_38",
-   "name": "🔞朱古力",
-   "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/朱古力.json",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_XYQHiker_39",
-   "name": "🔞杏吧视频",
-   "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/杏吧视频.json",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_XYQHiker_40",
-   "name": "🔞丽丽AV",
-   "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/丽丽av.json",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_XYQHiker_41",
-   "name": "🔞黄色仓库123✈️🔗",
-   "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/黄色仓库123.json",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_XYQHiker_42",
-   "name": "🔞黄色仓库啦✈️🔗",
-   "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/黄色仓库啦.json",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_XYQHiker_43",
-   "name": "🔞紫色成人",
-   "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/紫色成人.json",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_XYQHiker_44",
-   "name": "🔞酷爱成人网✈️",
-   "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/酷爱成人网.json",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_XYQHiker_45",
-   "name": "🔞鲨鱼av",
-   "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/鲨鱼av.json",
    "quickSearch": 0
   }
  ],

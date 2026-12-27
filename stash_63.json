@@ -1,72 +1,55 @@
 {
- "spider": "https://ztha.top/TVBox/ztha.jar",
+ "spider": "https://img2.gelonghui.com/library/eadaa-7cea026a-878c-484b-8904-3e1d87a69041.png",
  "sites": [
   {
-   "key": "csp_AiDjGuard",
-   "name": "❤️AI剧┃弹幕",
+   "key": "csp_Jianpian",
+   "name": "🎬┃荐片┃影视",
    "type": 3,
-   "api": "csp_AiDjGuard",
-   "ext": "{\"type\": \"video\", \"name\": \"短剧\", \"danMu\": false}"
-  },
-  {
-   "key": "csp_BiliGuard",
-   "name": "🎶明星┃MV",
-   "type": 3,
-   "api": "csp_BiliGuard",
-   "ext": "{\"json\": \"./lib/5af5fbe12a88b7c45aa1c21e6551826c.txt\"}",
+   "api": "csp_Jianpian",
+   "ext": "https://ev2089.zxbwv.com",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_BiliGuard_2",
-   "name": "🅱哔哔合集┃弹幕",
+   "key": "csp_Czsapp",
+   "name": "厂长｜影视",
    "type": 3,
-   "api": "csp_BiliGuard",
-   "ext": "{\"json\": \"./lib/0075389dca9afadd4614e9713765ff17.txt\"}",
-   "quickSearch": 0
+   "api": "csp_Czsapp",
+   "ext": "https://www.czzymovie.com/"
   },
   {
-   "key": "csp_BiliGuard_3",
-   "name": "🅱哔哔演唱会┃弹幕",
+   "key": "csp_Bili",
+   "name": "🅱┃️哔哩┃合集",
    "type": 3,
-   "api": "csp_BiliGuard",
-   "ext": "{\"json\": \"./lib/6496356286589c68f52c2f99c0c674c7.txt\"}",
+   "api": "csp_Bili",
+   "ext": "{\"json\": \"./bili.json\", \"cookie\": \"\"}",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_BiliGuard_4",
-   "name": "📚少儿┃教育",
+   "key": "csp_Bili_2",
+   "name": "🎧┃明星┃MV",
    "type": 3,
-   "api": "csp_BiliGuard",
-   "ext": "{\"json\": \"./lib/89370c8ddf36b5e1beb4d71adb921bda.txt\"}",
+   "api": "csp_Bili",
+   "ext": "{\"json\": \"https://img2.gelonghui.com/library/2b4eb-8fb08a6b-f9f1-48d8-816a-1bc712a85fefnull\", \"cookie\": \"\"}",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_BiliGuard_5",
-   "name": "📚小学┃课堂",
+   "key": "csp_MiSou",
+   "name": "🌖┃米搜┃网盘",
    "type": 3,
-   "api": "csp_BiliGuard",
-   "ext": "{\"json\": \"./lib/d7a21cf34ede56f5c686ecfba5fc7e3f.txt\"}",
+   "api": "csp_MiSou",
+   "ext": "http://127.0.0.1:9978/file/fatcat/kk.txt",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_BiliGuard_6",
-   "name": "📚初中┃课堂",
+   "key": "csp_Push",
+   "name": "QQ频道：肥猫宝贝",
    "type": 3,
-   "api": "csp_BiliGuard",
-   "ext": "{\"json\": \"./lib/8f55d520f8d70056695740ef151744a7.txt\"}",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_BiliGuard_7",
-   "name": "📚高中┃课堂",
-   "type": 3,
-   "api": "csp_BiliGuard",
-   "ext": "{\"json\": \"./lib/c66a4b5356141c49fd45ec51568017b4.txt\"}",
+   "api": "csp_Push",
+   "ext": ".json/txt/ken.txt",
    "searchable": 0,
    "quickSearch": 0
   }

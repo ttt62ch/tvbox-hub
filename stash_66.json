@@ -1,55 +1,56 @@
 {
- "spider": "https://wget.la/https://raw.githubusercontent.com/yw88075/tvbox/main/HeChengChaXiu.jar",
+ "spider": "https://yqx.zhuzhubaby.cn/yqx/tv/xhb/custom_spider_cat.jar",
  "sites": [
   {
-   "key": "csp_Bili",
-   "name": "🔥哔哩┃综合🔥",
+   "key": "csp_DoubanCAT",
+   "name": "导航|万事顺遂",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "{\"json\": \"./ext/bili.json\", \"cookie\": \"\"}",
+   "api": "csp_DoubanCAT",
+   "ext": "https://aly2.tuchuangyun.top/autoupload/3wmba/other/tv/tigers/lib/douban.json",
+   "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ",
-   "name": "🔥网飞TV🔥",
+   "key": "csp_HBBanYueCAT",
+   "name": "半月|弹幕",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://wget.la/https://raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/%E7%BD%91%E9%A3%9ETV.json"
+   "api": "csp_HBBanYueCAT"
   },
   {
-   "key": "csp_XBPQ_2",
-   "name": "🔥电影蜜蜂🔥",
+   "key": "csp_HBPQCAT",
+   "name": "三九|弹幕",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://wget.la/https://raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/%E7%94%B5%E5%BD%B1%E8%9C%9C%E8%9C%82.json"
+   "api": "csp_HBPQCAT",
+   "ext": "https://aly2.tuchuangyun.top/autoupload/3wmba/other/tv/tigers/lib/三九影视.json",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_3",
-   "name": "🔥冷曦影视🔥",
+   "key": "csp_HBPQCAT_2",
+   "name": "三四|弹幕",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://wget.la/https://raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/%E5%86%B7%E6%9B%A6%E5%BD%B1%E8%A7%86.json"
+   "api": "csp_HBPQCAT",
+   "ext": "https://aly2.tuchuangyun.top/autoupload/3wmba/other/tv/tigers/lib/三四影视.json",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_4",
-   "name": "🔥美剧天堂🔥",
+   "key": "csp_HBPQCAT_3",
+   "name": "雪糕|弹幕",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://wget.la/https://raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/%E7%BE%8E%E5%89%A7%E5%A4%A9%E5%A0%82.json"
+   "api": "csp_HBPQCAT",
+   "ext": "https://aly2.tuchuangyun.top/autoupload/3wmba/other/tv/tigers/lib/雪糕影视.json",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_5",
-   "name": "🔥美剧窝🔥",
+   "key": "csp_HBPQCAT_4",
+   "name": "永乐|弹幕",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://wget.la/https://raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/%E7%BE%8E%E5%89%A7%E7%AA%9D.json"
-  },
-  {
-   "key": "csp_XBPQ_6",
-   "name": "🔥app影院🔥",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://wget.la/https://raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/app%E5%BD%B1%E9%99%A2.json"
+   "api": "csp_HBPQCAT",
+   "ext": "https://aly2.tuchuangyun.top/autoupload/3wmba/other/tv/tigers/lib/永乐影视.json",
+   "searchable": 0,
+   "quickSearch": 0
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"

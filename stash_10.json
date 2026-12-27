@@ -1,555 +1,553 @@
 {
- "spider": "https://play.iptv365.org/%E6%91%B8%E9%B1%BC%E5%84%BF/spider.jar",
+ "spider": "https://play.iptv365.org/潇洒/spider.jar",
  "sites": [
   {
-   "key": "csp_WoGGGuard",
-   "name": "♨️玩偶智能┃4K弹幕",
+   "key": "csp_AppMuou",
+   "name": "羊羊｜APP",
    "type": 3,
-   "api": "csp_WoGGGuard",
-   "ext": "{\"Cloud-drive\": \"TVBox/Cloud-drive.txt\", \"from\": \"4k|auto\", \"siteUrl\": \"https://www.wogg.com/\", \"danMu\": \"弹\"}"
-  },
-  {
-   "key": "csp_MyDriveGuard",
-   "name": "♨️玩偶智能┃我的云盘",
-   "type": 3,
-   "api": "csp_MyDriveGuard",
-   "ext": "{\"Cloud-drive\": \"TVBox/Cloud-drive.txt\"}",
+   "api": "csp_AppMuou",
+   "ext": "{\"url\": \"https://ht.zhenxun.love\", \"name\": \"羊羊学院\"}",
    "quickSearch": 0
   },
   {
-   "key": "csp_PanWebShare",
-   "name": "♨️玩偶备用┃4K弹幕",
+   "key": "csp_AppFox",
+   "name": "吉米｜APP",
    "type": 3,
-   "api": "csp_PanWebShare",
-   "ext": "https://play.iptv365.org/%E6%91%B8%E9%B1%BC%E5%84%BF/json/wogg.json"
-  },
-  {
-   "key": "csp_PanWebShare_2",
-   "name": "🍁优汐木偶┃4K弹幕",
-   "type": 3,
-   "api": "csp_PanWebShare",
-   "ext": "https://play.iptv365.org/%E6%91%B8%E9%B1%BC%E5%84%BF/json/mogg.json",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_PanWebShare_3",
-   "name": "🐂小二资源┃4K弹幕",
-   "type": 3,
-   "api": "csp_PanWebShare",
-   "ext": "https://play.iptv365.org/%E6%91%B8%E9%B1%BC%E5%84%BF/json/ex.json",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_PanWebShare_4",
-   "name": "🖍︎蜡笔资源┃4K弹幕",
-   "type": 3,
-   "api": "csp_PanWebShare",
-   "ext": "https://play.iptv365.org/%E6%91%B8%E9%B1%BC%E5%84%BF/json/lb.json",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_PanWebShare_5",
-   "name": "🏆️夸克至臻┃4K弹幕",
-   "type": 3,
-   "api": "csp_PanWebShare",
-   "ext": "https://play.iptv365.org/%E6%91%B8%E9%B1%BC%E5%84%BF/json/zz.json",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_PanWebShare_6",
-   "name": "🍡多多网盘┃4K弹幕",
-   "type": 3,
-   "api": "csp_PanWebShare",
-   "ext": "https://play.iptv365.org/%E6%91%B8%E9%B1%BC%E5%84%BF/json/yyds.json",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_PanWebTz",
-   "name": "✊️团长网盘┃4K弹幕",
-   "type": 3,
-   "api": "csp_PanWebTz",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_PanWebShareCloudLJ",
-   "name": "🐋天翼雷鲸┃4K弹幕",
-   "type": 3,
-   "api": "csp_PanWebShareCloudLJ",
-   "ext": "https://play.iptv365.org/%E6%91%B8%E9%B1%BC%E5%84%BF/json/lj.json",
+   "api": "csp_AppFox",
+   "ext": "{\"host\": \"http://fox.tvmao.top\"}",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_PanWebShareCloudHM",
-   "name": "🧽海绵资源┃4K弹幕",
+   "key": "csp_AppFox_2",
+   "name": "思念｜APP",
    "type": 3,
-   "api": "csp_PanWebShareCloudHM",
-   "ext": "https://play.iptv365.org/%E6%91%B8%E9%B1%BC%E5%84%BF/json/hm.json"
+   "api": "csp_AppFox",
+   "ext": "{\"host\": \"https://snys2.xyz\", \"timeout\": 15, \"ver\": 2}",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
-   "key": "csp_PanWebShareCloud123",
-   "name": "📅数字资源┃4K弹幕",
+   "key": "csp_AppFox_3",
+   "name": "星空｜APP",
    "type": 3,
-   "api": "csp_PanWebShareCloud123",
-   "ext": "https://play.iptv365.org/%E6%91%B8%E9%B1%BC%E5%84%BF/json/123.json"
+   "api": "csp_AppFox",
+   "ext": "{\"host\": \"http://fox.qwqfun.com\"}",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
-   "key": "csp_PanWebQu",
-   "name": "🥳百度趣盘┃4K弹幕",
+   "key": "csp_AppFox_4",
+   "name": "极兔｜APP",
    "type": 3,
-   "api": "csp_PanWebQu",
-   "ext": "{\"url\": \"https://www.qupanshe.com\"}"
+   "api": "csp_AppFox",
+   "ext": "{\"host\": \"http://www.mzd.asia\"}",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
-   "key": "csp_PanWebKuBa",
-   "name": "🐼盘库资源┃4K弹幕",
+   "key": "csp_AppFox_5",
+   "name": "二三｜APP",
    "type": 3,
-   "api": "csp_PanWebKuBa",
-   "ext": "{\"url\": \"https://panku8.com,https://yipanso.com\"}"
-  },
-  {
-   "key": "csp_PanWebShareCloudKF",
-   "name": "🏃夸父资源┃4K弹幕",
-   "type": 3,
-   "api": "csp_PanWebShareCloudKF",
-   "ext": "https://play.iptv365.org/%E6%91%B8%E9%B1%BC%E5%84%BF/json/kf.json"
-  },
-  {
-   "key": "csp_AppMuou",
-   "name": "🏅金牌┃超清┃无广",
-   "type": 3,
-   "api": "csp_AppMuou",
-   "ext": "{\"site\": \"https://muouapp.oss-cn-hangzhou.aliyuncs.com/MUOUAPP/godbbq.txt\", \"name\": \"金牌影院（请断网再安装）\"}",
+   "api": "csp_AppFox",
+   "ext": "{\"host\": \"http://a.cfys.xn--fiqs8s\"}",
+   "searchable": 0,
    "quickSearch": 0
   },
   {
    "key": "csp_AppQi",
-   "name": "☕️咖啡┃超清┃弹幕",
+   "name": "金牌┃APP",
    "type": 3,
    "api": "csp_AppQi",
-   "ext": "{\"url\": \"\", \"site\": \"https://daen-1256234123.cos.ap-shanghai.myqcloud.com/MuQi/mqxh.txt\", \"dataKey\": \"37kj83zs1q16jk6t\", \"dataIv\": \"37kj83zs1q16jk6t\", \"deviceId\": \"\", \"version\": \"101\", \"ua\": \"\"}",
-   "searchable": 0
+   "ext": "{\"site\": \"https://dtqj1.gg1080.com:443/dtjp.txt\", \"dataKey\": \"kecbio48dsq131ed\", \"dataIv\": \"kecbio48dsq131ed\"}",
+   "quickSearch": 0
   },
   {
    "key": "csp_AppQi_2",
-   "name": "🦅蓝鹰┃超清┃弹幕",
+   "name": "咖啡丨APP",
    "type": 3,
    "api": "csp_AppQi",
-   "ext": "{\"url\": \"\", \"site\": \"https://lanyinghz.oss-cn-hangzhou.aliyuncs.com/lanyingxmy.txt\", \"dataKey\": \"ca94b06ca359d80e\", \"dataIv\": \"ca94b06ca359d80e\", \"deviceId\": \"\", \"version\": \"120\"}",
+   "ext": "{\"site\": \"https://daen-1256234123.cos.ap-shanghai.myqcloud.com/MuQi/mqxh.txt\", \"dataKey\": \"37kj83zs1q16jk6t\", \"dataIv\": \"37kj83zs1q16jk6t\", \"version\": \"101\"}",
    "searchable": 0
   },
   {
    "key": "csp_AppQi_3",
-   "name": "😄开心┃超清┃弹幕",
+   "name": "蓝鹰｜APP",
    "type": 3,
    "api": "csp_AppQi",
-   "ext": "{\"site\": \"https://guwozj-1319364746.cos.ap-guangzhou.myqcloud.com/gw.txt\", \"dataKey\": \"ca94b06ca3c7d80e\", \"dataIv\": \"ca94b06ca3c7d80e\", \"ua\": \"okhttp/3.10.0\"}",
+   "ext": "{\"site\": \"https://lanyinghz.oss-cn-hangzhou.aliyuncs.com/lanyingxmy.txt\", \"dataKey\": \"ca94b06ca359d80e\", \"dataIv\": \"ca94b06ca359d80e\", \"version\": \"120\"}",
    "searchable": 0
   },
   {
    "key": "csp_AppQi_4",
-   "name": "🐹仓鼠┃超清┃弹幕",
+   "name": "仓鼠｜APP",
    "type": 3,
    "api": "csp_AppQi",
-   "ext": "{\"url\": \"\", \"site\": \"https://ceshi307386.oss-cn-beijing.aliyuncs.com/ceshi421.txt\", \"dataKey\": \"da61247f5b662597\", \"dataIv\": \"da61247f5b662597\", \"deviceId\": \"\", \"version\": \"120\"}",
+   "ext": "{\"site\": \"https://ceshi307386.oss-cn-beijing.aliyuncs.com/ceshi421.txt\", \"dataKey\": \"da61247f5b662597\", \"dataIv\": \"da61247f5b662597\", \"version\": \"120\"}",
    "searchable": 0
   },
   {
    "key": "csp_AppQi_5",
-   "name": "🐋鲸鱼┃超清┃弹幕",
+   "name": "热剧丨APP",
    "type": 3,
    "api": "csp_AppQi",
-   "ext": "{\"site\": \"https://jingyu4k-1312635929.cos.ap-nanjing.myqcloud.com/1.json\", \"dataKey\": \"AAdgrdghjfgswerA\", \"dataIv\": \"AAdgrdghjfgswerA\"}",
+   "ext": "{\"url\": \"https://www.rebovod.com\", \"dataKey\": \"8191A7F47B37882F\", \"dataIv\": \"8191A7F47B37882F\"}",
    "searchable": 0
   },
   {
    "key": "csp_AppQi_6",
-   "name": "🍋热剧┃超清┃弹幕",
+   "name": "云云丨APP",
    "type": 3,
    "api": "csp_AppQi",
-   "ext": "{\"url\": \"https://www.rebovod.com\", \"site\": \"\", \"dataKey\": \"8191A7F47B37882F\", \"dataIv\": \"8191A7F47B37882F\", \"deviceId\": \"\", \"version\": \"\", \"ua\": \"\"}",
-   "searchable": 0
-  },
-  {
-   "key": "csp_AppQi_7",
-   "name": "❄️若雪┃超清┃弹幕",
-   "type": 3,
-   "api": "csp_AppQi",
-   "ext": "{\"site\": \"https://aysappto.oss-cn-chengdu.aliyuncs.com/qj2.txt\", \"dataKey\": \"sada21321sdq231d\", \"dataIv\": \"sada21321sdq231d\"}",
-   "searchable": 0
-  },
-  {
-   "key": "csp_AppQi_8",
-   "name": "🐖小猪┃超清┃弹幕",
-   "type": 3,
-   "api": "csp_AppQi",
-   "ext": "{\"site\": \"https://tiantangyoulu.oss-cn-beijing.aliyuncs.com/tengxunyun.txt\", \"dataKey\": \"seb5tq9mykp2w9ry\", \"dataIv\": \"seb5tq9mykp2w9ry\", \"ua\": \"okhttp/3.10.0\"}",
+   "ext": "{\"site\": \"https://staraugust123456.oss-cn-hangzhou.aliyuncs.com/2.txt\", \"dataKey\": \"staraugust123456\", \"dataIv\": \"staraugust123456\", \"version\": \"120\"}",
    "searchable": 0
   },
   {
    "key": "csp_AppGet",
-   "name": "👑黑猫｜影视",
+   "name": "星空｜APP",
    "type": 3,
    "api": "csp_AppGet",
-   "ext": "{\"url\": \"http://app1-0-0.87333.cc\", \"dataKey\": \"VwsHxkCViDXEExWa\", \"dataIv\": \"VwsHxkCViDXEExWa\"}",
+   "ext": "{\"url\": \"http://43.154.4.75\", \"dataKey\": \"HDk-7CnlK8SQUGLg\", \"dataIv\": \"HDk-7CnlK8SQUGLg\"}",
    "quickSearch": 0
   },
   {
    "key": "csp_AppGet_2",
-   "name": "🫕火锅┃超清┃弹幕",
+   "name": "五八丨APP",
    "type": 3,
    "api": "csp_AppGet",
-   "ext": "{\"url\": \"https://ios.hgyx.vip\", \"dataKey\": \"062dec75d039980e\", \"dataIv\": \"062dec75d039980e\"}",
+   "ext": "{\"url\": \"https://dy.58ys.vip\", \"dataKey\": \"JEWibY1AgWF0V1xx\", \"dataIv\": \"JEWibY1AgWF0V1xx\"}",
    "searchable": 0
   },
   {
    "key": "csp_AppGet_3",
-   "name": "😘爱看┃超清┃弹幕",
+   "name": "火猫｜APP",
    "type": 3,
    "api": "csp_AppGet",
-   "ext": "{\"url\": \"https://www.appdm.akandm.com\", \"dataKey\": \"uI1TkPJC8B46AyN3\", \"dataIv\": \"uI1TkPJC8B46AyN3\"}",
-   "searchable": 0
+   "ext": "{\"url\": \"http://103.23.148.70:14500\", \"dataKey\": \"J6AIORKJ3PQOJKM8\", \"dataIv\": \"J6AIORKJ3PQOJKM8\"}",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
    "key": "csp_AppGet_4",
-   "name": "🫰紫金┃超清┃弹幕",
+   "name": "鹤雪｜APP",
    "type": 3,
    "api": "csp_AppGet",
-   "ext": "{\"url\": \"http://www.zjcvod.com\", \"site\": \"\", \"dataKey\": \"ab4e9a421675f14b\", \"dataIv\": \"ab4e9a421675f14b\", \"deviceId\": \"\", \"version\": \"\", \"ua\": \"\"}",
-   "searchable": 0
+   "ext": "{\"url\": \"http://hxys.07hx.shop\", \"dataKey\": \"hex200762200762.\", \"dataIv\": \"hex200762200762.\"}",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
    "key": "csp_AppGet_5",
-   "name": "⭐️星星┃超清┃弹幕",
+   "name": "魔方｜APP",
    "type": 3,
    "api": "csp_AppGet",
-   "ext": "{\"url\": \"http://starani.qcanime.xyz\", \"site\": \"\", \"dataKey\": \"123456789StarAni\", \"dataIv\": \"123456789StarAni\", \"deviceId\": \"\", \"version\": \"\", \"ua\": \"okhttp/3.10.0 BDYS/109.0.0.8\"}",
-   "searchable": 0
+   "ext": "{\"url\": \"http://app.ybn-ooo.top\", \"dataKey\": \"vcfgytu7654rtyui\", \"dataIv\": \"vcfgytu7654rtyui\"}",
+   "quickSearch": 0
   },
   {
    "key": "csp_AppGet_6",
-   "name": "🙃五八┃超清┃弹幕",
+   "name": "柒月｜APP",
    "type": 3,
    "api": "csp_AppGet",
-   "ext": "{\"url\": \"https://dy.58ys.vip\", \"site\": \"\", \"dataKey\": \"JEWibY1AgWF0V1xx\", \"dataIv\": \"JEWibY1AgWF0V1xx\", \"deviceId\": \"\", \"version\": \"\", \"ua\": \"\"}",
-   "searchable": 0
+   "ext": "{\"url\": \"https://www.ys.mk\", \"dataKey\": \"mayday6770249ash\", \"dataIv\": \"mayday6770249ash\"}",
+   "quickSearch": 0
   },
   {
    "key": "csp_AppGet_7",
-   "name": "🕶️驿站┃超清┃弹幕",
+   "name": "小猫｜APP",
    "type": 3,
    "api": "csp_AppGet",
-   "ext": "{\"url\": \"\", \"site\": \"https://dyyztvappapigoodgx.68.gy:12689/ciwk28vu38io8/apiurl.txt\", \"dataKey\": \"dyyztvapiappyyds\", \"dataIv\": \"dyyztvapiappyyds\", \"deviceId\": \"\", \"version\": \"\", \"ua\": \"\"}",
-   "searchable": 0
+   "ext": "{\"site\": \"http://xywlkj.oss-cn-beijing.aliyuncs.com/wp-content/uploads/2024/12/1.txt\", \"dataKey\": \"xmyxmyxywlkjxywl\", \"dataIv\": \"xmyxmyxywlkjxywl\"}",
+   "quickSearch": 0
   },
   {
    "key": "csp_AppGet_8",
-   "name": "🫓莱米┃超清┃弹幕",
+   "name": "瑞奇｜APP",
    "type": 3,
    "api": "csp_AppGet",
-   "ext": "{\"url\": \"\", \"site\": \"http://laiget-1313189639.cos.ap-guangzhou.myqcloud.com/laimi.txt\", \"dataKey\": \"ce032244d093b3e2\", \"dataIv\": \"ce032244d093b3e2\", \"deviceId\": \"\", \"version\": \"\"}",
-   "searchable": 0
+   "ext": "{\"url\": \"http://rqxk.gdata.fun\", \"dataKey\": \"yangruiqiYsapp00\", \"dataIv\": \"yangruiqiYsapp00\"}",
+   "quickSearch": 0
   },
   {
    "key": "csp_AppGet_9",
-   "name": "🍡旗星┃超清┃弹幕",
+   "name": "优势丨APP",
    "type": 3,
    "api": "csp_AppGet",
-   "ext": "{\"url\": \"http://ys.qist.top\", \"site\": \"\", \"dataKey\": \"2SWSPFxugBLPPOKo\", \"dataIv\": \"2SWSPFxugBLPPOKo\", \"deviceId\": \"\", \"version\": \"120\"}",
+   "ext": "{\"url\": \"http://zxy-ys.810211.dpdns.org\", \"dataKey\": \"1234567890123456\", \"dataIv\": \"1234567890123456\"}",
    "searchable": 0
   },
   {
    "key": "csp_AppGet_10",
-   "name": "丫头｜APP",
+   "name": "坚果｜APP",
    "type": 3,
    "api": "csp_AppGet",
-   "ext": "{\"url\": \"http://tv.yy-fun.cc\", \"dataKey\": \"qkxnwkfjwpcnwycl\", \"dataIv\": \"qkxnwkfjwpcnwycl\", \"deviceId\": \"\", \"version\": \"\"}",
+   "ext": "{\"site\": \"https://qiliniao-1331306839.cos.ap-chengdu.myqcloud.com/jg.txt\", \"dataKey\": \"2015692015692015\", \"dataIv\": \"2015692015692015\"}",
    "searchable": 0
   },
   {
    "key": "csp_AppGet_11",
-   "name": "萝卜｜APP",
+   "name": "星空｜APP",
    "type": 3,
    "api": "csp_AppGet",
-   "ext": "{\"url\": \"https://apiapplbys.lbys.app:5678\", \"dataKey\": \"apiapplbyskey168\", \"dataIv\": \"apiapplbyskey168\", \"deviceId\": \"\", \"version\": \"107\"}",
+   "ext": "{\"url\": \"http://xkcms.xkgzs.xyz\", \"dataKey\": \"AJcdjkAjkdJDkvcd\", \"dataIv\": \"AJcdjkAjkdJDkvcd\"}",
    "searchable": 0
   },
   {
-   "key": "csp_YD",
-   "name": "移动｜影视",
-   "type": 3,
-   "api": "csp_YD"
-  },
-  {
-   "key": "csp_AllliveGuard",
-   "name": "📽️一直播┃直播",
-   "type": 3,
-   "api": "csp_AllliveGuard",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_KkSsGuard",
-   "name": "🍄抠抠搜搜┃网盘搜索",
-   "type": 3,
-   "api": "csp_KkSsGuard",
-   "ext": "{\"Cloud-drive\": \"TVBox/Cloud-drive.txt\", \"from\": \"4k|auto\"}"
-  },
-  {
-   "key": "csp_UuSsGuard",
-   "name": "🌈优汐搜搜┃网盘搜索",
-   "type": 3,
-   "api": "csp_UuSsGuard",
-   "ext": "{\"Cloud-drive\": \"TVBox/Cloud-drive.txt\", \"from\": \"4k|auto\"}"
-  },
-  {
-   "key": "csp_LibvioGuard",
-   "name": "🌟立播┃秒播┃纯净",
-   "type": 3,
-   "api": "csp_LibvioGuard",
-   "ext": "{\"Cloud-drive\": \"TVBox/Cloud-drive.txt\", \"from\": \"4k|auto\"}"
-  },
-  {
-   "key": "csp_AppSxGuard",
-   "name": "👀鲸鱼┃多线┃纯净",
-   "type": 3,
-   "api": "csp_AppSxGuard",
-   "ext": "rfOX1voDIQhH8epBwpmIsuS/sSCZz8r+wzZkfJbkFR5FJ1EK9mVu7apib64Gl8ND6FCETepkkEhht0ptIq9qCQ=="
-  },
-  {
-   "key": "csp_AppSxGuard_2",
-   "name": "🍙下饭┃多线┃纯净",
-   "type": 3,
-   "api": "csp_AppSxGuard",
-   "ext": "rfOX1voDIQhH8epBwpmIsuStuSyZxtH332ksdImjS1xHcE9fpWVy8fNjc+8DhNI67j3SJZRGjnM="
-  },
-  {
-   "key": "csp_DdrkGuard",
-   "name": "⏮️低端┃外剧┃纯净",
-   "type": 3,
-   "api": "csp_DdrkGuard"
-  },
-  {
-   "key": "csp_AppTTGuard",
-   "name": "👓欢视┃多线",
-   "type": 3,
-   "api": "csp_AppTTGuard",
-   "ext": "uqGL1bNENExT9fFAy5mE5qU="
-  },
-  {
-   "key": "csp_kanqiu926Guard",
-   "name": "⚽926┃看球┃直播",
-   "type": 3,
-   "api": "csp_kanqiu926Guard",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_PanSsoGuard",
-   "name": "🐌盘他盘他┃三盘搜索",
-   "type": 3,
-   "api": "csp_PanSsoGuard",
-   "ext": "{\"Cloud-drive\": \"TVBox/Cloud-drive.txt\", \"from\": \"4k|auto\"}"
-  },
-  {
-   "key": "csp_YpanSoGuard",
-   "name": "🐟盘她盘她┃三盘搜索",
-   "type": 3,
-   "api": "csp_YpanSoGuard",
-   "ext": "{\"Cloud-drive\": \"TVBox/Cloud-drive.txt\", \"from\": \"4k|auto\"}"
-  },
-  {
-   "key": "csp_xzsoGuard",
-   "name": "👻盘它盘它┃三盘搜索",
-   "type": 3,
-   "api": "csp_xzsoGuard",
-   "ext": "{\"Cloud-drive\": \"TVBox/Cloud-drive.txt\", \"from\": \"4k|auto\"}"
-  },
-  {
-   "key": "csp_MIPanSoGuard",
-   "name": "🦋米搜┃优夸",
-   "type": 3,
-   "api": "csp_MIPanSoGuard",
-   "ext": "{\"Cloud-drive\": \"tvfan/Cloud-drive.txt\", \"from\": \"4k|auto\"}"
-  },
-  {
-   "key": "csp_PanSearchGuard",
-   "name": "😻夸可搜搜┃网盘搜索",
-   "type": 3,
-   "api": "csp_PanSearchGuard",
-   "ext": "{\"pan\": \"quark\", \"Cloud-drive\": \"tvfan/Cloud-drive.txt\", \"from\": \"4k|auto\"}"
-  },
-  {
-   "key": "csp_PanSearchGuard_2",
-   "name": "🙀盘盘搜搜┃网盘搜索",
-   "type": 3,
-   "api": "csp_PanSearchGuard",
-   "ext": "{\"Cloud-drive\": \"tvfan/Cloud-drive.txt\", \"from\": \"4k|auto\"}"
-  },
-  {
-   "key": "csp_YiSoGuard",
-   "name": "😹易一搜搜┃网盘搜索",
-   "type": 3,
-   "api": "csp_YiSoGuard",
-   "ext": "{\"Cloud-drive\": \"tvfan/Cloud-drive.txt\", \"from\": \"4k|auto\"}"
-  },
-  {
-   "key": "csp_BiliGuard",
-   "name": "🅱哔哔合集┃4K弹幕",
-   "type": 3,
-   "api": "csp_BiliGuard",
-   "ext": "{\"json\": \"https://scrm-community.oss-cn-shenzhen.aliyuncs.com/miniso-vendor/20250818-438811-ee1bf539a68c4aa696de6280903c8a9a.json\"}",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_BiliGuard_2",
-   "name": "🅱演唱会集┃4K弹幕",
-   "type": 3,
-   "api": "csp_BiliGuard",
-   "ext": "{\"json\": \"https://scrm-community.oss-cn-shenzhen.aliyuncs.com/miniso-vendor/20250818-343950-58e67f4fabd947228c2fc158489008c9.json\"}",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_BiliGuard_3",
-   "name": "📚少儿┃学识┃教育",
-   "type": 3,
-   "api": "csp_BiliGuard",
-   "ext": "{\"json\": \"http://我不是.摸鱼儿.com/api/moyu.php?file=少儿教育\"}",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_BiliGuard_4",
-   "name": "📚小学┃课堂┃教育",
-   "type": 3,
-   "api": "csp_BiliGuard",
-   "ext": "{\"json\": \"http://我不是.摸鱼儿.com/api/moyu.php?file=小学教育\"}",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_BiliGuard_5",
-   "name": "📚初中┃课堂┃教育",
-   "type": 3,
-   "api": "csp_BiliGuard",
-   "ext": "{\"json\": \"http://我不是.摸鱼儿.com/api/moyu.php?file=初中课堂\"}",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_BiliGuard_6",
-   "name": "📚高中┃课堂┃教育",
-   "type": 3,
-   "api": "csp_BiliGuard",
-   "ext": "{\"json\": \"http://我不是.摸鱼儿.com/api/moyu.php?file=高中课堂\"}",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
    "key": "csp_AppGet_12",
-   "name": "⛄️冬日┃动漫┃蓝光",
+   "name": "八天丨APP",
    "type": 3,
    "api": "csp_AppGet",
-   "ext": "{\"url\": \"http://www.drdm.fun\", \"site\": \"\", \"dataKey\": \"qE2nD0rL1lH4uP9r\", \"dataIv\": \"qE2nD0rL1lH4uP9r\", \"deviceId\": \"\", \"version\": \"\", \"ua\": \"\"}",
+   "ext": "{\"url\": \"https://dy.8ttv.cn\", \"dataKey\": \"1111111111111111\", \"dataIv\": \"1111111111111111\"}",
    "searchable": 0
   },
   {
    "key": "csp_AppGet_13",
-   "name": "🛶方舟┃动漫┃蓝光",
+   "name": "紫金丨APP",
    "type": 3,
    "api": "csp_AppGet",
-   "ext": "{\"url\": \"https://www.cyfz.vip\", \"site\": \"\", \"dataKey\": \"e72cdfd629e8895d\", \"dataIv\": \"e72cdfd629e8895d\", \"deviceId\": \"\", \"version\": \"\", \"ua\": \"\"}",
+   "ext": "{\"url\": \"http://www.zjcvod.com\", \"dataKey\": \"ab4e9a421675f14b\", \"dataIv\": \"ab4e9a421675f14b\"}",
    "searchable": 0
   },
   {
    "key": "csp_AppGet_14",
-   "name": "🍠番薯┃动漫┃蓝光",
+   "name": "星星丨APP",
    "type": 3,
    "api": "csp_AppGet",
-   "ext": "{\"url\": \"https://new.app.bytegooty.com\", \"site\": \"\", \"dataKey\": \"N4yj7l7xKxHF4*gz\", \"dataIv\": \"N4yj7l7xKxHF4*gz\", \"deviceId\": \"\", \"version\": \"\", \"ua\": \"\"}",
+   "ext": "{\"url\": \"http://starani.qcanime.xyz\", \"dataKey\": \"123456789StarAni\", \"dataIv\": \"123456789StarAni\", \"ua\": \"okhttp/3.10.0 BDYS/109.0.0.8\"}",
    "searchable": 0
   },
   {
    "key": "csp_AppGet_15",
-   "name": "🤣曼波｜动漫",
+   "name": "稀饭丨APP",
    "type": 3,
    "api": "csp_AppGet",
-   "ext": "{\"url\": \"https://app.omofun1.top\", \"dataKey\": \"66dc309cbeeca454\", \"dataIv\": \"66dc309cbeeca454\", \"deviceId\": \"\", \"version\": \"\"}",
+   "ext": "{\"url\": \"https://app.xifanys.com\", \"dataKey\": \"HM6Ly9yeS4ya3dvL\", \"dataIv\": \"HM6Ly9yeS4ya3dvL\"}",
    "searchable": 0
   },
   {
    "key": "csp_AppGet_16",
-   "name": "🥣稀饭┃动漫┃蓝光",
+   "name": "狂人丨APP",
    "type": 3,
    "api": "csp_AppGet",
-   "ext": "{\"url\": \"\", \"site\": \"https://xfapp-1305390065.cos.ap-guangzhou.myqcloud.com/getapp.txt\", \"dataKey\": \"1yZ2Spn9krnzVKoC\", \"dataIv\": \"1yZ2Spn9krnzVKoC\", \"deviceId\": \"\", \"version\": \"\"}",
+   "ext": "{\"url\": \"https://www.zjkrmv.vip\", \"dataKey\": \"vXeyuJFqTKqWUtWU\", \"dataIv\": \"vXeyuJFqTKqWUtWU\"}",
    "searchable": 0
   },
   {
    "key": "csp_AppGet_17",
-   "name": "咕咕｜动漫",
+   "name": "驿站丨APP",
    "type": 3,
    "api": "csp_AppGet",
-   "ext": "{\"url\": \"https://www.gugu3.com\", \"dataKey\": \"nKfZ8KX6JTNWRzTD\", \"dataIv\": \"nKfZ8KX6JTNWRzTD\", \"deviceId\": \"\", \"version\": \"\"}",
+   "ext": "{\"site\": \"https://dyyztvappapigoodgx.68.gy:12689/ciwk28vu38io8/apiurl.txt\", \"dataKey\": \"dyyztvapiappyyds\", \"dataIv\": \"dyyztvapiappyyds\"}",
    "searchable": 0
   },
   {
    "key": "csp_AppGet_18",
-   "name": "🍙米饭┃动漫┃蓝光",
+   "name": "莱米｜APP",
    "type": 3,
    "api": "csp_AppGet",
-   "ext": "{\"url\": \"https://get.mymifun.com\", \"site\": \"\", \"dataKey\": \"GETMIFUNGEIMIFUN\", \"dataIv\": \"GETMIFUNGEIMIFUN\", \"deviceId\": \"\", \"version\": \"\"}",
+   "ext": "{\"site\": \"http://laiget-1313189639.cos.ap-guangzhou.myqcloud.com/laimi.txt\", \"dataKey\": \"ce032244d093b3e2\", \"dataIv\": \"ce032244d093b3e2\"}",
    "searchable": 0
   },
   {
    "key": "csp_AppGet_19",
-   "name": "😋次元┃动漫┃蓝光",
+   "name": "灵虎｜APP",
    "type": 3,
    "api": "csp_AppGet",
-   "ext": "{\"url\": \"https://jjjj.nilinili.org\", \"dataKey\": \"672263e98f232a05\", \"dataIv\": \"672263e98f232a05\", \"deviceId\": \"\", \"version\": \"170\"}",
+   "ext": "{\"site\": \"https://bind.315999.xyz/89.txt\", \"dataKey\": \"#getapp@TMD@2025\", \"dataIv\": \"#getapp@TMD@2025\", \"version\": \"120\"}",
    "searchable": 0
   },
   {
-   "key": "csp_PanQuark",
-   "name": "📁文件┃夸克┃资源",
+   "key": "csp_AppGet_20",
+   "name": "旗星｜APP",
    "type": 3,
-   "api": "csp_PanQuark",
-   "ext": "https://play.iptv365.org/%E6%91%B8%E9%B1%BC%E5%84%BF/json/quarkShare.json",
+   "api": "csp_AppGet",
+   "ext": "{\"url\": \"http://ys.qist.top\", \"dataKey\": \"2SWSPFxugBLPPOKo\", \"dataIv\": \"2SWSPFxugBLPPOKo\", \"version\": \"120\"}",
+   "searchable": 0
+  },
+  {
+   "key": "csp_AppGet_21",
+   "name": "丫丫｜APP",
+   "type": 3,
+   "api": "csp_AppGet",
+   "ext": "{\"url\": \"http://tv.yy-fun.cc\", \"dataKey\": \"qkxnwkfjwpcnwycl\", \"dataIv\": \"qkxnwkfjwpcnwycl\"}",
+   "searchable": 0
+  },
+  {
+   "key": "csp_BiliYS",
+   "name": "哔哩｜视频",
+   "type": 3,
+   "api": "csp_BiliYS",
+   "ext": "{\"json\": \"https://wget.la/raw.githubusercontent.com/PizazzGY/NewTVBox/main/movie/json/BLSP.json\", \"cookie\": \"http://127.0.0.1:9978/file/TVBox/bili_cookie.txt\"}",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Wogg",
+   "name": "玩偶｜4K",
+   "type": 3,
+   "api": "csp_Wogg",
+   "ext": "{\"site\": [\"https://www.wogg.lol\", \"https://wogg.xxooo.cf\", \"https://www.wogg.one\", \"https://wogg.333232.xyz\", \"https://woggpan.888484.xyz\"]}"
+  },
+  {
+   "key": "csp_PanWebShare",
+   "name": "快映｜4K",
+   "type": 3,
+   "api": "csp_PanWebShare",
+   "ext": "{\"site\": [\"http://xsayang.fun:12512\"]}"
+  },
+  {
+   "key": "csp_PanWebShare_2",
+   "name": "二小｜4K",
+   "type": 3,
+   "api": "csp_PanWebShare",
+   "ext": "{\"site\": [\"https://xhww.net\", \"https://erxiaofn.site\", \"https://erxiaofn.click\", \"https://www.xhww.net\"]}"
+  },
+  {
+   "key": "csp_PanWebShareCloudQY",
+   "name": "清影｜4K",
+   "type": 3,
+   "api": "csp_PanWebShareCloudQY",
+   "ext": "{\"site\": [\"http://www.revohd.com\"]}"
+  },
+  {
+   "key": "csp_PanWebShareCloudKF",
+   "name": "夸父｜4K",
+   "type": 3,
+   "api": "csp_PanWebShareCloudKF",
+   "ext": "https://play.iptv365.org/潇洒/json/夸父.json"
+  },
+  {
+   "key": "csp_PanWebShareCloudPT",
+   "name": "盘它｜4K",
+   "type": 3,
+   "api": "csp_PanWebShareCloudPT"
+  },
+  {
+   "key": "csp_XBPQ",
+   "name": "番茄｜短剧",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "https://play.iptv365.org/潇洒/json/FQDJ.json",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_PanAli",
-   "name": "📁文件┃阿里┃资源",
+   "key": "csp_Tvyb",
+   "name": "云播｜影视",
    "type": 3,
-   "api": "csp_PanAli",
-   "ext": "https://play.iptv365.org/%E6%91%B8%E9%B1%BC%E5%84%BF/json/aliShare.json",
+   "api": "csp_Tvyb",
+   "ext": "http://www.viptv01.com",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_PanUc",
-   "name": "📁文件┃优视┃资源",
+   "key": "csp_XBPQ_2",
+   "name": "莫小｜影视",
    "type": 3,
-   "api": "csp_PanUc",
-   "ext": "https://play.iptv365.org/%E6%91%B8%E9%B1%BC%E5%84%BF/json/ucShare.json",
+   "api": "csp_XBPQ",
+   "ext": "https://play.iptv365.org/潇洒/json/MoXiaoYS.json",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_PanBaiDu",
-   "name": "📁文件┃百度┃资源",
+   "key": "csp_XBPQ_3",
+   "name": "明星｜影视",
    "type": 3,
-   "api": "csp_PanBaiDu",
+   "api": "csp_XBPQ",
+   "ext": "https://play.iptv365.org/潇洒/json/MXYS.json",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_PushGuard",
-   "name": "🛴手机┃推送┃链接",
+   "key": "csp_XBPQ_4",
+   "name": "面包｜影视",
    "type": 3,
-   "api": "csp_PushGuard",
-   "ext": "{\"Cloud-drive\": \"TVBox/Cloud-drive.txt\", \"from\": \"4k|auto\"}",
+   "api": "csp_XBPQ",
+   "ext": "https://play.iptv365.org/潇洒/json/MBYS.json",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_XBPQ_5",
+   "name": "永乐｜影视",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "https://play.iptv365.org/潇洒/json/YLYS.json",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_XBPQ_6",
+   "name": "三九｜影视",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "https://play.iptv365.org/潇洒/json/SJYS.json",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_XBPQ_7",
+   "name": "哆啦｜新番社",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "https://play.iptv365.org/潇洒/json/DLXFS.json",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_AppGet_22",
+   "name": "冬日丨动漫",
+   "type": 3,
+   "api": "csp_AppGet",
+   "ext": "{\"url\": \"http://www.drdm.fun\", \"dataKey\": \"qE2nD0rL1lH4uP9r\", \"dataIv\": \"qE2nD0rL1lH4uP9r\"}",
+   "searchable": 0
+  },
+  {
+   "key": "csp_AppGet_23",
+   "name": "方舟丨动漫",
+   "type": 3,
+   "api": "csp_AppGet",
+   "ext": "{\"url\": \"https://www.cyfz.vip\", \"dataKey\": \"e72cdfd629e8895d\", \"dataIv\": \"e72cdfd629e8895d\"}",
+   "searchable": 0
+  },
+  {
+   "key": "csp_AppGet_24",
+   "name": "元咲丨动漫",
+   "type": 3,
+   "api": "csp_AppGet",
+   "ext": "{\"url\": \"http://cic.aicg.fun\", \"dataKey\": \"2c4h36abd96se10u\", \"dataIv\": \"2c4h36abd96se10u\"}",
+   "searchable": 0
+  },
+  {
+   "key": "csp_AppGet_25",
+   "name": "稀饭｜动漫",
+   "type": 3,
+   "api": "csp_AppGet",
+   "ext": "{\"url\": \"\", \"site\": \"https://xfapp-1305390065.cos.ap-guangzhou.myqcloud.com/getapp.txt\", \"dataKey\": \"1yZ2Spn9krnzVKoC\", \"dataIv\": \"1yZ2Spn9krnzVKoC\"}",
+   "searchable": 0
+  },
+  {
+   "key": "csp_AppGet_26",
+   "name": "派对｜动漫",
+   "type": 3,
+   "api": "csp_AppGet",
+   "ext": "{\"url\": \"https://qjappcms.acg.party\", \"dataKey\": \"AmtMYFCJDPoTlK7z\", \"dataIv\": \"AmtMYFCJDPoTlK7z\"}",
+   "searchable": 0
+  },
+  {
+   "key": "csp_AppGet_27",
+   "name": "米饭｜动漫",
+   "type": 3,
+   "api": "csp_AppGet",
+   "ext": "{\"url\": \"https://get.mymifun.com\", \"dataKey\": \"GETMIFUNGEIMIFUN\", \"dataIv\": \"GETMIFUNGEIMIFUN\"}",
+   "searchable": 0
+  },
+  {
+   "key": "csp_XBPQ_8",
+   "name": "樱花｜动漫",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "https://play.iptv365.org/潇洒/json/YHDM.json",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_XYQHiker",
+   "name": "巴士｜动漫",
+   "type": 3,
+   "api": "csp_XYQHiker",
+   "ext": "https://play.iptv365.org/潇洒/json/bsdm.json",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_XYQHiker_2",
+   "name": "电影港｜磁力",
+   "type": 3,
+   "api": "csp_XYQHiker",
+   "ext": "https://play.iptv365.org/潇洒/json/DYG.json"
+  },
+  {
+   "key": "csp_XBPQ_9",
+   "name": "狐狸君｜磁力",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "https://play.iptv365.org/潇洒/json/HLJ.json"
+  },
+  {
+   "key": "csp_AiKan",
+   "name": "爱看｜搜索",
+   "type": 3,
+   "api": "csp_AiKan",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Alist",
+   "name": "小雅｜合集",
+   "type": 3,
+   "api": "csp_Alist",
+   "ext": "https://play.iptv365.org/潇洒/json/alist.json",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Bili",
+   "name": "哔哩｜合集",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "{\"json\": \"https://wget.la/raw.githubusercontent.com/PizazzGY/NewTVBox/main/movie/json/BLHJ.json\", \"cookie\": \"http://127.0.0.1:9978/file/TVBox/bili_cookie.txt\"}",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Bili_2",
+   "name": "哔哩｜音乐",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "{\"cookie\": \"http://127.0.0.1:9978/file/TVBox/bili_cookie.txt\", \"json\": \"https://wget.la/raw.githubusercontent.com/PizazzGY/NewTVBox/main/other/json/BLYCH.json\"}",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Bili_3",
+   "name": "哔哩｜听书",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "{\"cookie\": \"http://127.0.0.1:9978/file/TVBox/bili_cookie.txt\", \"json\": \"https://wget.la/raw.githubusercontent.com/PizazzGY/NewTVBox/main/other/json/BLTS.json\"}",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Bili_4",
+   "name": "哔哩｜相声",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "{\"cookie\": \"http://127.0.0.1:9978/file/TVBox/bili_cookie.txt\", \"json\": \"https://wget.la/raw.githubusercontent.com/PizazzGY/NewTVBox/main/other/json/BLXS.json\"}",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Bili_5",
+   "name": "哔哩｜小品",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "{\"cookie\": \"http://127.0.0.1:9978/file/TVBox/bili_cookie.txt\", \"json\": \"https://wget.la/raw.githubusercontent.com/PizazzGY/NewTVBox/main/other/json/BLXP.json\"}",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Bili_6",
+   "name": "哔哩｜戏曲",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "{\"cookie\": \"http://127.0.0.1:9978/file/TVBox/bili_cookie.txt\", \"json\": \"https://wget.la/raw.githubusercontent.com/PizazzGY/NewTVBox/main/other/json/BLXQ.json\"}",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_XBPQ_10",
+   "name": "养生｜知识",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "https://play.iptv365.org/潇洒/json/YST.json",
    "searchable": 0,
    "quickSearch": 0
   }

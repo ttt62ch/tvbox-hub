@@ -1,88 +1,68 @@
 {
- "spider": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/jar/custom_spider.jar",
+ "spider": "https://play.iptv365.org/饭太硬/spider.jar",
  "sites": [
   {
-   "key": "csp_Star",
-   "name": "星星",
+   "key": "csp_WoGGGuard",
+   "name": "👽玩偶哥哥┃4K弹幕",
    "type": 3,
-   "api": "csp_Star",
-   "quickSearch": 0
+   "api": "csp_WoGGGuard",
+   "ext": "{\"Cloud-drive\": \"tvfan/Cloud-drive.txt\", \"from\": \"4k|auto\"}"
   },
   {
-   "key": "csp_Wogg",
-   "name": "玩偶",
+   "key": "csp_JqqGuard",
+   "name": "🐻剧圈┃多线",
    "type": 3,
-   "api": "csp_Wogg",
-   "ext": "{\"token\": \"影視天下第一\", \"filter\": \"./json/wogg.json\"}",
-   "quickSearch": 0
+   "api": "csp_JqqGuard"
   },
   {
-   "key": "csp_Jianpian",
-   "name": "賤賤",
+   "key": "csp_AppSxGuard",
+   "name": "🍙下饭┃多线",
    "type": 3,
-   "api": "csp_Jianpian",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/json/jianpian.json",
-   "quickSearch": 0
+   "api": "csp_AppSxGuard",
+   "ext": "rfOX1voDIQhH8epBwpmIsuS/sSCZ0NTh0TYsL4PsF1wEM1kc4mV87b9fc/FN//x7jUuaRvFX81tz8A=="
   },
   {
-   "key": "csp_XPathMacFilter",
-   "name": "獨播",
+   "key": "csp_KkSsGuard",
+   "name": "🍄抠抠┃搜搜",
    "type": 3,
-   "api": "csp_XPathMacFilter",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/json/duboku.json",
-   "quickSearch": 0
+   "api": "csp_KkSsGuard",
+   "ext": "{\"Cloud-drive\": \"tvfan/Cloud-drive.txt\", \"from\": \"4k|auto\"}"
   },
   {
-   "key": "csp_Bili",
-   "name": "哔哩",
+   "key": "csp_UuSsGuard",
+   "name": "🌈优汐┃搜搜",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "{\"json\": \"./json/bili.json\", \"type\": \"帕梅拉#太极拳#广场舞#演唱会\", \"cookie\": \"\"}",
-   "quickSearch": 0
+   "api": "csp_UuSsGuard",
+   "ext": "{\"Cloud-drive\": \"tvfan/Cloud-drive.txt\", \"from\": \"4k|auto\"}"
   },
   {
-   "key": "csp_AList",
-   "name": "网盘",
+   "key": "csp_YiSoGuard",
+   "name": "😹易搜┃三盘",
    "type": 3,
-   "api": "csp_AList",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/json/alist.json",
-   "quickSearch": 0
+   "api": "csp_YiSoGuard",
+   "ext": "{\"Cloud-drive\": \"tvfan/Cloud-drive.txt\", \"from\": \"4k|auto\", \"yisouCookie\": \"150e5bb8-401e-4f1f-b74e-7fd5f8bd6dea\"}"
   },
   {
-   "key": "csp_WebDAV",
-   "name": "云盘",
+   "key": "csp_XzsoGuard",
+   "name": "👻盘他┃夸父",
    "type": 3,
-   "api": "csp_WebDAV",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/json/webdav.json",
-   "quickSearch": 0
+   "api": "csp_XzsoGuard",
+   "ext": "{\"Cloud-drive\": \"tvfan/Cloud-drive.txt\", \"from\": \"4k|auto\"}"
   },
   {
-   "key": "csp_YiSo",
-   "name": "易搜",
+   "key": "csp_YpanSoGuard",
+   "name": "🐟盘她┃夸父",
    "type": 3,
-   "api": "csp_YiSo",
-   "quickSearch": 0
+   "api": "csp_YpanSoGuard",
+   "ext": "{\"Cloud-drive\": \"tvfan/Cloud-drive.txt\", \"from\": \"4k|auto\"}"
   },
   {
-   "key": "csp_UpYun",
-   "name": "雲搜",
+   "key": "csp_PushGuard",
+   "name": "🛴手机┃推送",
    "type": 3,
-   "api": "csp_UpYun",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_XiaoZhiTiao",
-   "name": "紙條搜",
-   "type": 3,
-   "api": "csp_XiaoZhiTiao",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_Zhaozy",
-   "name": "找資源",
-   "type": 3,
-   "api": "csp_Zhaozy",
-   "ext": "影視天下第一$$$test2$$$test2",
+   "api": "csp_PushGuard",
+   "ext": "{\"Cloud-drive\": \"tvfan/Cloud-drive.txt\", \"from\": \"4k|auto\"}",
+   "searchable": 0,
    "quickSearch": 0
   }
  ],

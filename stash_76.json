@@ -1,45 +1,44 @@
 {
- "spider": "https://qiniu.gongxueyun.com/upload/7297901/2026-12-15/avatar/703573052_5_1797318798742.jar",
+ "spider": "http://ysys.lic10.cn/ys/config/jar/jar/260831.jar",
  "sites": [
   {
-   "key": "csp_CZ",
-   "name": "🏭┆厂长┆影视",
+   "key": "csp_AppSxGuard",
+   "name": "💡溢彩┃秒播",
    "type": 3,
-   "api": "csp_CZ",
-   "ext": "{\"cookie\": \"\", \"username\": \"\", \"password\": \"\", \"site\": [\"https://www.cz4k.com\", \"https://czzy.top\", \"https://www.4kcz.com\"]}"
+   "api": "csp_AppSxGuard",
+   "ext": "rfOb1uAWbkRHp7hdxprG9un3+TfN183v1zIyaYDoDAIaLw5L8Dp8+v88LrEL3dBzrmWbdMBX0WNm7HtkQuw0AIzUurGBVyPqCKzDmbriATuukhctJlsLo8KxCw=="
   },
   {
-   "key": "csp_Guazi",
-   "name": "🍉┆瓜子┆影视",
+   "key": "csp_AppTTGuard",
+   "name": "👀萌米┃多线",
    "type": 3,
-   "api": "csp_Guazi",
-   "ext": "{\"site\": [\"https://sdapi.wjwyms.com\", \"https://apinew.uozvr.com\", \"https://apinew.qksov.com\", \"https://apinew.qwepe.com\"]}",
-   "quickSearch": 0
+   "api": "csp_AppTTGuard",
+   "ext": "uqGL1bNENEIVq+dC1p/Y9uWjuA=="
   },
   {
-   "key": "csp_Bili",
-   "name": "🧒┆少儿┆教育",
+   "key": "csp_BiliGuard",
+   "name": "📚少儿┃教育",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "{\"json\": \"https://nos.netease.com/ysf/89370c8ddf36b5e1beb4d71adb921bda.txt\"}",
+   "api": "csp_BiliGuard",
+   "ext": "http://ysys.lic10.cn/ys/config/json/少儿教育.json",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_Bili_2",
-   "name": "📚┆小学┆课堂",
+   "key": "csp_BiliGuard_2",
+   "name": "📚小学┃课堂",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "{\"json\": \"https://nos.netease.com/ysf/d7a21cf34ede56f5c686ecfba5fc7e3f.txt\"}",
+   "api": "csp_BiliGuard",
+   "ext": "http://ysys.lic10.cn/ys/config/js/小学课堂.json",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_Bili_3",
-   "name": "📐┆初中┆课堂",
+   "key": "csp_BiliGuard_3",
+   "name": "📚高中┃课堂",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "{\"json\": \"https://nos.netease.com/ysf/8f55d520f8d70056695740ef151744a7.txt\"}",
+   "api": "csp_BiliGuard",
+   "ext": "http://ysys.lic10.cn/ys/config/json/高中课堂.json",
    "searchable": 0,
    "quickSearch": 0
   }

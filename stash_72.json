@@ -1,39 +1,47 @@
 {
- "spider": "http://xhztv.top/dc/%E5%8A%A8%E6%BC%AB%E9%A2%91%E9%81%93/spider.jar",
+ "spider": "https://qiniu.gongxueyun.com/upload/7297901/2026-12-15/avatar/703573052_5_1797318798742.jar",
  "sites": [
   {
-   "key": "csp_Ysj",
-   "name": "异界动漫",
+   "key": "csp_CZ",
+   "name": "🏭┆厂长┆影视",
    "type": 3,
-   "api": "csp_Ysj"
+   "api": "csp_CZ",
+   "ext": "{\"cookie\": \"\", \"username\": \"\", \"password\": \"\", \"site\": [\"https://www.cz4k.com\", \"https://czzy.top\", \"https://www.4kcz.com\"]}"
   },
   {
-   "key": "csp_XBPQ",
-   "name": "动漫巴士1",
+   "key": "csp_Guazi",
+   "name": "🍉┆瓜子┆影视",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "http://xhztv.top/dc/%E5%8A%A8%E6%BC%AB%E9%A2%91%E9%81%93/lib/Dm84.json"
+   "api": "csp_Guazi",
+   "ext": "{\"site\": [\"https://sdapi.wjwyms.com\", \"https://apinew.uozvr.com\", \"https://apinew.qksov.com\", \"https://apinew.qwepe.com\"]}",
+   "quickSearch": 0
   },
   {
-   "key": "csp_XPath",
-   "name": "动漫┃直链",
+   "key": "csp_Bili",
+   "name": "🧒┆少儿┆教育",
    "type": 3,
-   "api": "csp_XPath",
-   "ext": "http://xhztv.top/dc/%E5%8A%A8%E6%BC%AB%E9%A2%91%E9%81%93/lib/动漫直链.json"
+   "api": "csp_Bili",
+   "ext": "{\"json\": \"https://nos.netease.com/ysf/89370c8ddf36b5e1beb4d71adb921bda.txt\"}",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_2",
-   "name": "去看动漫",
+   "key": "csp_Bili_2",
+   "name": "📚┆小学┆课堂",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "http://xhztv.top/dc/%E5%8A%A8%E6%BC%AB%E9%A2%91%E9%81%93/lib/去看吧.json"
+   "api": "csp_Bili",
+   "ext": "{\"json\": \"https://nos.netease.com/ysf/d7a21cf34ede56f5c686ecfba5fc7e3f.txt\"}",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_3",
-   "name": "维奇动漫",
+   "key": "csp_Bili_3",
+   "name": "📐┆初中┆课堂",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "http://xhztv.top/dc/%E5%8A%A8%E6%BC%AB%E9%A2%91%E9%81%93/lib/维奇.json"
+   "api": "csp_Bili",
+   "ext": "{\"json\": \"https://nos.netease.com/ysf/8f55d520f8d70056695740ef151744a7.txt\"}",
+   "searchable": 0,
+   "quickSearch": 0
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"

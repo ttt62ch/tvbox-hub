@@ -2,6 +2,45 @@
  "sites": [
   {
    "key": "cms_cdn.jsdmirror.com",
+   "name": "🥇永乐｜影视",
+   "type": 3,
+   "api": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox@main/js/永乐视频.js",
+   "searchable": 0
+  },
+  {
+   "key": "cms_cdn.jsdmirror.com_2",
+   "name": "🥇金牌｜影视",
+   "type": 3,
+   "api": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox@main/js/金牌影院.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_cdn.jsdmirror.com_3",
+   "name": "🥇海龟｜影视",
+   "type": 3,
+   "api": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox@main/js/海龟.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_cdn.jsdmirror.com_4",
+   "name": "🥇鬼片｜影视",
+   "type": 3,
+   "api": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox@main/js/鬼片之家.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_cdn.jsdmirror.com_5",
+   "name": "🥇爱看┃影视",
+   "type": 3,
+   "api": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox@main/js/爱看机器人.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_cdn.jsdmirror.com_6",
    "name": "🥇月光┃影视",
    "type": 3,
    "api": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox@main/js/月光影视.js",
@@ -9,7 +48,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_cdn.jsdmirror.com_2",
+   "key": "cms_cdn.jsdmirror.com_7",
    "name": "🥇星辰┃影视",
    "type": 3,
    "api": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox@main/js/星辰影院.js",
@@ -17,7 +56,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_cdn.jsdmirror.com_3",
+   "key": "cms_cdn.jsdmirror.com_8",
    "name": "🥇耐看┃影视",
    "type": 3,
    "api": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox@main/js/耐看.js",
@@ -25,14 +64,14 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_cdn.jsdmirror.com_4",
+   "key": "cms_cdn.jsdmirror.com_9",
    "name": "🥇播库┃影视",
    "type": 3,
    "api": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox@main/js/VmOlRys8_vip.js",
    "searchable": 0
   },
   {
-   "key": "cms_cdn.jsdmirror.com_5",
+   "key": "cms_cdn.jsdmirror.com_10",
    "name": "🥇枫叶┃影视",
    "type": 3,
    "api": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox@main/js/FY.js",
@@ -46,7 +85,7 @@
    "api": "https://5sbxmjnw9n.coze.site/api/files/preview?name=jhdj.js"
   },
   {
-   "key": "cms_cdn.jsdmirror.com_6",
+   "key": "cms_cdn.jsdmirror.com_11",
    "name": "🐢采集｜合集",
    "type": 3,
    "api": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox@main/js/drpy2.min.js",
@@ -55,21 +94,21 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_cdn.jsdmirror.com_7",
+   "key": "cms_cdn.jsdmirror.com_12",
    "name": "🥇荐片｜影视",
    "type": 3,
    "api": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox@main/js/荐片.js",
    "searchable": 0
   },
   {
-   "key": "cms_cdn.jsdmirror.com_8",
+   "key": "cms_cdn.jsdmirror.com_13",
    "name": "🥇毒舌｜影视",
    "type": 3,
    "api": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox@main/js/毒舌影视.js",
    "searchable": 0
   },
   {
-   "key": "cms_cdn.jsdmirror.com_9",
+   "key": "cms_cdn.jsdmirror.com_14",
    "name": "🥇剧迷｜影视",
    "type": 3,
    "api": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox@main/js/高清剧迷.js",
@@ -1658,52 +1697,7 @@
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/6V新版[磁].js"
-  },
-  {
-   "key": "cms_gh-proxy.com_113",
-   "name": "少儿 | 童趣[js]",
-   "type": 3,
-   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/童趣.js",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_gh-proxy.com_114",
-   "name": "少儿 | 兔小贝[js]",
-   "type": 3,
-   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/兔小贝.js",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_gh-proxy.com_115",
-   "name": "少儿 | 有声绘本[js]",
-   "type": 3,
-   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/有声绘本网.js",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_gh-proxy.com_116",
-   "name": "弹幕 | 哔哩合集[js]",
-   "type": 3,
-   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/我的哔哩.js",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_gh-proxy.com_117",
-   "name": "哔哩直播[js]",
-   "type": 3,
-   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/哔哩直播.js",
-   "searchable": 0,
-   "quickSearch": 0
   }
  ],
- "notice": "自建仓 · cms/js/py（无需 spider） · 第 2/9 片"
+ "notice": "自建仓 · cms/js/py（无需 spider） · 第 2/10 片"
 }

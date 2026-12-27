@@ -1,0 +1,241 @@
+{
+ "sites": [
+  {
+   "key": "cms_cdn.jsdmirror.com",
+   "name": "🤣A站┃平台",
+   "type": 3,
+   "api": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox@main/js/Acfun.py",
+   "searchable": 0
+  },
+  {
+   "key": "cms_www.100km.top",
+   "name": "荐片[js]",
+   "type": 3,
+   "api": "https://www.100km.top/lib/drpy2.min.js",
+   "ext": "https://www.100km.top/js/荐片.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_www.100km.top_2",
+   "name": "厂长资源[js]",
+   "type": 3,
+   "api": "https://www.100km.top/lib/drpy2.min.js",
+   "ext": "https://www.100km.top/js/厂长资源.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_www.100km.top_3",
+   "name": "8号影院[js]",
+   "type": 3,
+   "api": "https://www.100km.top/lib/drpy2.min.js",
+   "ext": "https://www.100km.top/js/8号影院.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_www.100km.top_4",
+   "name": "纽约影院[js]",
+   "type": 3,
+   "api": "https://www.100km.top/lib/drpy2.min.js",
+   "ext": "https://www.100km.top/js/NY影院.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_www.100km.top_5",
+   "name": "楚门影院[js]",
+   "type": 3,
+   "api": "https://www.100km.top/lib/drpy2.min.js",
+   "ext": "https://www.100km.top/js/楚门影院.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_www.100km.top_6",
+   "name": "B站影视[js]",
+   "type": 3,
+   "api": "https://www.100km.top/lib/drpy2.min.js",
+   "ext": "https://www.100km.top/js/B站影视.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_www.100km.top_7",
+   "name": "奇米动漫[js]",
+   "type": 3,
+   "api": "https://www.100km.top/lib/drpy2.min.js",
+   "ext": "https://www.100km.top/js/奇米动漫.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_www.100km.top_8",
+   "name": "NT动漫[js]",
+   "type": 3,
+   "api": "https://www.100km.top/lib/drpy2.min.js",
+   "ext": "https://www.100km.top/js/NT动漫.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_agit.ai",
+   "name": "🎅🏻|少儿频道1",
+   "type": 3,
+   "api": "https://agit.ai/Yemaozhi123/yemao/raw/branch/master/lib/drpy2.min.js",
+   "ext": "https://download.kstore.space/download/3313/mao/腾讯.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_agit.ai_2",
+   "name": "👼🏻|少儿频道2",
+   "type": 3,
+   "api": "https://agit.ai/Yemaozhi123/yemao/raw/branch/master/lib/drpy2.min.js",
+   "ext": "https://download.kstore.space/download/3313/mao/忙果.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_agit.ai_3",
+   "name": "🧚|少儿频道3",
+   "type": 3,
+   "api": "https://agit.ai/Yemaozhi123/yemao/raw/branch/master/lib/drpy2.min.js",
+   "ext": "https://download.kstore.space/download/3313/mao/异兽.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_agit.ai_4",
+   "name": "🧜‍|少儿频道4",
+   "type": 3,
+   "api": "https://agit.ai/Yemaozhi123/yemao/raw/branch/master/lib/drpy2.min.js",
+   "ext": "https://download.kstore.space/download/3313/mao/优酷.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_jihulab.com",
+   "name": "⚽88看球",
+   "type": 3,
+   "api": "https://jihulab.com/jyqhkd/kd/-/raw/main/lib/drpy2.min.js",
+   "ext": "https://jihulab.com/jyqhkd/kd/-/raw/main/lib/88kanqiu.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.org",
+   "name": "📚┃儿童┃启蒙",
+   "type": 3,
+   "api": "https://gh-proxy.org//https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/lib/drpy2.min.js",
+   "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/js/兔小贝.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gitlab.com",
+   "name": "猫TV直播",
+   "type": 3,
+   "api": "https://gitlab.com/test7652843/tvbox/-/raw/main/D%E4%BD%AC/lib/sdtv.js",
+   "ext": "https://gitlab.com/test7652843/tvbox/-/raw/main/D%E4%BD%AC/lib/sdtv.txt",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gitlab.com_2",
+   "name": "春盈直播",
+   "type": 3,
+   "api": "https://gitlab.com/test7652843/tvbox/-/raw/main/D%E4%BD%AC/lib/sdtv.js",
+   "ext": "https://gitlab.com/test7652843/tvbox/-/raw/main/D%E4%BD%AC/lib/517sdtv.txt",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gitlab.com_3",
+   "name": "影赛④",
+   "type": 3,
+   "api": "https://gitlab.com/test7652843/tvbox/-/raw/main/D%E4%BD%AC/lib/JRKAN2.js",
+   "ext": "https://gitlab.com/test7652843/tvbox/-/raw/main/D%E4%BD%AC/lib/JRKAN.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_api.dyttcj.com",
+   "name": "电影天堂",
+   "type": 1,
+   "api": "https://api.dyttcj.com/api.php/provide/vod/at/json/"
+  },
+  {
+   "key": "cms_so.yinpai.xyz",
+   "name": "✋天翼┃推送",
+   "type": 4,
+   "api": "https://so.yinpai.xyz/api.php?type=tianyi",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_so.yinpai.xyz_2",
+   "name": "✊百度┃推送",
+   "type": 4,
+   "api": "https://so.yinpai.xyz/api.php?type=baidu",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_so.yinpai.xyz_3",
+   "name": "☝️优熙┃推送",
+   "type": 4,
+   "api": "https://so.yinpai.xyz/api.php?type=uc",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_so.yinpai.xyz_4",
+   "name": "👊夸克┃推送",
+   "type": 4,
+   "api": "https://so.yinpai.xyz/api.php?type=quark",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_so.yinpai.xyz_5",
+   "name": "✌️123┃推送",
+   "type": 4,
+   "api": "https://so.yinpai.xyz/api.php?type=123",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_so.yinpai.xyz_6",
+   "name": "👍移动┃推送",
+   "type": 4,
+   "api": "https://so.yinpai.xyz/api.php?type=mobile",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_so.yinpai.xyz_7",
+   "name": "迅雷|推送",
+   "type": 4,
+   "api": "https://so.yinpai.xyz/api.php?type=xunlei",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_raw.giteeusercontent.com",
+   "name": "枫叶影院(T3)",
+   "type": 3,
+   "api": "https://raw.giteeusercontent.com/dobebly/img/raw/master/img/mc.png?sb.py"
+  },
+  {
+   "key": "cms_so.yinpai.xyz_8",
+   "name": "阿里┃网盘搜索",
+   "type": 4,
+   "api": "https://so.yinpai.xyz/api.php?type=aliyun",
+   "searchable": 0,
+   "quickSearch": 0
+  }
+ ],
+ "notice": "自建仓 · cms/js/py（无需 spider） · 第 10/10 片"
+}

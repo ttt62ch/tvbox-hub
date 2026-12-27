@@ -1,46 +1,46 @@
 {
- "spider": "https://file.ljcdn.com/psd-sinan-file/prod/appeal_evidence/18366CBAF5344644BE41F38794D61B3F/WFfpcP.jar",
+ "spider": "https://zhangqun1818.serv00.net/zq/pro.jar?md5=007dddc1aedbbe022544d0fa13d11c92",
  "sites": [
   {
-   "key": "csp_JingCai",
-   "name": "🍒咖啡┃老剧",
+   "key": "csp_ProxySpider",
+   "name": "油管jar",
    "type": 3,
-   "api": "csp_JingCai",
-   "ext": "{\"danmu_api\": \"https://dm.211.li/nonay\"}",
-   "quickSearch": 0
+   "api": "csp_ProxySpider",
+   "ext": "{\"class\": \"YoutubeSpider\", \"ext\": {\"youtube_txt\": \"./ext/youtube0418.txt\"}}"
   },
   {
-   "key": "csp_GuaziTY",
-   "name": "⚽瓜子┃体育",
+   "key": "csp_ProxySpider_2",
+   "name": "捡的音乐新",
    "type": 3,
-   "api": "csp_GuaziTY",
-   "ext": "{\"danmu\": true, \"danmu_api\": \"https://dm.211.li/nonay\"}",
+   "api": "csp_ProxySpider",
+   "ext": "{\"class\": \"Music1\", \"ext\": \"./ext/jdyy.json\"}"
+  },
+  {
+   "key": "csp_ProxySpider_3",
+   "name": "📚 整合小说源",
+   "type": 3,
+   "api": "csp_ProxySpider",
+   "ext": "{\"class\": \"LegadoSpider\", \"ext\": \"./ext/sources.json\"}",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_Bili",
-   "name": "📺哔哩┃番剧",
+   "key": "csp_ProxySpider_4",
+   "name": "虎牙合集",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "{\"json\": \"https://nos.netease.com/youdata-netease/public-utilUpload-mLabnZG3ucMRjjDV4Hury6.json\", \"cookie\": \"\", \"danmu\": true, \"danmu_api\": \"https://dm.211.li/nonay\"}",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_App99",
-   "name": "🌞半日┃影视",
-   "type": 3,
-   "api": "csp_App99",
-   "ext": "{\"host\": \"http://103.217.190.91:19987/app/bn\", \"appkey\": \"d1f0c269eab74d93821fffc9befdbbba\", \"versionName\": \"3.5.8\", \"name\": \"半日闲\", \"package\": \"com.yf.lelian\", \"buildNumber\": \"2001\", \"buildSignature\": \"A40DA80A59D170CAA950CF15C18C454D47A39B26989D8B640ECD745BA71BF5DC\", \"danmu\": true, \"danmu_api\": \"https://dm.211.li/nonay\"}",
+   "api": "csp_ProxySpider",
+   "ext": "{\"class\": \"TxtLiveSpider\", \"ext\": \"./ext/虎牙全集.txt\"}",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_Push",
-   "name": "📤推送┃授权",
+   "key": "csp_ProxySpider_5",
+   "name": "哔哩lz",
    "type": 3,
-   "api": "csp_Push",
-   "ext": "{\"danmu\": true, \"danmu_api\": \"https://dm.211.li/nonay\"}"
+   "api": "csp_ProxySpider",
+   "ext": "{\"class\": \"Bilibili\"}",
+   "searchable": 0,
+   "quickSearch": 0
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"

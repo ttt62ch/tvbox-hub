@@ -1,33 +1,37 @@
 {
- "spider": "https://jihulab.com/clear1/yingmi/-/raw/main/jar/fan.jar",
+ "spider": "https://gcore.jsdelivr.net/gh/gaotianliuyun/gao@master/jar/fan.txt",
  "sites": [
   {
-   "key": "csp_XBPQ",
-   "name": "动漫巴士1",
+   "key": "csp_Bili",
+   "name": "哔哩┃合集",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://www.yingm.cc/dm/json/Dm84.json"
+   "api": "csp_Bili",
+   "ext": "https://gcore.jsdelivr.net/gh/gaotianliuyun/gao@master/json/chuqiuyu.json"
   },
   {
-   "key": "csp_XPath",
-   "name": "动漫┃直链",
+   "key": "csp_Bili_2",
+   "name": "哔哩┃课堂",
    "type": 3,
-   "api": "csp_XPath",
-   "ext": "https://www.yingm.cc/dm/json/动漫直链.json"
+   "api": "csp_Bili",
+   "ext": "https://gcore.jsdelivr.net/gh/gaotianliuyun/gao@master/json/xuexi.json",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_2",
-   "name": "去看动漫",
+   "key": "csp_Bili_3",
+   "name": "明星┃MV",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://www.yingm.cc/dm/json/去看吧.json"
+   "api": "csp_Bili",
+   "ext": "{\"json\": \"https://notabug.org/fantaiying/ext/raw/main/MTV.json\"}",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_3",
-   "name": "维奇动漫",
+   "key": "csp_AppSx",
+   "name": "速播┃多线",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://www.yingm.cc/dm/json/维奇.json"
+   "api": "csp_AppSx",
+   "ext": "FbjDcUxPqpfNr0QF4QvEpcoxb5sQXd8GDXUTvbqvx0peQcuZ7GvQ0UGD/a2mS238cHqYkiBgwCduCiYrTZJtbwdDUt/L2w/LOWADxikKl6I8Cqz6OD9lIxS2anA6ytO6"
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"

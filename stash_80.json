@@ -1,44 +1,37 @@
 {
- "spider": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/huangju/jar/pg.jar",
+ "spider": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/moyu/jar/1.jar",
  "sites": [
   {
-   "key": "csp_TGYunPan",
-   "name": "TG|涩涩",
+   "key": "csp_Gying",
+   "name": "👀┆观影┆4K",
    "type": 3,
-   "api": "csp_TGYunPan",
-   "ext": "{\"token\": \"./ext/tokenm.json\", \"json\": \"./ext/18pan.json\", \"keywords\": \"名称,片名,推荐\", \"channellist\": \"CosMM18,avpush,ribenseyuge1,cilitu,cctav,ppg1314,avab01,SeseAnime,AVnew,jpccav,PornXOS,CCCTAV\", \"proxy\": \"noproxy\", \"danmu\": true}",
+   "api": "csp_Gying",
+   "ext": "{\"cookie\": \"browser_pow=deleted; app_auth=40caK5CDl3H_uAsXjfvfTycGqi8fBJv9gTNxVkbaDiE6iXAqp2u09AcGM8JmVfYuonYU; browser_verified=37a6d2e7cdabd51ae0fb0103\", \"site\": [\"https://www.教父.com\", \"https://www.星际穿越.com\", \"https://www.楚门的世界.com\", \"https://www.泰坦尼克号.com\", \"https://www.盗梦空间.com\", \"https://www.肖申克的救赎.com\", \"https://www.阿甘正传.com\", \"https://www.黑客帝国.com\"]}",
    "quickSearch": 0
   },
   {
-   "key": "csp_Doll",
-   "name": "玩偶姐姐",
+   "key": "csp_App88",
+   "name": "🦉┆夜猫┆4K",
    "type": 3,
-   "api": "csp_Doll",
-   "ext": "proxy",
+   "api": "csp_App88",
+   "ext": "AVFajDdoXBlHfCE8c4buB6vfUJ0r4ldjBpDb2ZBvOtkiMtYb0vN24/JsLIpwY2PYGxQOWTUQea5b3mhnbMJmAoQ="
+  },
+  {
+   "key": "csp_Local",
+   "name": "📁┆文件┆其他",
+   "type": 3,
+   "api": "csp_Local",
+   "ext": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/moyu/ext/2.json",
+   "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_Zuise",
-   "name": "最色",
+   "key": "csp_FishDrive",
+   "name": "🐠┆媒体库┆其他",
    "type": 3,
-   "api": "csp_Zuise",
-   "ext": "proxy",
-   "searchable": 0
-  },
-  {
-   "key": "csp_Eighteen",
-   "name": "18AV",
-   "type": 3,
-   "api": "csp_Eighteen",
-   "ext": "proxy",
+   "api": "csp_FishDrive",
+   "ext": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/moyu/ext/9.json",
    "quickSearch": 0
-  },
-  {
-   "key": "csp_Netflav",
-   "name": "Netflav",
-   "type": 3,
-   "api": "csp_Netflav",
-   "ext": "proxy"
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"
