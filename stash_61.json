@@ -1,78 +1,58 @@
 {
- "spider": "https://lz.qaiu.top/parser?url=https://souluoshou.lanzouc.com/ijHi64f1682h",
+ "spider": "img+http://oss4liview.moji.com/thd_file/2026/09/24/06cf2230c30d9c26fa46ea79147b330d.jpg",
  "sites": [
   {
-   "key": "csp_App99",
-   "name": "♨️剧圈｜4K线路",
+   "key": "csp_WexAppV7Guard",
+   "name": "💥咸鱼┃秒播💥",
    "type": 3,
-   "api": "csp_App99",
-   "ext": "{\"host\": \"http://124.221.3.182:19987/app/bn\", \"appkey\": \"wWôsn½y¦ûáßwóm_}÷=mçÝm¶Ú\", \"versionName\": \"1.2.0\", \"name\": \"剧圈圈\", \"package\": \"com.qingtangxiaozhuan.xyz\", \"buildNumber\": \"2002\", \"buildSignature\": \"Ó\\u0005\\u0003ÀÃ\\u0003õô.è\\u000fA÷\\u0002\\u0003ûï5\\u000bßw\\u0017M\\u0001Ô\\u001d\\u0001\\u000fýà^Ä\\fN<×Î\\u0002ãx\"}"
-  },
-  {
-   "key": "csp_App99_2",
-   "name": "♨️半日｜4K线路",
-   "type": 3,
-   "api": "csp_App99",
-   "ext": "{\"host\": \"http://103.217.190.91:19987/app/bn\", \"appkey\": \"ÛzÛ¼ko[ã½4kV¶÷:vöõí\", \"versionName\": \"3.5.8\", \"name\": \"半日闲\", \"package\": \"com.yf.lelian\", \"buildNumber\": \"2001\", \"buildSignature\": \"\\u0003\\u0003\\u0003Í\\u0000çÐõï@\\u0003Þt\\b]y\\u000b_\\u0002ã\\u0003ã°7ô\\u001dº÷ÏCð\\u001e¸Ð@ïA\\u0003½A\\u0017Â\"}"
-  },
-  {
-   "key": "csp_App99_3",
-   "name": "🌈双星｜动漫",
-   "type": 3,
-   "api": "csp_App99",
-   "ext": "{\"host\": \"http://111.180.139.119:19987/app/bn\", \"LoginPath\": \"https://gh-proxy.com/app/log\", \"appkey\": \"®ë[×nÞãÎ8õý;ÝÍéæôßw\", \"versionName\": \"6.4.9\", \"name\": \"双子星动漫\", \"package\": \"com.haiwang.liangxia.my.ym\", \"buildNumber\": \"2001\", \"buildSignature\": \"\\u0003\\u0003\\u0003Í\\u0000çÐõï@\\u0003Þt\\b]y\\u000b_\\u0002ã\\u0003ã°7ô\\u001dº÷ÏCð\\u001e¸Ð@ïA\\u0003½A\\u0017Â\"}",
-   "searchable": 0,
+   "api": "csp_WexAppV7Guard",
+   "ext": "{\"config\": \"AppV7Xy\", \"proxyImg\": false}",
    "quickSearch": 0
   },
   {
-   "key": "csp_Bili",
-   "name": "📚少儿｜教育",
+   "key": "csp_WexAppV7Guard_2",
+   "name": "💥柠檬┃秒播💥",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "{\"json\": \"https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/lib/少儿教育.png\", \"cookie\": \"https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/lib/blc.png\"}",
-   "searchable": 0,
+   "api": "csp_WexAppV7Guard",
+   "ext": "{\"config\": \"AppV7Xnm\", \"proxyImg\": false}",
    "quickSearch": 0
   },
   {
-   "key": "csp_Bili_2",
-   "name": "📚小学｜教育",
+   "key": "csp_WexAppV7Guard_3",
+   "name": "💥零七┃秒播💥",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "{\"json\": \"https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/lib/小学课堂.png\", \"cookie\": \"https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/lib/blc.png\"}",
-   "searchable": 0,
+   "api": "csp_WexAppV7Guard",
+   "ext": "{\"config\": \"AppV7Llq\", \"proxyImg\": false}",
    "quickSearch": 0
   },
   {
-   "key": "csp_Bili_3",
-   "name": "📚初中｜教育",
+   "key": "csp_WexAppV7Guard_4",
+   "name": "💥柿子┃秒播💥",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "{\"json\": \"https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/lib/初中课堂.png\", \"cookie\": \"https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/lib/blc.png\"}",
-   "searchable": 0,
+   "api": "csp_WexAppV7Guard",
+   "ext": "{\"config\": \"AppV7Xsz\", \"proxyImg\": false}",
    "quickSearch": 0
   },
   {
-   "key": "csp_Bili_4",
-   "name": "📚高中｜教育",
+   "key": "csp_LiveAiBiLiGuard",
+   "name": "🅱️哔哩┃直播🅱️",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "{\"json\": \"https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/lib/高中课堂.png\", \"cookie\": \"https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/lib/blc.png\"}",
-   "searchable": 0,
+   "api": "csp_LiveAiBiLiGuard",
    "quickSearch": 0
   },
   {
-   "key": "csp_PanWebShare",
-   "name": "🌐二小｜4K自扫",
+   "key": "csp_BookAiShiJieGuard",
+   "name": "🎃‍极品┃听书🎃",
    "type": 3,
-   "api": "csp_PanWebShare",
-   "ext": "{\"site\": [\"http://www.wexwp.cc\", \"https://www.2xiaopan.one\", \"https://www.wexwp.cc\"]}"
+   "api": "csp_BookAiShiJieGuard",
+   "quickSearch": 0
   },
   {
-   "key": "csp_PanWebShare_2",
-   "name": "🌐至臻｜4K自扫",
+   "key": "csp_SoAiQuPanSheGuard",
+   "name": "🎠趣搜┃百度🎠",
    "type": 3,
-   "api": "csp_PanWebShare",
-   "ext": "{\"site\": [\"https://sp.zzzy.shop\", \"https://www.zhizhen8.click\", \"https://www.zhizhen1.top\", \"https://www.mihdr.top\"]}"
+   "api": "csp_SoAiQuPanSheGuard",
+   "quickSearch": 0
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"

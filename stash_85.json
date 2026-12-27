@@ -1,37 +1,23 @@
 {
- "spider": "https://gcore.jsdelivr.net/gh/gaotianliuyun/gao@master/jar/fan.txt",
+ "spider": "https://gh-proxy.org/https://raw.githubusercontent.com/maoystv/6/main/分享者0.zip",
  "sites": [
   {
-   "key": "csp_Bili",
-   "name": "哔哩┃合集",
+   "key": "csp_XBPQ",
+   "name": "💝分享农民",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "https://gcore.jsdelivr.net/gh/gaotianliuyun/gao@master/json/chuqiuyu.json"
-  },
-  {
-   "key": "csp_Bili_2",
-   "name": "哔哩┃课堂",
-   "type": 3,
-   "api": "csp_Bili",
-   "ext": "https://gcore.jsdelivr.net/gh/gaotianliuyun/gao@master/json/xuexi.json",
+   "api": "csp_XBPQ",
+   "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/maoystv/6/refs/heads/main/XBPQ/分享农民.json",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_Bili_3",
-   "name": "明星┃MV",
+   "key": "csp_XBPQ_2",
+   "name": "💖喵喵动漫",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "{\"json\": \"https://notabug.org/fantaiying/ext/raw/main/MTV.json\"}",
+   "api": "csp_XBPQ",
+   "ext": "{\"简介\": \"分享者提醒您请勿相信影片中的广告，以免上当受骗❗️+剧情介绍：&&</p>\", \"分类url\": \"https://www.catwcy.com/show/{cateId}/by/{by}/class/{class}/lang/{lang}/letter/{letter}/page/{catePg}/year/{year}.html\", \"分类\": \"日本动漫$1#动漫电影$2#欧美动漫$25#4K专区$26\", \"搜索url\": \"https://gh-proxy.com/search.html?wd={wd}\"}",
    "searchable": 0,
    "quickSearch": 0
-  },
-  {
-   "key": "csp_AppSx",
-   "name": "速播┃多线",
-   "type": 3,
-   "api": "csp_AppSx",
-   "ext": "FbjDcUxPqpfNr0QF4QvEpcoxb5sQXd8GDXUTvbqvx0peQcuZ7GvQ0UGD/a2mS238cHqYkiBgwCduCiYrTZJtbwdDUt/L2w/LOWADxikKl6I8Cqz6OD9lIxS2anA6ytO6"
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"

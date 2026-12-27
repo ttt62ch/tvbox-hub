@@ -1,67 +1,66 @@
 {
- "spider": "https://play.iptv365.org/饭太硬/spider.jar",
+ "spider": "http://ysys.lic10.cn/ys/config/jar/jar/260831.jar",
  "sites": [
   {
-   "key": "csp_WoGGGuard",
-   "name": "👽玩偶哥哥┃4K弹幕",
-   "type": 3,
-   "api": "csp_WoGGGuard",
-   "ext": "{\"Cloud-drive\": \"tvfan/Cloud-drive.txt\", \"from\": \"4k|auto\"}"
-  },
-  {
-   "key": "csp_JqqGuard",
-   "name": "🐻剧圈┃多线",
-   "type": 3,
-   "api": "csp_JqqGuard"
-  },
-  {
    "key": "csp_AppSxGuard",
-   "name": "🍙下饭┃多线",
+   "name": "💡溢彩┃秒播",
    "type": 3,
    "api": "csp_AppSxGuard",
-   "ext": "rfOX1voDIQhH8epBwpmIsuS/sSCZ0NTh0TYsL4PsF1wEM1kc4mV87b9fc/FN//x7jUuaRvFX81tz8A=="
+   "ext": "rfOb1uAWbkRHp7hdxprG9un3+TfN183v1zIyaYDoDAIaLw5L8Dp8+v88LrEL3dBzrmWbdMBX0WNm7HtkQuw0AIzUurGBVyPqCKzDmbriATuukhctJlsLo8KxCw=="
   },
   {
-   "key": "csp_KkSsGuard",
-   "name": "🍄抠抠┃搜搜",
+   "key": "csp_AppTTGuard",
+   "name": "👀萌米┃多线",
    "type": 3,
-   "api": "csp_KkSsGuard",
-   "ext": "{\"Cloud-drive\": \"tvfan/Cloud-drive.txt\", \"from\": \"4k|auto\"}"
+   "api": "csp_AppTTGuard",
+   "ext": "uqGL1bNENEIVq+dC1p/Y9uWjuA=="
   },
   {
-   "key": "csp_UuSsGuard",
-   "name": "🌈优汐┃搜搜",
+   "key": "csp_XiaoZhiTiao",
+   "name": "纸条弹幕┃🍭",
    "type": 3,
-   "api": "csp_UuSsGuard",
-   "ext": "{\"Cloud-drive\": \"tvfan/Cloud-drive.txt\", \"from\": \"4k|auto\"}"
+   "api": "csp_XiaoZhiTiao",
+   "ext": "{\"token\": \"http://127.0.0.1:9978/file/lxhfans/token.txt+4k|auto|fhd\", \"danmu\": true}",
+   "quickSearch": 0
   },
   {
-   "key": "csp_YiSoGuard",
-   "name": "😹易搜┃三盘",
+   "key": "csp_YiSo",
+   "name": "易搜弹幕┃🍭",
    "type": 3,
-   "api": "csp_YiSoGuard",
-   "ext": "{\"Cloud-drive\": \"tvfan/Cloud-drive.txt\", \"from\": \"4k|auto\", \"yisouCookie\": \"150e5bb8-401e-4f1f-b74e-7fd5f8bd6dea\"}"
+   "api": "csp_YiSo",
+   "ext": "{\"token\": \"http://127.0.0.1:9978/file/lxhfans/token.txt+4k|auto|fhd\", \"danmu\": true}",
+   "quickSearch": 0
   },
   {
-   "key": "csp_XzsoGuard",
-   "name": "👻盘他┃夸父",
+   "key": "csp_YsjGuard",
+   "name": "🎀异界┃动漫",
    "type": 3,
-   "api": "csp_XzsoGuard",
-   "ext": "{\"Cloud-drive\": \"tvfan/Cloud-drive.txt\", \"from\": \"4k|auto\"}"
+   "api": "csp_YsjGuard"
   },
   {
-   "key": "csp_YpanSoGuard",
-   "name": "🐟盘她┃夸父",
+   "key": "csp_BiliGuard",
+   "name": "📚少儿┃教育",
    "type": 3,
-   "api": "csp_YpanSoGuard",
-   "ext": "{\"Cloud-drive\": \"tvfan/Cloud-drive.txt\", \"from\": \"4k|auto\"}"
+   "api": "csp_BiliGuard",
+   "ext": "http://ysys.lic10.cn/ys/config/json/少儿教育.json",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
-   "key": "csp_PushGuard",
-   "name": "🛴手机┃推送",
+   "key": "csp_BiliGuard_2",
+   "name": "📚小学┃课堂",
    "type": 3,
-   "api": "csp_PushGuard",
-   "ext": "{\"Cloud-drive\": \"tvfan/Cloud-drive.txt\", \"from\": \"4k|auto\"}",
+   "api": "csp_BiliGuard",
+   "ext": "http://ysys.lic10.cn/ys/config/js/小学课堂.json",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_BiliGuard_3",
+   "name": "📚高中┃课堂",
+   "type": 3,
+   "api": "csp_BiliGuard",
+   "ext": "http://ysys.lic10.cn/ys/config/json/高中课堂.json",
    "searchable": 0,
    "quickSearch": 0
   }

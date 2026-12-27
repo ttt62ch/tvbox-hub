@@ -1,40 +1,41 @@
 {
- "spider": "https://gh-proxy.com/https:/raw.githubusercontent.com/mrgaoshuiquan/tvbox-config/main/jar/spider.jar",
+ "spider": "http://120.46.39.251/tvbox/tvboxqq/潇洒/spider.jar",
  "sites": [
   {
-   "key": "csp_AppSxGuard",
-   "name": "🌞光影┃多线",
+   "key": "csp_Bili",
+   "name": "少儿 • 教育",
    "type": 3,
-   "api": "csp_AppSxGuard",
-   "ext": "rfOb1uAWbkRHp7hdxprGv+T3sSDQnNf20CkhL572CklJZUYN/js2+K5iYulIwYR+oXDNMYJMzXdzsy11CuhjOZO3s+jeWEqEX/jI1qY="
+   "api": "csp_Bili",
+   "ext": "{\"json\": \"https://pizazz.us.ci/education/json/SEJY.json\", \"cookie\": \"http://127.0.0.1:9978/file/TVBox/bili_cookie.txt\"}",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
-   "key": "csp_AppSxGuard_2",
-   "name": "🍙视界┃多线",
+   "key": "csp_Bili_2",
+   "name": "小学 • 课堂",
    "type": 3,
-   "api": "csp_AppSxGuard",
-   "ext": "rfOX1voDIQhH8epBwpmIsuS1pDrb3t3j0G9nLcv9Hk5HJ1EK9mVu7apib64Gl9tN42ugKclqmXsYtX9DROtqWIyC+ajCEDTiGLA="
+   "api": "csp_Bili",
+   "ext": "{\"json\": \"https://pizazz.us.ci/education/json/XXKT.json\", \"cookie\": \"http://127.0.0.1:9978/file/TVBox/bili_cookie.txt\"}",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
-   "key": "csp_AppSxGuard_3",
-   "name": "🦊播客┃多线",
+   "key": "csp_Bili_3",
+   "name": "初中 • 课堂",
    "type": 3,
-   "api": "csp_AppSxGuard",
-   "ext": "rfOX1voDIQhH8epBwpmIsuS1pGyZxdH63T1kep6jS1xHcE9fpWUnrqJhf/sMidJ9qDXccstMjiJz925iVqZ9QpyF"
+   "api": "csp_Bili",
+   "ext": "{\"json\": \"https://pizazz.us.ci/education/json/CZKT.json\", \"cookie\": \"http://127.0.0.1:9978/file/TVBox/bili_cookie.txt\"}",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
-   "key": "csp_AppSxGuard_4",
-   "name": "👀爱影┃多线",
+   "key": "csp_Bili_4",
+   "name": "高中 • 课堂",
    "type": 3,
-   "api": "csp_AppSxGuard",
-   "ext": "rfOb1uAWbkRHp7hdxprGv+T3+22cnI+1lW1gL8i1UUQeJQBMqCc2+bF/Yq4Ul9lvoCLVO51Skm9i8zNvRa47T5uA+erCUw=="
-  },
-  {
-   "key": "csp_AppSxGuard_5",
-   "name": "🐟猫猫┃多线",
-   "type": 3,
-   "api": "csp_AppSxGuard",
-   "ext": "rfOX1voDIQhH8epBwtCFsub1+2malYq8nGlnJc27UEwSIhBVvSwnsuM5MP9Wy9pxq2yEJ8wa1nw5tzoyXL42Edzeou/SHng="
+   "api": "csp_Bili",
+   "ext": "{\"json\": \"https://pizazz.us.ci/education/json/GZKT.json\", \"cookie\": \"http://127.0.0.1:9978/file/TVBox/bili_cookie.txt\"}",
+   "searchable": 0,
+   "quickSearch": 0
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"

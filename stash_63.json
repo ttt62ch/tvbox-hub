@@ -1,74 +1,54 @@
 {
- "spider": "https://ztha.top/TVBox/ztha.jar",
+ "spider": "https://gitlab.com/test7652843/tvbox/-/raw/main/D%E4%BD%AC/nzk0722.jar",
  "sites": [
   {
-   "key": "csp_AiDjGuard",
-   "name": "❤️AI剧┃弹幕",
+   "key": "csp_Bili",
+   "name": "B站短剧",
    "type": 3,
-   "api": "csp_AiDjGuard",
-   "ext": "{\"type\": \"video\", \"name\": \"短剧\", \"danMu\": false}"
+   "api": "csp_Bili",
+   "ext": "https://gitlab.com/test7652843/tvbox/-/raw/main/D%E4%BD%AC/lib/Bili短剧.json"
   },
   {
-   "key": "csp_BiliGuard",
-   "name": "🎶明星┃MV",
+   "key": "csp_XBPQ",
+   "name": "影视⑫",
    "type": 3,
-   "api": "csp_BiliGuard",
-   "ext": "{\"json\": \"./lib/5af5fbe12a88b7c45aa1c21e6551826c.txt\"}",
-   "searchable": 0,
-   "quickSearch": 0
+   "api": "csp_XBPQ",
+   "ext": "https://gitlab.com/test7652843/tvbox/-/raw/main/D%E4%BD%AC/lib/789影视.json"
   },
   {
-   "key": "csp_BiliGuard_2",
-   "name": "🅱哔哔合集┃弹幕",
+   "key": "csp_XBPQ_2",
+   "name": "影视⑬",
    "type": 3,
-   "api": "csp_BiliGuard",
-   "ext": "{\"json\": \"./lib/0075389dca9afadd4614e9713765ff17.txt\"}",
-   "quickSearch": 0
+   "api": "csp_XBPQ",
+   "ext": "https://gitlab.com/test7652843/tvbox/-/raw/main/D%E4%BD%AC/lib/徕米影视.json"
   },
   {
-   "key": "csp_BiliGuard_3",
-   "name": "🅱哔哔演唱会┃弹幕",
+   "key": "csp_XBPQ_3",
+   "name": "影视⑯",
    "type": 3,
-   "api": "csp_BiliGuard",
-   "ext": "{\"json\": \"./lib/6496356286589c68f52c2f99c0c674c7.txt\"}",
-   "searchable": 0,
-   "quickSearch": 0
+   "api": "csp_XBPQ",
+   "ext": "https://gitlab.com/test7652843/tvbox/-/raw/main/D%E4%BD%AC/lib/大米星球.json"
   },
   {
-   "key": "csp_BiliGuard_4",
-   "name": "📚少儿┃教育",
+   "key": "csp_XBPQ_4",
+   "name": "影视⑱",
    "type": 3,
-   "api": "csp_BiliGuard",
-   "ext": "{\"json\": \"./lib/89370c8ddf36b5e1beb4d71adb921bda.txt\"}",
-   "searchable": 0,
-   "quickSearch": 0
+   "api": "csp_XBPQ",
+   "ext": "https://gitlab.com/test7652843/tvbox/-/raw/main/D%E4%BD%AC/lib/速映影视.json"
   },
   {
-   "key": "csp_BiliGuard_5",
-   "name": "📚小学┃课堂",
+   "key": "csp_XBPQ_5",
+   "name": "影视⑲",
    "type": 3,
-   "api": "csp_BiliGuard",
-   "ext": "{\"json\": \"./lib/d7a21cf34ede56f5c686ecfba5fc7e3f.txt\"}",
-   "searchable": 0,
-   "quickSearch": 0
+   "api": "csp_XBPQ",
+   "ext": "https://gitlab.com/test7652843/tvbox/-/raw/main/D%E4%BD%AC/lib/北川影视.json"
   },
   {
-   "key": "csp_BiliGuard_6",
-   "name": "📚初中┃课堂",
+   "key": "csp_XBPQ_6",
+   "name": "影视③⑩",
    "type": 3,
-   "api": "csp_BiliGuard",
-   "ext": "{\"json\": \"./lib/8f55d520f8d70056695740ef151744a7.txt\"}",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_BiliGuard_7",
-   "name": "📚高中┃课堂",
-   "type": 3,
-   "api": "csp_BiliGuard",
-   "ext": "{\"json\": \"./lib/c66a4b5356141c49fd45ec51568017b4.txt\"}",
-   "searchable": 0,
-   "quickSearch": 0
+   "api": "csp_XBPQ",
+   "ext": "https://gitlab.com/test7652843/tvbox/-/raw/main/D%E4%BD%AC/lib/灰太狼影视.json"
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"

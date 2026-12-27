@@ -3,7 +3,7 @@
  "sites": [
   {
    "key": "csp_XBPQ",
-   "name": "🅱️奇优影视|T追剧",
+   "name": "影视⑭",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://jihulab.com/z-blog/xh2/raw/main/lib/奇优影视.json"
@@ -31,7 +31,7 @@
   },
   {
    "key": "csp_XBPQ_5",
-   "name": "🅱️Free影视|T追剧",
+   "name": "影视⑪",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://jihulab.com/z-blog/xh2/raw/main/lib/Free影视.json"
@@ -94,14 +94,14 @@
   },
   {
    "key": "csp_XBPQ_11",
-   "name": "🅱️TVB云播|T追剧",
+   "name": "影视⑰",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://jihulab.com/z-blog/xh2/raw/main/lib/TVB云播.json"
   },
   {
    "key": "csp_XBPQ_12",
-   "name": "🅱️光棍影视|T追剧",
+   "name": "影视②⑧",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://jihulab.com/z-blog/xh2/raw/main/lib/光棍影视.json"
@@ -115,7 +115,7 @@
   },
   {
    "key": "csp_XBPQ_14",
-   "name": "🅱️凌漆影视|T追剧",
+   "name": "影视②⑤",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://jihulab.com/z-blog/xh2/raw/main/lib/007影视.json"
@@ -143,28 +143,28 @@
   },
   {
    "key": "csp_XBPQ_18",
-   "name": "🅱️看片影视|T追剧",
+   "name": "影视②①",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://jihulab.com/z-blog/xh2/raw/main/lib/345看片.json"
   },
   {
    "key": "csp_XBPQ_19",
-   "name": "🅱️玖摇影视|T追剧",
+   "name": "影视②②",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://jihulab.com/z-blog/xh2/raw/main/lib/91影视.json"
   },
   {
    "key": "csp_XBPQ_20",
-   "name": "🅱️七年影视|T追剧",
+   "name": "影视②③",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://jihulab.com/z-blog/xh2/raw/main/lib/七年影视.json"
   },
   {
    "key": "csp_XBPQ_21",
-   "name": "🅱️酷茶影视|T追剧",
+   "name": "影视②④",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://jihulab.com/z-blog/xh2/raw/main/lib/酷茶影视.json"
@@ -185,7 +185,7 @@
   },
   {
    "key": "csp_XBPQ_24",
-   "name": "🅱️明帝影视|T追剧",
+   "name": "影视②⑥",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://jihulab.com/z-blog/xh2/raw/main/lib/明帝影视.json"
@@ -206,14 +206,14 @@
   },
   {
    "key": "csp_XBPQ_27",
-   "name": "🅱️苹果影视|T追剧",
+   "name": "影视②⑦",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://jihulab.com/z-blog/xh2/raw/main/lib/苹果影视.json"
   },
   {
    "key": "csp_XBPQ_28",
-   "name": "🅱️米爱影视|T追剧",
+   "name": "影视②⑨",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://jihulab.com/z-blog/xh2/raw/main/lib/米爱影视.json"
@@ -227,14 +227,14 @@
   },
   {
    "key": "csp_XBPQ_30",
-   "name": "🅱️非凡资源|T追剧",
+   "name": "影视⑦",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://jihulab.com/z-blog/xh2/raw/main/lib/非凡资源网.json"
   },
   {
    "key": "csp_XBPQ_31",
-   "name": "🅱️量子资源|T追剧",
+   "name": "影视⑥",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://jihulab.com/z-blog/xh2/raw/main/lib/量子资源网.json"

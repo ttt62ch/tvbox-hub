@@ -1,44 +1,41 @@
 {
- "spider": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/huangju/jar/pg.jar",
+ "spider": "img+https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/feimao/jar/1.jpg",
  "sites": [
   {
-   "key": "csp_TGYunPan",
-   "name": "TG|涩涩",
+   "key": "csp_Duopan",
+   "name": "⚡┃闪电┃优汐",
    "type": 3,
-   "api": "csp_TGYunPan",
-   "ext": "{\"token\": \"./ext/tokenm.json\", \"json\": \"./ext/18pan.json\", \"keywords\": \"名称,片名,推荐\", \"channellist\": \"CosMM18,avpush,ribenseyuge1,cilitu,cctav,ppg1314,avab01,SeseAnime,AVnew,jpccav,PornXOS,CCCTAV\", \"proxy\": \"noproxy\", \"danmu\": true}",
+   "api": "csp_Duopan",
+   "ext": "{\"site_urls\": [\"http://sd.sduc.site/\", \"http://sd.sduc.site/\"], \"threadinfo\": {\"chunksize\": 512, \"threads\": 16}, \"url_key\": \"FeiMaoUC\"}",
+   "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_Doll",
-   "name": "玩偶姐姐",
+   "key": "csp_AppGet",
+   "name": "🫛┃蔬菜┃APP",
    "type": 3,
-   "api": "csp_Doll",
-   "ext": "proxy",
+   "api": "csp_AppGet",
+   "ext": "https://allinadmin.oss-cn-hangzhou.aliyuncs.com/bk/9.txt|88689667dce61725",
+   "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_Zuise",
-   "name": "最色",
+   "key": "csp_Jpys",
+   "name": "🥇️┃金牌┃影视",
    "type": 3,
-   "api": "csp_Zuise",
-   "ext": "proxy",
-   "searchable": 0
-  },
-  {
-   "key": "csp_Eighteen",
-   "name": "18AV",
-   "type": 3,
-   "api": "csp_Eighteen",
-   "ext": "proxy",
+   "api": "csp_Jpys",
+   "ext": "https://y2s52n7.com",
+   "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_Netflav",
-   "name": "Netflav",
+   "key": "csp_Jianpian",
+   "name": "🎬┃荐片┃影视",
    "type": 3,
-   "api": "csp_Netflav",
-   "ext": "proxy"
+   "api": "csp_Jianpian",
+   "ext": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/feimao/ext/6.json",
+   "searchable": 0,
+   "quickSearch": 0
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"

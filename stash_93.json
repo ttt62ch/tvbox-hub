@@ -1,11 +1,12 @@
 {
- "spider": "https://qist.wyfc.qzz.io/jar/fan.txt",
+ "spider": "img+https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/wangerxiao/jar/1.jpg",
  "sites": [
   {
-   "key": "csp_DoubaoGuard",
-   "name": "🏀多多┃回放",
+   "key": "csp_NewDouBanGuard",
+   "name": "🐮【更新日期:20261215】🐮",
    "type": 3,
-   "api": "csp_DoubaoGuard",
+   "api": "csp_NewDouBanGuard",
+   "ext": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/wangerxiao/ext/2.txt",
    "searchable": 0,
    "quickSearch": 0
   }

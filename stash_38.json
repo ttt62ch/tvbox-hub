@@ -1,218 +1,182 @@
 {
- "spider": "https://clun.top/jar/pro.jar",
+ "spider": "https://jihulab.com/ymz1231/jar/-/raw/main/Bili.jar",
  "sites": [
   {
-   "key": "csp_ProxySpider",
-   "name": "阅读助手",
+   "key": "csp_Bili",
+   "name": "🌏幼儿启蒙",
    "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "{\"class\": \"ReaderHelper\"}",
+   "api": "csp_Bili",
+   "ext": "https://jihulab.com/ymz1231/json/-/raw/main/幼儿启蒙.json",
+   "searchable": 0
+  },
+  {
+   "key": "csp_Bili_2",
+   "name": "🌏益智┃动画",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "https://jihulab.com/ymz1231/json/-/raw/main/益智动画.json",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_ProxySpider_2",
-   "name": "红果",
+   "key": "csp_Bili_3",
+   "name": "🌏幼小衔接",
    "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "{\"class\": \"Hgtv\"}"
+   "api": "csp_Bili",
+   "ext": "https://jihulab.com/ymz1231/json/-/raw/main/幼小衔接.json",
+   "searchable": 0
   },
   {
-   "key": "csp_ProxySpider_3",
-   "name": "AI 平台",
+   "key": "csp_Bili_4",
+   "name": "🌏小灯塔",
    "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "{\"class\": \"Ai\"}",
+   "api": "csp_Bili",
+   "ext": "https://jihulab.com/ymz1231/json/-/raw/main/小灯塔百科.json",
+   "searchable": 0
+  },
+  {
+   "key": "csp_Bili_5",
+   "name": "🌏小灯塔科学",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "https://jihulab.com/ymz1231/json/-/raw/main/小灯塔科学.json",
+   "searchable": 0
+  },
+  {
+   "key": "csp_Bili_6",
+   "name": "🌏小灯塔地理",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "https://jihulab.com/ymz1231/json/-/raw/main/小灯塔地理.json",
+   "searchable": 0
+  },
+  {
+   "key": "csp_Bili_7",
+   "name": "🌏小灯塔国学",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "https://jihulab.com/ymz1231/json/-/raw/main/小灯塔国学.json",
+   "searchable": 0
+  },
+  {
+   "key": "csp_Bili_8",
+   "name": "🌏小灯塔人文",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "https://jihulab.com/ymz1231/json/-/raw/main/小灯塔人文.json",
+   "searchable": 0
+  },
+  {
+   "key": "csp_Bili_9",
+   "name": "🌏儿童拼音",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "https://jihulab.com/ymz1231/json/-/raw/main/儿童拼音.json",
+   "searchable": 0
+  },
+  {
+   "key": "csp_Bili_10",
+   "name": "🌏儿童识字",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "https://jihulab.com/ymz1231/json/-/raw/main/儿童识字.json",
+   "searchable": 0
+  },
+  {
+   "key": "csp_Bili_11",
+   "name": "🌏儿童英语",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "https://jihulab.com/ymz1231/json/-/raw/main/儿童英语.json",
+   "searchable": 0
+  },
+  {
+   "key": "csp_Bili_12",
+   "name": "🌏儿童硬笔",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "https://jihulab.com/ymz1231/json/-/raw/main/儿童硬笔.json",
+   "searchable": 0
+  },
+  {
+   "key": "csp_Bili_13",
+   "name": "🌏儿童思维",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "https://jihulab.com/ymz1231/json/-/raw/main/儿童思维.json",
+   "searchable": 0
+  },
+  {
+   "key": "csp_Bili_14",
+   "name": "🌏儿童口才",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "https://jihulab.com/ymz1231/json/-/raw/main/儿童口才.json",
+   "searchable": 0
+  },
+  {
+   "key": "csp_Bili_15",
+   "name": "🌏儿童编程",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "https://jihulab.com/ymz1231/json/-/raw/main/儿童编程.json",
+   "searchable": 0
+  },
+  {
+   "key": "csp_Bili_16",
+   "name": "🌏儿童武术",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "https://jihulab.com/ymz1231/json/-/raw/main/儿童武术.json",
+   "searchable": 0
+  },
+  {
+   "key": "csp_Bili_17",
+   "name": "🌏兴趣培养",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "https://jihulab.com/ymz1231/json/-/raw/main/兴趣培养.json",
+   "searchable": 0
+  },
+  {
+   "key": "csp_Bili_18",
+   "name": "🌏小学教育",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "https://jihulab.com/ymz1231/json/-/raw/main/哔哩哔哩小学.json",
+   "searchable": 0
+  },
+  {
+   "key": "csp_Bili_19",
+   "name": "🌏初中教育",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "https://jihulab.com/ymz1231/json/-/raw/main/哔哩哔哩初中.json",
+   "searchable": 0
+  },
+  {
+   "key": "csp_Bili_20",
+   "name": "🌏高中教育",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "https://jihulab.com/ymz1231/json/-/raw/main/哔哩哔哩高中.json",
+   "searchable": 0
+  },
+  {
+   "key": "csp_Bili_21",
+   "name": "🅱️央视┃经典",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "https://jihulab.com/ymz1231/json/-/raw/main/央视经典.json",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_ProxySpider_4",
-   "name": "油管 | SO",
+   "key": "csp_Push",
+   "name": "▶┃推送┃磁力",
    "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "{\"class\": \"Ytdl\", \"ext\": {\"youtube_txt\": \"./lib/yt2.json\"}, \"style\": {\"type\": \"rect\", \"ratio\": 1.33}}"
-  },
-  {
-   "key": "csp_ProxySpider_5",
-   "name": "油管网页",
-   "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "{\"class\": \"YoutubeSpidertv\", \"ext\": \"./lib/yt2.json\"}"
-  },
-  {
-   "key": "csp_ProxySpider_6",
-   "name": "哔哩哔哩",
-   "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "{\"class\": \"Bilibili\", \"ext\": \"./lib/bilibili.json\"}",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_ProxySpider_7",
-   "name": "华人视频",
-   "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "{\"class\": \"Hua\"}"
-  },
-  {
-   "key": "csp_ProxySpider_8",
-   "name": "爱瓜实验",
-   "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "{\"class\": \"AiguaTV\"}",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_ProxySpider_9",
-   "name": "网页工具",
-   "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "{\"class\": \"Yt\"}"
-  },
-  {
-   "key": "csp_ProxySpider_10",
-   "name": "虎牙直播",
-   "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "{\"class\": \"HuyaLive\"}",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_ProxySpider_11",
-   "name": "虎牙合集",
-   "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "{\"class\": \"TxtLiveSpider\", \"ext\": \"./lib/虎牙全集.txt\"}",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_ProxySpider_12",
-   "name": "采集全集",
-   "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "{\"class\": \"CJJH\", \"ext\": \"./lib/cj.json\"}",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_ProxySpider_13",
-   "name": "捡的音乐",
-   "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "{\"class\": \"Music1\", \"ext\": \"./lib/jdyy.json\"}"
-  },
-  {
-   "key": "csp_ProxySpider_14",
-   "name": "音乐实验",
-   "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "{\"class\": \"AiTingSpider\"}",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_ProxySpider_15",
-   "name": "听书达人",
-   "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "{\"class\": \"TingShu\"}",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_ProxySpider_16",
-   "name": "三三小说",
-   "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "{\"class\": \"SanSanNovel\"}",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_ProxySpider_17",
-   "name": "七猫小说",
-   "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "{\"class\": \"NovelReader\"}",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_ProxySpider_18",
-   "name": "阅读资源",
-   "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "{\"class\": \"Lego\", \"ext\": \"./lib/sources.json\"}",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_ProxySpider_19",
-   "name": "本地小说",
-   "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "{\"class\": \"NovelBd\"}",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_ProxySpider_20",
-   "name": "服务管理",
-   "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "ServerManager",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_ProxySpider_21",
-   "name": "终端窗口",
-   "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "{\"class\": \"PureTermuxSpider\"}"
-  },
-  {
-   "key": "csp_ProxySpider_22",
-   "name": "动态背景",
-   "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "{\"class\": \"Dybj\", \"ext\": \"1\"}",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_ProxySpider_23",
-   "name": "动态背景t",
-   "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "{\"class\": \"Dybjt\", \"title_scale\": 1.0, \"font_scale\": 1.0, \"tmdb_key\": \"d7040155454e7fdf547c4d889ebbcca7\"}",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_ProxySpider_24",
-   "name": "运行模块",
-   "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "{\"class\": \"PureTermuxSpider\", \"json\": \"./lib/xl.json\"}"
-  },
-  {
-   "key": "csp_ProxySpider_25",
-   "name": "管理模块",
-   "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "{\"class\": \"Ui\", \"ext\": {\"tmdb_key\": \"d7040155454e7fdf547c4d889ebbcca7\", \"theme\": \"emerald\"}}"
-  },
-  {
-   "key": "csp_ProxySpider_26",
-   "name": "实验替代UI源",
-   "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "{\"class\": \"ExperimentUiSpider\"}",
+   "api": "csp_Push",
+   "ext": "https://agit.ai/Yoursmile7/TVBox/raw/branch/master/token.txt",
    "searchable": 0,
    "quickSearch": 0
   }

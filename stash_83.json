@@ -1,41 +1,25 @@
 {
- "spider": "img+https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/feimao/jar/1.jpg",
+ "spider": "https://ttt62ch.github.io/tvbox-hub/assets/59854dd7049cc5fa.jar",
  "sites": [
   {
-   "key": "csp_Duopan",
-   "name": "⚡┃闪电┃优汐",
+   "key": "csp_Cz4k",
+   "name": "🍂┃厂长┃秒播",
    "type": 3,
-   "api": "csp_Duopan",
-   "ext": "{\"site_urls\": [\"http://sd.sduc.site/\", \"http://sd.sduc.site/\"], \"threadinfo\": {\"chunksize\": 512, \"threads\": 16}, \"url_key\": \"FeiMaoUC\"}",
-   "searchable": 0,
-   "quickSearch": 0
+   "api": "csp_Cz4k",
+   "ext": "https://www.4kcz.com,https://www.cz4k.com,https://www.czzy.site"
   },
   {
-   "key": "csp_AppGet",
-   "name": "🫛┃蔬菜┃APP",
+   "key": "csp_MiNO",
+   "name": "🍂┃MiNO┃影视",
    "type": 3,
-   "api": "csp_AppGet",
-   "ext": "https://allinadmin.oss-cn-hangzhou.aliyuncs.com/bk/9.txt|88689667dce61725",
-   "searchable": 0,
-   "quickSearch": 0
+   "api": "csp_MiNO"
   },
   {
-   "key": "csp_Jpys",
-   "name": "🥇️┃金牌┃影视",
+   "key": "csp_AppRJ",
+   "name": "🍂┃热播┃高清",
    "type": 3,
-   "api": "csp_Jpys",
-   "ext": "https://y2s52n7.com",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_Jianpian",
-   "name": "🎬┃荐片┃影视",
-   "type": 3,
-   "api": "csp_Jianpian",
-   "ext": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/feimao/ext/6.json",
-   "searchable": 0,
-   "quickSearch": 0
+   "api": "csp_AppRJ",
+   "ext": "{\"url\": \"http://v.rbotv.cn\", \"block\": [\"线路二(点击换线)\"]}"
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"

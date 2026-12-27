@@ -1,111 +1,74 @@
 {
- "spider": "https://raw.githubusercontent.com/cyao2q/files/master/jar/Frog.jar",
+ "spider": "http://120.46.39.251/tvbox/tvboxqq/戏曲音乐/spider.jar",
  "sites": [
   {
-   "key": "csp_AppQi",
-   "name": "小鹿｜APP",
+   "key": "csp_Market",
+   "name": "💞本地包｜1222",
    "type": 3,
-   "api": "csp_AppQi",
-   "ext": "{\"url\": \"https://xiaolu.pwwhu.cn\", \"dataKey\": \"x5Bep6Q78VCeYnPS\", \"dataIv\": \"x5Bep6Q78VCeYnPS\"}",
+   "api": "csp_Market",
+   "ext": "http://bd.qiqiv.cn/666.json",
+   "searchable": 0,
    "quickSearch": 0
   },
   {
    "key": "csp_Bili",
-   "name": "哔哩｜合集",
+   "name": "🎈国粹戏曲",
    "type": 3,
    "api": "csp_Bili",
-   "ext": "{\"json\": \"https://git.yylx.win/raw.githubusercontent.com/PizazzGY/NewTVBox/main/movie/json/BLHJ.json\", \"cookie\": \"http://127.0.0.1:9978/file/TVBox/bili_cookie.txt\"}",
-   "quickSearch": 0
+   "ext": "http://120.46.39.251/tvbox/tvboxqq/戏曲音乐/json/Blixq.json"
   },
   {
    "key": "csp_Bili_2",
-   "name": "哔哩｜音乐",
+   "name": "🏮相声小品",
    "type": 3,
    "api": "csp_Bili",
-   "ext": "{\"json\": \"https://git.yylx.win/raw.githubusercontent.com/PizazzGY/NewTVBox/main/other/json/BLYCH.json\", \"cookie\": \"http://127.0.0.1:9978/file/TVBox/bili_cookie.txt\"}",
-   "searchable": 0,
-   "quickSearch": 0
+   "ext": "http://120.46.39.251/tvbox/tvboxqq/戏曲音乐/json/Blixs.json"
   },
   {
    "key": "csp_Bili_3",
-   "name": "哔哩｜听书",
+   "name": "🥨潮汕",
    "type": 3,
    "api": "csp_Bili",
-   "ext": "{\"json\": \"https://git.yylx.win/raw.githubusercontent.com/PizazzGY/NewTVBox/main/other/json/BLTS.json\", \"cookie\": \"http://127.0.0.1:9978/file/TVBox/bili_cookie.txt\"}",
-   "searchable": 0,
-   "quickSearch": 0
+   "ext": "http://120.46.39.251/tvbox/tvboxqq/戏曲音乐/json/Bli潮汕.json"
   },
   {
    "key": "csp_Bili_4",
-   "name": "哔哩｜相声",
+   "name": "🎸演唱会",
    "type": 3,
    "api": "csp_Bili",
-   "ext": "{\"json\": \"https://git.yylx.win/raw.githubusercontent.com/PizazzGY/NewTVBox/main/other/json/BLXS.json\", \"cookie\": \"http://127.0.0.1:9978/file/TVBox/bili_cookie.txt\"}",
-   "searchable": 0,
-   "quickSearch": 0
+   "ext": "http://120.46.39.251/tvbox/tvboxqq/戏曲音乐/json/演唱会.json"
   },
   {
    "key": "csp_Bili_5",
-   "name": "哔哩｜小品",
+   "name": "🎧明星┃MV",
    "type": 3,
    "api": "csp_Bili",
-   "ext": "{\"json\": \"https://git.yylx.win/raw.githubusercontent.com/PizazzGY/NewTVBox/main/other/json/BLXP.json\", \"cookie\": \"http://127.0.0.1:9978/file/TVBox/bili_cookie.txt\"}",
+   "ext": "http://120.46.39.251/tvbox/tvboxqq/戏曲音乐/json/MTV.json",
    "searchable": 0,
    "quickSearch": 0
   },
   {
    "key": "csp_Bili_6",
-   "name": "哔哩｜戏曲",
+   "name": "🅱️哔哩大全",
    "type": 3,
    "api": "csp_Bili",
-   "ext": "{\"json\": \"https://git.yylx.win/raw.githubusercontent.com/PizazzGY/NewTVBox/main/other/json/BLXQ.json\", \"cookie\": \"http://127.0.0.1:9978/file/TVBox/bili_cookie.txt\"}",
-   "searchable": 0,
-   "quickSearch": 0
+   "ext": "http://120.46.39.251/tvbox/tvboxqq/戏曲音乐/json/Bili.json"
   },
   {
    "key": "csp_Bili_7",
-   "name": "少儿｜教育",
+   "name": "🅱️哔哩短剧",
    "type": 3,
    "api": "csp_Bili",
-   "ext": "{\"json\": \"https://git.yylx.win/raw.githubusercontent.com/PizazzGY/NewTVBox/main/education/json/SEJY.json\", \"cookie\": \"http://127.0.0.1:9978/file/TVBox/bili_cookie.txt\"}",
+   "ext": "http://120.46.39.251/tvbox/tvboxqq/戏曲音乐/json/Bili短剧.json",
    "searchable": 0,
    "quickSearch": 0
   },
   {
    "key": "csp_Bili_8",
-   "name": "小学｜课堂",
+   "name": "🎬影视解说",
    "type": 3,
    "api": "csp_Bili",
-   "ext": "{\"json\": \"https://git.yylx.win/raw.githubusercontent.com/PizazzGY/NewTVBox/main/education/json/XXKT.json\", \"cookie\": \"http://127.0.0.1:9978/file/TVBox/bili_cookie.txt\"}",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_Bili_9",
-   "name": "初中｜课堂",
-   "type": 3,
-   "api": "csp_Bili",
-   "ext": "{\"json\": \"https://git.yylx.win/raw.githubusercontent.com/PizazzGY/NewTVBox/main/education/json/CZKT.json\", \"cookie\": \"http://127.0.0.1:9978/file/TVBox/bili_cookie.txt\"}",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_Bili_10",
-   "name": "高中｜课堂",
-   "type": 3,
-   "api": "csp_Bili",
-   "ext": "{\"json\": \"https://git.yylx.win/raw.githubusercontent.com/PizazzGY/NewTVBox/main/education/json/GZKT.json\", \"cookie\": \"http://127.0.0.1:9978/file/TVBox/bili_cookie.txt\"}",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_XBPQ",
-   "name": "养生｜知识",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://git.yylx.win/raw.githubusercontent.com/PizazzGY/NewTVBox/main/other/json/YST.json",
-   "searchable": 0,
-   "quickSearch": 0
+   "ext": "http://120.46.39.251/tvbox/tvboxqq/戏曲音乐/json/影视解说.json"
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"

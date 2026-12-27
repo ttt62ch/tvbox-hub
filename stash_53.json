@@ -1,107 +1,90 @@
 {
- "spider": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/vox/jar/vox.jar",
+ "spider": "https://play.iptv365.org/%E8%8F%9C%E5%A6%AE%E4%B8%9D/spider.jar",
  "sites": [
   {
-   "key": "csp_WebHome",
-   "name": "Ⓜ️网页┃首页",
+   "key": "csp_Wogg",
+   "name": "玩偶┃云盘",
    "type": 3,
-   "api": "csp_WebHome",
-   "ext": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/vox/vox_webhome/ext.json",
+   "api": "csp_Wogg",
+   "ext": "{\"token\": \"影視天下第一\", \"filter\": \"https://tv.菜妮丝.top/json/wogg.json\"}",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Bili",
+   "name": "哔哩┃哔哩",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "{\"json\": \"https://tv.菜妮丝.top/json/bili.json\", \"type\": \"帕梅拉#太极拳#广场舞#演唱会\", \"cookie\": \"\"}",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_GuanYing",
-   "name": "😂观影┃[网盘]",
+   "key": "csp_Bili_2",
+   "name": "📚少儿┃教育",
    "type": 3,
-   "api": "csp_GuanYing",
-   "ext": "{\"cookie\": \"\", \"filters\": \"./json/guanying.json\", \"sites\": \"https://www.xn--wcv59z.com,https://www.xn--74qz10cqsltibh40akss.com,https://www.xn--dpqv20e8ug6r8a.com,https://www.xn--10vr61a3xc5x3b.com,https://www.xn--kivn76b41nnhi.com\", \"proxy\": \"noproxy\"}",
+   "api": "csp_Bili",
+   "ext": "https://play.iptv365.org/%E8%8F%9C%E5%A6%AE%E4%B8%9D/json/哔哩哔哩少儿.json",
+   "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_Qsxy123",
-   "name": "🛒臻藏┃[网盘]",
+   "key": "csp_Bili_3",
+   "name": "🌏小学教育",
    "type": 3,
-   "api": "csp_Qsxy123",
-   "ext": "{\"cookie\": \"\", \"comment\": \"\"}"
+   "api": "csp_Bili",
+   "ext": "https://play.iptv365.org/%E8%8F%9C%E5%A6%AE%E4%B8%9D/json/哔哩哔哩小学.json",
+   "searchable": 0
   },
   {
-   "key": "csp_Qsxy",
-   "name": "🦆鸭臻┃[网盘]",
+   "key": "csp_Bili_4",
+   "name": "🌏初中教育",
    "type": 3,
-   "api": "csp_Qsxy",
-   "ext": "{\"cookie\": \"\", \"comment\": \"\"}"
+   "api": "csp_Bili",
+   "ext": "https://play.iptv365.org/%E8%8F%9C%E5%A6%AE%E4%B8%9D/json/哔哩哔哩初中.json",
+   "searchable": 0
   },
   {
-   "key": "csp_SeedHub",
-   "name": "🎳Seed┃[网盘]",
+   "key": "csp_Bili_5",
+   "name": "🌏高中教育",
    "type": 3,
-   "api": "csp_SeedHub",
-   "ext": "{\"host\": \"https://seedog.cc\"}",
+   "api": "csp_Bili",
+   "ext": "https://play.iptv365.org/%E8%8F%9C%E5%A6%AE%E4%B8%9D/json/哔哩哔哩高中.json",
+   "searchable": 0
+  },
+  {
+   "key": "csp_Bili_6",
+   "name": "🅱哔哩┃合集",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "https://play.iptv365.org/%E8%8F%9C%E5%A6%AE%E4%B8%9D/json/哔哩哔哩合集.json",
+   "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_Wogg",
-   "name": "😁玩偶┃哥哥",
+   "key": "csp_Bili_7",
+   "name": "🅱哔哩┃戏曲",
    "type": 3,
-   "api": "csp_Wogg",
-   "ext": "{\"sites\": \"https://www.wogg.net,https://woggpan.888484.xyz\", \"filters\": \"./json/wogg.json\", \"proxy\": \"noproxy\"}",
+   "api": "csp_Bili",
+   "ext": "https://play.iptv365.org/%E8%8F%9C%E5%A6%AE%E4%B8%9D/json/哔哩哔哩戏曲.json",
+   "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_Wobg",
-   "name": "🙄木偶┃[网盘]",
+   "key": "csp_Bili_8",
+   "name": "🅱哔哩┃音乐",
    "type": 3,
-   "api": "csp_Wobg",
-   "ext": "{\"sites\": \"https://666.666291.xyz,https://www.muoua.top,https://333.333291.xyz,https://123.666291.xyz\", \"filters\": \"./json/wogg2.json\", \"proxy\": \"noproxy\"}",
+   "api": "csp_Bili",
+   "ext": "https://play.iptv365.org/%E8%8F%9C%E5%A6%AE%E4%B8%9D/json/哔哩哔哩音乐.json",
+   "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_Wobg_2",
-   "name": "😲蜡笔┃[网盘]",
+   "key": "csp_XPath",
+   "name": "企鹅┃体育",
    "type": 3,
-   "api": "csp_Wobg",
-   "ext": "{\"sites\": \"http://tvpanpan.site,https://www.mmpanpan.site\", \"filters\": \"./json/wogg2.json\", \"proxy\": \"noproxy\"}",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_Wobg_3",
-   "name": "🤑闪电┃[网盘]",
-   "type": 3,
-   "api": "csp_Wobg",
-   "ext": "{\"sites\": \"http://sd.sduc.site,http://shandian.blog\", \"filters\": \"./json/wogg2.json\", \"proxy\": \"noproxy\"}",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_Wobg_4",
-   "name": "😘多多┃[网盘]",
-   "type": 3,
-   "api": "csp_Wobg",
-   "ext": "{\"sites\": \"https://tv.214521.xyz,https://tv.yydsys.cc,https://pan.yydsys.de,https://yydsys.de5.net\", \"filters\": \"./json/wogg2.json\", \"proxy\": \"noproxy\"}",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_Wobg_5",
-   "name": "🤪欧歌┃[网盘]",
-   "type": 3,
-   "api": "csp_Wobg",
-   "ext": "{\"sites\": \"https://woog.430520.xyz,https://woog.nxog.eu.org\", \"filters\": \"./json/wogg2.json\", \"proxy\": \"noproxy\"}",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_Jianpian",
-   "name": "🥺荐片┃[秒播]",
-   "type": 3,
-   "api": "csp_Jianpian",
-   "ext": "{\"filters\": \"./json/jianpian.json\", \"imgUrl\": \"https://img.zgbkz.com\", \"sites\": \"https://api.ztcgi.com\"}",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_BiliJs",
-   "name": "🅱️合集┃[哗哩]",
-   "type": 3,
-   "api": "csp_BiliJs",
-   "ext": "{\"type\": \"./json/bili.json\"}",
+   "api": "csp_XPath",
+   "ext": "https://play.iptv365.org/%E8%8F%9C%E5%A6%AE%E4%B8%9D/json/企鹅体育.json",
+   "searchable": 0,
    "quickSearch": 0
   }
  ],
