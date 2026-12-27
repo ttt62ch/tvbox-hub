@@ -27,15 +27,8 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_360zy.com",
-   "name": "🛝360┃采集🛝",
-   "type": 1,
-   "api": "https://360zy.com/api.php/provide/vod?",
-   "quickSearch": 0
-  },
-  {
    "key": "cms_gh-proxy.com",
-   "name": "豆瓣[js]",
+   "name": "🦢导航www.203511.xyz",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/drpy.js",
@@ -74,7 +67,7 @@
   },
   {
    "key": "cms_gh-proxy.com_6",
-   "name": "直播",
+   "name": "🥏电视┃直播",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/lf_live_min.js",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/lf_live.txt"
@@ -792,7 +785,7 @@
   },
   {
    "key": "cms_gh-proxy.com_86",
-   "name": "官源 | 360[js]",
+   "name": "🥇官源┃360[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/360影视.js",
@@ -801,7 +794,7 @@
   },
   {
    "key": "cms_gh-proxy.com_87",
-   "name": "百忙无果[js]",
+   "name": "🥈官源┃芒果[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/百忙无果.js",
@@ -810,7 +803,7 @@
   },
   {
    "key": "cms_gh-proxy.com_88",
-   "name": "腾云驾雾[js]",
+   "name": "🥉官源┃腾讯[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/腾云驾雾.js",
@@ -819,7 +812,7 @@
   },
   {
    "key": "cms_gh-proxy.com_89",
-   "name": "奇珍异兽[js]",
+   "name": "🦚官源┃爱奇艺[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/奇珍异兽.js",
@@ -828,7 +821,7 @@
   },
   {
    "key": "cms_gh-proxy.com_90",
-   "name": "官源 | 搜狗[js]",
+   "name": "🦜官源┃搜狗[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/菜狗.js",
@@ -837,7 +830,7 @@
   },
   {
    "key": "cms_gh-proxy.com_91",
-   "name": "优酷[js]",
+   "name": "🍇官源┃优酷[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/优酷.js",
@@ -1007,7 +1000,7 @@
   },
   {
    "key": "cms_gh-proxy.com_113",
-   "name": "少儿 | 童趣[js]",
+   "name": "🚌少儿┃童趣[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/童趣.js",
@@ -1016,7 +1009,7 @@
   },
   {
    "key": "cms_gh-proxy.com_114",
-   "name": "少儿 | 兔小贝[js]",
+   "name": "⚜️少儿┃兔小贝[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/兔小贝.js",
@@ -1088,7 +1081,7 @@
   },
   {
    "key": "cms_gh-proxy.com_122",
-   "name": "310直播",
+   "name": "🥈310直播",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/310直播.js",
@@ -1142,7 +1135,7 @@
   },
   {
    "key": "cms_gh-proxy.com_128",
-   "name": "评书 | 评书随身听[js]",
+   "name": "🎄评书┃评书随身听[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/评书随身听.js",
@@ -1313,7 +1306,7 @@
   },
   {
    "key": "cms_gh-proxy.com_147",
-   "name": "音频 | DJ音乐[js]",
+   "name": "🍌音频┃DJ音乐[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/DJ音乐.js",
@@ -1340,7 +1333,7 @@
   },
   {
    "key": "cms_gh-proxy.com_150",
-   "name": "广播 | 广播迷FM[js]",
+   "name": "🏐广播┃广播迷FM[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/广播迷FM.js",
@@ -1349,7 +1342,7 @@
   },
   {
    "key": "cms_gh-proxy.com_151",
-   "name": "广播 | 蜻蜓FM[js]",
+   "name": "🍆广播┃蜻蜓FM[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/蜻蜓FM.js",
@@ -1358,7 +1351,7 @@
   },
   {
    "key": "cms_gh-proxy.com_152",
-   "name": "听书 | i275听书[js]",
+   "name": "⛳听书┃i275听书[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/i275听书.js",
@@ -1367,7 +1360,7 @@
   },
   {
    "key": "cms_gh-proxy.com_153",
-   "name": "听书 | 爱上你听书[js]",
+   "name": "🎑听书┃爱上你听书[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/爱上你听书网.js",
@@ -1376,7 +1369,7 @@
   },
   {
    "key": "cms_gh-proxy.com_154",
-   "name": "听书 | 博看听书[js]",
+   "name": "🎁听书┃博看听书[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/博看听书.js",
@@ -1403,7 +1396,7 @@
   },
   {
    "key": "cms_gh-proxy.com_157",
-   "name": "听书 | 有声小说[js]",
+   "name": "🎏听书┃有声小说[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/有声小说吧.js",
@@ -1745,7 +1738,16 @@
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/人人影视.js",
    "searchable": 0,
    "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.com_196",
+   "name": "影视 | 骚火电影[js]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/骚火电影.js",
+   "searchable": 0,
+   "quickSearch": 0
   }
  ],
- "notice": "自建仓 · cms/js/py（无需 spider） · 第 2/12 片"
+ "notice": "自建仓 · cms/js/py（无需 spider） · 第 2/13 片"
 }

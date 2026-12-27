@@ -1,11 +1,14 @@
 {
- "spider": "img+https://file.icve.com.cn/file_doc/874/405/DAB654F794A271C3D7A33D18ACFBFA95.jpg",
+ "spider": "img+https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/wangerxiao/jar/1.jpg",
  "sites": [
   {
-   "key": "csp_HmysGuard",
-   "name": "🐬海绵┃不卡",
+   "key": "csp_NewDouBanGuard",
+   "name": "🐮【更新日期:20261215】🐮",
    "type": 3,
-   "api": "csp_HmysGuard"
+   "api": "csp_NewDouBanGuard",
+   "ext": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/wangerxiao/ext/2.txt",
+   "searchable": 0,
+   "quickSearch": 0
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"

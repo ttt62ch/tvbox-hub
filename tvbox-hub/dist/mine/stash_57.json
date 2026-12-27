@@ -1,91 +1,74 @@
 {
- "spider": "https://play.iptv365.org/%E8%8F%9C%E5%A6%AE%E4%B8%9D/spider.jar",
+ "spider": "http://120.46.39.251/tvbox/tvboxqq/戏曲音乐/spider.jar",
  "sites": [
   {
-   "key": "csp_Wogg",
-   "name": "玩偶┃云盘",
+   "key": "csp_Market",
+   "name": "💞本地包｜1222",
    "type": 3,
-   "api": "csp_Wogg",
-   "ext": "{\"token\": \"影視天下第一\", \"filter\": \"https://tv.菜妮丝.top/json/wogg.json\"}",
+   "api": "csp_Market",
+   "ext": "http://bd.qiqiv.cn/666.json",
+   "searchable": 0,
    "quickSearch": 0
   },
   {
    "key": "csp_Bili",
-   "name": "哔哩┃哔哩",
+   "name": "🎈国粹戏曲",
    "type": 3,
    "api": "csp_Bili",
-   "ext": "{\"json\": \"https://tv.菜妮丝.top/json/bili.json\", \"type\": \"帕梅拉#太极拳#广场舞#演唱会\", \"cookie\": \"\"}",
-   "searchable": 0,
-   "quickSearch": 0
+   "ext": "http://120.46.39.251/tvbox/tvboxqq/戏曲音乐/json/Blixq.json"
   },
   {
    "key": "csp_Bili_2",
-   "name": "📚少儿┃教育",
+   "name": "🏮相声小品",
    "type": 3,
    "api": "csp_Bili",
-   "ext": "https://play.iptv365.org/%E8%8F%9C%E5%A6%AE%E4%B8%9D/json/哔哩哔哩少儿.json",
-   "searchable": 0,
-   "quickSearch": 0
+   "ext": "http://120.46.39.251/tvbox/tvboxqq/戏曲音乐/json/Blixs.json"
   },
   {
    "key": "csp_Bili_3",
-   "name": "🌏小学教育",
+   "name": "🥨潮汕",
    "type": 3,
    "api": "csp_Bili",
-   "ext": "https://play.iptv365.org/%E8%8F%9C%E5%A6%AE%E4%B8%9D/json/哔哩哔哩小学.json",
-   "searchable": 0
+   "ext": "http://120.46.39.251/tvbox/tvboxqq/戏曲音乐/json/Bli潮汕.json"
   },
   {
    "key": "csp_Bili_4",
-   "name": "🌏初中教育",
+   "name": "🎸演唱会",
    "type": 3,
    "api": "csp_Bili",
-   "ext": "https://play.iptv365.org/%E8%8F%9C%E5%A6%AE%E4%B8%9D/json/哔哩哔哩初中.json",
-   "searchable": 0
+   "ext": "http://120.46.39.251/tvbox/tvboxqq/戏曲音乐/json/演唱会.json"
   },
   {
    "key": "csp_Bili_5",
-   "name": "🌏高中教育",
+   "name": "🎧明星┃MV",
    "type": 3,
    "api": "csp_Bili",
-   "ext": "https://play.iptv365.org/%E8%8F%9C%E5%A6%AE%E4%B8%9D/json/哔哩哔哩高中.json",
-   "searchable": 0
-  },
-  {
-   "key": "csp_Bili_6",
-   "name": "🅱哔哩┃合集",
-   "type": 3,
-   "api": "csp_Bili",
-   "ext": "https://play.iptv365.org/%E8%8F%9C%E5%A6%AE%E4%B8%9D/json/哔哩哔哩合集.json",
+   "ext": "http://120.46.39.251/tvbox/tvboxqq/戏曲音乐/json/MTV.json",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_Bili_7",
-   "name": "🅱哔哩┃戏曲",
+   "key": "csp_Bili_6",
+   "name": "🅱️哔哩大全",
    "type": 3,
    "api": "csp_Bili",
-   "ext": "https://play.iptv365.org/%E8%8F%9C%E5%A6%AE%E4%B8%9D/json/哔哩哔哩戏曲.json",
+   "ext": "http://120.46.39.251/tvbox/tvboxqq/戏曲音乐/json/Bili.json"
+  },
+  {
+   "key": "csp_Bili_7",
+   "name": "🅱️哔哩短剧",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "http://120.46.39.251/tvbox/tvboxqq/戏曲音乐/json/Bili短剧.json",
    "searchable": 0,
    "quickSearch": 0
   },
   {
    "key": "csp_Bili_8",
-   "name": "🅱哔哩┃音乐",
+   "name": "🎬影视解说",
    "type": 3,
    "api": "csp_Bili",
-   "ext": "https://play.iptv365.org/%E8%8F%9C%E5%A6%AE%E4%B8%9D/json/哔哩哔哩音乐.json",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_XPath",
-   "name": "企鹅┃体育",
-   "type": 3,
-   "api": "csp_XPath",
-   "ext": "https://play.iptv365.org/%E8%8F%9C%E5%A6%AE%E4%B8%9D/json/企鹅体育.json",
-   "searchable": 0,
-   "quickSearch": 0
+   "ext": "http://120.46.39.251/tvbox/tvboxqq/戏曲音乐/json/影视解说.json"
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"

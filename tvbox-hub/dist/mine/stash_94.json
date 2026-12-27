@@ -1,22 +1,11 @@
 {
- "spider": "http://120.46.39.251/tvbox/tvboxqq/摸鱼儿/spider.jar",
+ "spider": "img+https://file.icve.com.cn/file_doc/874/405/DAB654F794A271C3D7A33D18ACFBFA95.jpg",
  "sites": [
   {
-   "key": "csp_Local",
-   "name": "📁┆文件┆浏览",
+   "key": "csp_HmysGuard",
+   "name": "🐬海绵┃不卡",
    "type": 3,
-   "api": "csp_Local",
-   "ext": "http://120.46.39.251/tvbox/tvboxqq/摸鱼儿/json/share.json",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_FishDrive",
-   "name": "🐠┆摸鱼┆媒体库",
-   "type": 3,
-   "api": "csp_FishDrive",
-   "ext": "http://120.46.39.251/tvbox/tvboxqq/摸鱼儿/json/fishdrive.json",
-   "quickSearch": 0
+   "api": "csp_HmysGuard"
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"

@@ -63,13 +63,13 @@
   },
   {
    "key": "csp_NewCzGuard",
-   "name": "📔小脑斧┃厂长┃秒播",
+   "name": "📔厂长┃不卡",
    "type": 3,
    "api": "csp_NewCzGuard"
   },
   {
    "key": "csp_JpysGuard",
-   "name": "💮小脑斧┃文采┃秒播",
+   "name": "💮文采┃秒播",
    "type": 3,
    "api": "csp_JpysGuard"
   },
@@ -94,7 +94,7 @@
   },
   {
    "key": "csp_LiteAppleGuard",
-   "name": "🍎小脑斧┃苹果┃秒播",
+   "name": "🍎苹果┃不卡",
    "type": 3,
    "api": "csp_LiteAppleGuard"
   },
@@ -156,7 +156,7 @@
   },
   {
    "key": "csp_NmyswvGuard",
-   "name": "🍓小脑斧┃糯米┃多线",
+   "name": "🍓糯米┃秒播",
    "type": 3,
    "api": "csp_NmyswvGuard"
   },

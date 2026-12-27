@@ -1,48 +1,46 @@
 {
- "spider": "https://jihulab.com/jyqhkd/kd/-/raw/main/fan.txt",
+ "spider": "https://file.ljcdn.com/psd-sinan-file/prod/appeal_evidence/18366CBAF5344644BE41F38794D61B3F/WFfpcP.jar",
  "sites": [
   {
-   "key": "csp_WoGG",
-   "name": "🎈玩偶┃4K弹幕",
+   "key": "csp_JingCai",
+   "name": "🍒咖啡┃老剧",
    "type": 3,
-   "api": "csp_WoGG",
-   "ext": "http://127.0.0.1:9978/file/tvbox/token.txt"
-  },
-  {
-   "key": "csp_AppMao",
-   "name": "☀南坊┃App",
-   "type": 3,
-   "api": "csp_AppMao",
-   "ext": "FbjCcU1KqpC5pkRX4Q3D+NciPclIFs4EHzRV89m3pENRS6PivxPrlXvH/4efUSWwUCWwwk8srkIDSXN9RIJkSCZPJqnRikLRakBH0XBB6uNlX6XgMjhUKBTbBXopnsWdvXX6OowIBLQ78wghs3yRbgJxOYvrglBVIeI4cTcDGxixtMJ+yL0zE9g1d+N2RH4JERZh3CoYXSO1hH420ARbjt08lerroREmfGoT8JEGfTFW3MrK3hWueIyRsyOllsj/P87VXSxEVLnwNm4fos8lCFL74+azvs61n89svqg="
-  },
-  {
-   "key": "csp_Auete",
-   "name": "🏂奥特┃直连",
-   "type": 3,
-   "api": "csp_Auete",
-   "ext": "https://haozhansou.com/"
-  },
-  {
-   "key": "csp_AList",
-   "name": "🍰小鸭┃网盘",
-   "type": 3,
-   "api": "csp_AList",
-   "ext": "{\"vodPic\": \"https://s1.imagehub.cc/images/2023/11/13/98b4ce8284509da2525ddb9d8aac83a0.th.jpeg\", \"drives\": [{\"name\": \"🦆托盘\", \"server\": \"https://pan.mediy.cn/\"}]}",
+   "api": "csp_JingCai",
+   "ext": "{\"danmu_api\": \"https://dm.211.li/nonay\"}",
    "quickSearch": 0
   },
   {
-   "key": "csp_YiSo",
-   "name": "☁️易搜┃4K搜",
+   "key": "csp_GuaziTY",
+   "name": "⚽瓜子┃体育",
    "type": 3,
-   "api": "csp_YiSo",
-   "ext": "http://127.0.0.1:9978/file/tvbox/token.txt"
+   "api": "csp_GuaziTY",
+   "ext": "{\"danmu\": true, \"danmu_api\": \"https://dm.211.li/nonay\"}",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
-   "key": "csp_Zhaozy",
-   "name": "🐺资源┃搜索",
+   "key": "csp_Bili",
+   "name": "📺哔哩┃番剧",
    "type": 3,
-   "api": "csp_Zhaozy",
-   "ext": "http://127.0.0.1:9978/file/tvbox/token.txt"
+   "api": "csp_Bili",
+   "ext": "{\"json\": \"https://nos.netease.com/youdata-netease/public-utilUpload-mLabnZG3ucMRjjDV4Hury6.json\", \"cookie\": \"\", \"danmu\": true, \"danmu_api\": \"https://dm.211.li/nonay\"}",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_App99",
+   "name": "🌞半日┃影视",
+   "type": 3,
+   "api": "csp_App99",
+   "ext": "{\"host\": \"http://103.217.190.91:19987/app/bn\", \"appkey\": \"d1f0c269eab74d93821fffc9befdbbba\", \"versionName\": \"3.5.8\", \"name\": \"半日闲\", \"package\": \"com.yf.lelian\", \"buildNumber\": \"2001\", \"buildSignature\": \"A40DA80A59D170CAA950CF15C18C454D47A39B26989D8B640ECD745BA71BF5DC\", \"danmu\": true, \"danmu_api\": \"https://dm.211.li/nonay\"}",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Push",
+   "name": "📤推送┃授权",
+   "type": 3,
+   "api": "csp_Push",
+   "ext": "{\"danmu\": true, \"danmu_api\": \"https://dm.211.li/nonay\"}"
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"

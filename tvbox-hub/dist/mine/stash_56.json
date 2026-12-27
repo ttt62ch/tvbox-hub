@@ -1,89 +1,77 @@
 {
- "spider": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/jar/custom_spider.jar",
+ "spider": "https://mpimg.cn/down.php/ea7a1ae7d5b3a88329515f918385276a.jar",
  "sites": [
   {
-   "key": "csp_Star",
-   "name": "星星",
-   "type": 3,
-   "api": "csp_Star",
-   "quickSearch": 0
-  },
-  {
    "key": "csp_Wogg",
-   "name": "玩偶",
+   "name": "玩偶｜4K",
    "type": 3,
    "api": "csp_Wogg",
-   "ext": "{\"token\": \"影視天下第一\", \"filter\": \"./json/wogg.json\"}",
+   "ext": "{\"site\": [\"https://www.wogg.net\", \"https://wogg.xxooo.cf\", \"https://woggpan.xxooo.cf\"]}"
+  },
+  {
+   "key": "csp_PanWebShareHJ",
+   "name": "花卷 • 4K",
+   "type": 3,
+   "api": "csp_PanWebShareHJ",
+   "ext": "{\"site\": [\"https://www.hjzhencai.top\"]}"
+  },
+  {
+   "key": "csp_PanWebShareKF",
+   "name": "夸父*4K",
+   "type": 3,
+   "api": "csp_PanWebShareKF",
+   "ext": "{\"site\": [\"https://www.kfzy.net\"], \"cookie\": \"bbs_sid=qovfaruectri75sqq38blhqt7o; bbs_token=Bvf498_2FJNbnAe_2Fse39EweDe_2BlQnFYo4s_2FpFtyHueqcGKOssB\"}",
    "quickSearch": 0
   },
   {
-   "key": "csp_Jianpian",
-   "name": "賤賤",
+   "key": "csp_PanWebShare123",
+   "name": "123 • 4K",
    "type": 3,
-   "api": "csp_Jianpian",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/json/jianpian.json",
+   "api": "csp_PanWebShare123",
+   "ext": "{\"site\": [\"https://123panfx.com\", \"https://pan1.me\"]}",
    "quickSearch": 0
   },
   {
-   "key": "csp_XPathMacFilter",
-   "name": "獨播",
+   "key": "csp_PanSou",
+   "name": "阿里｜盘搜",
    "type": 3,
-   "api": "csp_XPathMacFilter",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/json/duboku.json",
-   "quickSearch": 0
+   "api": "csp_PanSou",
+   "ext": "{\"cloudDrives\": \"aliyun\"}"
   },
   {
-   "key": "csp_Bili",
-   "name": "哔哩",
+   "key": "csp_PanSou_2",
+   "name": "夸克｜盘搜",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "{\"json\": \"./json/bili.json\", \"type\": \"帕梅拉#太极拳#广场舞#演唱会\", \"cookie\": \"\"}",
-   "quickSearch": 0
+   "api": "csp_PanSou",
+   "ext": "{\"cloudDrives\": \"quark\"}"
   },
   {
-   "key": "csp_AList",
-   "name": "网盘",
+   "key": "csp_PanSou_3",
+   "name": "UC｜盘搜",
    "type": 3,
-   "api": "csp_AList",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/json/alist.json",
-   "quickSearch": 0
+   "api": "csp_PanSou",
+   "ext": "{\"cloudDrives\": \"uc\"}"
   },
   {
-   "key": "csp_WebDAV",
-   "name": "云盘",
+   "key": "csp_PanSou_4",
+   "name": "天翼｜盘搜",
    "type": 3,
-   "api": "csp_WebDAV",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/json/webdav.json",
-   "quickSearch": 0
+   "api": "csp_PanSou",
+   "ext": "{\"cloudDrives\": \"tianyi\"}"
   },
   {
-   "key": "csp_YiSo",
-   "name": "易搜",
+   "key": "csp_PanSou_5",
+   "name": "123｜盘搜",
    "type": 3,
-   "api": "csp_YiSo",
-   "quickSearch": 0
+   "api": "csp_PanSou",
+   "ext": "{\"cloudDrives\": \"123\"}"
   },
   {
-   "key": "csp_UpYun",
-   "name": "雲搜",
+   "key": "csp_PanSou_6",
+   "name": "百度｜盘搜",
    "type": 3,
-   "api": "csp_UpYun",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_XiaoZhiTiao",
-   "name": "紙條搜",
-   "type": 3,
-   "api": "csp_XiaoZhiTiao",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_Zhaozy",
-   "name": "找資源",
-   "type": 3,
-   "api": "csp_Zhaozy",
-   "ext": "影視天下第一$$$test2$$$test2",
-   "quickSearch": 0
+   "api": "csp_PanSou",
+   "ext": "{\"cloudDrives\": \"baidu\"}"
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"

@@ -1,273 +1,241 @@
 {
- "spider": "http://ygbhbox.3vfree.club/pg/pg.jar",
+ "spider": "https://d.kstore.dev/download/4127/Jar/分享者0.zip",
  "sites": [
   {
-   "key": "csp_Wogg",
-   "name": "玩偶哥哥|阿里",
+   "key": "csp_XBPQ",
+   "name": "💝分享农民",
    "type": 3,
-   "api": "csp_Wogg",
-   "ext": "http://ygbhbox.3vfree.club/pg/lib/tokenm.json$$$https:/wogg.xyz/$$$null$$$1$$$./lib/wogg.json",
-   "searchable": 0
-  },
-  {
-   "key": "csp_Wogg_2",
-   "name": "影视车|网盘",
-   "type": 3,
-   "api": "csp_Wogg",
-   "ext": "http://ygbhbox.3vfree.club/pg/lib/tokenm.json$$$https:/www.weixine.net/$$$null$$$1$$$./lib/wogg.json",
-   "searchable": 0
-  },
-  {
-   "key": "csp_Wobg",
-   "name": "玩偶表哥|网盘",
-   "type": 3,
-   "api": "csp_Wobg",
-   "ext": "http://ygbhbox.3vfree.club/pg/lib/tokenm.json$$$https:/wobge.run.goorm.io$$$null$$$1$$$./lib/wogg.json",
-   "searchable": 0
-  },
-  {
-   "key": "csp_Pan99",
-   "name": "盘99|网盘",
-   "type": 3,
-   "api": "csp_Pan99",
-   "ext": "http://ygbhbox.3vfree.club/pg/lib/tokenm.json$$$https:/pan99.xyz$$$null$$$1",
-   "searchable": 0
-  },
-  {
-   "key": "csp_Hdhive",
-   "name": "影巢|网盘",
-   "type": 3,
-   "api": "csp_Hdhive",
-   "ext": "http://ygbhbox.3vfree.club/pg/lib/tokenm.json$$$null$$$1",
-   "searchable": 0
-  },
-  {
-   "key": "csp_Ppxzy",
-   "name": "皮皮虾|网盘",
-   "type": 3,
-   "api": "csp_Ppxzy",
-   "ext": "http://ygbhbox.3vfree.club/pg/lib/tokenm.json$$$https:/ppxzy.net$$$null$$$1",
-   "searchable": 0
-  },
-  {
-   "key": "csp_XiaoZhang",
-   "name": "校长影视|网盘",
-   "type": 3,
-   "api": "csp_XiaoZhang",
-   "ext": "http://ygbhbox.3vfree.club/pg/lib/tokenm.json$$$https:/xzyshd.com$$$null$$$1",
-   "searchable": 0
-  },
-  {
-   "key": "csp_TZFile",
-   "name": "团长资源|网盘",
-   "type": 3,
-   "api": "csp_TZFile",
-   "ext": "http://ygbhbox.3vfree.club/pg/lib/tokenm.json$$$null$$$1",
-   "searchable": 0
-  },
-  {
-   "key": "csp_Meijumi",
-   "name": "美剧迷|网盘",
-   "type": 3,
-   "api": "csp_Meijumi",
-   "ext": "http://ygbhbox.3vfree.club/pg/lib/tokenm.json$$$https:/www.meijumi.net/$$$null$$$1",
-   "searchable": 0
-  },
-  {
-   "key": "csp_Libvio",
-   "name": "LIBVIO|网盘",
-   "type": 3,
-   "api": "csp_Libvio",
-   "ext": "http://ygbhbox.3vfree.club/pg/lib/tokenm.json$$$https:/www.libvio.pro$$$null",
-   "searchable": 0
-  },
-  {
-   "key": "csp_EightEight",
-   "name": "88网盘|网盘",
-   "type": 3,
-   "api": "csp_EightEight",
-   "ext": "http://ygbhbox.3vfree.club/pg/lib/tokenm.json$$$https:/662688.xyz",
+   "api": "csp_XBPQ",
+   "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/maoystv/6/refs/heads/main/XBPQ/分享农民.json",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_PanSou",
-   "name": "盘搜|网盘",
+   "key": "csp_AppYsV2",
+   "name": "💝分享起跑",
    "type": 3,
-   "api": "csp_PanSou",
-   "ext": "http://ygbhbox.3vfree.club/pg/lib/tokenm.json",
+   "api": "csp_AppYsV2",
+   "ext": "https://qpcj.69mini.com/api.php/app/"
+  },
+  {
+   "key": "csp_XBPQ_2",
+   "name": "💝分享西瓜",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "{\"分类\": \"电影$20#连续剧$37#动漫$43#综艺$45\", \"分类url\": \"https://sszzyy.com/index.php/vod/type/id/{cateId}/page/{catePg}.html\", \"线路标题\": \"data-toggle=\\\"tab\\\">&&</a>\"}"
+  },
+  {
+   "key": "csp_AppYsV2_2",
+   "name": "💝分享剧匣",
+   "type": 3,
+   "api": "csp_AppYsV2",
+   "ext": "http://jxfmax.juxiafan.com/icciu_api.php/v1.vod",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_Panta",
-   "name": "盘Ta|网盘",
+   "key": "csp_AppYsV2_3",
+   "name": "🍓港片|2K",
    "type": 3,
-   "api": "csp_Panta",
-   "ext": "http://ygbhbox.3vfree.club/pg/lib/tokenm.json$$$https:/www.91panta.cn/$$$null$$$1",
-   "searchable": 0
+   "api": "csp_AppYsV2",
+   "ext": "http://chaoqianys.top:91/api.php/app/"
   },
   {
-   "key": "csp_DaPanSo",
-   "name": "大盘搜|网盘",
+   "key": "csp_AppYs",
+   "name": "☀闪影🔹弹幕",
    "type": 3,
-   "api": "csp_DaPanSo",
-   "ext": "http://ygbhbox.3vfree.club/pg/lib/tokenm.json$$$https:/dapanso.com$$$null$$$1",
-   "searchable": 0
+   "api": "csp_AppYs",
+   "ext": "http://38.47.213.61:41271/mogai_api.php/v1.vod"
   },
   {
-   "key": "csp_Qianfan",
-   "name": "千帆|网盘",
+   "key": "csp_AppYsV2_4",
+   "name": "💖分享千梦",
    "type": 3,
-   "api": "csp_Qianfan",
-   "ext": "http://ygbhbox.3vfree.club/pg/lib/tokenm.json$$$https:/pan.qianfan.app$$$null$$$./lib/qianfan.txt",
-   "searchable": 0
+   "api": "csp_AppYsV2",
+   "ext": "https://www.qmjzys.com/api.php/app/"
   },
   {
-   "key": "csp_YunPanOne",
-   "name": "云盘资源|网盘",
+   "key": "csp_XBPQ_3",
+   "name": "💖分享狐狸",
    "type": 3,
-   "api": "csp_YunPanOne",
-   "ext": "http://ygbhbox.3vfree.club/pg/lib/tokenm.json$$$1",
-   "searchable": 0
+   "api": "csp_XBPQ",
+   "ext": "{\"搜索模式\": \"1\", \"搜索url\": \"https://www.foxjun.com/s/?q={wd}\", \"搜索数组\": \"class=\\\"media\\\">&&/div>\", \"搜索图片\": \"src=\\\"&&\\\"\", \"搜索标题\": \"《&&》\", \"搜索副标题\": \"》&&\\\"\", \"搜索链接\": \"href=\\\"&&\\\"\", \"标题\": \"《&&》\", \"副标题\": \"》&&\\\"\", \"影片年代\": \"上映日期：&&</p>\", \"影片类型\": \"类型：&&</p>\", \"主演\": \"主演：&&</p>\", \"简介\": \"简介：&&</p>\", \"播放数组\": \"<tbody>&&</tbody>\", \"播放列表\": \"<a&&/a>[包含:magnet]\", \"播放标题\": \">&&<\", \"播放链接\": \"href=\\\"&&\\\"\", \"分类url\": \"https://www.foxjun.com/channel/{cateId}.html?apage1={catepg}\", \"分类\": \"国产剧$guochanju#电影$dianying#动画$donghua#美欧剧$meiouju#日韩剧$rihanju\"}"
   },
   {
-   "key": "csp_Yingtantv",
-   "name": "影探|App",
+   "key": "csp_XBPQ_4",
+   "name": "💖分享柴姬",
    "type": 3,
-   "api": "csp_Yingtantv",
-   "ext": "$$$./lib/yt.json$$$1",
-   "searchable": 0
+   "api": "csp_XBPQ",
+   "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/maoystv/TV/refs/heads/master/XBPQ/分享caiji.json"
   },
   {
-   "key": "csp_Yscapp",
-   "name": "影视车|App",
+   "key": "csp_XBPQ_5",
+   "name": "💖分享奇优",
    "type": 3,
-   "api": "csp_Yscapp",
-   "ext": "1",
-   "searchable": 0
+   "api": "csp_XBPQ",
+   "ext": "{\"请求头\": \"手机\", \"主页url\": \"http://www.qiyoudy2.com/\", \"简介\": \"&&</div>\", \"数组\": \"<div class=\\\"stui-vodlist__box\\\">&&</a>\", \"图片\": \"data-original=\\\"&&\\\"\", \"标题\": \"title=\\\"&&\\\"\", \"副标题\": \"text-right\\\">&&</span>\", \"链接\": \"href=\\\"&&\\\"\", \"搜索url\": \"http://www.qiyoudy2.com/search.php;post;searchword={wd}\", \"搜索数组\": \"v-thumb stui-vodlist__thumb&&</a>\", \"搜索图片\": \"data-original=\\\"&&\\\"\", \"搜索标题\": \"title=\\\"&&\\\"\", \"搜索副标题\": \"text-right\\\">&&</span>\", \"搜索链接\": \"href=\\\"&&\\\"\", \"线路数组\": \"data-toggle=\\\"tab\\\"&&</li>\", \"线路标题\": \">&&</a>\", \"播放数组\": \"stui-content__playlist clearfix&&</ul>\", \"播放列表\": \"<li>&&</li>\", \"播放标题\": \">&&</a>\", \"分类url\": \"http://www.qiyoudy2.com/list/{cateId}_{catePg}.html;;ak\", \"分类\": \"电影$1#电视剧$2#动漫$3#综艺$4\"}"
   },
   {
-   "key": "csp_Zhuiyitv",
-   "name": "追忆|App",
+   "key": "csp_XBPQ_6",
+   "name": "💖分享魅影",
    "type": 3,
-   "api": "csp_Zhuiyitv",
-   "ext": "$$$./lib/yt.json$$$1",
-   "searchable": 0
+   "api": "csp_XBPQ",
+   "ext": "{\"副标题\": \"公子专属\", \"搜索url\": \"https://www.heitujc.com/search/-------------.html?wd={wd}\", \"搜索数组\": \"<a class=\\\"video-pic&&</a\", \"搜索图片\": \"data-original=\\\"&&\\\"\", \"搜索标题\": \"title=\\\"&&\\\"\", \"搜索链接\": \"href=\\\"&&\\\"\", \"分类url\": \"https://www.heitujc.com/screen/{cateId}-{area}-{by}-{class}-{lang}----{catePg}---{year}.html\", \"分类\": \"电影&电视剧&综艺&动漫\", \"分类值\": \"1&2&3&4\"}"
   },
   {
-   "key": "csp_Hmys",
-   "name": "河马┃App",
+   "key": "csp_XBPQ_7",
+   "name": "💖分享樱空",
    "type": 3,
-   "api": "csp_Hmys",
-   "ext": "https://m.jmzp.net.cn$$$null$$$1",
+   "api": "csp_XBPQ",
+   "ext": "{\"主页url\": \"https://www.skr2.cc/\", \"数组\": \"class=\\\"vodlist_item&&</div></li>\", \"简介\": \"style=\\\"display:none;\\\"><span>&&</span>\", \"线路数组\": \"<a&&</a>\", \"线路标题\": \"分享者在线+>&nbsp;线路</a>\", \"播放数组\": \"class=\\\"content_playlist&&</ul>\", \"播放列表\": \"<li>&&</li>\", \"播放标题\": \">&&</a>\", \"分类url\": \"https://www.skr2.cc/vodshow/{cateId}---{class}-----{catePg}---{year}/\", \"分类\": \"电影$84#大陆剧$81#港台剧$82#桜剧$32#桜漫$1#日漫$46#国漫$47#美漫$85#综艺$91\"}",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_Jianpian",
-   "name": "荐片",
+   "key": "csp_XBPQ_8",
+   "name": "💖分享问界",
    "type": 3,
-   "api": "csp_Jianpian",
-   "ext": "http://ygbhbox.3vfree.club/pg/lib/jianpian.json$$$1",
-   "quickSearch": 0
+   "api": "csp_XBPQ",
+   "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/maoystv/TV/refs/heads/master/分享WJ.json"
   },
   {
-   "key": "csp_Hudie",
-   "name": "蝴蝶┃App",
+   "key": "csp_XBPQ_9",
+   "name": "💖分享唐人",
    "type": 3,
-   "api": "csp_Hudie",
-   "ext": "https://yundun-hdsign.zhuifeng100.cn|kT2taP|75f7fac7f56d812d1f9ce89d9f312984|b7688bd6347da0b2b62515b0730b872b$$$null$$$1",
+   "api": "csp_XBPQ",
+   "ext": "{\"分类url\": \"https://www.trjvod.com/index.php/vod/show/area/{area}/by/{by}/class/{class}/id/{cateId}/page/{catePg}/year/{year}.html\", \"分类\": \"电影$1#连续剧$2#动漫$4#综艺$3#体育$59#短剧$53\"}",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_Appto",
-   "name": "攻阁┃App",
+   "key": "csp_XBPQ_10",
+   "name": "💖分享金牌",
    "type": 3,
-   "api": "csp_Appto",
-   "ext": "cepveeMdL3qzBp3D86fBcgucTPCRb88AXoITrxvmypEbJbvnC/4ipv8+gLYBHlIYBFWfcZr3fkzfxQ8gAmZel3ej+I4REk7LnHUBNtZ9P0S97uBwswzPtz3voKW2TcVbBKQNmA2XowTEbiwPTJTkP8H3KpHtipqyoPNDOoDXGviUlUQqn3+A8FSXDyoySvEvG3eTw64Pj48USmhQvQPG8Jvhpo9+YRSg3pa6vv9hUjYmgheP1X8rA6zqy9N4L++/NL5gszaaf8yH4omdSxtYrj330jkXC4vPWU5fE4p6vRrq7mxA5Bp48Lhp3GjrKDyoOjBrI7+yvKarHhyoklswLFD3vfmM4J3osXIoUnwpXBBktdkDgFzUHvxY8BUeCTMBIPQfGiS8v88z6OPR8ven+KdreBl8BV6RqFK7vHb/OM9O5qLNpsPNSImbet1tdaAbSyEUxNUjplKpbGCxM5RZgcdyl/prki2aDcpICE54hcagK8d0JvmohzpLE2xper9AdIP1lD+sYndodhIYejNPFP3BiKPdRkBTrcQbicyp9oA6OIg2/aoJRvH1tai/OcozC5DaT0TPg1eo1NhodMKHa/CZ3Srg0ij9ocYwbX/e42JrBCgnp0gCph/oz7EipyUDI3n437r/skJ/cDEPColQ8PfT2LQE7hPGbp1/mDG3aKLNSuVCiMkQy66a6jyfyPKd8GqzpkGPCrPpneBNsMjGqLCveMl/PgXloTG7BZbg+X0VoXpCjOC3u9n2/Z4xqdnc+Dhw1LBXpdhvLKKl6d9K6/dOVgWRIfYx2I5DPQn79fU47+UkPxPA7qAaU0v9tRXYKXfRh2yJcijXre4/JzBxSmR2owrKVmnXcwBlsIseor36jbISj4TJdA+gVP5Ayfh5a09kpFDYvuPTgRhs4O2z2t3LBnQzLE3KBT2xPznJurYInw7P4yVxDOhpFkGGPZNV/+ehl9CcWwhZzUvHqtPD2zqZXKZvgB3BxR4b1NTgtRY+h28BFD4N9ejY5aJ9yS50kXYTIhXvwrzbRAjHLf+sj4t0gybV7S4osR92WoOyf3rpyeUQdO+9Bqfl5fWvqVl9tMC7/ukkgqlb2p+R1TLbiqD+ruQNMYGdETK4Nl4dkgUVOxOmabWH6RjKiykA5GQWKwo2PLrxE4fwhgkNCYlVDP8gYUBPdo5SeXM7p2ZKrRs7hlFGA2WbSnC4Ni05mwCmlOw9pJzbCXUMalJcD+9b53sLKgb4JYWjEmPe1/4fpH+xwZPlNDjQXGVolNxGkUodNzUFTECEWZLjGtqwQiQYNrErYXRYfea5Vx02WW1JyrHbYJ4FJv61h1KQ6fXAxty+OdtMTU95TwpNr8E62aFNSMQ==$$$null$$$1",
+   "api": "csp_XBPQ",
+   "ext": "{\"影片地区\": \"分享者制作\", \"搜索url\": \"https://www.diemi.cc/search/?wd={wd}\", \"搜索链接\": \"href=\\\"&&\\\"\", \"分类url\": \"https://www.iidie.com/type-{cateId}-{catePg}/\", \"分类\": \"国产$guochan#韩剧$hanju#港剧$gangju#美剧$meiju#日剧$riju#台剧$taibei#泰剧$taiju#短剧$duanju#动作片$dongzuo#喜剧片$xiju#爱情片$aiqing#科幻片$kehuan#恐怖片$kongbu#战争片$zhanzheng#剧情片$juqing#动漫$dongman#综艺$zongyi\"}"
+  },
+  {
+   "key": "csp_XBPQ_11",
+   "name": "💖分享小镇",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/maoystv/6/main/XBPQ/分享XZ.json",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_Skapp",
-   "name": "TVB云播┃App",
+   "key": "csp_XBPQ_12",
+   "name": "💖分享|BTT",
    "type": 3,
-   "api": "csp_Skapp",
-   "ext": "CWL+IfA5s3TICYJ8lk+lYcjPA/WXNYE4LRTfUSa9I+X9ibZY05syLe/O7u2miaiYRiSaKE51xQOxm38YeL27jRUyF6+GJKVQArnP7QbC+qw2okju8YACfPzD3rpQo8uckl2rQh925A6lp4VD0ELHJrUvDGTlojwKtynX78d5E88HbdSsCV5pIueNPH5+z42FBt21KGN5lnE7/qqEGpSyFzbARD4aWuhSHsun7GQU9yaXZn0F4l4o2YYaEvRtsz4z9Mo8+7aj2nZsCkFWLNpgv6kzFNohSTWVDkajg5aj6s7d8CPNIvvC+gr0zm79fuuvNQF6NfaiBOrvTwamMJa3F3w==$$$null$$$1",
+   "api": "csp_XBPQ",
+   "ext": "{\"数组\": \"class=\\\"hl-item-thumb hl-lazy\\\"&&</div></li>\", \"简介\": \"class=\\\"hl-text-muted\\\">简介：</em>&&</li>\", \"线路数组\": \"alt=\\\"&&</a>\", \"线路标题\": \"分享者在线+</i>&nbsp;&&</a>\", \"分类数组\": \"<a&&</a>\", \"分类标题\": \"subs\\\"href=\\\"/vodlist/*.html\\\">&&</a>\", \"分类ID\": \"href=\\\"/vodlist/&&.html\\\"\", \"分类url\": \"http://www.btpxgl.com/show/{cateId}-{area}-{by}-{class}-{lang}----{catePg}---{year}.html;;s\"}",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_Appto_2",
-   "name": "星星┃App",
+   "key": "csp_XBPQ_13",
+   "name": "💖分享白嫖",
    "type": 3,
-   "api": "csp_Appto",
-   "ext": "DRKzxyMKvtSwY8KlZf2E0UaodOFwpc55fZ8i/57cIgQJHQLy6PnKLAAj9UrkpoexlNCAomzVttbI6D6TEnlHNVDqRhIQqGlHt8m6PjVxP7PSlmraDar52uqEU7UXaaV+UGqz0bc9q95VVRMK4uX5l674wT+p5Cp2QGr1D24Uz7QNkA6GgkDGW/ezLoYsXUCc7xsDK5ev51cJxn0cIJClFysrOGsTvyLYjYIF2ktu+F36QVcAsAvA6Jpyz2hSTlWadidOt2m81TA5yrfAKjBILuQ63gcnyXh6SH9VjER5dL2KD8iTVBAN3L9TlQqDHPr64N0D6mAldXLMYJM/RrTUznCbIno7V/eTT+YqnLWNekVigNB8Q7Fp3WgMYfk73VYcOqPKO2qwQWyJqaQDW4Uo7nFrQWttqYAwWEDhjM/ABuYLkLX9V83/QFOPkhBJZ+eQoqsiVP3ZugFGB5/XuVZkoYWaG00BRQ3j55vTflJ2ne0WQcFAj6GcYNLodkII4Ji53kVoL+w55Cc9PmtSR1tynlWDylYBfkJbtDOJSuEUKDnKiD/ZFqMAejQFV9EcZr1g6QbLIf/FRldeLYRxsYsWPFc2STqEdgGA+osyO/zzyaeZLH5AJ02l7kKyMxKMPaRF2MGX1DPnZHrbXA4u0A5Vy3M3IMFNZaR0f08C4KDDi1xY=$$$null$$$1",
+   "api": "csp_XBPQ",
+   "ext": "{\"分类url\": \"https://www.qyzf88.com/qyvodshow/{cateId}-{area}-{by}-{class}-----{catePg}---{year}.html\", \"分类\": \"电影$1#电视剧$2#动漫$4#综艺$3\", \"副标题\": \"分享者在线+class=\\\"pic-text text-right\\\"&&</span>\", \"简介\": \"💕一个分享者💕+剧情介绍：&&</p >\"}",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_Bdys01",
-   "name": "哔滴┃直连",
+   "key": "csp_XYQHiker",
+   "name": "🧲电影港湾",
    "type": 3,
-   "api": "csp_Bdys01",
-   "ext": "https://www.bdys03.com/$$$null$$$1"
+   "api": "csp_XYQHiker",
+   "ext": "https://d.kstore.dev/download/4127/js/电影港.json"
   },
   {
-   "key": "csp_FourKHDR",
-   "name": "4KHDR|网盘",
+   "key": "csp_XPath",
+   "name": "🐧鹅鹅┃体育┃直播",
    "type": 3,
-   "api": "csp_FourKHDR",
-   "ext": "http://ygbhbox.3vfree.club/pg/lib/tokenm.json$$$./lib/4khdr.txt$$$1",
-   "searchable": 0
-  },
-  {
-   "key": "csp_AList",
-   "name": "网盘|Alist[jar]",
-   "type": 3,
-   "api": "csp_AList",
-   "ext": "http://ygbhbox.3vfree.club/pg/js/alistjar.json",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_YingShi",
-   "name": "影视|海外",
-   "type": 3,
-   "api": "csp_YingShi",
+   "api": "csp_XPath",
+   "ext": "https://gitlab.com/fantaiying/ext/-/raw/main/企鹅直播.json",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_NiNi",
-   "name": "泥巴 | 海外",
+   "key": "csp_Bili",
+   "name": "📚┃少儿┃教育",
    "type": 3,
-   "api": "csp_NiNi",
-   "ext": "0$$$",
+   "api": "csp_Bili",
+   "ext": "https://gitlab.com/fantaiying/ext/-/raw/main/少儿教育.json",
+   "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_Star",
-   "name": "星星 | 海外",
+   "key": "csp_Bili_2",
+   "name": "📚┃小学┃课堂",
    "type": 3,
-   "api": "csp_Star",
+   "api": "csp_Bili",
+   "ext": "https://gitlab.com/fantaiying/ext/-/raw/main/小学课堂.json",
+   "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_XPathMacFilter",
-   "name": "獨播 | 海外",
+   "key": "csp_Bili_3",
+   "name": "📚┃初中┃课堂",
    "type": 3,
-   "api": "csp_XPathMacFilter",
-   "ext": "https://raw.githubusercontent.com/FongMi/CatVodSpider/main/json/duboku.json$$$",
+   "api": "csp_Bili",
+   "ext": "https://gitlab.com/fantaiying/ext/-/raw/main/初中课堂.json",
+   "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_Duanju",
-   "name": "短剧",
+   "key": "csp_Bili_4",
+   "name": "📚┃高中┃课堂",
    "type": 3,
-   "api": "csp_Duanju",
-   "ext": "https://www.duanjutv.icu",
+   "api": "csp_Bili",
+   "ext": "https://gitlab.com/fantaiying/ext/-/raw/main/高中课堂.json",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_XBPQ_14",
+   "name": "💖喵喵动漫",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "{\"简介\": \"分享者提醒您请勿相信影片中的广告，以免上当受骗❗️+剧情介绍：&&</p>\", \"分类url\": \"https://www.catwcy.com/show/{cateId}/by/{by}/class/{class}/lang/{lang}/letter/{letter}/page/{catePg}/year/{year}.html\", \"分类\": \"日本动漫$1#动漫电影$2#欧美动漫$25#4K专区$26\", \"搜索url\": \"/search.html?wd={wd}\"}",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_XBPQ_15",
+   "name": "💖之家动漫",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "{\"简介\": \"分享者提醒您:请勿相信影片中的广告，以免上当受骗。+简介：&&</p>\", \"搜索url\": \"https://dbwyt.com/search.php?searchword={wd}\", \"分类url\": \"https://dbwyt.com/wuba/{cateId}-{catePg}.html\", \"分类\": \"国产动漫$1#日本动漫$2#欧美动漫$47#海外动漫$3#动漫电影$4\"}"
+  },
+  {
+   "key": "csp_XBPQ_16",
+   "name": "💖大全动漫",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "{\"简介\": \"分享者特别提醒您：请勿相信影片中的广告，以免上当受骗。+简介：&&</p>\", \"线路数组\": \"<aclass=\\\"hl-tabs-btnhl-slide-swiper\\\"&&</a>\", \"线路标题\": \"</i>&nbsp;&&</a>+集\", \"分类url\": \"https://dingdingdm.com/list/{cateId}-{catePg}.html\", \"分类\": \"动漫电影$1#国产动漫$3#日本动漫$2#欧美动漫$4#短剧$20\"}"
+  },
+  {
+   "key": "csp_XBPQ_17",
+   "name": "💖吾吧动漫",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "{\"简介\": \"分享者特别提醒您：请勿相信影片中的广告，以免上当受骗。+简介：&&</p>\", \"线路数组\": \"data-toggle=\\\"tab&&</a>\", \"线路标题\": \">&&<\", \"搜索url\": \"http://www.ting38.com/search.php?searchword={wd}\", \"分类url\": \"http://www.ting38.com/ting/{cateId}-{catePg}.html\", \"分类\": \"新番日漫$1#国产动漫$2#欧美动漫$3#动漫电影$4\"}"
+  },
+  {
+   "key": "csp_XBPQ_18",
+   "name": "动漫巴士",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "https://gh.con.sh/https://raw.githubusercontent.com/PizazzGY/TVBox/main/XBPQ/动漫巴士.json"
+  },
+  {
+   "key": "csp_XBPQ_19",
+   "name": "樱花动漫",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "分类url:https://www.857yhdm.com/show/{cateId}--{by}------{catePg}---{year}.html,分类:日本动漫$ribendongman#国产动漫$guochandongman#动漫电影$dongmandianying#欧美动漫$omeidongman",
    "searchable": 0,
    "quickSearch": 0
   }

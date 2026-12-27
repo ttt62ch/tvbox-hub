@@ -1,56 +1,51 @@
 {
- "spider": "img+https://img2.gelonghui.com/library/eadaa-7cea026a-878c-484b-8904-3e1d87a69041.png",
+ "spider": "https://play.iptv365.org/白嫖/spider.jar",
  "sites": [
   {
-   "key": "csp_Jianpian",
-   "name": "🎬┃荐片┃影视",
+   "key": "csp_WebTVB",
+   "name": "影视|云播",
    "type": 3,
-   "api": "csp_Jianpian",
-   "ext": "https://ev2089.zxbwv.com",
+   "api": "csp_WebTVB",
+   "ext": "http://www.tvyb03.com",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_WebNM",
+   "name": "影视|农民",
+   "type": 3,
+   "api": "csp_WebNM",
+   "ext": "https://m.wwgz.cn"
+  },
+  {
+   "key": "csp_Web608",
+   "name": "影视|视觉",
+   "type": 3,
+   "api": "csp_Web608",
+   "ext": "https://www.6080z.com",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_WebYJ",
+   "name": "影视|哔嘀",
+   "type": 3,
+   "api": "csp_WebYJ",
+   "ext": "https://www.yjys01.com",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_Czsapp",
-   "name": "厂长｜影视",
+   "key": "csp_Xifan",
+   "name": "动漫|稀饭",
    "type": 3,
-   "api": "csp_Czsapp",
-   "ext": "https://www.czzymovie.com/"
+   "api": "csp_Xifan",
+   "ext": "公众号:影视资源站"
   },
   {
-   "key": "csp_Bili",
-   "name": "🅱┃️哔哩┃合集",
+   "key": "csp_BookTing",
+   "name": "休闲|听书",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "{\"json\": \"./bili.json\", \"cookie\": \"\"}",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_Bili_2",
-   "name": "🎧┃明星┃MV",
-   "type": 3,
-   "api": "csp_Bili",
-   "ext": "{\"json\": \"https://img2.gelonghui.com/library/2b4eb-8fb08a6b-f9f1-48d8-816a-1bc712a85fefnull\", \"cookie\": \"\"}",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_MiSou",
-   "name": "🌖┃米搜┃网盘",
-   "type": 3,
-   "api": "csp_MiSou",
-   "ext": "http://127.0.0.1:9978/file/fatcat/kk.txt",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_Push",
-   "name": "QQ频道：肥猫宝贝",
-   "type": 3,
-   "api": "csp_Push",
-   "ext": ".json/txt/ken.txt",
-   "searchable": 0,
+   "api": "csp_BookTing",
+   "ext": "https://m.365ting.com#公众号#影视资源站",
    "quickSearch": 0
   }
  ],

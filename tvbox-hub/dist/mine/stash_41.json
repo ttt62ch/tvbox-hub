@@ -1,184 +1,154 @@
 {
- "spider": "https://jihulab.com/ymz1231/jar/-/raw/main/Bili.jar",
+ "spider": "https://yqx.zhuzhubaby.cn/yqx/tv/yqx/yqx.jar",
  "sites": [
   {
-   "key": "csp_Bili",
-   "name": "🌏幼儿启蒙",
+   "key": "csp_XYQHiker",
+   "name": "农民｜影视",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "https://jihulab.com/ymz1231/json/-/raw/main/幼儿启蒙.json",
-   "searchable": 0
+   "api": "csp_XYQHiker",
+   "ext": "https://u2.fukit.cn/lib/农民影视.json"
   },
   {
-   "key": "csp_Bili_2",
-   "name": "🌏益智┃动画",
+   "key": "csp_AppYsV2",
+   "name": "555|CJ3",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "https://jihulab.com/ymz1231/json/-/raw/main/益智动画.json",
+   "api": "csp_AppYsV2",
+   "ext": "https://wu5cn.com/api.php/app/"
+  },
+  {
+   "key": "csp_XYQHiker_2",
+   "name": "星空影院|no",
+   "type": 3,
+   "api": "csp_XYQHiker",
+   "ext": "https://u2.fukit.cn/lib/星空影院灬no.json"
+  },
+  {
+   "key": "csp_XYQHiker_3",
+   "name": "策驰影院网|no",
+   "type": 3,
+   "api": "csp_XYQHiker",
+   "ext": "https://u2.fukit.cn/lib/策驰影院网灬no.json"
+  },
+  {
+   "key": "csp_XYQHiker_4",
+   "name": "策驰影院网|ad",
+   "type": 3,
+   "api": "csp_XYQHiker",
+   "ext": "https://u2.fukit.cn/lib/策驰影院网灬ad.json"
+  },
+  {
+   "key": "csp_XYQHiker_5",
+   "name": "蚂蚁影院|no",
+   "type": 3,
+   "api": "csp_XYQHiker",
+   "ext": "https://u2.fukit.cn/lib/蚂蚁影院灬no.json"
+  },
+  {
+   "key": "csp_XYQHiker_6",
+   "name": "剧集屋|no",
+   "type": 3,
+   "api": "csp_XYQHiker",
+   "ext": "https://u2.fukit.cn/lib/剧集屋灬no.json"
+  },
+  {
+   "key": "csp_XYQHiker_7",
+   "name": "片库|ad",
+   "type": 3,
+   "api": "csp_XYQHiker",
+   "ext": "https://u2.fukit.cn/lib/片库灬ad.json"
+  },
+  {
+   "key": "csp_XYQHiker_8",
+   "name": "麻花影视",
+   "type": 3,
+   "api": "csp_XYQHiker",
+   "ext": "https://u2.fukit.cn/lib/麻花影视.json"
+  },
+  {
+   "key": "csp_XYQHiker_9",
+   "name": "界影视大全",
+   "type": 3,
+   "api": "csp_XYQHiker",
+   "ext": "https://u2.fukit.cn/lib/界影视大全.json"
+  },
+  {
+   "key": "csp_XYQHiker_10",
+   "name": "Auete|可",
+   "type": 3,
+   "api": "csp_XYQHiker",
+   "ext": "https://u2.fukit.cn/lib/Auete.json"
+  },
+  {
+   "key": "csp_XYQHiker_11",
+   "name": "HDmoli影视|可",
+   "type": 3,
+   "api": "csp_XYQHiker",
+   "ext": "https://u2.fukit.cn/lib/HDmoli影视灬御.json"
+  },
+  {
+   "key": "csp_XBPQ",
+   "name": "影视⑧",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "https://u2.fukit.cn/lib/厂长影视.json"
+  },
+  {
+   "key": "csp_XBPQ_2",
+   "name": "🧿大师┃影视",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "{\"分类url\": \"https://www.dsxysproo.com/dqvodshow/{cateId}-{area}--{class}-----{catePg}---{year}.html\", \"分类\": \"电视剧$2#电影$1#动漫$4#综艺$3\"}",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_Bili_3",
-   "name": "🌏幼小衔接",
+   "key": "csp_XBPQ_3",
+   "name": "影视工厂|御-无推荐",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "https://jihulab.com/ymz1231/json/-/raw/main/幼小衔接.json",
-   "searchable": 0
+   "api": "csp_XBPQ",
+   "ext": "{\"分类url\": \"https://www.alkywg.com/\"}"
   },
   {
-   "key": "csp_Bili_4",
-   "name": "🌏小灯塔",
+   "key": "csp_XYQHiker_12",
+   "name": "飞快TV|御",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "https://jihulab.com/ymz1231/json/-/raw/main/小灯塔百科.json",
-   "searchable": 0
+   "api": "csp_XYQHiker",
+   "ext": "https://u2.fukit.cn/lib/飞快TV灬御.json"
   },
   {
-   "key": "csp_Bili_5",
-   "name": "🌏小灯塔科学",
+   "key": "csp_XYQHiker_13",
+   "name": "韩剧TV|御",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "https://jihulab.com/ymz1231/json/-/raw/main/小灯塔科学.json",
-   "searchable": 0
+   "api": "csp_XYQHiker",
+   "ext": "https://u2.fukit.cn/lib/韩剧TV灬御.json"
   },
   {
-   "key": "csp_Bili_6",
-   "name": "🌏小灯塔地理",
+   "key": "csp_XYQHiker_14",
+   "name": "韩片网|御",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "https://jihulab.com/ymz1231/json/-/raw/main/小灯塔地理.json",
-   "searchable": 0
+   "api": "csp_XYQHiker",
+   "ext": "https://u2.fukit.cn/lib/韩片网灬御.json"
   },
   {
-   "key": "csp_Bili_7",
-   "name": "🌏小灯塔国学",
+   "key": "csp_XYQHiker_15",
+   "name": "在线观看网|御",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "https://jihulab.com/ymz1231/json/-/raw/main/小灯塔国学.json",
-   "searchable": 0
+   "api": "csp_XYQHiker",
+   "ext": "https://u2.fukit.cn/lib/在线观看网灬御.json"
   },
   {
-   "key": "csp_Bili_8",
-   "name": "🌏小灯塔人文",
+   "key": "csp_XYQHiker_16",
+   "name": "白羊影视|御",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "https://jihulab.com/ymz1231/json/-/raw/main/小灯塔人文.json",
-   "searchable": 0
+   "api": "csp_XYQHiker",
+   "ext": "https://u2.fukit.cn/lib/白羊影视灬御.json"
   },
   {
-   "key": "csp_Bili_9",
-   "name": "🌏儿童拼音",
+   "key": "csp_XBPQ_4",
+   "name": "video影视|御-主页别点",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "https://jihulab.com/ymz1231/json/-/raw/main/儿童拼音.json",
-   "searchable": 0
-  },
-  {
-   "key": "csp_Bili_10",
-   "name": "🌏儿童识字",
-   "type": 3,
-   "api": "csp_Bili",
-   "ext": "https://jihulab.com/ymz1231/json/-/raw/main/儿童识字.json",
-   "searchable": 0
-  },
-  {
-   "key": "csp_Bili_11",
-   "name": "🌏儿童英语",
-   "type": 3,
-   "api": "csp_Bili",
-   "ext": "https://jihulab.com/ymz1231/json/-/raw/main/儿童英语.json",
-   "searchable": 0
-  },
-  {
-   "key": "csp_Bili_12",
-   "name": "🌏儿童硬笔",
-   "type": 3,
-   "api": "csp_Bili",
-   "ext": "https://jihulab.com/ymz1231/json/-/raw/main/儿童硬笔.json",
-   "searchable": 0
-  },
-  {
-   "key": "csp_Bili_13",
-   "name": "🌏儿童思维",
-   "type": 3,
-   "api": "csp_Bili",
-   "ext": "https://jihulab.com/ymz1231/json/-/raw/main/儿童思维.json",
-   "searchable": 0
-  },
-  {
-   "key": "csp_Bili_14",
-   "name": "🌏儿童口才",
-   "type": 3,
-   "api": "csp_Bili",
-   "ext": "https://jihulab.com/ymz1231/json/-/raw/main/儿童口才.json",
-   "searchable": 0
-  },
-  {
-   "key": "csp_Bili_15",
-   "name": "🌏儿童编程",
-   "type": 3,
-   "api": "csp_Bili",
-   "ext": "https://jihulab.com/ymz1231/json/-/raw/main/儿童编程.json",
-   "searchable": 0
-  },
-  {
-   "key": "csp_Bili_16",
-   "name": "🌏儿童武术",
-   "type": 3,
-   "api": "csp_Bili",
-   "ext": "https://jihulab.com/ymz1231/json/-/raw/main/儿童武术.json",
-   "searchable": 0
-  },
-  {
-   "key": "csp_Bili_17",
-   "name": "🌏兴趣培养",
-   "type": 3,
-   "api": "csp_Bili",
-   "ext": "https://jihulab.com/ymz1231/json/-/raw/main/兴趣培养.json",
-   "searchable": 0
-  },
-  {
-   "key": "csp_Bili_18",
-   "name": "🌏小学教育",
-   "type": 3,
-   "api": "csp_Bili",
-   "ext": "https://jihulab.com/ymz1231/json/-/raw/main/哔哩哔哩小学.json",
-   "searchable": 0
-  },
-  {
-   "key": "csp_Bili_19",
-   "name": "🌏初中教育",
-   "type": 3,
-   "api": "csp_Bili",
-   "ext": "https://jihulab.com/ymz1231/json/-/raw/main/哔哩哔哩初中.json",
-   "searchable": 0
-  },
-  {
-   "key": "csp_Bili_20",
-   "name": "🌏高中教育",
-   "type": 3,
-   "api": "csp_Bili",
-   "ext": "https://jihulab.com/ymz1231/json/-/raw/main/哔哩哔哩高中.json",
-   "searchable": 0
-  },
-  {
-   "key": "csp_Bili_21",
-   "name": "🅱️央视┃经典",
-   "type": 3,
-   "api": "csp_Bili",
-   "ext": "https://jihulab.com/ymz1231/json/-/raw/main/央视经典.json",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_Push",
-   "name": "▶┃推送┃磁力",
-   "type": 3,
-   "api": "csp_Push",
-   "ext": "https://agit.ai/Yoursmile7/TVBox/raw/branch/master/token.txt",
-   "searchable": 0,
-   "quickSearch": 0
+   "api": "csp_XBPQ",
+   "ext": "{\"分类url\": \"http://www.zycxsw.com/\"}"
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"

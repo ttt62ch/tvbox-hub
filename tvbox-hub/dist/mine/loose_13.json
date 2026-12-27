@@ -1,0 +1,284 @@
+{
+ "sites": [
+  {
+   "key": "cms_ikunzyapi.com",
+   "name": "IK",
+   "type": 1,
+   "api": "https://ikunzyapi.com/api.php/provide/vod/from/ikm3u8",
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_jinyingzy.com",
+   "name": "金鹰|点播",
+   "type": 1,
+   "api": "https://jinyingzy.com/api.php/provide/vod",
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_jyzyapi.com",
+   "name": "金鹰 | 采集",
+   "type": 1,
+   "api": "https://jyzyapi.com/api.php/provide/vod",
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_lzizy1.com",
+   "name": "🥑┃量子┃资源",
+   "type": 1,
+   "api": "https://lzizy1.com/api.php/provide/vod",
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_sdzyapi.com",
+   "name": "❤闪电资源",
+   "type": 1,
+   "api": "https://sdzyapi.com/api.php/provide/vod?ac=list",
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_suoniapi.com",
+   "name": "🐉┃索尼┃高清",
+   "type": 1,
+   "api": "https://suoniapi.com/api.php/provide/vod?ac=list",
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_www.huyaapi.com",
+   "name": "虎牙|点播",
+   "type": 1,
+   "api": "https://www.huyaapi.com/api.php/provide/vod",
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_www.lovedan.net",
+   "name": "艾旦 | 采集",
+   "type": 1,
+   "api": "https://www.lovedan.net/api.php/provide/vod",
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.org",
+   "name": "电视 | 直播[js]",
+   "type": 3,
+   "api": "https://gh-proxy.org/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/lib/lf_live_min.js",
+   "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/jixiejishu/tvboxzb/refs/heads/master/t%26Slive.txt"
+  },
+  {
+   "key": "cms_gh-https_",
+   "name": "世界 • 听书",
+   "type": 3,
+   "api": "https://gh-https://gh-proxy.org/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/py/世界听书.py",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.org_2",
+   "name": "红果 • 短剧",
+   "type": 3,
+   "api": "https://gh-proxy.org/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/py/红果短剧.py",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.org_3",
+   "name": "官源 • 360",
+   "type": 3,
+   "api": "https://gh-proxy.org/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/js/360影视.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.org_4",
+   "name": "官源 • 芒果",
+   "type": 3,
+   "api": "https://gh-proxy.org/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/js/百忙无果.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.org_5",
+   "name": "官源 • 腾讯",
+   "type": 3,
+   "api": "https://gh-proxy.org/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/js/腾云驾雾.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.org_6",
+   "name": "官源 • 爱奇艺",
+   "type": 3,
+   "api": "https://gh-proxy.org/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/js/奇珍异兽.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.org_7",
+   "name": "官源 • 优酷",
+   "type": 3,
+   "api": "https://gh-proxy.org/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/js/优酷.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.org_8",
+   "name": "动漫 • 去看吧",
+   "type": 3,
+   "api": "https://gh-proxy.org/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/js/去看吧.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.org_9",
+   "name": "音频 • A8音乐",
+   "type": 3,
+   "api": "https://gh-proxy.org/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/js/A8音乐.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.org_10",
+   "name": "音频 • DJ音乐",
+   "type": 3,
+   "api": "https://gh-proxy.org/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/js/DJ音乐.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.org_11",
+   "name": "广播 • 蜻蜓FM",
+   "type": 3,
+   "api": "https://gh-proxy.org/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/js/蜻蜓FM.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.org_12",
+   "name": "听书 • 博看听书",
+   "type": 3,
+   "api": "https://gh-proxy.org/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/js/博看听书.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.org_13",
+   "name": "聚合 • 酷6网",
+   "type": 3,
+   "api": "https://gh-proxy.org/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/js/酷6网.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.org_14",
+   "name": "📚┃儿童┃启蒙",
+   "type": 3,
+   "api": "https://gh-proxy.org//https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/lib/drpy2.min.js",
+   "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/js/兔小贝.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gitlab.com",
+   "name": "猫TV直播",
+   "type": 3,
+   "api": "https://gitlab.com/test7652843/tvbox/-/raw/main/D%E4%BD%AC/lib/sdtv.js",
+   "ext": "https://gitlab.com/test7652843/tvbox/-/raw/main/D%E4%BD%AC/lib/sdtv.txt",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gitlab.com_2",
+   "name": "春盈直播",
+   "type": 3,
+   "api": "https://gitlab.com/test7652843/tvbox/-/raw/main/D%E4%BD%AC/lib/sdtv.js",
+   "ext": "https://gitlab.com/test7652843/tvbox/-/raw/main/D%E4%BD%AC/lib/517sdtv.txt",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gitlab.com_3",
+   "name": "影赛④",
+   "type": 3,
+   "api": "https://gitlab.com/test7652843/tvbox/-/raw/main/D%E4%BD%AC/lib/JRKAN2.js",
+   "ext": "https://gitlab.com/test7652843/tvbox/-/raw/main/D%E4%BD%AC/lib/JRKAN.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_api.dyttcj.com",
+   "name": "电影天堂",
+   "type": 1,
+   "api": "https://api.dyttcj.com/api.php/provide/vod/at/json/"
+  },
+  {
+   "key": "cms_tyyszy.com",
+   "name": "天涯资源",
+   "type": 1,
+   "api": "https://tyyszy.com/api.php/provide/vod/"
+  },
+  {
+   "key": "cms_api.xinlangapi.me",
+   "name": "新浪资源",
+   "type": 1,
+   "api": "https://api.xinlangapi.me/xinlangapi.php/provide/vod/"
+  },
+  {
+   "key": "cms_ckzy.me",
+   "name": "CK 资源",
+   "type": 1,
+   "api": "https://ckzy.me/api.php/provide/vod/"
+  },
+  {
+   "key": "cms_bycj.rytvapi.com",
+   "name": "如意资源",
+   "type": 1,
+   "api": "https://bycj.rytvapi.com/api.php/provide/vod/"
+  },
+  {
+   "key": "cms_jinyingzy.com_2",
+   "name": "金鹰点播",
+   "type": 1,
+   "api": "https://jinyingzy.com/api.php/provide/vod/"
+  },
+  {
+   "key": "cms_150.158.52.248",
+   "name": "咕噜1080",
+   "type": 3,
+   "api": "http://150.158.52.248/tgyg/py/咕噜1080p.py",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_150.158.52.248_2",
+   "name": "九合一版.py",
+   "type": 3,
+   "api": "http://150.158.52.248/tgyg/py/九合一版.py",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_150.158.52.248_3",
+   "name": "各种豆采集",
+   "type": 3,
+   "api": "http://150.158.52.248/tgyg/py/各种豆采集.py",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_150.158.52.248_4",
+   "name": "初见影视.py",
+   "type": 3,
+   "api": "http://150.158.52.248/tgyg/py/初见影视.py",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_pan.szfx.top",
+   "name": "💓‍4k-av",
+   "type": 3,
+   "api": "https://pan.szfx.top/down.php/21da377c5e328d67e943a2acc1947ff3.py",
+   "searchable": 0,
+   "quickSearch": 0
+  }
+ ],
+ "notice": "自建仓 · cms/js/py（无需 spider） · 第 13/13 片"
+}

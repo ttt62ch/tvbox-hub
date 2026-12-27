@@ -1,77 +1,69 @@
 {
- "spider": "https://mpimg.cn/down.php/ea7a1ae7d5b3a88329515f918385276a.jar",
+ "spider": "https://play.iptv365.org/饭太硬/spider.jar",
  "sites": [
   {
-   "key": "csp_Wogg",
-   "name": "玩偶｜4K",
+   "key": "csp_WoGGGuard",
+   "name": "👽玩偶哥哥┃4K弹幕",
    "type": 3,
-   "api": "csp_Wogg",
-   "ext": "{\"site\": [\"https://www.wogg.net\", \"https://wogg.xxooo.cf\", \"https://woggpan.xxooo.cf\"]}"
+   "api": "csp_WoGGGuard",
+   "ext": "{\"Cloud-drive\": \"tvfan/Cloud-drive.txt\", \"from\": \"4k|auto\"}"
   },
   {
-   "key": "csp_PanWebShareHJ",
-   "name": "花卷 • 4K",
+   "key": "csp_JqqGuard",
+   "name": "🐻剧圈┃多线",
    "type": 3,
-   "api": "csp_PanWebShareHJ",
-   "ext": "{\"site\": [\"https://www.hjzhencai.top\"]}"
+   "api": "csp_JqqGuard"
   },
   {
-   "key": "csp_PanWebShareKF",
-   "name": "夸父*4K",
+   "key": "csp_AppSxGuard",
+   "name": "🍙下饭┃多线",
    "type": 3,
-   "api": "csp_PanWebShareKF",
-   "ext": "{\"site\": [\"https://www.kfzy.net\"], \"cookie\": \"bbs_sid=qovfaruectri75sqq38blhqt7o; bbs_token=Bvf498_2FJNbnAe_2Fse39EweDe_2BlQnFYo4s_2FpFtyHueqcGKOssB\"}",
+   "api": "csp_AppSxGuard",
+   "ext": "rfOX1voDIQhH8epBwpmIsuS/sSCZ0NTh0TYsL4PsF1wEM1kc4mV87b9fc/FN//x7jUuaRvFX81tz8A=="
+  },
+  {
+   "key": "csp_KkSsGuard",
+   "name": "🍄抠抠┃搜搜",
+   "type": 3,
+   "api": "csp_KkSsGuard",
+   "ext": "{\"Cloud-drive\": \"tvfan/Cloud-drive.txt\", \"from\": \"4k|auto\"}"
+  },
+  {
+   "key": "csp_UuSsGuard",
+   "name": "🌈优汐┃搜搜",
+   "type": 3,
+   "api": "csp_UuSsGuard",
+   "ext": "{\"Cloud-drive\": \"tvfan/Cloud-drive.txt\", \"from\": \"4k|auto\"}"
+  },
+  {
+   "key": "csp_YiSoGuard",
+   "name": "😹易搜┃三盘",
+   "type": 3,
+   "api": "csp_YiSoGuard",
+   "ext": "{\"Cloud-drive\": \"tvfan/Cloud-drive.txt\", \"from\": \"4k|auto\", \"yisouCookie\": \"150e5bb8-401e-4f1f-b74e-7fd5f8bd6dea\"}"
+  },
+  {
+   "key": "csp_XzsoGuard",
+   "name": "👻盘他┃夸父",
+   "type": 3,
+   "api": "csp_XzsoGuard",
+   "ext": "{\"Cloud-drive\": \"tvfan/Cloud-drive.txt\", \"from\": \"4k|auto\"}"
+  },
+  {
+   "key": "csp_YpanSoGuard",
+   "name": "🐟盘她┃夸父",
+   "type": 3,
+   "api": "csp_YpanSoGuard",
+   "ext": "{\"Cloud-drive\": \"tvfan/Cloud-drive.txt\", \"from\": \"4k|auto\"}"
+  },
+  {
+   "key": "csp_PushGuard",
+   "name": "🛴手机┃推送",
+   "type": 3,
+   "api": "csp_PushGuard",
+   "ext": "{\"Cloud-drive\": \"tvfan/Cloud-drive.txt\", \"from\": \"4k|auto\"}",
+   "searchable": 0,
    "quickSearch": 0
-  },
-  {
-   "key": "csp_PanWebShare123",
-   "name": "123 • 4K",
-   "type": 3,
-   "api": "csp_PanWebShare123",
-   "ext": "{\"site\": [\"https://123panfx.com\", \"https://pan1.me\"]}",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_PanSou",
-   "name": "阿里｜盘搜",
-   "type": 3,
-   "api": "csp_PanSou",
-   "ext": "{\"cloudDrives\": \"aliyun\"}"
-  },
-  {
-   "key": "csp_PanSou_2",
-   "name": "夸克｜盘搜",
-   "type": 3,
-   "api": "csp_PanSou",
-   "ext": "{\"cloudDrives\": \"quark\"}"
-  },
-  {
-   "key": "csp_PanSou_3",
-   "name": "UC｜盘搜",
-   "type": 3,
-   "api": "csp_PanSou",
-   "ext": "{\"cloudDrives\": \"uc\"}"
-  },
-  {
-   "key": "csp_PanSou_4",
-   "name": "天翼｜盘搜",
-   "type": 3,
-   "api": "csp_PanSou",
-   "ext": "{\"cloudDrives\": \"tianyi\"}"
-  },
-  {
-   "key": "csp_PanSou_5",
-   "name": "123｜盘搜",
-   "type": 3,
-   "api": "csp_PanSou",
-   "ext": "{\"cloudDrives\": \"123\"}"
-  },
-  {
-   "key": "csp_PanSou_6",
-   "name": "百度｜盘搜",
-   "type": 3,
-   "api": "csp_PanSou",
-   "ext": "{\"cloudDrives\": \"baidu\"}"
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"

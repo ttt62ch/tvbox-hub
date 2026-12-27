@@ -1,269 +1,273 @@
 {
- "spider": "http://120.46.39.251/tvbox/tvboxqq/南风/spider.jar",
+ "spider": "http://ygbhbox.3vfree.club/pg/pg.jar",
  "sites": [
   {
-   "key": "csp_TgYunDouBanPan",
-   "name": "🔍Tg豆瓣┃本接口免费-🈲贩卖",
-   "type": 3,
-   "api": "csp_TgYunDouBanPan",
-   "ext": "{\"siteUrl\": \"http://127.0.0.1:9999\", \"count\": 4, \"channelUsername\": \"Tgsearchers6,peccxinpd,yunpan139,yggpan,yunpanuc,shareAliyun,yunpan189,BaiduCloudDisk,Channel_Shares_115,gimy115,ydypzyfx,dianying4K,sbsbsnsqq,Q_dongman,ysmffx,XiangxiuNBB,yoyokuakeduanju,yeqingjie_GJG666,TG654TG,PanjClub,guoman4K,alyp_1,kuake_yppan,Baidu_Netdisk,bdwpzhpd,baidu_yppan,zyfb123,xx123pan,zyzhpd123,yp123pan,cloudtianyi,txtyzy,tianyirigeng,tyypzhpd,zaihuayun,ali_yppan\", \"commonConfig\": \"https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json\", \"filter\": \"https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/douban.json\"}",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_ConfigCenter",
-   "name": "🅿网盘配置中心",
-   "type": 3,
-   "api": "csp_ConfigCenter",
-   "ext": "{\"commonConfig\": \"https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json\"}",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_XYQHiker",
-   "name": "🧑🏻‍农民影视",
-   "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "http://120.46.39.251/tvbox/tvboxqq/南风/json/农民影视.json"
-  },
-  {
-   "key": "csp_XBPQ",
-   "name": "🧿追剧｜影视",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "{\"简介\": \"【请不要相信视频中的广告，以免上当受骗！】+&&</div>\", \"分类url\": \"https://zjuba.vip/index.php/vod/show/id/{cateId}/page/{catePg}.html\", \"分类\": \"追剧全部$0#电影$1#电视剧$2#综艺$3#动漫$4#更新$new\"}"
-  },
-  {
-   "key": "csp_BiliFilm",
-   "name": "🅱️哔哩影视",
-   "type": 3,
-   "api": "csp_BiliFilm",
-   "ext": "{\"commonConfig\": \"https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json\", \"json\": \"https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/Bili.json\", \"cookie\": \"\"}"
-  },
-  {
-   "key": "csp_SeedHub",
-   "name": "🅿SeedHub",
-   "type": 3,
-   "api": "csp_SeedHub",
-   "ext": "{\"commonConfig\": \"https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json\"}",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_Qiwei",
-   "name": "🅿七味",
-   "type": 3,
-   "api": "csp_Qiwei",
-   "ext": "{\"siteUrl\": \"https://www.qwmkv.com\", \"commonConfig\": \"https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json\"}",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_PanSouFish",
-   "name": "📀pansou|fish",
-   "type": 3,
-   "api": "csp_PanSouFish",
-   "ext": "{\"siteUrl\": \"https://so.252035.xyz/\", \"filter\": {\"exclude\": [\"预告\", \"花絮\"]}, \"commonConfig\": \"https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json\"}",
-   "quickSearch": 0
-  },
-  {
    "key": "csp_Wogg",
-   "name": "👽玩偶",
+   "name": "玩偶哥哥|阿里",
    "type": 3,
    "api": "csp_Wogg",
-   "ext": "{\"commonConfig\": \"https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json\", \"siteUrl\": [\"https://woggpan.888484.xyz\", \"https://www.wogg.net\", \"https://wogg.xxooo.cf\", \"http://woggpan.xxooo.cf\"], \"filter\": \"https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/wogg.json\"}",
-   "quickSearch": 0
+   "ext": "http://ygbhbox.3vfree.club/pg/lib/tokenm.json$$$https:/wogg.xyz/$$$null$$$1$$$./lib/wogg.json",
+   "searchable": 0
   },
   {
-   "key": "csp_kongbai",
-   "name": "🧸木偶",
+   "key": "csp_Wogg_2",
+   "name": "影视车|网盘",
    "type": 3,
-   "api": "csp_kongbai",
-   "ext": "{\"commonConfig\": \"https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json\", \"siteUrl\": [\"https://333.333291.xyz/\", \"https://www.muou.asia\", \"https://666.666291.xyz\", \"https://123.666291.xyz\"], \"filter\": \"https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/wogg.json\"}",
-   "quickSearch": 0
+   "api": "csp_Wogg",
+   "ext": "http://ygbhbox.3vfree.club/pg/lib/tokenm.json$$$https:/www.weixine.net/$$$null$$$1$$$./lib/wogg.json",
+   "searchable": 0
   },
   {
-   "key": "csp_HuaJuan",
-   "name": "❀花卷",
+   "key": "csp_Wobg",
+   "name": "玩偶表哥|网盘",
    "type": 3,
-   "api": "csp_HuaJuan",
-   "ext": "{\"commonConfig\": \"https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json\", \"siteUrl\": [\"https://www.hjzhencai.top/\"]}",
-   "quickSearch": 0
+   "api": "csp_Wobg",
+   "ext": "http://ygbhbox.3vfree.club/pg/lib/tokenm.json$$$https:/wobge.run.goorm.io$$$null$$$1$$$./lib/wogg.json",
+   "searchable": 0
   },
   {
-   "key": "csp_kongbai_2",
-   "name": "🐯虎斑",
+   "key": "csp_Pan99",
+   "name": "盘99|网盘",
    "type": 3,
-   "api": "csp_kongbai",
-   "ext": "{\"commonConfig\": \"https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json\", \"siteUrl\": [\"http://38.76.197.172:16969/\"], \"filter\": \"https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/wogg.json\"}",
-   "quickSearch": 0
+   "api": "csp_Pan99",
+   "ext": "http://ygbhbox.3vfree.club/pg/lib/tokenm.json$$$https:/pan99.xyz$$$null$$$1",
+   "searchable": 0
   },
   {
-   "key": "csp_kongbai_3",
-   "name": "😹傻样",
+   "key": "csp_Hdhive",
+   "name": "影巢|网盘",
    "type": 3,
-   "api": "csp_kongbai",
-   "ext": "{\"commonConfig\": \"https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json\", \"siteUrl\": [\"http://38.76.197.172:12521/\"], \"filter\": \"https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/wogg.json\"}",
-   "quickSearch": 0
+   "api": "csp_Hdhive",
+   "ext": "http://ygbhbox.3vfree.club/pg/lib/tokenm.json$$$null$$$1",
+   "searchable": 0
   },
   {
-   "key": "csp_kongbai_4",
-   "name": "0️⃣歌",
+   "key": "csp_Ppxzy",
+   "name": "皮皮虾|网盘",
    "type": 3,
-   "api": "csp_kongbai",
-   "ext": "{\"commonConfig\": \"https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json\", \"siteUrl\": [\"https://woog.nxog.eu.org\", \"https://ogkk.nxog.eu.org\", \"https://woog.430520.xyz\"], \"filter\": \"https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/wogg.json\"}",
-   "quickSearch": 0
+   "api": "csp_Ppxzy",
+   "ext": "http://ygbhbox.3vfree.club/pg/lib/tokenm.json$$$https:/ppxzy.net$$$null$$$1",
+   "searchable": 0
   },
   {
-   "key": "csp_kongbai_5",
-   "name": "🌟多多",
+   "key": "csp_XiaoZhang",
+   "name": "校长影视|网盘",
    "type": 3,
-   "api": "csp_kongbai",
-   "ext": "{\"commonConfig\": \"https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json\", \"siteUrl\": [\"https://yydsys.de5.net\", \"https://tv.yydsys.cc\", \"https://tv.214521.xyz\"], \"filter\": \"https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/wogg.json\"}",
-   "quickSearch": 0
+   "api": "csp_XiaoZhang",
+   "ext": "http://ygbhbox.3vfree.club/pg/lib/tokenm.json$$$https:/xzyshd.com$$$null$$$1",
+   "searchable": 0
   },
   {
-   "key": "csp_kongbai_6",
-   "name": "🖍︎蜡笔",
+   "key": "csp_TZFile",
+   "name": "团长资源|网盘",
    "type": 3,
-   "api": "csp_kongbai",
-   "ext": "{\"commonConfig\": \"https://gh-proxy.org/raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json\", \"siteUrl\": [\"https://www.mmpanpan.site\", \"http://tvpanpan.site\", \"http://www.tvpanpan.site\"], \"filter\": \"https://gh-proxy.org/raw.githubusercontent.com/yoursmile66/TVBox/main/json/wogg.json\"}",
-   "quickSearch": 0
+   "api": "csp_TZFile",
+   "ext": "http://ygbhbox.3vfree.club/pg/lib/tokenm.json$$$null$$$1",
+   "searchable": 0
   },
   {
-   "key": "csp_kongbai_7",
-   "name": "⚡闪电",
+   "key": "csp_Meijumi",
+   "name": "美剧迷|网盘",
    "type": 3,
-   "api": "csp_kongbai",
-   "ext": "{\"commonConfig\": \"https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json\", \"siteUrl\": [\"http://oo.sduc.site/\", \"https://sduc.cloud/\"], \"filter\": \"https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/wogg.json\"}",
-   "quickSearch": 0
+   "api": "csp_Meijumi",
+   "ext": "http://ygbhbox.3vfree.club/pg/lib/tokenm.json$$$https:/www.meijumi.net/$$$null$$$1",
+   "searchable": 0
   },
   {
-   "key": "csp_Star2",
-   "name": "⭐️剧透社",
+   "key": "csp_Libvio",
+   "name": "LIBVIO|网盘",
    "type": 3,
-   "api": "csp_Star2",
-   "ext": "{\"siteUrl\": \"https://1.star2.cn\", \"commonConfig\": \"https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json\"}",
-   "quickSearch": 0
+   "api": "csp_Libvio",
+   "ext": "http://ygbhbox.3vfree.club/pg/lib/tokenm.json$$$https:/www.libvio.pro$$$null",
+   "searchable": 0
   },
   {
-   "key": "csp_FourKZN",
-   "name": "️4️⃣4k指南",
+   "key": "csp_EightEight",
+   "name": "88网盘|网盘",
    "type": 3,
-   "api": "csp_FourKZN",
-   "ext": "{\"siteUrl\": \"https://4kzn.cc\", \"commonConfig\": \"https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json\"}",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_光鸭社区",
-   "name": "🦆光鸭社区",
-   "type": 3,
-   "api": "csp_光鸭社区",
-   "ext": "{\"siteUrl\": \"https://gy.lubao2.de5.net\", \"commonConfig\": \"https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json\"}",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_网盘集合",
-   "name": "🅿网盘集合",
-   "type": 3,
-   "api": "csp_网盘集合",
-   "ext": "{\"commonConfig\": \"https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json\", \"share\": \"https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/网盘集合.json\"}",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_Youtube",
-   "name": "⚡Youtube",
-   "type": 3,
-   "api": "csp_Youtube",
-   "ext": "{\"commonConfig\": \"https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json\", \"json\": \"https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/youtube.json\"}",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_TgYunPanLocal",
-   "name": "🅿TgYunPan|本地",
-   "type": 3,
-   "api": "csp_TgYunPanLocal",
-   "ext": "{\"count\": 4, \"channelUsername\": \"Tgsearchers6,peccxinpd,yunpan139,yggpan,yunpanuc,shareAliyun,yunpan189,BaiduCloudDisk,Channel_Shares_115,gimy115,ydypzyfx,dianying4K,sbsbsnsqq,Q_dongman,ysmffx,XiangxiuNBB,yoyokuakeduanju,yeqingjie_GJG666,TG654TG,PanjClub,guoman4K,alyp_1,kuake_yppan,Baidu_Netdisk,bdwpzhpd,baidu_yppan,zyfb123,xx123pan,zyzhpd123,yp123pan,cloudtianyi,txtyzy,tianyirigeng,tyypzhpd,zaihuayun,ali_yppan\", \"commonConfig\": \"https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json\"}",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_Push",
-   "name": "🎾推送",
-   "type": 3,
-   "api": "csp_Push",
-   "ext": "{\"commonConfig\": \"https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json\"}",
+   "api": "csp_EightEight",
+   "ext": "http://ygbhbox.3vfree.club/pg/lib/tokenm.json$$$https:/662688.xyz",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_Huya",
-   "name": "🐯虎牙",
+   "key": "csp_PanSou",
+   "name": "盘搜|网盘",
    "type": 3,
-   "api": "csp_Huya",
-   "ext": "{\"commonConfig\": \"https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json\"}"
-  },
-  {
-   "key": "csp_Bili",
-   "name": "🅱️哔哩哔哩",
-   "type": 3,
-   "api": "csp_Bili",
-   "ext": "{\"json\": \"https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/Bili.json\", \"commonConfig\": \"https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json\", \"cookie\": \"\"}"
-  },
-  {
-   "key": "csp_Bili_2",
-   "name": "🅱️演唱会",
-   "type": 3,
-   "api": "csp_Bili",
-   "ext": "{\"json\": \"https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/Bliych.json\", \"commonConfig\": \"https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json\", \"cookie\": \"\"}"
-  },
-  {
-   "key": "csp_Bili_3",
-   "name": "🅱️相声小品",
-   "type": 3,
-   "api": "csp_Bili",
-   "ext": "{\"json\": \"https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/Blixs.json\", \"commonConfig\": \"https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json\", \"cookie\": \"\"}",
+   "api": "csp_PanSou",
+   "ext": "http://ygbhbox.3vfree.club/pg/lib/tokenm.json",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_Bili_4",
-   "name": "🅱️戏曲",
+   "key": "csp_Panta",
+   "name": "盘Ta|网盘",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "{\"json\": \"https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/Blixq.json\", \"commonConfig\": \"https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json\", \"cookie\": \"\"}",
+   "api": "csp_Panta",
+   "ext": "http://ygbhbox.3vfree.club/pg/lib/tokenm.json$$$https:/www.91panta.cn/$$$null$$$1",
+   "searchable": 0
+  },
+  {
+   "key": "csp_DaPanSo",
+   "name": "大盘搜|网盘",
+   "type": 3,
+   "api": "csp_DaPanSo",
+   "ext": "http://ygbhbox.3vfree.club/pg/lib/tokenm.json$$$https:/dapanso.com$$$null$$$1",
+   "searchable": 0
+  },
+  {
+   "key": "csp_Qianfan",
+   "name": "千帆|网盘",
+   "type": 3,
+   "api": "csp_Qianfan",
+   "ext": "http://ygbhbox.3vfree.club/pg/lib/tokenm.json$$$https:/pan.qianfan.app$$$null$$$./lib/qianfan.txt",
+   "searchable": 0
+  },
+  {
+   "key": "csp_YunPanOne",
+   "name": "云盘资源|网盘",
+   "type": 3,
+   "api": "csp_YunPanOne",
+   "ext": "http://ygbhbox.3vfree.club/pg/lib/tokenm.json$$$1",
+   "searchable": 0
+  },
+  {
+   "key": "csp_Yingtantv",
+   "name": "影探|App",
+   "type": 3,
+   "api": "csp_Yingtantv",
+   "ext": "$$$./lib/yt.json$$$1",
+   "searchable": 0
+  },
+  {
+   "key": "csp_Yscapp",
+   "name": "影视车|App",
+   "type": 3,
+   "api": "csp_Yscapp",
+   "ext": "1",
+   "searchable": 0
+  },
+  {
+   "key": "csp_Zhuiyitv",
+   "name": "追忆|App",
+   "type": 3,
+   "api": "csp_Zhuiyitv",
+   "ext": "$$$./lib/yt.json$$$1",
+   "searchable": 0
+  },
+  {
+   "key": "csp_Hmys",
+   "name": "河马┃App",
+   "type": 3,
+   "api": "csp_Hmys",
+   "ext": "https://m.jmzp.net.cn$$$null$$$1",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_Bili_5",
-   "name": "🅱️少儿",
+   "key": "csp_Jianpian",
+   "name": "荐片",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "{\"json\": \"https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/少儿教育.json\", \"commonConfig\": \"https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json\", \"cookie\": \"\"}",
+   "api": "csp_Jianpian",
+   "ext": "http://ygbhbox.3vfree.club/pg/lib/jianpian.json$$$1",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Hudie",
+   "name": "蝴蝶┃App",
+   "type": 3,
+   "api": "csp_Hudie",
+   "ext": "https://yundun-hdsign.zhuifeng100.cn|kT2taP|75f7fac7f56d812d1f9ce89d9f312984|b7688bd6347da0b2b62515b0730b872b$$$null$$$1",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_Bili_6",
-   "name": "🅱️小学",
+   "key": "csp_Appto",
+   "name": "攻阁┃App",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "{\"json\": \"https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/小学课堂.json\", \"commonConfig\": \"https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json\", \"cookie\": \"\"}",
+   "api": "csp_Appto",
+   "ext": "cepveeMdL3qzBp3D86fBcgucTPCRb88AXoITrxvmypEbJbvnC/4ipv8+gLYBHlIYBFWfcZr3fkzfxQ8gAmZel3ej+I4REk7LnHUBNtZ9P0S97uBwswzPtz3voKW2TcVbBKQNmA2XowTEbiwPTJTkP8H3KpHtipqyoPNDOoDXGviUlUQqn3+A8FSXDyoySvEvG3eTw64Pj48USmhQvQPG8Jvhpo9+YRSg3pa6vv9hUjYmgheP1X8rA6zqy9N4L++/NL5gszaaf8yH4omdSxtYrj330jkXC4vPWU5fE4p6vRrq7mxA5Bp48Lhp3GjrKDyoOjBrI7+yvKarHhyoklswLFD3vfmM4J3osXIoUnwpXBBktdkDgFzUHvxY8BUeCTMBIPQfGiS8v88z6OPR8ven+KdreBl8BV6RqFK7vHb/OM9O5qLNpsPNSImbet1tdaAbSyEUxNUjplKpbGCxM5RZgcdyl/prki2aDcpICE54hcagK8d0JvmohzpLE2xper9AdIP1lD+sYndodhIYejNPFP3BiKPdRkBTrcQbicyp9oA6OIg2/aoJRvH1tai/OcozC5DaT0TPg1eo1NhodMKHa/CZ3Srg0ij9ocYwbX/e42JrBCgnp0gCph/oz7EipyUDI3n437r/skJ/cDEPColQ8PfT2LQE7hPGbp1/mDG3aKLNSuVCiMkQy66a6jyfyPKd8GqzpkGPCrPpneBNsMjGqLCveMl/PgXloTG7BZbg+X0VoXpCjOC3u9n2/Z4xqdnc+Dhw1LBXpdhvLKKl6d9K6/dOVgWRIfYx2I5DPQn79fU47+UkPxPA7qAaU0v9tRXYKXfRh2yJcijXre4/JzBxSmR2owrKVmnXcwBlsIseor36jbISj4TJdA+gVP5Ayfh5a09kpFDYvuPTgRhs4O2z2t3LBnQzLE3KBT2xPznJurYInw7P4yVxDOhpFkGGPZNV/+ehl9CcWwhZzUvHqtPD2zqZXKZvgB3BxR4b1NTgtRY+h28BFD4N9ejY5aJ9yS50kXYTIhXvwrzbRAjHLf+sj4t0gybV7S4osR92WoOyf3rpyeUQdO+9Bqfl5fWvqVl9tMC7/ukkgqlb2p+R1TLbiqD+ruQNMYGdETK4Nl4dkgUVOxOmabWH6RjKiykA5GQWKwo2PLrxE4fwhgkNCYlVDP8gYUBPdo5SeXM7p2ZKrRs7hlFGA2WbSnC4Ni05mwCmlOw9pJzbCXUMalJcD+9b53sLKgb4JYWjEmPe1/4fpH+xwZPlNDjQXGVolNxGkUodNzUFTECEWZLjGtqwQiQYNrErYXRYfea5Vx02WW1JyrHbYJ4FJv61h1KQ6fXAxty+OdtMTU95TwpNr8E62aFNSMQ==$$$null$$$1",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_Bili_7",
-   "name": "🅱️初中",
+   "key": "csp_Skapp",
+   "name": "TVB云播┃App",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "{\"json\": \"https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/初中课堂.json\", \"commonConfig\": \"https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json\", \"cookie\": \"\"}",
+   "api": "csp_Skapp",
+   "ext": "CWL+IfA5s3TICYJ8lk+lYcjPA/WXNYE4LRTfUSa9I+X9ibZY05syLe/O7u2miaiYRiSaKE51xQOxm38YeL27jRUyF6+GJKVQArnP7QbC+qw2okju8YACfPzD3rpQo8uckl2rQh925A6lp4VD0ELHJrUvDGTlojwKtynX78d5E88HbdSsCV5pIueNPH5+z42FBt21KGN5lnE7/qqEGpSyFzbARD4aWuhSHsun7GQU9yaXZn0F4l4o2YYaEvRtsz4z9Mo8+7aj2nZsCkFWLNpgv6kzFNohSTWVDkajg5aj6s7d8CPNIvvC+gr0zm79fuuvNQF6NfaiBOrvTwamMJa3F3w==$$$null$$$1",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_Bili_8",
-   "name": "🅱️高中",
+   "key": "csp_Appto_2",
+   "name": "星星┃App",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "{\"json\": \"https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/高中课堂.json\", \"commonConfig\": \"https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json\", \"cookie\": \"\"}",
+   "api": "csp_Appto",
+   "ext": "DRKzxyMKvtSwY8KlZf2E0UaodOFwpc55fZ8i/57cIgQJHQLy6PnKLAAj9UrkpoexlNCAomzVttbI6D6TEnlHNVDqRhIQqGlHt8m6PjVxP7PSlmraDar52uqEU7UXaaV+UGqz0bc9q95VVRMK4uX5l674wT+p5Cp2QGr1D24Uz7QNkA6GgkDGW/ezLoYsXUCc7xsDK5ev51cJxn0cIJClFysrOGsTvyLYjYIF2ktu+F36QVcAsAvA6Jpyz2hSTlWadidOt2m81TA5yrfAKjBILuQ63gcnyXh6SH9VjER5dL2KD8iTVBAN3L9TlQqDHPr64N0D6mAldXLMYJM/RrTUznCbIno7V/eTT+YqnLWNekVigNB8Q7Fp3WgMYfk73VYcOqPKO2qwQWyJqaQDW4Uo7nFrQWttqYAwWEDhjM/ABuYLkLX9V83/QFOPkhBJZ+eQoqsiVP3ZugFGB5/XuVZkoYWaG00BRQ3j55vTflJ2ne0WQcFAj6GcYNLodkII4Ji53kVoL+w55Cc9PmtSR1tynlWDylYBfkJbtDOJSuEUKDnKiD/ZFqMAejQFV9EcZr1g6QbLIf/FRldeLYRxsYsWPFc2STqEdgGA+osyO/zzyaeZLH5AJ02l7kKyMxKMPaRF2MGX1DPnZHrbXA4u0A5Vy3M3IMFNZaR0f08C4KDDi1xY=$$$null$$$1",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Bdys01",
+   "name": "哔滴┃直连",
+   "type": 3,
+   "api": "csp_Bdys01",
+   "ext": "https://www.bdys03.com/$$$null$$$1"
+  },
+  {
+   "key": "csp_FourKHDR",
+   "name": "4KHDR|网盘",
+   "type": 3,
+   "api": "csp_FourKHDR",
+   "ext": "http://ygbhbox.3vfree.club/pg/lib/tokenm.json$$$./lib/4khdr.txt$$$1",
+   "searchable": 0
+  },
+  {
+   "key": "csp_AList",
+   "name": "网盘|Alist[jar]",
+   "type": 3,
+   "api": "csp_AList",
+   "ext": "http://ygbhbox.3vfree.club/pg/js/alistjar.json",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_YingShi",
+   "name": "影视|海外",
+   "type": 3,
+   "api": "csp_YingShi",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_NiNi",
+   "name": "泥巴 | 海外",
+   "type": 3,
+   "api": "csp_NiNi",
+   "ext": "0$$$",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Star",
+   "name": "星星 | 海外",
+   "type": 3,
+   "api": "csp_Star",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_XPathMacFilter",
+   "name": "獨播 | 海外",
+   "type": 3,
+   "api": "csp_XPathMacFilter",
+   "ext": "https://raw.githubusercontent.com/FongMi/CatVodSpider/main/json/duboku.json$$$",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Duanju",
+   "name": "短剧",
+   "type": 3,
+   "api": "csp_Duanju",
+   "ext": "https://www.duanjutv.icu",
    "searchable": 0,
    "quickSearch": 0
   }

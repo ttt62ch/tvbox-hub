@@ -1,0 +1,39 @@
+{
+ "generated_at": "2026-12-27 13:50:44",
+ "export_dir": "/home/runner/work/tvbox-hub/tvbox-hub/tvbox-hub/dist/mine",
+ "files": 112,
+ "sites": 5309,
+ "skipped_sites": 0,
+ "warnings": [
+  "99 份单仓 spider 未带 ;md5;，jarCache 可能缓存一周"
+ ],
+ "gates": {
+  "min_ok_sites": 100,
+  "prev_total": 5219,
+  "drop_guard": 0.7
+ },
+ "db": {
+  "source": 197,
+  "child": 1206,
+  "child_status": {
+   "ACTIVE": 635,
+   "ARCHIVED": 143,
+   "DEAD": 302,
+   "DEGRADED": 126
+  },
+  "site": 8940,
+  "site_status": {
+   "ACTIVE": 306,
+   "DEAD": 258,
+   "DEGRADED": 146,
+   "UNKNOWN": 8230
+  },
+  "site_verdict": {
+   "": 308,
+   "DEAD": 1870,
+   "FAIL": 1198,
+   "OK": 5347,
+   "WARN": 217
+  }
+ }
+}

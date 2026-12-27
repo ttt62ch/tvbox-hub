@@ -1,11 +1,11 @@
 {
- "spider": "https://qist.wyfc.qzz.io/jar/fan.txt",
+ "spider": "img+https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/fantaiying/jar/1.jpg",
  "sites": [
   {
-   "key": "csp_DoubaoGuard",
-   "name": "🏀多多┃回放",
+   "key": "csp_SsspGuard",
+   "name": "♻️爱刷┃短视",
    "type": 3,
-   "api": "csp_DoubaoGuard",
+   "api": "csp_SsspGuard",
    "searchable": 0,
    "quickSearch": 0
   }

@@ -1568,11 +1568,11 @@
   },
   {
    "key": "cms_suoniapi.com_2",
-   "name": "索尼 | 采集 ",
+   "name": "🦜索尼┃采集",
    "type": 1,
    "api": "https://suoniapi.com/api.php/provide/vod",
    "quickSearch": 0
   }
  ],
- "notice": "自建仓 · cms/js/py（无需 spider） · 第 1/12 片"
+ "notice": "自建仓 · cms/js/py（无需 spider） · 第 1/13 片"
 }

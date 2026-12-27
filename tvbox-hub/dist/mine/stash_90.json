@@ -1,25 +1,23 @@
 {
- "spider": "http://118.89.172.248:8025/jar/tan2.php",
+ "spider": "https://ghproxy.com/https://raw.githubusercontent.com/FongMi/CatVodSpider/main/jar/custom_spider.jar",
  "sites": [
   {
-   "key": "csp_Cz4k",
-   "name": "🍂┃厂长┃秒播",
+   "key": "csp_AList",
+   "name": "网盘 | Alist[jar]",
    "type": 3,
-   "api": "csp_Cz4k",
-   "ext": "https://www.4kcz.com,https://www.cz4k.com,https://www.czzy.site"
+   "api": "csp_AList",
+   "ext": "https://ghproxy.com/https://raw.githubusercontent.com/FongMi/CatVodSpider/main/json/alist.json",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
-   "key": "csp_MiNO",
-   "name": "🍂┃MiNO┃影视",
+   "key": "csp_Push",
+   "name": "阿里 | 推送",
    "type": 3,
-   "api": "csp_MiNO"
-  },
-  {
-   "key": "csp_AppRJ",
-   "name": "🍂┃热播┃高清",
-   "type": 3,
-   "api": "csp_AppRJ",
-   "ext": "{\"url\": \"http://v.rbotv.cn\", \"block\": [\"线路二(点击换线)\"]}"
+   "api": "csp_Push",
+   "ext": "https://agit.ai/Yoursmile7/TVBox/raw/branch/master/tok.txt",
+   "searchable": 0,
+   "quickSearch": 0
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"

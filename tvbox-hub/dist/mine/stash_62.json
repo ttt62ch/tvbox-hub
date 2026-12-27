@@ -1,64 +1,68 @@
 {
- "spider": "https://clun.top/pg.jar",
+ "spider": "http://ysys.lic10.cn/ys/config/jar/jar/260831.jar",
  "sites": [
   {
-   "key": "csp_Sukebei",
-   "name": "Sukebei",
+   "key": "csp_AppSxGuard",
+   "name": "💡溢彩┃秒播",
    "type": 3,
-   "api": "csp_Sukebei",
-   "ext": "null$$$https://sukebei.nyaa.si$$$proxy"
+   "api": "csp_AppSxGuard",
+   "ext": "rfOb1uAWbkRHp7hdxprG9un3+TfN183v1zIyaYDoDAIaLw5L8Dp8+v88LrEL3dBzrmWbdMBX0WNm7HtkQuw0AIzUurGBVyPqCKzDmbriATuukhctJlsLo8KxCw=="
   },
   {
-   "key": "csp_TGYunPan",
-   "name": "[92ms|https://clun.top/fun.json] TG|涩涩",
+   "key": "csp_AppTTGuard",
+   "name": "👀萌米┃多线",
    "type": 3,
-   "api": "csp_TGYunPan",
-   "ext": "{\"token\": \"./lib/tokenm.json\", \"json\": \"https://raw.githubusercontent.com/fish2018/lib/main/json/18pan.json\", \"keywords\": \"名称,片名,推荐\", \"channellist\": \"CosMM18,avpush,ribenseyuge1,cilitu,cctav,ppg1314,avab01,SeseAnime,AVnew,jpccav,PornXOS,CCCTAV\", \"proxy\": \"noproxy\", \"danmu\": true}",
+   "api": "csp_AppTTGuard",
+   "ext": "uqGL1bNENEIVq+dC1p/Y9uWjuA=="
+  },
+  {
+   "key": "csp_XiaoZhiTiao",
+   "name": "纸条弹幕┃🍭",
+   "type": 3,
+   "api": "csp_XiaoZhiTiao",
+   "ext": "{\"token\": \"http://127.0.0.1:9978/file/lxhfans/token.txt+4k|auto|fhd\", \"danmu\": true}",
    "quickSearch": 0
   },
   {
-   "key": "csp_Doll",
-   "name": "玩偶姐姐",
+   "key": "csp_YiSo",
+   "name": "易搜弹幕┃🍭",
    "type": 3,
-   "api": "csp_Doll",
+   "api": "csp_YiSo",
+   "ext": "{\"token\": \"http://127.0.0.1:9978/file/lxhfans/token.txt+4k|auto|fhd\", \"danmu\": true}",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_YsjGuard",
+   "name": "🎀异界┃动漫",
+   "type": 3,
+   "api": "csp_YsjGuard"
+  },
+  {
+   "key": "csp_BiliGuard",
+   "name": "📚少儿┃教育",
+   "type": 3,
+   "api": "csp_BiliGuard",
+   "ext": "http://ysys.lic10.cn/ys/config/json/少儿教育.json",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_Zuise",
-   "name": "[92ms|https://clun.top/fun.json] 最色",
+   "key": "csp_BiliGuard_2",
+   "name": "📚小学┃课堂",
    "type": 3,
-   "api": "csp_Zuise",
+   "api": "csp_BiliGuard",
+   "ext": "http://ysys.lic10.cn/ys/config/js/小学课堂.json",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_Eighteen",
-   "name": "🔞18AV(翻）",
+   "key": "csp_BiliGuard_3",
+   "name": "📚高中┃课堂",
    "type": 3,
-   "api": "csp_Eighteen",
+   "api": "csp_BiliGuard",
+   "ext": "http://ysys.lic10.cn/ys/config/json/高中课堂.json",
    "searchable": 0,
    "quickSearch": 0
-  },
-  {
-   "key": "csp_JavBus",
-   "name": "JavBus",
-   "type": 3,
-   "api": "csp_JavBus",
-   "ext": "null$$$https://www.javbus.com$$$proxy"
-  },
-  {
-   "key": "csp_JavDb",
-   "name": "JavDb",
-   "type": 3,
-   "api": "csp_JavDb",
-   "ext": "null$$$https://www.javdb.com$$$proxy"
-  },
-  {
-   "key": "csp_Netflav",
-   "name": "㊙️┃Netflav(墙)",
-   "type": 3,
-   "api": "csp_Netflav"
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"

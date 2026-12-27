@@ -1,74 +1,55 @@
 {
- "spider": "https://ztha.top/TVBox/ztha.jar",
+ "spider": "https://wget.la/https://raw.githubusercontent.com/yw88075/tvbox/main/HeChengChaXiu.jar",
  "sites": [
   {
-   "key": "csp_AiDjGuard",
-   "name": "❤️AI剧┃弹幕",
+   "key": "csp_Bili",
+   "name": "🔥哔哩┃综合🔥",
    "type": 3,
-   "api": "csp_AiDjGuard",
-   "ext": "{\"type\": \"video\", \"name\": \"短剧\", \"danMu\": false}"
-  },
-  {
-   "key": "csp_BiliGuard",
-   "name": "🎶明星┃MV",
-   "type": 3,
-   "api": "csp_BiliGuard",
-   "ext": "{\"json\": \"./lib/5af5fbe12a88b7c45aa1c21e6551826c.txt\"}",
-   "searchable": 0,
+   "api": "csp_Bili",
+   "ext": "{\"json\": \"./ext/bili.json\", \"cookie\": \"\"}",
    "quickSearch": 0
   },
   {
-   "key": "csp_BiliGuard_2",
-   "name": "🅱哔哔合集┃弹幕",
+   "key": "csp_XBPQ",
+   "name": "🔥网飞TV🔥",
    "type": 3,
-   "api": "csp_BiliGuard",
-   "ext": "{\"json\": \"./lib/0075389dca9afadd4614e9713765ff17.txt\"}",
-   "quickSearch": 0
+   "api": "csp_XBPQ",
+   "ext": "https://wget.la/https://raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/%E7%BD%91%E9%A3%9ETV.json"
   },
   {
-   "key": "csp_BiliGuard_3",
-   "name": "🅱哔哔演唱会┃弹幕",
+   "key": "csp_XBPQ_2",
+   "name": "🔥电影蜜蜂🔥",
    "type": 3,
-   "api": "csp_BiliGuard",
-   "ext": "{\"json\": \"./lib/6496356286589c68f52c2f99c0c674c7.txt\"}",
-   "searchable": 0,
-   "quickSearch": 0
+   "api": "csp_XBPQ",
+   "ext": "https://wget.la/https://raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/%E7%94%B5%E5%BD%B1%E8%9C%9C%E8%9C%82.json"
   },
   {
-   "key": "csp_BiliGuard_4",
-   "name": "📚少儿┃教育",
+   "key": "csp_XBPQ_3",
+   "name": "🔥冷曦影视🔥",
    "type": 3,
-   "api": "csp_BiliGuard",
-   "ext": "{\"json\": \"./lib/89370c8ddf36b5e1beb4d71adb921bda.txt\"}",
-   "searchable": 0,
-   "quickSearch": 0
+   "api": "csp_XBPQ",
+   "ext": "https://wget.la/https://raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/%E5%86%B7%E6%9B%A6%E5%BD%B1%E8%A7%86.json"
   },
   {
-   "key": "csp_BiliGuard_5",
-   "name": "📚小学┃课堂",
+   "key": "csp_XBPQ_4",
+   "name": "🔥美剧天堂🔥",
    "type": 3,
-   "api": "csp_BiliGuard",
-   "ext": "{\"json\": \"./lib/d7a21cf34ede56f5c686ecfba5fc7e3f.txt\"}",
-   "searchable": 0,
-   "quickSearch": 0
+   "api": "csp_XBPQ",
+   "ext": "https://wget.la/https://raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/%E7%BE%8E%E5%89%A7%E5%A4%A9%E5%A0%82.json"
   },
   {
-   "key": "csp_BiliGuard_6",
-   "name": "📚初中┃课堂",
+   "key": "csp_XBPQ_5",
+   "name": "🔥美剧窝🔥",
    "type": 3,
-   "api": "csp_BiliGuard",
-   "ext": "{\"json\": \"./lib/8f55d520f8d70056695740ef151744a7.txt\"}",
-   "searchable": 0,
-   "quickSearch": 0
+   "api": "csp_XBPQ",
+   "ext": "https://wget.la/https://raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/%E7%BE%8E%E5%89%A7%E7%AA%9D.json"
   },
   {
-   "key": "csp_BiliGuard_7",
-   "name": "📚高中┃课堂",
+   "key": "csp_XBPQ_6",
+   "name": "🔥app影院🔥",
    "type": 3,
-   "api": "csp_BiliGuard",
-   "ext": "{\"json\": \"./lib/c66a4b5356141c49fd45ec51568017b4.txt\"}",
-   "searchable": 0,
-   "quickSearch": 0
+   "api": "csp_XBPQ",
+   "ext": "https://wget.la/https://raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/app%E5%BD%B1%E9%99%A2.json"
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"

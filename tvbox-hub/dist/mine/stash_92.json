@@ -1,21 +1,12 @@
 {
- "spider": "https://gh-proxy.org/https://raw.githubusercontent.com/maoystv/6/main/分享者0.zip",
+ "spider": "https://gh-proxy.com/https://github.com/lemonguo121/BoxRes/raw/main/Myuse/lib/fm.jar",
  "sites": [
   {
-   "key": "csp_XBPQ",
-   "name": "💝分享农民",
+   "key": "csp_Push",
+   "name": "🛴┃手机┃推送",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/maoystv/6/refs/heads/main/XBPQ/分享农民.json",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_XBPQ_2",
-   "name": "💖喵喵动漫",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "{\"简介\": \"分享者提醒您请勿相信影片中的广告，以免上当受骗❗️+剧情介绍：&&</p>\", \"分类url\": \"https://www.catwcy.com/show/{cateId}/by/{by}/class/{class}/lang/{lang}/letter/{letter}/page/{catePg}/year/{year}.html\", \"分类\": \"日本动漫$1#动漫电影$2#欧美动漫$25#4K专区$26\", \"搜索url\": \"https://gh-proxy.com/search.html?wd={wd}\"}",
+   "api": "csp_Push",
+   "ext": "http://127.0.0.1:9978/file/tvbox/token.txt+4k|auto|fhd",
    "searchable": 0,
    "quickSearch": 0
   }

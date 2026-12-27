@@ -1,129 +1,103 @@
 {
- "spider": "http://120.46.39.251/tvbox/tvboxqq/肥猫/spider.jar",
+ "spider": "img+https://ncstatic-file.clewm.net/rsrc/2026/0801/00/359c60089176c437e74e96d685b8a72e.jpg",
  "sites": [
   {
-   "key": "csp_PanMarket",
-   "name": "🐼┃网盘┃应用",
+   "key": "csp_App3Q",
+   "name": "👑三秋丨APP",
    "type": 3,
-   "api": "csp_PanMarket",
-   "ext": "{\"categories\": [{\"name\": \"肥猫本地包\", \"url\": \"https://pan.quark.cn/s/3b4132a01b9e\"}, {\"name\": \"Fongmi影视\", \"url\": \"https://pan.quark.cn/s/7129866d8655\"}, {\"name\": \"OK影视\", \"url\": \"https://pan.quark.cn/s/cc286c991136\"}, {\"name\": \"Kazumi\", \"url\": \"https://pan.quark.cn/s/e77ca870e15e\"}, {\"name\": \"LxMusic\", \"url\": \"https://pan.quark.cn/s/c24085164146\"}]}",
+   "api": "csp_App3Q",
+   "ext": "{\"host\": \"https://asd123sx23xdacsx.top\", \"finger\": \"SF-C3B2B41F6EFFFF9869176CF68F6790E8F07506FC88632C94B4F5F0430D5498CA\", \"updateId\": \"38b0ddfd-9aa3-8e42-5c92-a7fddd3d36e7\", \"deviceBrand\": \"vivo\", \"deviceModel\": \"V2309A\", \"pkg\": \"com.sunshine.tv\", \"sk\": \"SK-thanks\", \"ver\": \"6\"}",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_Alllive",
-   "name": "🎮┃游戏┃直播",
+   "key": "csp_App3Q_2",
+   "name": "马猴 • APP",
    "type": 3,
-   "api": "csp_Alllive",
-   "ext": "game",
+   "api": "csp_App3Q",
+   "ext": "{\"host\": \"https://45.150.167.18:8000\", \"finger\": \"SF-A962FEC75DA28D7514F2A16580334272A78AC0A8429F10C94F47C1BAFC876E3F\", \"updateId\": \"43c1ef69-3748-aaeb-317f-c621c77653ee\", \"deviceBrand\": \"vivo\", \"deviceModel\": \"V2309A\", \"pkg\": \"com.damahou.tv\", \"sk\": \"SK-woniu-thanks\", \"ver\": \"1\"}",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_Duopan",
-   "name": "⚡┃闪电┃优汐",
+   "key": "csp_App3Q_3",
+   "name": "👑云朵丨APP",
    "type": 3,
-   "api": "csp_Duopan",
-   "ext": "{\"site_urls\": [\"http://sd.sduc.live/\", \"http://go.sduc.store/\"], \"threadinfo\": {\"chunksize\": 512, \"threads\": 16}, \"url_key\": \"FeiMaoUC\"}",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_Duopan_2",
-   "name": "🖍︎┃蜡笔┃影视",
-   "type": 3,
-   "api": "csp_Duopan",
-   "ext": "{\"site_urls\": [\"http://xiaocge.fun\", \"http://feimo.fun\", \"http://www.labi88.sbs\", \"http://fmao.site\", \"http://fmao.shop\", \"http://xiaocgege.shop\", \"http://www.xiaocgege.shop\"], \"threadinfo\": {\"chunksize\": 512, \"threads\": 16}, \"url_key\": \"Duopan2\"}",
+   "api": "csp_App3Q",
+   "ext": "{\"host\": \"https://ds3xy2yunsa.xyz\", \"finger\": \"SF-F5F11CB15897115AE6BCFE063C288F730CA865588F572C780A3E8477D0DD3776\", \"updateId\": \"175070c3-075c-468b-950a-bf575769f4f1\", \"deviceBrand\": \"vivo\", \"deviceModel\": \"V2309A\", \"pkg\": \"com.tvcloud.io\", \"sk\": \"SK-sk_13oXDZ7u9j2Tk1c0cawWVFfO\", \"ver\": \"1\"}",
    "searchable": 0,
    "quickSearch": 0
   },
   {
    "key": "csp_AppQi",
-   "name": "🐼┃肥猫┃APP",
+   "name": "👑蓝鹰｜APP",
    "type": 3,
    "api": "csp_AppQi",
-   "ext": "https://lanyingjisu.oss-cn-wuhan-lr.aliyuncs.com/lyjszx.txt|oW5UxZ5kWVr1DI69",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_AppDrama2",
-   "name": "🍚┃干饭┃APP",
-   "type": 3,
-   "api": "csp_AppDrama2",
-   "ext": "{\"appName\": \"小苹果\", \"publicKey\": \"MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCduNEnfxGaLuQRk5ABzXHhPV43zi00sCHjLo8BYc+Wi6xXm2b4v0i28Sq4WlNCKhseft9fz8kO/qLr6/022o1RcuOU7e4GFL3U9WnNODwRBYSYWd+K8nqpI/tAUDmZEBGRWqjrc7x6aMl3A+xpnWkLbPCLsuhbuuUE3tv09oeOpwIDAQAB\", \"dataKey\": \"S0VNDTJHOFHHCNMRAW5IV2TOS2PBPQ==\", \"dataIv\": \"OC1A06E197EF10CF3F6058CA7A803B5E\", \"pkg\": \"com.juechufsh.android.xpg1\", \"host\": \"\", \"site\": \"https://xpgandroid03-1372779881.cos.ap-beijing.myqcloud.com/app_xpg_android.txt\", \"version\": \"1.0.0.3\", \"decrypt\": \"0\"}",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_AppQi_2",
-   "name": "📀┃光盘┃APP",
-   "type": 3,
-   "api": "csp_AppQi",
-   "ext": "http://103.217.190.91:5566|hagYExMdMkeWfemK",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_AppDrama2_2",
-   "name": "😌┃行动┃APP",
-   "type": 3,
-   "api": "csp_AppDrama2",
-   "ext": "{\"appName\": \"华谊\", \"publicKey\": \"MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCr8SzZhjYy+rsya1K09t8d2K50pWFoBkgUqMpKOiW+3IEVKd4eTdvg9RSOjQ82kypL6R9BnsmrS1V8s4PVDwjQbUtYhTPPC9Hz16qY7rpD6m0d2vr09/UpWQ5uOy9PR0QTrsioveZ+DIe9jc3C+zBCu/kZSY/R8stwJoiitki3gwIDAQAB\", \"dataKey\": \"V04XQZNYRWN6T0JODZFIAG5CTZB3PT0=\", \"dataIv\": \"OC1A06E197EF10CF3F6058CA7A803B5E\", \"pkg\": \"com.lxf.sncgtzxyx\", \"host\": \"\", \"site\": \"https://1851089669.cdn.123clouddisk.com/1851089669/44107727\", \"version\": \"6.0.0.1\", \"decrypt\": \"1\"}",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_AppDrama2_3",
-   "name": "✌️┃再来┃APP",
-   "type": 3,
-   "api": "csp_AppDrama2",
-   "ext": "{\"appName\": \"电影天堂\", \"publicKey\": \"MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCduNEnfxGaLuQRk5ABzXHhPV43zi00sCHjLo8BYc+Wi6xXm2b4v0i28Sq4WlNCKhseft9fz8kO/qLr6/022o1RcuOU7e4GFL3U9WnNODwRBYSYWd+K8nqpI/tAUDmZEBGRWqjrc7x6aMl3A+xpnWkLbPCLsuhbuuUE3tv09oeOpwIDAQAB\", \"dataKey\": \"D2KREWRIBVNAUJJYEDL4VFHOY2Q0PQ==\", \"dataIv\": \"OC1A06E197EF10CF3F6058CA7A803B5E\", \"pkg\": \"com.dytiantang.one\", \"host\": \"\", \"site\": \"https://dyttandroid04-1372779881.cos.ap-shanghai.myqcloud.com/app_dyttandroid.txt\", \"version\": \"3.0.0.7\", \"decrypt\": \"0\"}",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_AppDrama2_4",
-   "name": "🥣┃一碗┃APP",
-   "type": 3,
-   "api": "csp_AppDrama2",
-   "ext": "{\"appName\": \"橘汁\", \"publicKey\": \"MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCr8SzZhjYy+rsya1K09t8d2K50pWFoBkgUqMpKOiW+3IEVKd4eTdvg9RSOjQ82kypL6R9BnsmrS1V8s4PVDwjQbUtYhTPPC9Hz16qY7rpD6m0d2vr09/UpWQ5uOy9PR0QTrsioveZ+DIe9jc3C+zBCu/kZSY/R8stwJoiitki3gwIDAQAB\", \"dataKey\": \"OW1WBLFZCLJ0WTNJQMRSZ2DYSGNBPT0=\", \"dataIv\": \"OC1A06E197EF10CF3F6058CA7A803B5E\", \"pkg\": \"com.mxj.wylcjbxyx\", \"host\": \"\", \"site\": \"https://123-1349250429.cos.ap-shanghai.myqcloud.com/app.txt\", \"version\": \"3.0.2.4\", \"decrypt\": \"1\"}",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_Jpys",
-   "name": "🥇️┃金牌┃影视",
-   "type": 3,
-   "api": "csp_Jpys",
-   "ext": "https://m.vv3nwjk.com",
-   "searchable": 0,
+   "ext": "{\"site\": \"https://xinlanyinghb.oss-cn-wuhan-lr.aliyuncs.com/xly.txt\", \"dataKey\": \"ca94b06ca359d80e\", \"dataIv\": \"ca94b06ca359d80e\", \"init\": \"initV120\", \"ua\": \"okhttp/3.10.0\"}",
    "quickSearch": 0
   },
   {
    "key": "csp_AppGet",
-   "name": "🐷┃方舟┃动漫",
+   "name": "👑不戳｜APP",
    "type": 3,
    "api": "csp_AppGet",
-   "ext": "https://www.cyfz.top|e72cdfd629e8895d",
+   "ext": "{\"url\": \"https://appcmszbc.zbc4k.app\", \"dataKey\": \"pYrEkiWRYhBLTUTC\", \"dataIv\": \"pYrEkiWRYhBLTUTC\"}",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_JianPian",
+   "name": "💡荐片｜影视",
+   "type": 3,
+   "api": "csp_JianPian",
+   "ext": "https://api.ztcgi.com",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_AppGet_2",
-   "name": "🍠┃番薯┃动漫",
+   "key": "csp_QnMp4",
+   "name": "🎃七味｜磁力",
    "type": 3,
-   "api": "csp_AppGet",
-   "ext": "https://app.omofun1.top|66dc309cbeeca454",
+   "api": "csp_QnMp4",
+   "ext": "https://www.qwshow.com,https://www.qwmkv.com,https://www.qwfilm.com,https://www.qwfun.com,https://www.qnnull.com,https://www.qnnull.com"
+  },
+  {
+   "key": "csp_PanWebShare",
+   "name": "❤至臻｜4K",
+   "type": 3,
+   "api": "csp_PanWebShare",
+   "ext": "{\"site\": [\"https://www.zhizhen8.click\", \"https://www.zhizhen1.top\", \"https://www.mihdr.top\", \"https://www.miqk.cc\"]}"
+  },
+  {
+   "key": "csp_XBPQ",
+   "name": "🧿永乐｜影视",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "{\"副标题\": \"欧歌专属\", \"请求头\": \"User-Agent$MOBILE_UA\", \"编码\": \"UTF-8\", \"分类url\": \"https://www.ylys.tv/;;!H\"}"
+  },
+  {
+   "key": "csp_XBPQ_2",
+   "name": "🧿七味｜影视",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "{\"副标题\": \"欧歌专属\", \"请求头\": \"User-Agent$MOBILE_UA\", \"编码\": \"UTF-8\", \"分类url\": \"https://www.pkmp4.xyz/;;!H\"}",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_Music",
-   "name": "🎤世纪┃音乐",
+   "key": "csp_App99",
+   "name": "🤣双星┃动漫",
    "type": 3,
-   "api": "csp_Music",
-   "ext": "http://www.yyugg.com|play",
+   "api": "csp_App99",
+   "ext": "{\"host\": \"http://175.178.65.250:19987/app/bn\", \"LoginPath\": \"/app/log\", \"appkey\": \"f66f65db127e48449f073c2c6eb0f993\", \"versionName\": \"6.4.5\", \"name\": \"双子星动漫\", \"package\": \"com.yingfu.mobile.android.pgsp\", \"buildNumber\": \"2003\", \"buildSignature\": \"054FA8DDA4319C6B6A9B954CA5777541C993F00B1B0BD4394F7EDE48184C4594\"}",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Market",
+   "name": "🛒本地包更新",
+   "type": 3,
+   "api": "csp_Market",
+   "ext": "https://xn--b99b-wn6lw489o.v.nxog.top/zm/sd?b=b9装🅱9b",
    "searchable": 0,
    "quickSearch": 0
   }
