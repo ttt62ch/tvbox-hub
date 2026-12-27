@@ -3,7 +3,7 @@
  "sites": [
   {
    "key": "csp_Douban",
-   "name": "🎬首页｜热播",
+   "name": "📢长期维护切勿贩卖",
    "type": 3,
    "api": "csp_Douban",
    "searchable": 0,
@@ -52,10 +52,12 @@
   },
   {
    "key": "csp_FengYe",
-   "name": "枫叶┃零七",
+   "name": "枫叶 • 影视",
    "type": 3,
    "api": "csp_FengYe",
-   "ext": "https://www.vip1949.com/"
+   "ext": "https://www.vip1949.com/",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
    "key": "csp_App99",
@@ -81,9 +83,11 @@
   },
   {
    "key": "csp_Kanqiu",
-   "name": "⚾┃看球┃直播",
+   "name": "🏀比赛｜看球",
    "type": 3,
-   "api": "csp_Kanqiu"
+   "api": "csp_Kanqiu",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
    "key": "csp_GuaziTY",
@@ -119,9 +123,11 @@
   },
   {
    "key": "csp_Feiyu",
-   "name": "💡飞娱┃影视",
+   "name": "飞娱 • 影视",
    "type": 3,
-   "api": "csp_Feiyu"
+   "api": "csp_Feiyu",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
    "key": "csp_App99_2",
@@ -141,11 +147,10 @@
   },
   {
    "key": "csp_Jianpian",
-   "name": "🎬┃荐片┃影视",
+   "name": "🎬┃荐片┃影视 磁力",
    "type": 3,
    "api": "csp_Jianpian",
    "ext": "https://api.ztcgi.com",
-   "searchable": 0,
    "quickSearch": 0
   },
   {
@@ -215,7 +220,7 @@
   },
   {
    "key": "csp_FirstAid",
-   "name": "🚑┃急救┃教学",
+   "name": "急救 • 教学",
    "type": 3,
    "api": "csp_FirstAid",
    "searchable": 0,

@@ -2,7 +2,7 @@
  "sites": [
   {
    "key": "cms_gh-proxy.com",
-   "name": "🐯虎牙┃直播",
+   "name": "🐯小脑斧┃虎牙┃直播",
    "type": 3,
    "api": "https://gh-proxy.com/https://raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/drpy2.min.js",
    "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/虎牙.js",
@@ -10,7 +10,7 @@
   },
   {
    "key": "cms_git.yylx.win",
-   "name": "🐟斗鱼┃直播",
+   "name": "🐟小脑斧┃斗鱼┃直播",
    "type": 3,
    "api": "https://git.yylx.win/https://raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/drpy2.min.js",
    "ext": "https://git.yylx.win/https://raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/斗鱼直播.js",
@@ -18,7 +18,7 @@
   },
   {
    "key": "cms_git.yylx.win_2",
-   "name": "📚儿童┃启蒙",
+   "name": "📚小脑斧┃儿童┃启蒙",
    "type": 3,
    "api": "https://git.yylx.win/https://raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/drpy2.min.js",
    "ext": "https://git.yylx.win/https://raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/%E5%85%94%E5%B0%8F%E8%B4%9D.js",
@@ -352,7 +352,7 @@
   },
   {
    "key": "cms_hhzyapi.com",
-   "name": "影视 | 豪华资源",
+   "name": "🎥┃豪华┃资源",
    "type": 1,
    "api": "https://hhzyapi.com/api.php/provide/vod/?ac=list"
   },
@@ -570,9 +570,10 @@
   },
   {
    "key": "cms_api.guangsuapi.com",
-   "name": "❤光速资源",
+   "name": "🎥┃光速┃资源",
    "type": 1,
-   "api": "https://api.guangsuapi.com/api.php/provide/vod/"
+   "api": "https://api.guangsuapi.com/api.php/provide/vod/",
+   "quickSearch": 0
   },
   {
    "key": "cms_subocj.com",
@@ -582,21 +583,23 @@
   },
   {
    "key": "cms_hhzyapi.com_2",
-   "name": "豪华资源",
+   "name": "豪华｜采集",
    "type": 1,
    "api": "https://hhzyapi.com/api.php/provide/vod/"
   },
   {
    "key": "cms_jszyapi.com",
-   "name": "极速资源",
+   "name": "极速｜采集",
    "type": 1,
-   "api": "https://jszyapi.com/api.php/provide/vod/"
+   "api": "https://jszyapi.com/api.php/provide/vod/",
+   "quickSearch": 0
   },
   {
    "key": "cms_360zy.com",
-   "name": "360 资源",
+   "name": "360｜采集",
    "type": 1,
-   "api": "https://360zy.com/api.php/provide/vod/"
+   "api": "https://360zy.com/api.php/provide/vod/",
+   "quickSearch": 0
   },
   {
    "key": "cms_tyyszyapi.com",
@@ -1072,7 +1075,7 @@
   },
   {
    "key": "cms_suoniapi.com",
-   "name": "索尼｜采集",
+   "name": "🎥┃索尼┃资源",
    "type": 1,
    "api": "https://suoniapi.com/api.php/provide/vod/",
    "quickSearch": 0
@@ -1171,9 +1174,10 @@
   },
   {
    "key": "cms_www.hongniuzy2.com",
-   "name": "红牛资源",
+   "name": "🎥┃红牛┃资源",
    "type": 1,
-   "api": "https://www.hongniuzy2.com/api.php/provide/vod/"
+   "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
+   "quickSearch": 0
   },
   {
    "key": "cms_cj.yayazy.net",
@@ -1570,5 +1574,5 @@
    "quickSearch": 0
   }
  ],
- "notice": "自建仓 · cms/js/py（无需 spider） · 第 1/13 片"
+ "notice": "自建仓 · cms/js/py（无需 spider） · 第 1/12 片"
 }

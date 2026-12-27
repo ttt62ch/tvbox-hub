@@ -3,7 +3,7 @@
  "sites": [
   {
    "key": "csp_DouDouGuard",
-   "name": "博客【https://gaoops.com/】",
+   "name": "🐅小脑斧3.17更新，公众号【环宇轩网络】🐅",
    "type": 3,
    "api": "csp_DouDouGuard",
    "searchable": 0,
@@ -11,7 +11,7 @@
   },
   {
    "key": "csp_MyDriveGuard",
-   "name": "🗂我的云盘┃我配置",
+   "name": "🗂小脑斧┃我的云盘┃配置",
    "type": 3,
    "api": "csp_MyDriveGuard",
    "ext": "{\"Cloud-drive\": \"tvfan/Cloud-drive.txt\"}",
@@ -19,7 +19,7 @@
   },
   {
    "key": "csp_WoGGGuard",
-   "name": "👽玩偶哥哥┃4K弹幕",
+   "name": "👽小脑斧┃玩偶哥哥┃4K弹幕",
    "type": 3,
    "api": "csp_WoGGGuard",
    "ext": "{\"Cloud-drive\": \"tvfan/Cloud-drive.txt\"}"
@@ -34,21 +34,21 @@
   },
   {
    "key": "csp_MusicGuard",
-   "name": "🎙️易听音乐┃带歌词",
+   "name": "🎙️小脑斧┃易听音乐┃带歌词",
    "type": 3,
    "api": "csp_MusicGuard",
    "quickSearch": 0
   },
   {
    "key": "csp_SeedhubGuard",
-   "name": "💡聚剧剧┃三盘",
+   "name": "💡小脑斧┃聚剧剧┃三盘",
    "type": 3,
    "api": "csp_SeedhubGuard",
    "ext": "5++kwLhNYm9UrO9wh7Dl7eKamTee4s/5"
   },
   {
    "key": "csp_S_zpsGuard",
-   "name": "🎈聚盘搜┃三盘",
+   "name": "🎈小脑斧┃聚盘搜┃三盘",
    "type": 3,
    "api": "csp_S_zpsGuard",
    "ext": "{\"siteUrl\": \"http://38.55.131.86:82/\"}",
@@ -56,58 +56,58 @@
   },
   {
    "key": "csp_LibvioGuard",
-   "name": "🌟立播┃秒播",
+   "name": "🌟小脑斧┃立播┃秒播",
    "type": 3,
    "api": "csp_LibvioGuard",
    "ext": "{\"Cloud-drive\": \"tvfan/Cloud-drive.txt\"}"
   },
   {
    "key": "csp_NewCzGuard",
-   "name": "📔厂长┃秒播",
+   "name": "📔小脑斧┃厂长┃秒播",
    "type": 3,
    "api": "csp_NewCzGuard"
   },
   {
    "key": "csp_JpysGuard",
-   "name": "💮文采┃秒播",
+   "name": "💮小脑斧┃文采┃秒播",
    "type": 3,
    "api": "csp_JpysGuard"
   },
   {
    "key": "csp_YCyzGuard",
-   "name": "☀原创┃秒播",
+   "name": "☀小脑斧┃原创┃秒播",
    "type": 3,
    "api": "csp_YCyzGuard"
   },
   {
    "key": "csp_BttwooGuard",
-   "name": "🍄比特┃秒播",
+   "name": "🍄小脑斧┃比特┃秒播",
    "type": 3,
    "api": "csp_BttwooGuard"
   },
   {
    "key": "csp_T4Guard",
-   "name": "🧀奶酪┃秒播",
+   "name": "🧀小脑斧┃奶酪┃秒播",
    "type": 3,
    "api": "csp_T4Guard",
    "ext": "rfOIzPkSUkANv6AT2prC8en3+TzKx9TnlT8vaY37HhtYfAQe6C5xqrVuJPhQwYV6r3eRdMBGm3Qm6Th+BushR86B6KqJGXDsHazHw7alBG/7zUxkN1tK/NypRxnpBNoeUtpw4jcCGhytI75yO4g4zG6SOPA0RSwhksM0IF2friAkrHCWoW3v+0mdw6sjz4t4XB1Df7yL/R5cfaA/5LQYq3I8OkvMrJMU9Q1P7JXwx7NSF2zTyH/ANVmZ4u5m567DW1KVG7OuQjXPjZiOXTYk0+wjpfBRTf19yIq6q/C76k2Fs80joAMPw0ueDR+QHxtuDcTom2rmHkI1Fonkzi6BotbpUcbSi4PiIgmfdbvVwhG6Z+i4nvt+IYa48l5aLA7PLgDiERpuOs31aHaXlgFswT87XyTb8QaF4CuzKWJuXptwNTjvXAS9KHdxH49Ay+hfBAB2bCvUf4CMoldF2wZUv0mI2qY966erFpOFg+FOc7t88EUH8j8ACXQtHJiKC9RQ+SaLIF0="
   },
   {
    "key": "csp_LiteAppleGuard",
-   "name": "🍎苹果┃秒播",
+   "name": "🍎小脑斧┃苹果┃秒播",
    "type": 3,
    "api": "csp_LiteAppleGuard"
   },
   {
    "key": "csp_AppSxGuard",
-   "name": "🐻剧圈┃多线",
+   "name": "🐻小脑斧┃剧圈┃多线",
    "type": 3,
    "api": "csp_AppSxGuard",
    "ext": "rfOb1uAWbkRHp7hdxprG9un3+S3T18333j8hL4ryEFdPZxse8yYwoKFyJOlU2M9/q2OcL8NQxT0k5GV9Quw0AIzUurGBVyPqCLrdirfpAz+n0Qh7PVBWo8uxWhO1Bs1MCYA1oiM="
   },
   {
    "key": "csp_AppTTGuard",
-   "name": "📺热播┃多线",
+   "name": "📺小脑斧┃热播┃多线",
    "type": 3,
    "api": "csp_AppTTGuard",
    "ext": "uqGL1bNENExT7/hGxpSE5qU="
@@ -128,7 +128,7 @@
   },
   {
    "key": "csp_AppSxGuard_4",
-   "name": "[561ms|1] 🐟猫猫┃多线",
+   "name": "🐟小脑斧┃猫猫┃多线",
    "type": 3,
    "api": "csp_AppSxGuard",
    "ext": "rfOX1voDIQhH8epBwpmIsuSspW+fnt3j0Gkxas3qVQ5bZRBVvSwnsuM5MOJ0isFT7Xq5Kctln34euXsyXL42Edzeou/SGHg="
@@ -156,44 +156,44 @@
   },
   {
    "key": "csp_NmyswvGuard",
-   "name": "🍓糯米┃多线",
+   "name": "🍓小脑斧┃糯米┃多线",
    "type": 3,
    "api": "csp_NmyswvGuard"
   },
   {
    "key": "csp_AueteGuard",
-   "name": "🏝奥特┃多线",
+   "name": "🏝小脑斧┃奥特┃多线",
    "type": 3,
    "api": "csp_AueteGuard"
   },
   {
    "key": "csp_JPJGuard",
-   "name": "🐭荐片┃P2P",
+   "name": "🐭小脑斧┃荐片┃P2P",
    "type": 3,
    "api": "csp_JPJGuard"
   },
   {
    "key": "csp_SixVGuard",
-   "name": "🧲新6V┃磁力",
+   "name": "🧲小脑斧┃新6V┃磁力",
    "type": 3,
    "api": "csp_SixVGuard",
    "ext": "https://www.xb6v.com/"
   },
   {
    "key": "csp_Dm84Guard",
-   "name": "🚌巴士┃动漫",
+   "name": "🚌小脑斧┃巴士┃动漫",
    "type": 3,
    "api": "csp_Dm84Guard"
   },
   {
    "key": "csp_Anime1Guard",
-   "name": "🐾日本┃动漫",
+   "name": "🐾小脑斧┃日本┃动漫",
    "type": 3,
    "api": "csp_Anime1Guard"
   },
   {
    "key": "csp_Sir88Guard",
-   "name": "⚽88┃看球",
+   "name": "⚽小脑斧┃88┃看球",
    "type": 3,
    "api": "csp_Sir88Guard",
    "searchable": 0,
@@ -201,7 +201,7 @@
   },
   {
    "key": "csp_ZbzGuard",
-   "name": "⚽超全┃看球",
+   "name": "⚽小脑斧┃超全┃看球",
    "type": 3,
    "api": "csp_ZbzGuard",
    "ext": "uqGL1fpJNAUf8fdTwZCE5qSp+Q==",
@@ -210,7 +210,7 @@
   },
   {
    "key": "csp_KanqiuGuard",
-   "name": "⚽手机┃看球",
+   "name": "⚽小脑斧┃手机┃看球",
    "type": 3,
    "api": "csp_KanqiuGuard",
    "searchable": 0,
@@ -218,7 +218,7 @@
   },
   {
    "key": "csp_BiliGuard",
-   "name": "🎶明星┃MV",
+   "name": "🎶小脑斧┃明星┃MV",
    "type": 3,
    "api": "csp_BiliGuard",
    "ext": "{\"json\": \"https://nos.netease.com/ysf/5af5fbe12a88b7c45aa1c21e6551826c.txt\"}",
@@ -227,7 +227,7 @@
   },
   {
    "key": "csp_Tingshu275Guard",
-   "name": "🎧有声┃小说",
+   "name": "🎧小脑斧┃有声┃小说",
    "type": 3,
    "api": "csp_Tingshu275Guard",
    "searchable": 0,
@@ -235,7 +235,7 @@
   },
   {
    "key": "csp_FirstAidGuard",
-   "name": "🚑急救┃教学",
+   "name": "🚑小脑斧┃急救┃教学",
    "type": 3,
    "api": "csp_FirstAidGuard",
    "searchable": 0,
@@ -243,42 +243,42 @@
   },
   {
    "key": "csp_KkSsGuard",
-   "name": "🍄抠抠┃搜搜",
+   "name": "🍄小脑斧┃抠抠┃搜搜",
    "type": 3,
    "api": "csp_KkSsGuard",
    "ext": "{\"Cloud-drive\": \"tvfan/Cloud-drive.txt\"}"
   },
   {
    "key": "csp_UuSsGuard",
-   "name": "🌈优汐┃搜搜",
+   "name": "🌈小脑斧┃优汐┃搜搜",
    "type": 3,
    "api": "csp_UuSsGuard",
    "ext": "{\"Cloud-drive\": \"tvfan/Cloud-drive.txt\"}"
   },
   {
    "key": "csp_YiSoGuard",
-   "name": "[561ms|1] 😹易搜┃三盘",
+   "name": "😹小脑斧┃易搜┃三盘",
    "type": 3,
    "api": "csp_YiSoGuard",
    "ext": "{\"Cloud-drive\": \"tvfan/Cloud-drive.txt\", \"yiSoCookie\": \"satoken=4437cb8c-a260-411b-9a0d-1fa622ab422f\"}"
   },
   {
    "key": "csp_MIPanSoGuard",
-   "name": "🦋米搜┃优夸",
+   "name": "🦋小脑斧┃米搜┃优夸",
    "type": 3,
    "api": "csp_MIPanSoGuard",
    "ext": "{\"Cloud-drive\": \"tvfan/Cloud-drive.txt\"}"
   },
   {
    "key": "csp_YpanSoGuard",
-   "name": "🐟盘她┃夸父",
+   "name": "🐟小脑斧┃盘她┃夸父",
    "type": 3,
    "api": "csp_YpanSoGuard",
    "ext": "{\"Cloud-drive\": \"tvfan/Cloud-drive.txt\"}"
   },
   {
    "key": "csp_PushGuard",
-   "name": "🛴手机┃推送",
+   "name": "🛴小脑斧┃手机┃推送",
    "type": 3,
    "api": "csp_PushGuard",
    "ext": "{\"Cloud-drive\": \"tvfan/Cloud-drive.txt\"}",
@@ -287,7 +287,7 @@
   },
   {
    "key": "csp_BiliGuard_2",
-   "name": "🅱哔哔合集┃弹幕",
+   "name": "🅱小脑斧┃哔哔合集┃弹幕",
    "type": 3,
    "api": "csp_BiliGuard",
    "ext": "{\"json\": \"https://nos.netease.com/ysf/0075389dca9afadd4614e9713765ff17.txt\"}",
@@ -295,7 +295,7 @@
   },
   {
    "key": "csp_BiliGuard_3",
-   "name": "🅱哔哔演唱会┃弹幕",
+   "name": "🅱小脑斧┃哔哔演唱会┃弹幕",
    "type": 3,
    "api": "csp_BiliGuard",
    "ext": "{\"json\": \"https://nos.netease.com/ysf/6496356286589c68f52c2f99c0c674c7.txt\"}",
@@ -304,7 +304,7 @@
   },
   {
    "key": "csp_BiliGuard_4",
-   "name": "📚少儿┃教育",
+   "name": "📚小脑斧┃少儿┃教育",
    "type": 3,
    "api": "csp_BiliGuard",
    "ext": "{\"json\": \"https://nos.netease.com/ysf/89370c8ddf36b5e1beb4d71adb921bda.txt\"}",
@@ -313,7 +313,7 @@
   },
   {
    "key": "csp_BiliGuard_5",
-   "name": "📚小学┃课堂",
+   "name": "📚小脑斧┃小学┃课堂",
    "type": 3,
    "api": "csp_BiliGuard",
    "ext": "{\"json\": \"https://nos.netease.com/ysf/d7a21cf34ede56f5c686ecfba5fc7e3f.txt\"}",
@@ -322,7 +322,7 @@
   },
   {
    "key": "csp_BiliGuard_6",
-   "name": "📚初中┃课堂",
+   "name": "📚小脑斧┃初中┃课堂",
    "type": 3,
    "api": "csp_BiliGuard",
    "ext": "{\"json\": \"https://nos.netease.com/ysf/8f55d520f8d70056695740ef151744a7.txt\"}",
@@ -331,7 +331,7 @@
   },
   {
    "key": "csp_BiliGuard_7",
-   "name": "📚高中┃课堂",
+   "name": "📚小脑斧┃高中┃课堂",
    "type": 3,
    "api": "csp_BiliGuard",
    "ext": "{\"json\": \"https://nos.netease.com/ysf/c66a4b5356141c49fd45ec51568017b4.txt\"}",

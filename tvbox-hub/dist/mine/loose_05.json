@@ -1498,41 +1498,36 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gitcode.net",
-   "name": "搜索 | 豆瓣[js]",
+   "key": "cms_www.252035.xyz",
+   "name": "直播 | 路飞",
    "type": 3,
-   "api": "https://gitcode.net/qq_32394351/dr_py/-/raw/master/libs/drpy2.min.js",
-   "ext": "https://gitcode.net/qq_32394351/dr_py/-/raw/master/js/drpy.js",
+   "api": "https://www.252035.xyz/z/lib/lf_live10_min-output.js",
+   "ext": "https://www.252035.xyz/z/json/lf_live.json",
+   "searchable": 0
+  },
+  {
+   "key": "cms_360zy.com",
+   "name": "🎉360|采集",
+   "type": 1,
+   "api": "https://360zy.com/api.php/seaxml/vod/",
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gitlab.com",
+   "name": "🏀┃体育┃直播",
+   "type": 3,
+   "api": "https://gitlab.com/fantaiying/ext/-/raw/main/drpy2.min.js",
+   "ext": "https://img2.gelonghui.com/library/d6014-7a5d5b19-3fe5-456a-8335-925bc845606fnull",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "cms_gitcode.net_2",
-   "name": "我的哔哩[js]",
+   "key": "cms_www.yingm.cc",
+   "name": "58┃动漫",
    "type": 3,
-   "api": "https://gitcode.net/qq_32394351/dr_py/-/raw/master/libs/drpy2.min.js",
-   "ext": "https://gitcode.net/qq_32394351/dr_py/-/raw/master/js/我的哔哩.js",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_gitcode.net_3",
-   "name": "网盘 | Alist[js]",
-   "type": 3,
-   "api": "https://gitcode.net/qq_32394351/dr_py/-/raw/master/libs/alist.min.js",
-   "ext": "https://gitcode.net/qq_32394351/dr_py/-/raw/master/js/alist.conf",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_gitcode.net_4",
-   "name": "官源 | 360[js]",
-   "type": 3,
-   "api": "https://gitcode.net/qq_32394351/dr_py/-/raw/master/libs/drpy2.min.js",
-   "ext": "https://gitcode.net/qq_32394351/dr_py/-/raw/master/js/360影视.js",
-   "searchable": 0,
-   "quickSearch": 0
+   "api": "https://www.yingm.cc/dm/js/drpy2.min.js",
+   "ext": "https://www.yingm.cc/dm/js/58动漫.js"
   }
  ],
- "notice": "自建仓 · cms/js/py（无需 spider） · 第 5/13 片"
+ "notice": "自建仓 · cms/js/py（无需 spider） · 第 5/12 片"
 }

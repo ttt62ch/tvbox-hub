@@ -1,80 +1,80 @@
 {
  "ingest": {
-  "entries": 187,
-  "new_source": 12,
-  "new_child": 31,
+  "entries": 196,
+  "new_source": 9,
+  "new_child": 26,
   "singles_parsed": 0,
-  "seconds": 15.7
+  "seconds": 23.2
  },
  "probe": {
-  "total": 1133,
-  "active": 581
+  "total": 1149,
+  "active": 606
  },
  "extract": {
-  "children": 10,
-  "sites": 504
+  "children": 9,
+  "sites": 659
  },
  "verify": {
-  "carriers": 1122,
-  "ok_sites": 5548,
+  "carriers": 1136,
+  "ok_sites": 5452,
   "agg": {
-   "OK": 682,
-   "DEAD": 330,
-   "WARN": 6,
+   "OK": 731,
+   "DEAD": 294,
+   "WARN": 7,
    "FAIL": 104
   }
  },
  "repair": {
-  "checked": 193,
-  "fixed": 17
+  "checked": 506,
+  "fixed": 44
  },
  "archive": {
-  "archived": 0,
+  "archived": 62,
   "rounds": 5
  },
  "export": {
-  "files": 113,
-  "sites": 5316,
+  "files": 115,
+  "sites": 5219,
   "dir": "/home/runner/work/tvbox-hub/tvbox-hub/tvbox-hub/dist/mine",
   "skipped_sites": 0,
   "warnings": [
-   "100 份单仓 spider 未带 ;md5;，jarCache 可能缓存一周"
+   "103 份单仓 spider 未带 ;md5;，jarCache 可能缓存一周"
   ],
-  "snapshot": "/home/runner/work/tvbox-hub/tvbox-hub/tvbox-hub/data/snapshots/mine-20261227-035952"
+  "snapshot": "/home/runner/work/tvbox-hub/tvbox-hub/tvbox-hub/data/snapshots/mine-20261227-041854"
  },
  "stats": {
-  "source": 186,
-  "child": 1153,
-  "child_active": 589,
-  "child_dead": 176,
+  "source": 195,
+  "child": 1161,
+  "child_active": 633,
+  "child_dead": 400,
   "child_unknown": 0,
-  "child_archived": 29,
-  "site": 8790,
-  "link": 33382,
-  "checks": 8373,
-  "site_ok": 5354,
+  "child_archived": 91,
+  "site": 8940,
+  "link": 34034,
+  "checks": 9566,
+  "site_ok": 5257,
   "cms_active": 172,
-  "last_check": "2026-12-27 11:59:49",
-  "last_source": "2026-12-27 11:52:21",
+  "last_check": "2026-12-27 12:18:51",
+  "last_source": "2026-12-27 12:12:05",
   "engine": {
-   "jar": 4871,
-   "js": 1975,
-   "py": 992,
+   "jar": 4959,
+   "js": 1986,
+   "py": 1013,
    "cms": 705,
-   "http": 173,
-   "other": 60,
+   "http": 202,
+   "other": 61,
    "live": 12,
    "empty": 2
   },
   "verdict": {
-   "UNKNOWN": 356,
-   "DEAD": 1678,
-   "FAIL": 1191,
-   "OK": 5354,
-   "WARN": 211
+   "UNKNOWN": 308,
+   "DEAD": 1964,
+   "FAIL": 1195,
+   "OK": 5257,
+   "WARN": 216
   },
   "source_family": {
-   "hub": 112,
+   "hub": 121,
    "tvbox-r2": 31,
    "tvbox": 17,
    "tvbox-r5": 16,
@@ -83,5 +83,5 @@
    "uz": 1
   }
  },
- "seconds": 466.1
+ "seconds": 432.7
 }

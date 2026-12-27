@@ -346,7 +346,7 @@
   },
   {
    "key": "cms_cj.lziapi.com",
-   "name": "影视 | 量子[直连]",
+   "name": "🎥┃量子┃资源",
    "type": 1,
    "api": "https://cj.lziapi.com/api.php/provide/vod/",
    "quickSearch": 0
@@ -623,7 +623,7 @@
   },
   {
    "key": "cms_ikunzyapi.com_3",
-   "name": "ikun | 采集",
+   "name": "🐓┃爱坤┃资源",
    "type": 1,
    "api": "https://ikunzyapi.com/api.php/provide/vod",
    "quickSearch": 0
@@ -773,7 +773,7 @@
   },
   {
    "key": "cms_api.apibdzy.com_2",
-   "name": "❤百度",
+   "name": "百度",
    "type": 1,
    "api": "https://api.apibdzy.com/api.php/provide/vod?ac=list",
    "quickSearch": 0
@@ -841,9 +841,10 @@
   },
   {
    "key": "cms_cj.ffzyapi.com_2",
-   "name": "❤非凡资源",
+   "name": "非凡｜采集",
    "type": 1,
-   "api": "http://cj.ffzyapi.com/api.php/provide/vod/"
+   "api": "http://cj.ffzyapi.com/api.php/provide/vod/",
+   "quickSearch": 0
   },
   {
    "key": "cms_gh-proxy.com_30",
@@ -1544,5 +1545,5 @@
    "quickSearch": 0
   }
  ],
- "notice": "自建仓 · cms/js/py（无需 spider） · 第 3/13 片"
+ "notice": "自建仓 · cms/js/py（无需 spider） · 第 3/12 片"
 }

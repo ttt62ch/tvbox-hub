@@ -1,35 +1,39 @@
 {
- "spider": "http://zhangqun1818.serv00.net/zq/pro.jar?md5=007dddc1aedbbe022544d0fa13d11c92",
+ "spider": "img+https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/feimao/jar/1.jpg",
  "sites": [
   {
-   "key": "csp_ProxySpider",
-   "name": "油管jar",
+   "key": "csp_Duopan",
+   "name": "⚡┃闪电┃优汐",
    "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "{\"class\": \"YoutubeSpider\", \"ext\": {\"youtube_txt\": \"http://zhangqun1818.serv00.net/zq/youtube0418.txt\"}}"
-  },
-  {
-   "key": "csp_ProxySpider_2",
-   "name": "捡的音乐新",
-   "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "{\"class\": \"Music1\", \"ext\": \"http://zhangqun1818.serv00.net/zq/jdyy.json\"}"
-  },
-  {
-   "key": "csp_ProxySpider_3",
-   "name": "📚 整合小说源",
-   "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "{\"class\": \"LegadoSpider\", \"ext\": \"http://zhangqun1818.serv00.net/zq/sources.json\"}",
+   "api": "csp_Duopan",
+   "ext": "{\"site_urls\": [\"http://sd.sduc.site/\", \"http://sd.sduc.site/\"], \"threadinfo\": {\"chunksize\": 512, \"threads\": 16}, \"url_key\": \"FeiMaoUC\"}",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_ProxySpider_4",
-   "name": "虎牙合集",
+   "key": "csp_AppGet",
+   "name": "🫛┃蔬菜┃APP",
    "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "{\"class\": \"TxtLiveSpider\", \"ext\": \"./虎牙全集.txt\"}",
+   "api": "csp_AppGet",
+   "ext": "https://allinadmin.oss-cn-hangzhou.aliyuncs.com/bk/9.txt|88689667dce61725",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Jpys",
+   "name": "🥇️┃金牌┃影视",
+   "type": 3,
+   "api": "csp_Jpys",
+   "ext": "https://y2s52n7.com",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Jianpian",
+   "name": "🎬┃荐片┃影视",
+   "type": 3,
+   "api": "csp_Jianpian",
+   "ext": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/feimao/ext/6.json",
    "searchable": 0,
    "quickSearch": 0
   }

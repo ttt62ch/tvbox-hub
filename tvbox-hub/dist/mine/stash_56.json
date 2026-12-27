@@ -1,90 +1,88 @@
 {
- "spider": "https://play.iptv365.org/%E8%8F%9C%E5%A6%AE%E4%B8%9D/spider.jar",
+ "spider": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/jar/custom_spider.jar",
  "sites": [
   {
+   "key": "csp_Star",
+   "name": "星星",
+   "type": 3,
+   "api": "csp_Star",
+   "quickSearch": 0
+  },
+  {
    "key": "csp_Wogg",
-   "name": "玩偶┃云盘",
+   "name": "玩偶",
    "type": 3,
    "api": "csp_Wogg",
-   "ext": "{\"token\": \"影視天下第一\", \"filter\": \"https://tv.菜妮丝.top/json/wogg.json\"}",
+   "ext": "{\"token\": \"影視天下第一\", \"filter\": \"./json/wogg.json\"}",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Jianpian",
+   "name": "賤賤",
+   "type": 3,
+   "api": "csp_Jianpian",
+   "ext": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/json/jianpian.json",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_XPathMacFilter",
+   "name": "獨播",
+   "type": 3,
+   "api": "csp_XPathMacFilter",
+   "ext": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/json/duboku.json",
    "quickSearch": 0
   },
   {
    "key": "csp_Bili",
-   "name": "哔哩┃哔哩",
+   "name": "哔哩",
    "type": 3,
    "api": "csp_Bili",
-   "ext": "{\"json\": \"https://tv.菜妮丝.top/json/bili.json\", \"type\": \"帕梅拉#太极拳#广场舞#演唱会\", \"cookie\": \"\"}",
-   "searchable": 0,
+   "ext": "{\"json\": \"./json/bili.json\", \"type\": \"帕梅拉#太极拳#广场舞#演唱会\", \"cookie\": \"\"}",
    "quickSearch": 0
   },
   {
-   "key": "csp_Bili_2",
-   "name": "📚少儿┃教育",
+   "key": "csp_AList",
+   "name": "网盘",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "https://play.iptv365.org/%E8%8F%9C%E5%A6%AE%E4%B8%9D/json/哔哩哔哩少儿.json",
-   "searchable": 0,
+   "api": "csp_AList",
+   "ext": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/json/alist.json",
    "quickSearch": 0
   },
   {
-   "key": "csp_Bili_3",
-   "name": "🌏小学教育",
+   "key": "csp_WebDAV",
+   "name": "云盘",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "https://play.iptv365.org/%E8%8F%9C%E5%A6%AE%E4%B8%9D/json/哔哩哔哩小学.json",
-   "searchable": 0
-  },
-  {
-   "key": "csp_Bili_4",
-   "name": "🌏初中教育",
-   "type": 3,
-   "api": "csp_Bili",
-   "ext": "https://play.iptv365.org/%E8%8F%9C%E5%A6%AE%E4%B8%9D/json/哔哩哔哩初中.json",
-   "searchable": 0
-  },
-  {
-   "key": "csp_Bili_5",
-   "name": "🌏高中教育",
-   "type": 3,
-   "api": "csp_Bili",
-   "ext": "https://play.iptv365.org/%E8%8F%9C%E5%A6%AE%E4%B8%9D/json/哔哩哔哩高中.json",
-   "searchable": 0
-  },
-  {
-   "key": "csp_Bili_6",
-   "name": "🅱哔哩┃合集",
-   "type": 3,
-   "api": "csp_Bili",
-   "ext": "https://play.iptv365.org/%E8%8F%9C%E5%A6%AE%E4%B8%9D/json/哔哩哔哩合集.json",
-   "searchable": 0,
+   "api": "csp_WebDAV",
+   "ext": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/json/webdav.json",
    "quickSearch": 0
   },
   {
-   "key": "csp_Bili_7",
-   "name": "🅱哔哩┃戏曲",
+   "key": "csp_YiSo",
+   "name": "易搜",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "https://play.iptv365.org/%E8%8F%9C%E5%A6%AE%E4%B8%9D/json/哔哩哔哩戏曲.json",
-   "searchable": 0,
+   "api": "csp_YiSo",
    "quickSearch": 0
   },
   {
-   "key": "csp_Bili_8",
-   "name": "🅱哔哩┃音乐",
+   "key": "csp_UpYun",
+   "name": "雲搜",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "https://play.iptv365.org/%E8%8F%9C%E5%A6%AE%E4%B8%9D/json/哔哩哔哩音乐.json",
-   "searchable": 0,
+   "api": "csp_UpYun",
    "quickSearch": 0
   },
   {
-   "key": "csp_XPath",
-   "name": "企鹅┃体育",
+   "key": "csp_XiaoZhiTiao",
+   "name": "紙條搜",
    "type": 3,
-   "api": "csp_XPath",
-   "ext": "https://play.iptv365.org/%E8%8F%9C%E5%A6%AE%E4%B8%9D/json/企鹅体育.json",
-   "searchable": 0,
+   "api": "csp_XiaoZhiTiao",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Zhaozy",
+   "name": "找資源",
+   "type": 3,
+   "api": "csp_Zhaozy",
+   "ext": "影視天下第一$$$test2$$$test2",
    "quickSearch": 0
   }
  ],

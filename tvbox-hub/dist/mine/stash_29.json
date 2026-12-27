@@ -28,7 +28,7 @@
   },
   {
    "key": "csp_AppGet_2",
-   "name": "👑茉莉｜影视",
+   "name": "茉莉 • APP",
    "type": 3,
    "api": "csp_AppGet",
    "ext": "{\"site\": \"./lib/9.txt\", \"dataKey\": \"88689667dce61725\", \"dataIv\": \"88689667dce61725\"}",
@@ -45,7 +45,7 @@
   },
   {
    "key": "csp_XYQHiker",
-   "name": "🎃电影｜磁力",
+   "name": "电影港｜磁力",
    "type": 3,
    "api": "csp_XYQHiker",
    "ext": "http://liucn.cc/box/dc/ou/lib/电影港.json"

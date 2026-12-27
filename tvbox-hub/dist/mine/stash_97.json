@@ -1,12 +1,11 @@
 {
- "spider": "http://120.46.39.251/tvbox/tvboxqq/王二小/spider.jar",
+ "spider": "https://qist.wyfc.qzz.io/jar/fan.txt",
  "sites": [
   {
-   "key": "csp_NewDouBanGuard",
-   "name": "🐮【更新日期:20261221】🐮",
+   "key": "csp_DoubaoGuard",
+   "name": "🏀多多┃回放",
    "type": 3,
-   "api": "csp_NewDouBanGuard",
-   "ext": "http://120.46.39.251/tvbox/tvboxqq/王二小/txt/20260414181247-ae51abfbfe.txt",
+   "api": "csp_DoubaoGuard",
    "searchable": 0,
    "quickSearch": 0
   }

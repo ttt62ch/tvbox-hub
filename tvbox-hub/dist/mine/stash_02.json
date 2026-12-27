@@ -392,9 +392,11 @@
   },
   {
    "key": "csp_Qiyou",
-   "name": "奇优┃影视",
+   "name": "奇优｜影视",
    "type": 3,
-   "api": "csp_Qiyou"
+   "api": "csp_Qiyou",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
    "key": "csp_Jianpian",

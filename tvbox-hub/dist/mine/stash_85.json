@@ -1,36 +1,40 @@
 {
- "spider": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/moyu/jar/1.jar",
+ "spider": "http://120.46.39.251/tvbox/tvboxqq/潇洒/spider.jar",
  "sites": [
   {
-   "key": "csp_Gying",
-   "name": "👀┆观影┆4K",
+   "key": "csp_Bili",
+   "name": "少儿 • 教育",
    "type": 3,
-   "api": "csp_Gying",
-   "ext": "{\"cookie\": \"browser_pow=deleted; app_auth=40caK5CDl3H_uAsXjfvfTycGqi8fBJv9gTNxVkbaDiE6iXAqp2u09AcGM8JmVfYuonYU; browser_verified=37a6d2e7cdabd51ae0fb0103\", \"site\": [\"https://www.教父.com\", \"https://www.星际穿越.com\", \"https://www.楚门的世界.com\", \"https://www.泰坦尼克号.com\", \"https://www.盗梦空间.com\", \"https://www.肖申克的救赎.com\", \"https://www.阿甘正传.com\", \"https://www.黑客帝国.com\"]}",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_App88",
-   "name": "🦉┆夜猫┆4K",
-   "type": 3,
-   "api": "csp_App88",
-   "ext": "AVFajDdoXBlHfCE8c4buB6vfUJ0r4ldjBpDb2ZBvOtkiMtYb0vN24/JsLIpwY2PYGxQOWTUQea5b3mhnbMJmAoQ="
-  },
-  {
-   "key": "csp_Local",
-   "name": "📁┆文件┆其他",
-   "type": 3,
-   "api": "csp_Local",
-   "ext": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/moyu/ext/2.json",
+   "api": "csp_Bili",
+   "ext": "{\"json\": \"https://pizazz.us.ci/education/json/SEJY.json\", \"cookie\": \"http://127.0.0.1:9978/file/TVBox/bili_cookie.txt\"}",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_FishDrive",
-   "name": "🐠┆媒体库┆其他",
+   "key": "csp_Bili_2",
+   "name": "小学 • 课堂",
    "type": 3,
-   "api": "csp_FishDrive",
-   "ext": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/moyu/ext/9.json",
+   "api": "csp_Bili",
+   "ext": "{\"json\": \"https://pizazz.us.ci/education/json/XXKT.json\", \"cookie\": \"http://127.0.0.1:9978/file/TVBox/bili_cookie.txt\"}",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Bili_3",
+   "name": "初中 • 课堂",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "{\"json\": \"https://pizazz.us.ci/education/json/CZKT.json\", \"cookie\": \"http://127.0.0.1:9978/file/TVBox/bili_cookie.txt\"}",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Bili_4",
+   "name": "高中 • 课堂",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "{\"json\": \"https://pizazz.us.ci/education/json/GZKT.json\", \"cookie\": \"http://127.0.0.1:9978/file/TVBox/bili_cookie.txt\"}",
+   "searchable": 0,
    "quickSearch": 0
   }
  ],

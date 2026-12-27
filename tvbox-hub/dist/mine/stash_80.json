@@ -1,42 +1,45 @@
 {
- "spider": "https://raw.githubusercontent.com/cyao2q/files/master/jar/Rabbit.jar",
+ "spider": "https://zhangqun1818.serv00.net/zq/pro.jar?md5=007dddc1aedbbe022544d0fa13d11c92",
  "sites": [
   {
-   "key": "csp_AweSomeGuard",
-   "name": "🌈七味┃弹幕",
+   "key": "csp_ProxySpider",
+   "name": "油管jar",
    "type": 3,
-   "api": "csp_AweSomeGuard",
-   "ext": "{\"sp\": \"QiWei\", \"danmu\": true}"
+   "api": "csp_ProxySpider",
+   "ext": "{\"class\": \"YoutubeSpider\", \"ext\": {\"youtube_txt\": \"./ext/youtube0418.txt\"}}"
   },
   {
-   "key": "csp_AweSomeGuard_2",
-   "name": "⭐我的┃迅雷",
+   "key": "csp_ProxySpider_2",
+   "name": "捡的音乐新",
    "type": 3,
-   "api": "csp_AweSomeGuard",
-   "ext": "{\"sp\": \"MyXunLei\"}",
+   "api": "csp_ProxySpider",
+   "ext": "{\"class\": \"Music1\", \"ext\": \"./ext/jdyy.json\"}"
+  },
+  {
+   "key": "csp_ProxySpider_3",
+   "name": "📚 整合小说源",
+   "type": 3,
+   "api": "csp_ProxySpider",
+   "ext": "{\"class\": \"LegadoSpider\", \"ext\": \"./ext/sources.json\"}",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_AweSomeGuard_3",
-   "name": "🎞️天堂┃弹幕",
+   "key": "csp_ProxySpider_4",
+   "name": "虎牙合集",
    "type": 3,
-   "api": "csp_AweSomeGuard",
-   "ext": "{\"sp\": \"Caiji\", \"api\": \"http://dyttzy5.tv/api.php/provide/vod/from/dyttm3u8/at/m3u8/\", \"exclude\": \"34\", \"danmu\": true}"
+   "api": "csp_ProxySpider",
+   "ext": "{\"class\": \"TxtLiveSpider\", \"ext\": \"./ext/虎牙全集.txt\"}",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
-   "key": "csp_AweSomeGuard_4",
-   "name": "📷量子┃弹幕",
+   "key": "csp_ProxySpider_5",
+   "name": "哔哩lz",
    "type": 3,
-   "api": "csp_AweSomeGuard",
-   "ext": "{\"sp\": \"Caiji\", \"api\": \"https://cj.lziapi.com/api.php/provide/vod/from/lzm3u8/at/m3u8/\", \"exclude\": \"34\", \"danmu\": true}"
-  },
-  {
-   "key": "csp_AweSomeGuard_5",
-   "name": "🎤听悠┃听书",
-   "type": 3,
-   "api": "csp_AweSomeGuard",
-   "ext": "{\"sp\": \"TingYou\"}",
+   "api": "csp_ProxySpider",
+   "ext": "{\"class\": \"Bilibili\"}",
+   "searchable": 0,
    "quickSearch": 0
   }
  ],

@@ -1,11 +1,12 @@
 {
- "spider": "img+https://file.icve.com.cn/file_doc/874/405/DAB654F794A271C3D7A33D18ACFBFA95.jpg",
+ "spider": "https://gh-proxy.com/https:/raw.githubusercontent.com/qist/tvbox/master/jar/spider.jar",
  "sites": [
   {
-   "key": "csp_HmysGuard",
-   "name": "🐬海绵┃不卡",
+   "key": "csp_PanWebShare",
+   "name": "多多 • 4K",
    "type": 3,
-   "api": "csp_HmysGuard"
+   "api": "csp_PanWebShare",
+   "ext": "{\"site\": [\"https://tv.yydsys.top\", \"https://tv.yydsys.cc\", \"https://tv.214521.xyz\"]}"
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"

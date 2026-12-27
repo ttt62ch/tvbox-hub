@@ -1,88 +1,110 @@
 {
- "spider": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/jar/custom_spider.jar",
+ "spider": "https://raw.githubusercontent.com/cyao2q/files/master/jar/Frog.jar",
  "sites": [
   {
-   "key": "csp_Star",
-   "name": "星星",
+   "key": "csp_AppQi",
+   "name": "小鹿｜APP",
    "type": 3,
-   "api": "csp_Star",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_Wogg",
-   "name": "玩偶",
-   "type": 3,
-   "api": "csp_Wogg",
-   "ext": "{\"token\": \"影視天下第一\", \"filter\": \"./json/wogg.json\"}",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_Jianpian",
-   "name": "賤賤",
-   "type": 3,
-   "api": "csp_Jianpian",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/json/jianpian.json",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_XPathMacFilter",
-   "name": "獨播",
-   "type": 3,
-   "api": "csp_XPathMacFilter",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/json/duboku.json",
+   "api": "csp_AppQi",
+   "ext": "{\"url\": \"https://xiaolu.pwwhu.cn\", \"dataKey\": \"x5Bep6Q78VCeYnPS\", \"dataIv\": \"x5Bep6Q78VCeYnPS\"}",
    "quickSearch": 0
   },
   {
    "key": "csp_Bili",
-   "name": "哔哩",
+   "name": "哔哩｜合集",
    "type": 3,
    "api": "csp_Bili",
-   "ext": "{\"json\": \"./json/bili.json\", \"type\": \"帕梅拉#太极拳#广场舞#演唱会\", \"cookie\": \"\"}",
+   "ext": "{\"json\": \"https://git.yylx.win/raw.githubusercontent.com/PizazzGY/NewTVBox/main/movie/json/BLHJ.json\", \"cookie\": \"http://127.0.0.1:9978/file/TVBox/bili_cookie.txt\"}",
    "quickSearch": 0
   },
   {
-   "key": "csp_AList",
-   "name": "网盘",
+   "key": "csp_Bili_2",
+   "name": "哔哩｜音乐",
    "type": 3,
-   "api": "csp_AList",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/json/alist.json",
+   "api": "csp_Bili",
+   "ext": "{\"json\": \"https://git.yylx.win/raw.githubusercontent.com/PizazzGY/NewTVBox/main/other/json/BLYCH.json\", \"cookie\": \"http://127.0.0.1:9978/file/TVBox/bili_cookie.txt\"}",
+   "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_WebDAV",
-   "name": "云盘",
+   "key": "csp_Bili_3",
+   "name": "哔哩｜听书",
    "type": 3,
-   "api": "csp_WebDAV",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/json/webdav.json",
+   "api": "csp_Bili",
+   "ext": "{\"json\": \"https://git.yylx.win/raw.githubusercontent.com/PizazzGY/NewTVBox/main/other/json/BLTS.json\", \"cookie\": \"http://127.0.0.1:9978/file/TVBox/bili_cookie.txt\"}",
+   "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_YiSo",
-   "name": "易搜",
+   "key": "csp_Bili_4",
+   "name": "哔哩｜相声",
    "type": 3,
-   "api": "csp_YiSo",
+   "api": "csp_Bili",
+   "ext": "{\"json\": \"https://git.yylx.win/raw.githubusercontent.com/PizazzGY/NewTVBox/main/other/json/BLXS.json\", \"cookie\": \"http://127.0.0.1:9978/file/TVBox/bili_cookie.txt\"}",
+   "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_UpYun",
-   "name": "雲搜",
+   "key": "csp_Bili_5",
+   "name": "哔哩｜小品",
    "type": 3,
-   "api": "csp_UpYun",
+   "api": "csp_Bili",
+   "ext": "{\"json\": \"https://git.yylx.win/raw.githubusercontent.com/PizazzGY/NewTVBox/main/other/json/BLXP.json\", \"cookie\": \"http://127.0.0.1:9978/file/TVBox/bili_cookie.txt\"}",
+   "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_XiaoZhiTiao",
-   "name": "紙條搜",
+   "key": "csp_Bili_6",
+   "name": "哔哩｜戏曲",
    "type": 3,
-   "api": "csp_XiaoZhiTiao",
+   "api": "csp_Bili",
+   "ext": "{\"json\": \"https://git.yylx.win/raw.githubusercontent.com/PizazzGY/NewTVBox/main/other/json/BLXQ.json\", \"cookie\": \"http://127.0.0.1:9978/file/TVBox/bili_cookie.txt\"}",
+   "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_Zhaozy",
-   "name": "找資源",
+   "key": "csp_Bili_7",
+   "name": "少儿｜教育",
    "type": 3,
-   "api": "csp_Zhaozy",
-   "ext": "影視天下第一$$$test2$$$test2",
+   "api": "csp_Bili",
+   "ext": "{\"json\": \"https://git.yylx.win/raw.githubusercontent.com/PizazzGY/NewTVBox/main/education/json/SEJY.json\", \"cookie\": \"http://127.0.0.1:9978/file/TVBox/bili_cookie.txt\"}",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Bili_8",
+   "name": "小学｜课堂",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "{\"json\": \"https://git.yylx.win/raw.githubusercontent.com/PizazzGY/NewTVBox/main/education/json/XXKT.json\", \"cookie\": \"http://127.0.0.1:9978/file/TVBox/bili_cookie.txt\"}",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Bili_9",
+   "name": "初中｜课堂",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "{\"json\": \"https://git.yylx.win/raw.githubusercontent.com/PizazzGY/NewTVBox/main/education/json/CZKT.json\", \"cookie\": \"http://127.0.0.1:9978/file/TVBox/bili_cookie.txt\"}",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Bili_10",
+   "name": "高中｜课堂",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "{\"json\": \"https://git.yylx.win/raw.githubusercontent.com/PizazzGY/NewTVBox/main/education/json/GZKT.json\", \"cookie\": \"http://127.0.0.1:9978/file/TVBox/bili_cookie.txt\"}",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_XBPQ",
+   "name": "养生｜知识",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "https://git.yylx.win/raw.githubusercontent.com/PizazzGY/NewTVBox/main/other/json/YST.json",
+   "searchable": 0,
    "quickSearch": 0
   }
  ],

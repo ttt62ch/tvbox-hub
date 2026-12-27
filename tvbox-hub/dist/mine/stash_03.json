@@ -375,10 +375,11 @@
   },
   {
    "key": "csp_AppGet",
-   "name": "👑魔方丨APP",
+   "name": "魔方 • APP",
    "type": 3,
    "api": "csp_AppGet",
-   "ext": "{\"url\": \"https://www.douy32mf.top\", \"dataKey\": \"1234567887654321\", \"dataIv\": \"1234567887654321\"}"
+   "ext": "{\"url\": \"https://www.douy32mf.top\", \"dataKey\": \"1234567887654321\", \"dataIv\": \"1234567887654321\"}",
+   "quickSearch": 0
   },
   {
    "key": "csp_Wogg",

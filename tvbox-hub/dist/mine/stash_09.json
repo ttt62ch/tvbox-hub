@@ -408,12 +408,10 @@
   },
   {
    "key": "csp_AweSomeGuard_54",
-   "name": "🎧爱听┃音乐",
+   "name": "🎧小脑斧┃库我音乐┃带歌词",
    "type": 3,
    "api": "csp_AweSomeGuard",
-   "ext": "{\"sp\": \"AiMusic\"}",
-   "searchable": 0,
-   "quickSearch": 0
+   "ext": "{\"sp\": \"AiMusic\"}"
   },
   {
    "key": "csp_AweSomeGuard_55",

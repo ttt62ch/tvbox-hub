@@ -1,22 +1,27 @@
 {
- "spider": "http://120.46.39.251/tvbox/tvboxqq/摸鱼儿/spider.jar",
+ "spider": "https://gh-proxy.org/https:/raw.githubusercontent.com/apei583/ysc/refs/heads/main/jar/367b30616fb382b237c4b9105e41d5f2.zip",
  "sites": [
   {
-   "key": "csp_Local",
-   "name": "📁┆文件┆浏览",
+   "key": "csp_AppGet",
+   "name": "世界 • APP",
    "type": 3,
-   "api": "csp_Local",
-   "ext": "http://120.46.39.251/tvbox/tvboxqq/摸鱼儿/json/share.json",
-   "searchable": 0,
+   "api": "csp_AppGet",
+   "ext": "{\"url\": \"https://appcms.4ksj.app\", \"dataKey\": \"O3K6rYx75Q4xtiIE\", \"dataIv\": \"O3K6rYx75Q4xtiIE\"}",
    "quickSearch": 0
   },
   {
-   "key": "csp_FishDrive",
-   "name": "🐠┆摸鱼┆媒体库",
+   "key": "csp_XBPQ",
+   "name": "🧿韩剧｜影视",
    "type": 3,
-   "api": "csp_FishDrive",
-   "ext": "http://120.46.39.251/tvbox/tvboxqq/摸鱼儿/json/fishdrive.json",
-   "quickSearch": 0
+   "api": "csp_XBPQ",
+   "ext": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox@main/json/韩剧看看.json"
+  },
+  {
+   "key": "csp_XYQHiker",
+   "name": "🤣AEG┃动漫",
+   "type": 3,
+   "api": "csp_XYQHiker",
+   "ext": "https://yydsys.top/duo/json/age.json"
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"

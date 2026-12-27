@@ -30,7 +30,7 @@
   },
   {
    "key": "csp_Ddys",
-   "name": "🐞低端影视",
+   "name": "低端｜影视",
    "type": 3,
    "api": "csp_Ddys"
   },
@@ -106,10 +106,9 @@
   },
   {
    "key": "csp_YQKan",
-   "name": "一起看┃影视",
+   "name": "❤┃一起┃2K",
    "type": 3,
-   "api": "csp_YQKan",
-   "quickSearch": 0
+   "api": "csp_YQKan"
   },
   {
    "key": "csp_Duanjuw",

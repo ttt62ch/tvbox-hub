@@ -1,44 +1,45 @@
 {
- "spider": "https://zhangqun1818.serv00.net/zq/pro.jar?md5=007dddc1aedbbe022544d0fa13d11c92",
+ "spider": "https://qiniu.gongxueyun.com/upload/7297901/2026-12-15/avatar/703573052_5_1797318798742.jar",
  "sites": [
   {
-   "key": "csp_ProxySpider",
-   "name": "油管jar",
+   "key": "csp_CZ",
+   "name": "🏭┆厂长┆影视",
    "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "{\"class\": \"YoutubeSpider\", \"ext\": {\"youtube_txt\": \"./ext/youtube0418.txt\"}}"
+   "api": "csp_CZ",
+   "ext": "{\"cookie\": \"\", \"username\": \"\", \"password\": \"\", \"site\": [\"https://www.cz4k.com\", \"https://czzy.top\", \"https://www.4kcz.com\"]}"
   },
   {
-   "key": "csp_ProxySpider_2",
-   "name": "捡的音乐新",
+   "key": "csp_Guazi",
+   "name": "🍉┆瓜子┆影视",
    "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "{\"class\": \"Music1\", \"ext\": \"./ext/jdyy.json\"}"
+   "api": "csp_Guazi",
+   "ext": "{\"site\": [\"https://sdapi.wjwyms.com\", \"https://apinew.uozvr.com\", \"https://apinew.qksov.com\", \"https://apinew.qwepe.com\"]}",
+   "quickSearch": 0
   },
   {
-   "key": "csp_ProxySpider_3",
-   "name": "📚 整合小说源",
+   "key": "csp_Bili",
+   "name": "🧒┆少儿┆教育",
    "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "{\"class\": \"LegadoSpider\", \"ext\": \"./ext/sources.json\"}",
+   "api": "csp_Bili",
+   "ext": "{\"json\": \"https://nos.netease.com/ysf/89370c8ddf36b5e1beb4d71adb921bda.txt\"}",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_ProxySpider_4",
-   "name": "虎牙合集",
+   "key": "csp_Bili_2",
+   "name": "📚┆小学┆课堂",
    "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "{\"class\": \"TxtLiveSpider\", \"ext\": \"./ext/虎牙全集.txt\"}",
+   "api": "csp_Bili",
+   "ext": "{\"json\": \"https://nos.netease.com/ysf/d7a21cf34ede56f5c686ecfba5fc7e3f.txt\"}",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_ProxySpider_5",
-   "name": "哔哩lz",
+   "key": "csp_Bili_3",
+   "name": "📐┆初中┆课堂",
    "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "{\"class\": \"Bilibili\"}",
+   "api": "csp_Bili",
+   "ext": "{\"json\": \"https://nos.netease.com/ysf/8f55d520f8d70056695740ef151744a7.txt\"}",
    "searchable": 0,
    "quickSearch": 0
   }

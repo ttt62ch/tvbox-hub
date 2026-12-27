@@ -1,12 +1,21 @@
 {
- "spider": "https://qist.wyfc.qzz.io/jar/fan.txt",
+ "spider": "http://120.46.39.251/tvbox/tvboxqq/摸鱼儿/spider.jar",
  "sites": [
   {
-   "key": "csp_DoubaoGuard",
-   "name": "🏀多多┃回放",
+   "key": "csp_Local",
+   "name": "📁┆文件┆浏览",
    "type": 3,
-   "api": "csp_DoubaoGuard",
+   "api": "csp_Local",
+   "ext": "http://120.46.39.251/tvbox/tvboxqq/摸鱼儿/json/share.json",
    "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_FishDrive",
+   "name": "🐠┆摸鱼┆媒体库",
+   "type": 3,
+   "api": "csp_FishDrive",
+   "ext": "http://120.46.39.251/tvbox/tvboxqq/摸鱼儿/json/fishdrive.json",
    "quickSearch": 0
   }
  ],
