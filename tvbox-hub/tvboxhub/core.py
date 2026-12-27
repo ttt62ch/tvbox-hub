@@ -56,7 +56,7 @@ DEFAULTS = {
     "l3_enabled": True,   # L3 站点内容探活：验证目标站/接口是否真的返回内容
     "l3_timeout": 8,
     "l3_conc": 48,
-    "jar_require_l3_ok": True,  # jar 站点必须 L3=OK 才导出，避免整仓“没找到数据”
+    "jar_require_l3_ok": True,  # jar 分仓至少 1 个 L3=OK 站点才导出（分仓内其他站点保留）
     "min_shard_sites": 3,       # 单个分仓最少站点数，过小的分仓不导出
     "snapshot_keep": 5,   # 保留最近 N 份导出快照
     "port": 8809,
@@ -1085,10 +1085,6 @@ def build_export(t=None, out_dir=None, shard=None, full=None, only_ok=True):
     else:
         rows = c.execute("SELECT " + cols + "," + (sub % "") +
                          " FROM site s WHERE COALESCE(s.risk_flags,'')=''").fetchall()
-    if only_ok and s.get("jar_require_l3_ok", True):
-        # jar 站点只保留 L3 内容探活 OK 的；UNKNOWN/NEEDS_TOKEN 容易整仓无内容
-        rows = [r for r in rows if not (r["carrier"] or "").startswith("jar:") or r["verdict_l3"] == "OK"]
-
     def _score(r):
         sc = 50 if r["verdict"] == "OK" else (20 if r["verdict"] == "WARN" else 0)
         sc += {"ACTIVE": 20, "DEGRADED": 10, "UNKNOWN": 5}.get(r["status"] or "", 0)
@@ -1210,11 +1206,21 @@ def build_export(t=None, out_dir=None, shard=None, full=None, only_ok=True):
         files.append({"file": name, "sites": len(body.get("sites") or []), "jar": spider})
 
     min_shard = int(s.get("min_shard_sites") or 0)
-    ordered = sorted(groups.items(), key=lambda kv: -len(kv[1]))
+    require_ok = bool(s.get("jar_require_l3_ok", True))
+
+    def _ok_n(items):
+        return sum(1 for r in items if r["verdict_l3"] == "OK")
+
+    # 分仓按“已验证内容站点数”优先排序，健康的仓排在前面（main.json 最健康）
+    ordered = sorted(groups.items(), key=lambda kv: (-_ok_n(kv[1]), -len(kv[1])))
     for car, items in ordered:
+        if require_ok and _ok_n(items) == 0:
+            continue  # 整个 jar 载体没有任何 L3=OK 站点，不生成空壳分仓
         chunks = [items] if full else [items[i:i + shard] for i in range(0, len(items), shard)]
         spider = _spider_of(car, mirror_map)
         for ch in chunks:
+            if require_ok and _ok_n(ch) == 0:
+                continue
             sites = make_sites(ch)
             if not sites:
                 continue
