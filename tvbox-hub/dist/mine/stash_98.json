@@ -1,12 +1,12 @@
 {
- "spider": "img+https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/wangerxiao/jar/1.jpg",
+ "spider": "http://120.46.39.251/tvbox/tvboxqq/王二小/spider.jar",
  "sites": [
   {
    "key": "csp_NewDouBanGuard",
-   "name": "🐮【更新日期:20261215】🐮",
+   "name": "🐮【更新日期:20261221】🐮",
    "type": 3,
    "api": "csp_NewDouBanGuard",
-   "ext": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/wangerxiao/ext/2.txt",
+   "ext": "http://120.46.39.251/tvbox/tvboxqq/王二小/txt/20260414181247-ae51abfbfe.txt",
    "searchable": 0,
    "quickSearch": 0
   }

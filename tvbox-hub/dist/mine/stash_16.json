@@ -55,38 +55,6 @@
    "quickSearch": 0
   },
   {
-   "key": "csp_Guanying",
-   "name": "观影|网盘|磁力",
-   "type": 3,
-   "api": "csp_Guanying",
-   "ext": "https://www.252035.xyz/p/lib/tokenm.json$$$https:/www.xn--74qz10cqsltibh40akss.com/$$$proxy$$$1$$$./lib/guanying.txt$$$GUANYING",
-   "searchable": 0
-  },
-  {
-   "key": "csp_FourKZN",
-   "name": "4K指南|网盘|磁力",
-   "type": 3,
-   "api": "csp_FourKZN",
-   "ext": "https://www.252035.xyz/p/lib/tokenm.json$$$https:/4kzn.com/$$$noproxy$$$1$$$./lib/4kzn.txt$$$4KZN",
-   "searchable": 0
-  },
-  {
-   "key": "csp_FourKFox",
-   "name": "4KFox|网盘|磁力",
-   "type": 3,
-   "api": "csp_FourKFox",
-   "ext": "https://www.252035.xyz/p/lib/tokenm.json$$$http:/4kfox.com/$$$noproxy$$$1$$$./lib/4kfox.txt$$$4KFOX",
-   "searchable": 0
-  },
-  {
-   "key": "csp_FourKFM",
-   "name": "4K影库|网盘|磁力",
-   "type": 3,
-   "api": "csp_FourKFM",
-   "ext": "https://www.252035.xyz/p/lib/tokenm.json$$$http:/4kfm.com/$$$noproxy$$$1$$$./lib/4kfm.txt$$$4KFM",
-   "searchable": 0
-  },
-  {
    "key": "csp_XiaoZhang",
    "name": "校长影视|网盘",
    "type": 3,
@@ -104,50 +72,10 @@
   },
   {
    "key": "csp_Wobg",
-   "name": "玩你老哥|网盘",
-   "type": 3,
-   "api": "csp_Wobg",
-   "ext": "https://www.252035.xyz/p/lib/tokenm.json$$$https:/tv.yydsys.top/$$$proxy$$$1$$$./lib/wogg.json$$$WNLG",
-   "searchable": 0
-  },
-  {
-   "key": "csp_Wobg_2",
-   "name": "木偶哥哥|网盘",
-   "type": 3,
-   "api": "csp_Wobg",
-   "ext": "https://www.252035.xyz/p/lib/tokenm.json$$$http:/123.666291.xyz/$$$noproxy$$$1$$$./lib/wogg.json$$$MOGG",
-   "searchable": 0
-  },
-  {
-   "key": "csp_Wobg_3",
    "name": "至臻|网盘",
    "type": 3,
    "api": "csp_Wobg",
    "ext": "https://www.252035.xyz/p/lib/tokenm.json$$$https:/mihdr.top/$$$noproxy$$$1$$$./lib/wogg.json$$$ZHIZHEN",
-   "searchable": 0
-  },
-  {
-   "key": "csp_Hmxz",
-   "name": "海绵|网盘",
-   "type": 3,
-   "api": "csp_Hmxz",
-   "ext": "https://www.252035.xyz/p/lib/tokenm.json$$$https:/haimian.eu.org/$$$noproxy$$$1$$$./lib/hmxz.txt$$$HMXZ",
-   "searchable": 0
-  },
-  {
-   "key": "csp_Panta",
-   "name": "雷鲸|网盘",
-   "type": 3,
-   "api": "csp_Panta",
-   "ext": "https://www.252035.xyz/p/lib/tokenm.json$$$https:/leijing.xyz/$$$noproxy$$$1$$$./lib/leijing.txt$$$LEIJING",
-   "searchable": 0
-  },
-  {
-   "key": "csp_Libvio",
-   "name": "LIBVIO|网盘",
-   "type": 3,
-   "api": "csp_Libvio",
-   "ext": "https://www.252035.xyz/p/lib/tokenm.json$$$http:/www.libvio.mov/$$$noproxy$$$1",
    "searchable": 0
   },
   {
@@ -290,14 +218,6 @@
    "quickSearch": 0
   },
   {
-   "key": "csp_Hdh",
-   "name": "鸟窝|网盘",
-   "type": 3,
-   "api": "csp_Hdh",
-   "ext": "https://www.252035.xyz/p/lib/tokenm.json$$$https:/hdhive.com$$$noproxy$$$1$$$./lib/hdhive.txt",
-   "searchable": 0
-  },
-  {
    "key": "csp_TianYiSou",
    "name": "天逸搜|网盘搜索",
    "type": 3,
@@ -375,7 +295,7 @@
    "searchable": 0
   },
   {
-   "key": "csp_Panta_2",
+   "key": "csp_Panta",
    "name": "盘Ta|网盘",
    "type": 3,
    "api": "csp_Panta",
@@ -439,6 +359,86 @@
    "ext": "https://www.252035.xyz/p/lib/tokenm.json",
    "searchable": 0,
    "quickSearch": 0
+  },
+  {
+   "key": "csp_Guanying",
+   "name": "观影|网盘|磁力",
+   "type": 3,
+   "api": "csp_Guanying",
+   "ext": "https://www.252035.xyz/p/lib/tokenm.json$$$https:/www.xn--74qz10cqsltibh40akss.com/$$$proxy$$$1$$$./lib/guanying.txt$$$GUANYING",
+   "searchable": 0
+  },
+  {
+   "key": "csp_FourKZN",
+   "name": "4K指南|网盘|磁力",
+   "type": 3,
+   "api": "csp_FourKZN",
+   "ext": "https://www.252035.xyz/p/lib/tokenm.json$$$https:/4kzn.com/$$$noproxy$$$1$$$./lib/4kzn.txt$$$4KZN",
+   "searchable": 0
+  },
+  {
+   "key": "csp_FourKFox",
+   "name": "4KFox|网盘|磁力",
+   "type": 3,
+   "api": "csp_FourKFox",
+   "ext": "https://www.252035.xyz/p/lib/tokenm.json$$$http:/4kfox.com/$$$noproxy$$$1$$$./lib/4kfox.txt$$$4KFOX",
+   "searchable": 0
+  },
+  {
+   "key": "csp_FourKFM",
+   "name": "4K影库|网盘|磁力",
+   "type": 3,
+   "api": "csp_FourKFM",
+   "ext": "https://www.252035.xyz/p/lib/tokenm.json$$$http:/4kfm.com/$$$noproxy$$$1$$$./lib/4kfm.txt$$$4KFM",
+   "searchable": 0
+  },
+  {
+   "key": "csp_Wobg_2",
+   "name": "玩你老哥|网盘",
+   "type": 3,
+   "api": "csp_Wobg",
+   "ext": "https://www.252035.xyz/p/lib/tokenm.json$$$https:/tv.yydsys.top/$$$proxy$$$1$$$./lib/wogg.json$$$WNLG",
+   "searchable": 0
+  },
+  {
+   "key": "csp_Wobg_3",
+   "name": "木偶哥哥|网盘",
+   "type": 3,
+   "api": "csp_Wobg",
+   "ext": "https://www.252035.xyz/p/lib/tokenm.json$$$http:/123.666291.xyz/$$$noproxy$$$1$$$./lib/wogg.json$$$MOGG",
+   "searchable": 0
+  },
+  {
+   "key": "csp_Hmxz",
+   "name": "海绵|网盘",
+   "type": 3,
+   "api": "csp_Hmxz",
+   "ext": "https://www.252035.xyz/p/lib/tokenm.json$$$https:/haimian.eu.org/$$$noproxy$$$1$$$./lib/hmxz.txt$$$HMXZ",
+   "searchable": 0
+  },
+  {
+   "key": "csp_Panta_2",
+   "name": "雷鲸|网盘",
+   "type": 3,
+   "api": "csp_Panta",
+   "ext": "https://www.252035.xyz/p/lib/tokenm.json$$$https:/leijing.xyz/$$$noproxy$$$1$$$./lib/leijing.txt$$$LEIJING",
+   "searchable": 0
+  },
+  {
+   "key": "csp_Libvio",
+   "name": "LIBVIO|网盘",
+   "type": 3,
+   "api": "csp_Libvio",
+   "ext": "https://www.252035.xyz/p/lib/tokenm.json$$$http:/www.libvio.mov/$$$noproxy$$$1",
+   "searchable": 0
+  },
+  {
+   "key": "csp_Hdh",
+   "name": "鸟窝|网盘",
+   "type": 3,
+   "api": "csp_Hdh",
+   "ext": "https://www.252035.xyz/p/lib/tokenm.json$$$https:/hdhive.com$$$noproxy$$$1$$$./lib/hdhive.txt",
+   "searchable": 0
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"

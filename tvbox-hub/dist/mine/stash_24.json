@@ -2,15 +2,6 @@
  "spider": "https://bitbucket.org/guot55/ygbh/raw/main/pro/jar/vox.jar",
  "sites": [
   {
-   "key": "csp_Douban",
-   "name": "🌈公众号【宝盒资源】",
-   "type": 3,
-   "api": "csp_Douban",
-   "ext": "https://3043.kstore.space/douban.json",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
    "key": "csp_PanShare",
    "name": "😊我的┃网盘",
    "type": 3,
@@ -83,7 +74,7 @@
    "quickSearch": 0
   },
   {
-   "key": "csp_Douban_2",
+   "key": "csp_Douban",
    "name": "🥰豆瓣┃VOX",
    "type": 3,
    "api": "csp_Douban",
@@ -346,6 +337,15 @@
    "type": 3,
    "api": "csp_WebDAV",
    "ext": "https://bitbucket.org/guot55/ygbh/raw/main/pro/json/webdav.json",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Douban_2",
+   "name": "🌈公众号【宝盒资源】",
+   "type": 3,
+   "api": "csp_Douban",
+   "ext": "https://3043.kstore.space/douban.json",
+   "searchable": 0,
    "quickSearch": 0
   },
   {

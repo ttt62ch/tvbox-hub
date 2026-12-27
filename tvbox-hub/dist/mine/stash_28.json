@@ -2,6 +2,21 @@
  "spider": "img+http://liucn.cc/box/dc/ou/5b2f258907bc956ee3538c9f5cdf4b83.jpg",
  "sites": [
   {
+   "key": "csp_AppGet",
+   "name": "茉莉 • APP",
+   "type": 3,
+   "api": "csp_AppGet",
+   "ext": "{\"site\": \"./lib/9.txt\", \"dataKey\": \"88689667dce61725\", \"dataIv\": \"88689667dce61725\"}",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_XYQHiker",
+   "name": "电影港｜磁力",
+   "type": 3,
+   "api": "csp_XYQHiker",
+   "ext": "http://liucn.cc/box/dc/ou/lib/电影港.json"
+  },
+  {
    "key": "csp_Tvyb",
    "name": "💡云播｜影视",
    "type": 3,
@@ -19,19 +34,11 @@
    "quickSearch": 0
   },
   {
-   "key": "csp_AppGet",
+   "key": "csp_AppGet_2",
    "name": "👑秒看｜影视",
    "type": 3,
    "api": "csp_AppGet",
    "ext": "{\"site\": \"./lib/get.txt\", \"dataKey\": \"c60d88b2eep53za8\", \"dataIv\": \"c60d88b2eep53za8\", \"token\": \"4181e508e7a17657d6a6246e70b1b13553e5ae9d8d287dc47000fb2df638dffa\"}",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_AppGet_2",
-   "name": "茉莉 • APP",
-   "type": 3,
-   "api": "csp_AppGet",
-   "ext": "{\"site\": \"./lib/9.txt\", \"dataKey\": \"88689667dce61725\", \"dataIv\": \"88689667dce61725\"}",
    "quickSearch": 0
   },
   {
@@ -42,13 +49,6 @@
    "ext": "{\"url\": \"https://vv.229d.cn\", \"dataKey\": \"8888888888888888\", \"dataIv\": \"8888888888888888\"}",
    "searchable": 0,
    "quickSearch": 0
-  },
-  {
-   "key": "csp_XYQHiker",
-   "name": "电影港｜磁力",
-   "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "http://liucn.cc/box/dc/ou/lib/电影港.json"
   },
   {
    "key": "csp_AppSy",

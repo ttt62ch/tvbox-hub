@@ -1,57 +1,56 @@
 {
- "spider": "img+https://szyyds.cn/tv/x.jpg",
+ "spider": "img+https://img2.gelonghui.com/library/eadaa-7cea026a-878c-484b-8904-3e1d87a69041.png",
  "sites": [
   {
-   "key": "csp_BiliGuard",
-   "name": "📚少儿┃教育",
+   "key": "csp_Jianpian",
+   "name": "🎬┃荐片┃影视",
    "type": 3,
-   "api": "csp_BiliGuard",
-   "ext": "{\"json\": \"https://szyyds.cn/tv/jx/shaoer.txt\"}",
+   "api": "csp_Jianpian",
+   "ext": "https://ev2089.zxbwv.com",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_BiliGuard_2",
-   "name": "📚小学┃课堂",
+   "key": "csp_Czsapp",
+   "name": "厂长｜影视",
    "type": 3,
-   "api": "csp_BiliGuard",
-   "ext": "{\"json\": \"https://szyyds.cn/tv/jx/xiaoxue.txt\"}",
+   "api": "csp_Czsapp",
+   "ext": "https://www.czzymovie.com/"
+  },
+  {
+   "key": "csp_Bili",
+   "name": "🅱┃️哔哩┃合集",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "{\"json\": \"./bili.json\", \"cookie\": \"\"}",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_BiliGuard_3",
-   "name": "📚初中┃课堂",
+   "key": "csp_Bili_2",
+   "name": "🎧┃明星┃MV",
    "type": 3,
-   "api": "csp_BiliGuard",
-   "ext": "{\"json\": \"https://szyyds.cn/tv/jx/chuzhong.txt\"}",
+   "api": "csp_Bili",
+   "ext": "{\"json\": \"https://img2.gelonghui.com/library/2b4eb-8fb08a6b-f9f1-48d8-816a-1bc712a85fefnull\", \"cookie\": \"\"}",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_BiliGuard_4",
-   "name": "📚高中┃课堂",
+   "key": "csp_MiSou",
+   "name": "🌖┃米搜┃网盘",
    "type": 3,
-   "api": "csp_BiliGuard",
-   "ext": "{\"json\": \"https://szyyds.cn/tv/jx/gaozhong.txt\"}",
+   "api": "csp_MiSou",
+   "ext": "http://127.0.0.1:9978/file/fatcat/kk.txt",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_BiliGuard_5",
-   "name": "🅱哔哔演唱会┃弹幕",
+   "key": "csp_Push",
+   "name": "QQ频道：肥猫宝贝",
    "type": 3,
-   "api": "csp_BiliGuard",
-   "ext": "{\"json\": \"https://szyyds.cn/tv/jx/bilibiliyanchang.txt\"}",
+   "api": "csp_Push",
+   "ext": ".json/txt/ken.txt",
    "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_BiliGuard_6",
-   "name": "🅱哔哔合集┃弹幕",
-   "type": 3,
-   "api": "csp_BiliGuard",
-   "ext": "{\"json\": \"https://szyyds.cn/tv/jx/bilibiliheji.txt\"}",
    "quickSearch": 0
   }
  ],

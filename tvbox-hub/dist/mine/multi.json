@@ -397,6 +397,10 @@
    "url": "https://ttt62ch.github.io/tvbox-hub/stash_99.json"
   },
   {
+   "name": "stash_100",
+   "url": "https://ttt62ch.github.io/tvbox-hub/stash_100.json"
+  },
+  {
    "name": "loose_01",
    "url": "https://ttt62ch.github.io/tvbox-hub/loose_01.json"
   },
@@ -439,6 +443,10 @@
   {
    "name": "loose_11",
    "url": "https://ttt62ch.github.io/tvbox-hub/loose_11.json"
+  },
+  {
+   "name": "loose_12",
+   "url": "https://ttt62ch.github.io/tvbox-hub/loose_12.json"
   }
  ]
 }

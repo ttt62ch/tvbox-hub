@@ -11,6 +11,30 @@
    "quickSearch": 0
   },
   {
+   "key": "csp_qiao2",
+   "name": "巧技┃仅搜索",
+   "type": 3,
+   "api": "csp_qiao2",
+   "ext": "7lj763gg402i7942412h849jg1558j9jl8g19213il86316k465719lik158491h179312h4934183ig2l05g9",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_qiao2_2",
+   "name": "巧技五┃仅搜索",
+   "type": 3,
+   "api": "csp_qiao2",
+   "ext": "7lj763gg402i7942412h849jg1558j9jl8g19213il86316k465719lik158491h179312hk935886ig2l05g9",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_SP360",
+   "name": "360影视",
+   "type": 3,
+   "api": "csp_SP360"
+  },
+  {
    "key": "csp_AppV6_2",
    "name": "特狗┃App",
    "type": 3,
@@ -70,24 +94,6 @@
    "type": 3,
    "api": "csp_Bdys01",
    "ext": "7lj763gg402i7942476492jlg94li29kk6gi8448ij"
-  },
-  {
-   "key": "csp_qiao2",
-   "name": "巧技┃仅搜索",
-   "type": 3,
-   "api": "csp_qiao2",
-   "ext": "7lj763gg402i7942412h849jg1558j9jl8g19213il86316k465719lik158491h179312h4934183ig2l05g9",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_qiao2_2",
-   "name": "巧技五┃仅搜索",
-   "type": 3,
-   "api": "csp_qiao2",
-   "ext": "7lj763gg402i7942412h849jg1558j9jl8g19213il86316k465719lik158491h179312hk935886ig2l05g9",
-   "searchable": 0,
-   "quickSearch": 0
   },
   {
    "key": "csp_Xdai",
@@ -165,12 +171,6 @@
    "type": 3,
    "api": "csp_Lib",
    "ext": "7lj763gg402i7942463j9j9jhi558k84lhg7845kili62l35535512l0h61j48410h9g5igk9j40908h351hh484h8l60h"
-  },
-  {
-   "key": "csp_SP360",
-   "name": "360影视",
-   "type": 3,
-   "api": "csp_SP360"
   },
   {
    "key": "csp_Zxzj",

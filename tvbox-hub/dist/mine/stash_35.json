@@ -2,6 +2,14 @@
  "spider": "http://ygbhbox.3vfree.club/pg/pg.jar",
  "sites": [
   {
+   "key": "csp_YingShi",
+   "name": "影视|海外",
+   "type": 3,
+   "api": "csp_YingShi",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
    "key": "csp_Wogg",
    "name": "玩偶哥哥|阿里",
    "type": 3,
@@ -229,14 +237,6 @@
    "type": 3,
    "api": "csp_AList",
    "ext": "http://ygbhbox.3vfree.club/pg/js/alistjar.json",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_YingShi",
-   "name": "影视|海外",
-   "type": 3,
-   "api": "csp_YingShi",
-   "searchable": 0,
    "quickSearch": 0
   },
   {

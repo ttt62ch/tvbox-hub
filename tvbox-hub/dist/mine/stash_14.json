@@ -11,6 +11,33 @@
    "quickSearch": 0
   },
   {
+   "key": "csp_RinHome",
+   "name": "🅱️荐片秒播|T追剧",
+   "type": 3,
+   "api": "csp_RinHome"
+  },
+  {
+   "key": "csp_PanSou",
+   "name": "🔍阿里|盘搜索",
+   "type": 3,
+   "api": "csp_PanSou",
+   "ext": "b4242bebe6f144d3aa6a2cd842ac65aa"
+  },
+  {
+   "key": "csp_UpYun",
+   "name": "🔍阿里|优盘搜",
+   "type": 3,
+   "api": "csp_UpYun",
+   "ext": "b4242bebe6f144d3aa6a2cd842ac65aa"
+  },
+  {
+   "key": "csp_Paper",
+   "name": "咖咖┃4K",
+   "type": 3,
+   "api": "csp_Paper",
+   "ext": "b4242bebe6f144d3aa6a2cd842ac65aa"
+  },
+  {
    "key": "csp_XPathAli",
    "name": "🅱️玩偶哥哥|T追剧",
    "type": 3,
@@ -277,32 +304,12 @@
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/HeChengChaXiu/tvbox/main/hccx/量子资源网.json"
   },
   {
-   "key": "csp_RinHome",
-   "name": "🅱️荐片秒播|T追剧",
-   "type": 3,
-   "api": "csp_RinHome"
-  },
-  {
    "key": "csp_PanSearch",
    "name": "🔍阿里|网盘搜",
    "type": 3,
    "api": "csp_PanSearch",
    "ext": "b4242bebe6f144d3aa6a2cd842ac65aa",
    "quickSearch": 0
-  },
-  {
-   "key": "csp_PanSou",
-   "name": "🔍阿里|盘搜索",
-   "type": 3,
-   "api": "csp_PanSou",
-   "ext": "b4242bebe6f144d3aa6a2cd842ac65aa"
-  },
-  {
-   "key": "csp_UpYun",
-   "name": "🔍阿里|优盘搜",
-   "type": 3,
-   "api": "csp_UpYun",
-   "ext": "b4242bebe6f144d3aa6a2cd842ac65aa"
   },
   {
    "key": "csp_YiSou",
@@ -319,13 +326,6 @@
    "api": "csp_Zhaozy",
    "ext": "b4242bebe6f144d3aa6a2cd842ac65aa$$$hccx$$$hccx",
    "quickSearch": 0
-  },
-  {
-   "key": "csp_Paper",
-   "name": "咖咖┃4K",
-   "type": 3,
-   "api": "csp_Paper",
-   "ext": "b4242bebe6f144d3aa6a2cd842ac65aa"
   },
   {
    "key": "csp_CCTV",

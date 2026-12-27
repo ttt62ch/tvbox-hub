@@ -1,107 +1,125 @@
 {
- "spider": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/vox/jar/vox.jar",
+ "spider": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/huban/jar/1.jar",
  "sites": [
   {
-   "key": "csp_WebHome",
-   "name": "Ⓜ️网页┃首页",
+   "key": "csp_DoubanCAT",
+   "name": "导航|万事顺遂",
    "type": 3,
-   "api": "csp_WebHome",
-   "ext": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/vox/vox_webhome/ext.json",
+   "api": "csp_DoubanCAT",
+   "ext": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/huban/ext/2.json",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_GuanYing",
-   "name": "😂观影┃[网盘]",
+   "key": "csp_HBAnimeTsukimiCAT",
+   "name": "赏月|动漫",
    "type": 3,
-   "api": "csp_GuanYing",
-   "ext": "{\"cookie\": \"\", \"filters\": \"./json/guanying.json\", \"sites\": \"https://www.xn--wcv59z.com,https://www.xn--74qz10cqsltibh40akss.com,https://www.xn--dpqv20e8ug6r8a.com,https://www.xn--10vr61a3xc5x3b.com,https://www.xn--kivn76b41nnhi.com\", \"proxy\": \"noproxy\"}",
+   "api": "csp_HBAnimeTsukimiCAT"
+  },
+  {
+   "key": "csp_HBAppDramaCAT",
+   "name": "橘汁|弹幕",
+   "type": 3,
+   "api": "csp_HBAppDramaCAT",
+   "ext": "{\"host\": \"http://juziapp.hzhcbkj.cn\", \"pkg\": \"com.asjdhjhd.mgd.p3\", \"appName\": \"橘汁\", \"version\": \"3.0.7.0\", \"decrypt\": \"1\", \"publicKey\": \"MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCr8SzZhjYy+rsya1K09t8d2K50pWFoBkgUqMpKOiW+3IEVKd4eTdvg9RSOjQ82kypL6R9BnsmrS1V8s4PVDwjQbUtYhTPPC9Hz16qY7rpD6m0d2vr09/UpWQ5uOy9PR0QTrsioveZ+DIe9jc3C+zBCu/kZSY/R8stwJoiitki3gwIDAQAB\", \"dataKey\": \"ZU1DSFFWNENKMDYXVUQRN0ZJDUC4PQ==\", \"dataIv\": \"OC1A06E197EF10CF3F6058CA7A803B5E\", \"site\": \"https://123-1349250429.cos.ap-shanghai.myqcloud.com/app.txt\", \"categories\": \"20:电影,21:剧集,22:综艺,23:动漫,24:短剧,25:直播,26:漫剧\"}"
+  },
+  {
+   "key": "csp_HBAppQiCAT",
+   "name": "蓝鹰|弹幕",
+   "type": 3,
+   "api": "csp_HBAppQiCAT",
+   "ext": "{\"url\": \"http://103.217.190.91:5566\", \"dataKey\": \"hagYExMdMkeWfemK\", \"dataIv\": \"hagYExMdMkeWfemK\", \"init\": \"initV122\", \"ua\": \"okhttp/3.10.0\"}",
+   "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_Qsxy123",
-   "name": "🛒臻藏┃[网盘]",
+   "key": "csp_HBSACAT",
+   "name": "SA|弹幕",
    "type": 3,
-   "api": "csp_Qsxy123",
-   "ext": "{\"cookie\": \"\", \"comment\": \"\"}"
+   "api": "csp_HBSACAT"
   },
   {
-   "key": "csp_Qsxy",
-   "name": "🦆鸭臻┃[网盘]",
+   "key": "csp_HBHeMaCAT",
+   "name": "河马|弹幕",
    "type": 3,
-   "api": "csp_Qsxy",
-   "ext": "{\"cookie\": \"\", \"comment\": \"\"}"
+   "api": "csp_HBHeMaCAT"
   },
   {
-   "key": "csp_SeedHub",
-   "name": "🎳Seed┃[网盘]",
+   "key": "csp_HBcms10CAT",
+   "name": "360|弹幕",
    "type": 3,
-   "api": "csp_SeedHub",
-   "ext": "{\"host\": \"https://seedog.cc\"}",
+   "api": "csp_HBcms10CAT",
+   "ext": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/huban/ext/9.json",
+   "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_Wogg",
-   "name": "😁玩偶┃哥哥",
+   "key": "csp_HBcms10CAT_2",
+   "name": "摩崖|弹幕",
    "type": 3,
-   "api": "csp_Wogg",
-   "ext": "{\"sites\": \"https://www.wogg.net,https://woggpan.888484.xyz\", \"filters\": \"./json/wogg.json\", \"proxy\": \"noproxy\"}",
+   "api": "csp_HBcms10CAT",
+   "ext": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/huban/ext/11.json",
+   "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_Wobg",
-   "name": "🙄木偶┃[网盘]",
+   "key": "csp_HBcms10CAT_3",
+   "name": "天堂采集|弹幕",
    "type": 3,
-   "api": "csp_Wobg",
-   "ext": "{\"sites\": \"https://666.666291.xyz,https://www.muoua.top,https://333.333291.xyz,https://123.666291.xyz\", \"filters\": \"./json/wogg2.json\", \"proxy\": \"noproxy\"}",
+   "api": "csp_HBcms10CAT",
+   "ext": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/huban/ext/12.json",
+   "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_Wobg_2",
-   "name": "😲蜡笔┃[网盘]",
+   "key": "csp_HBPQCAT",
+   "name": "三九|弹幕",
    "type": 3,
-   "api": "csp_Wobg",
-   "ext": "{\"sites\": \"http://tvpanpan.site,https://www.mmpanpan.site\", \"filters\": \"./json/wogg2.json\", \"proxy\": \"noproxy\"}",
+   "api": "csp_HBPQCAT",
+   "ext": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/huban/ext/13.json",
+   "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_Wobg_3",
-   "name": "🤑闪电┃[网盘]",
+   "key": "csp_HBPQCAT_2",
+   "name": "三四|弹幕",
    "type": 3,
-   "api": "csp_Wobg",
-   "ext": "{\"sites\": \"http://sd.sduc.site,http://shandian.blog\", \"filters\": \"./json/wogg2.json\", \"proxy\": \"noproxy\"}",
+   "api": "csp_HBPQCAT",
+   "ext": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/huban/ext/14.json",
+   "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_Wobg_4",
-   "name": "😘多多┃[网盘]",
+   "key": "csp_HBPQCAT_3",
+   "name": "雪糕|弹幕",
    "type": 3,
-   "api": "csp_Wobg",
-   "ext": "{\"sites\": \"https://tv.214521.xyz,https://tv.yydsys.cc,https://pan.yydsys.de,https://yydsys.de5.net\", \"filters\": \"./json/wogg2.json\", \"proxy\": \"noproxy\"}",
+   "api": "csp_HBPQCAT",
+   "ext": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/huban/ext/15.json",
+   "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_Wobg_5",
-   "name": "🤪欧歌┃[网盘]",
+   "key": "csp_HBPQCAT_4",
+   "name": "永乐|弹幕",
    "type": 3,
-   "api": "csp_Wobg",
-   "ext": "{\"sites\": \"https://woog.430520.xyz,https://woog.nxog.eu.org\", \"filters\": \"./json/wogg2.json\", \"proxy\": \"noproxy\"}",
+   "api": "csp_HBPQCAT",
+   "ext": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/huban/ext/16.json",
+   "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_Jianpian",
-   "name": "🥺荐片┃[秒播]",
+   "key": "csp_HBFengYeCAT",
+   "name": "枫叶|弹幕",
    "type": 3,
-   "api": "csp_Jianpian",
-   "ext": "{\"filters\": \"./json/jianpian.json\", \"imgUrl\": \"https://img.zgbkz.com\", \"sites\": \"https://api.ztcgi.com\"}",
-   "quickSearch": 0
+   "api": "csp_HBFengYeCAT"
   },
   {
-   "key": "csp_BiliJs",
-   "name": "🅱️合集┃[哗哩]",
+   "key": "csp_HBcms10CAT_4",
+   "name": "如意|采集",
    "type": 3,
-   "api": "csp_BiliJs",
-   "ext": "{\"type\": \"./json/bili.json\"}",
+   "api": "csp_HBcms10CAT",
+   "ext": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/huban/ext/24.json",
+   "searchable": 0,
    "quickSearch": 0
   }
  ],

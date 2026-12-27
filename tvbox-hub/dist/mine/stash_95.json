@@ -1,11 +1,13 @@
 {
- "spider": "img+https://file.icve.com.cn/file_doc/874/405/DAB654F794A271C3D7A33D18ACFBFA95.jpg",
+ "spider": "https://qist.wyfc.qzz.io/jar/fan.txt",
  "sites": [
   {
-   "key": "csp_HmysGuard",
-   "name": "🐬海绵┃不卡",
+   "key": "csp_DoubaoGuard",
+   "name": "🏀多多┃回放",
    "type": 3,
-   "api": "csp_HmysGuard"
+   "api": "csp_DoubaoGuard",
+   "searchable": 0,
+   "quickSearch": 0
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"

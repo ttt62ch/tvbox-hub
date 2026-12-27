@@ -114,41 +114,13 @@
   },
   {
    "key": "csp_AppSxGuard_2",
-   "name": "🍙下饭┃多线",
-   "type": 3,
-   "api": "csp_AppSxGuard",
-   "ext": "rfOX1voDIQhH8epBwpmIsuStr2HSytK11WwwcM/+XB8SbkBB4XYk/L52LroCiYRhoDrRLJ4ZkCh5q2RxCb5yUs6B5aCQVGSkR6zDgKLrFSDulg=="
-  },
-  {
-   "key": "csp_AppSxGuard_3",
-   "name": "[561ms|1] 🦊极狐┃多线",
-   "type": 3,
-   "api": "csp_AppSxGuard",
-   "ext": "rfOb1uAWbkRHp7hdxprG9un3+SLe3Je/kGpsKc2zX0ocJ1EK7HEju+hsY+lK2shiqnHZcN1Sz2Im+G8mF+shR8vK6KaQCCnyQajK1uW0QGH/31V4eBoD+JzwElClCJ1GEctm4nhZXAylAQ=="
-  },
-  {
-   "key": "csp_AppSxGuard_4",
    "name": "🐟小脑斧┃猫猫┃多线",
    "type": 3,
    "api": "csp_AppSxGuard",
    "ext": "rfOX1voDIQhH8epBwpmIsuSspW+fnt3j0Gkxas3qVQ5bZRBVvSwnsuM5MOJ0isFT7Xq5Kctln34euXsyXL42Edzeou/SGHg="
   },
   {
-   "key": "csp_AppSxGuard_5",
-   "name": "[561ms|1] 🍩包子┃多线",
-   "type": 3,
-   "api": "csp_AppSxGuard",
-   "ext": "rfOb1uAWbkRHp7hdxprG9un3+T/Ky8ijlm1jJ8+yU0seIgQe6DRwqrUqYeBZw91iuG3ZcN1Sz2Im+G8mF+shR+eNzbfXQ3SsRv/HiK+0XXGnjhlkfQQNopX5TgKxFIobBott+2QTSxa1Bv3jlR7vRcQK"
-  },
-  {
-   "key": "csp_AppSxGuard_6",
-   "name": "🍊橘子┃多线",
-   "type": 3,
-   "api": "csp_AppSxGuard",
-   "ext": "rfOX1voDIQhH8epBwpmIsuSqvyXCz8r+lS8mcJ/xVR1aMxpf9CY77fshWb9Qi+9wjlHTW/B2wksy6y04VuIpAozGrejSUw=="
-  },
-  {
-   "key": "csp_AppSxGuard_7",
+   "key": "csp_AppSxGuard_3",
    "name": "👀鲸鱼┃多线",
    "type": 3,
    "api": "csp_AppSxGuard",
@@ -337,6 +309,34 @@
    "ext": "{\"json\": \"https://nos.netease.com/ysf/c66a4b5356141c49fd45ec51568017b4.txt\"}",
    "searchable": 0,
    "quickSearch": 0
+  },
+  {
+   "key": "csp_AppSxGuard_4",
+   "name": "🍙下饭┃多线",
+   "type": 3,
+   "api": "csp_AppSxGuard",
+   "ext": "rfOX1voDIQhH8epBwpmIsuStr2HSytK11WwwcM/+XB8SbkBB4XYk/L52LroCiYRhoDrRLJ4ZkCh5q2RxCb5yUs6B5aCQVGSkR6zDgKLrFSDulg=="
+  },
+  {
+   "key": "csp_AppSxGuard_5",
+   "name": "[561ms|1] 🦊极狐┃多线",
+   "type": 3,
+   "api": "csp_AppSxGuard",
+   "ext": "rfOb1uAWbkRHp7hdxprG9un3+SLe3Je/kGpsKc2zX0ocJ1EK7HEju+hsY+lK2shiqnHZcN1Sz2Im+G8mF+shR8vK6KaQCCnyQajK1uW0QGH/31V4eBoD+JzwElClCJ1GEctm4nhZXAylAQ=="
+  },
+  {
+   "key": "csp_AppSxGuard_6",
+   "name": "[561ms|1] 🍩包子┃多线",
+   "type": 3,
+   "api": "csp_AppSxGuard",
+   "ext": "rfOb1uAWbkRHp7hdxprG9un3+T/Ky8ijlm1jJ8+yU0seIgQe6DRwqrUqYeBZw91iuG3ZcN1Sz2Im+G8mF+shR+eNzbfXQ3SsRv/HiK+0XXGnjhlkfQQNopX5TgKxFIobBott+2QTSxa1Bv3jlR7vRcQK"
+  },
+  {
+   "key": "csp_AppSxGuard_7",
+   "name": "🍊橘子┃多线",
+   "type": 3,
+   "api": "csp_AppSxGuard",
+   "ext": "rfOX1voDIQhH8epBwpmIsuSqvyXCz8r+lS8mcJ/xVR1aMxpf9CY77fshWb9Qi+9wjlHTW/B2wksy6y04VuIpAozGrejSUw=="
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"

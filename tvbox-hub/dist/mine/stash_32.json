@@ -9,6 +9,63 @@
    "ext": "{\"url\": \"http://tt.ysdqjs.cn\"}"
   },
   {
+   "key": "csp_AppRJ_2",
+   "name": "浪酷｜APP",
+   "type": 3,
+   "api": "csp_AppRJ",
+   "ext": "{\"url\": \"http://v.lkuys.cn\"}"
+  },
+  {
+   "key": "csp_BiliYS",
+   "name": "哔哩｜视频",
+   "type": 3,
+   "api": "csp_BiliYS",
+   "ext": "{\"json\": \"./json/哔哩视频.json\", \"cookie\": \"http://127.0.0.1:9978/file/TVBox/bili_cookie.txt\"}",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_XYQHiker",
+   "name": "8️⃣八号影视(XYQH)",
+   "type": 3,
+   "api": "csp_XYQHiker",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/vcloudc/tvbox/main/tw/json/八号影视.json"
+  },
+  {
+   "key": "csp_XBPQ",
+   "name": "《洪湖🔸秒播》",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "{\"分类url\": \"https://honghuli.com/leibiao/{cateId}-{area}-------{catePg}---{year}.html\", \"分类\": \"电影$1#电视剧$2#综艺$3#动漫$4\"}",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_XBPQ_2",
+   "name": "《好帅🎦短剧》",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "{\"分类url\": \"https://nhsyy.com/vodshwo/{cateId}--{by}------{catePg}---.html\", \"分类\": \"穿越$fenle#战神$fenlei2#重生$fenlei3#爱情$fenlei4#萌娃$guda#神医$shenyi#古代$gudai#言情$yanqing#玄幻$xuanhuan\", \"播放数组\": \"<div class=\\\"sort-item\\\"&&</div>\"}",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Bili",
+   "name": "哔哩｜合集",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "{\"json\": \"./json/哔哩合集.json\", \"cookie\": \"http://127.0.0.1:9978/file/TVBox/bili_cookie.txt\"}",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Bili_2",
+   "name": "哔哩｜听书",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "{\"cookie\": \"http://127.0.0.1:9978/file/TVBox/bili_cookie.txt\", \"json\": \"./json/哔哩哔哩听书.json\"}",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
    "key": "csp_AppMuou",
    "name": "☀金牌🔹4k源",
    "type": 3,
@@ -41,13 +98,6 @@
    "api": "csp_AppGet",
    "ext": "{\"url\": \"\", \"site\": \"https://ysappapi.oss-cn-shenzhen.aliyuncs.com/getapi.txt\", \"dataKey\": \"A1akVPQmnnE4Fz9Z\", \"dataIv\": \"A1akVPQmnnE4Fz9Z\", \"deviceId\": \"\", \"version\": \"\", \"ua\": \"\"}",
    "searchable": 0
-  },
-  {
-   "key": "csp_AppRJ_2",
-   "name": "浪酷｜APP",
-   "type": 3,
-   "api": "csp_AppRJ",
-   "ext": "{\"url\": \"http://v.lkuys.cn\"}"
   },
   {
    "key": "csp_AppGet_3",
@@ -123,14 +173,6 @@
    "searchable": 0
   },
   {
-   "key": "csp_BiliYS",
-   "name": "哔哩｜视频",
-   "type": 3,
-   "api": "csp_BiliYS",
-   "ext": "{\"json\": \"./json/哔哩视频.json\", \"cookie\": \"http://127.0.0.1:9978/file/TVBox/bili_cookie.txt\"}",
-   "quickSearch": 0
-  },
-  {
    "key": "csp_AppGet_8",
    "name": "☀光速🔹弹幕",
    "type": 3,
@@ -189,27 +231,11 @@
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/vcloudc/tvbox/main/tw/json/og.json"
   },
   {
-   "key": "csp_XBPQ",
+   "key": "csp_XBPQ_3",
    "name": "☀嫖嫖🔹秒播",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "{\"主页url\": \"https://www.gs4x7nq4.com/\", \"播放请求头\": \"User-Agent$Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/128.0.0.0Safari/537.36\", \"简介\": \"⚠️天微科技特别提醒您⚠️请勿相信影片中的广告，以免上当受骗❗️+</label>&&</div>\", \"嗅探词\": \".mp4#.m3u8#.flv#.m3u8?#.mp4?\", \"影片类型\": \"tags\\\">&&director\\\">\", \"影片状态\": \"bottom\\\">&&</div>\", \"二次截取\": \"videoList\\\":\\\\[&&\\\\]\", \"数组\": \"{&&}[不包含:伦理剧]\", \"图片\": \"https+://ywxohs.com+obs.gduamoe.com&&\\\",\", \"标题\": \"vodName\\\":\\\"&&\\\"\", \"副标题\": \"vodRemarks\\\":\\\"&&\\\"\", \"链接\": \"https://www.gs4x7nq4.com/detail/+vodId\\\":&&,\", \"导演\": \"导演:</div>&&主演\", \"主演\": \"主演:</div>&&别名\", \"线路标题\": \"科技天微\", \"播放数组\": \"listitem\\\">&&info\\\">\", \"播放列表\": \"<a&&</a>\", \"倒序\": \"否\", \"搜索url\": \"https://www.gs4x7nq4.com/vod/search/{wd}\", \"搜索副标题\": \"class=\\\"boottom\\\"*<div>&&</div\", \"分类\": \"电影$1#电视剧$2#综艺$3#动漫$4\", \"分类url\": \"https://www.gs4x7nq4.com/vod/show/id/{cateId}/class/{class}/year/{year}/area/{area}/page/{catePg}\"}",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_XYQHiker",
-   "name": "8️⃣八号影视(XYQH)",
-   "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/vcloudc/tvbox/main/tw/json/八号影视.json"
-  },
-  {
-   "key": "csp_XBPQ_2",
-   "name": "《洪湖🔸秒播》",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "{\"分类url\": \"https://honghuli.com/leibiao/{cateId}-{area}-------{catePg}---{year}.html\", \"分类\": \"电影$1#电视剧$2#综艺$3#动漫$4\"}",
    "searchable": 0,
    "quickSearch": 0
   },
@@ -228,23 +254,6 @@
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/vcloudc/tvbox/main/tw/lib/河马短剧.json"
   },
   {
-   "key": "csp_XBPQ_3",
-   "name": "《好帅🎦短剧》",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "{\"分类url\": \"https://nhsyy.com/vodshwo/{cateId}--{by}------{catePg}---.html\", \"分类\": \"穿越$fenle#战神$fenlei2#重生$fenlei3#爱情$fenlei4#萌娃$guda#神医$shenyi#古代$gudai#言情$yanqing#玄幻$xuanhuan\", \"播放数组\": \"<div class=\\\"sort-item\\\"&&</div>\"}",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_Bili",
-   "name": "哔哩｜合集",
-   "type": 3,
-   "api": "csp_Bili",
-   "ext": "{\"json\": \"./json/哔哩合集.json\", \"cookie\": \"http://127.0.0.1:9978/file/TVBox/bili_cookie.txt\"}",
-   "quickSearch": 0
-  },
-  {
    "key": "csp_XYQHiker_4",
    "name": "🎤呦呦🔹音乐",
    "type": 3,
@@ -252,20 +261,11 @@
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/vcloudc/tvbox/main/tw/lib/DJyyyyw.json"
   },
   {
-   "key": "csp_Bili_2",
+   "key": "csp_Bili_3",
    "name": "🎤看演🔹唱会",
    "type": 3,
    "api": "csp_Bili",
    "ext": "{\"cookie\": \"http://127.0.0.1:9978/file/tvbox/bili_cookie.txt\", \"json\": \"./lib/演唱会.json\"}"
-  },
-  {
-   "key": "csp_Bili_3",
-   "name": "哔哩｜听书",
-   "type": 3,
-   "api": "csp_Bili",
-   "ext": "{\"cookie\": \"http://127.0.0.1:9978/file/TVBox/bili_cookie.txt\", \"json\": \"./json/哔哩哔哩听书.json\"}",
-   "searchable": 0,
-   "quickSearch": 0
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"

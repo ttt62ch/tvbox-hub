@@ -2,6 +2,68 @@
  "spider": "https://jijietvbox.lol/jietvbox/spider.jar",
  "sites": [
   {
+   "key": "csp_JianPian",
+   "name": "🎃荐片┃磁力",
+   "type": 3,
+   "api": "csp_JianPian",
+   "ext": "{\"site\": [\"https://www.whhyn.com\", \"https://www.zxfmj.com\"]}",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_App99",
+   "name": "双星 • 动漫",
+   "type": 3,
+   "api": "csp_App99",
+   "ext": "{\"host\": \"http://111.180.139.119:19987/app/bn\", \"LoginPath\": \"https://9877.kstore.space/app/log\", \"versionName\": \"6.4.9\", \"name\": \"双子星动漫\", \"package\": \"com.haiwang.liangxia.my.ym\", \"buildNumber\": \"2001\", \"buildSignature\": \"A40DA80A59D170CAA950CF15C18C454D47A39B26989D8B640ECD745BA71BF5DC\"}",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_XBPQ",
+   "name": "巴士 • 动漫",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "{\"请求头\": \"https://9877.kstore.space/User-Agent$MOBILE_UA#Accept$text/html#accept-language$zh-CN,zh;q=0.8\", \"分类url\": \"https://dmbus.cc/show-{cateId}--{by}-{class}--{year}-{catePg}.html\", \"分类\": \"国漫$1#日漫$2#欧美动漫$3#电影$4\", \"数组\": \"https://9877.kstore.space/class=\\\"item\\\">&&</li>\", \"简介\": \"https://9877.kstore.space/剧情：&&</p>\", \"标题\": \"title=\\\"&&在线观看\\\"\", \"副标题\": \"https://9877.kstore.space/desc\\\">&&</span>\", \"图片\": \"data-bg=\\\"&&\\\"\", \"搜索url\": \"https://dmbus.cc/s----------.html?wd={wd}\", \"倒序\": \"1\"}",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Czsapp",
+   "name": "🏭️厂长┃直连",
+   "type": 3,
+   "api": "csp_Czsapp",
+   "ext": "https://www.czzy66.com/"
+  },
+  {
+   "key": "csp_HDmoli",
+   "name": "茉莉 • 4K",
+   "type": 3,
+   "api": "csp_HDmoli",
+   "ext": "{\"site\": [\"https://www.hdmoli.me\", \"https://www.hdmoli.org\"]}"
+  },
+  {
+   "key": "csp_PanWebShare",
+   "name": "❤蜡笔｜4K",
+   "type": 3,
+   "api": "csp_PanWebShare",
+   "ext": "{\"site\": [\"https://www.fmcf.fun\", \"https://www.mmpanpan.site\", \"http://tvpanpan.site\", \"http://www.tvpanpan.site\"]}"
+  },
+  {
+   "key": "csp_PanWebShare_2",
+   "name": "闪电 • 4K",
+   "type": 3,
+   "api": "csp_PanWebShare",
+   "ext": "{\"site\": [\"http://oo.sduc.site\", \"http://sd.sduc.site\"]}"
+  },
+  {
+   "key": "csp_PanSou",
+   "name": "🦊盘搜┃搜索",
+   "type": 3,
+   "api": "csp_PanSou",
+   "ext": "http://127.0.0.1:9978/file/tvbox/token.txt"
+  },
+  {
    "key": "csp_Douban",
    "name": "必应搜极恶论坛",
    "type": 3,
@@ -25,15 +87,6 @@
    "type": 3,
    "api": "csp_AppFox",
    "ext": "https://qist.wyfc.qzz.io/xiaosa/json/ky4kbgq7b273.json"
-  },
-  {
-   "key": "csp_JianPian",
-   "name": "🎃荐片┃磁力",
-   "type": 3,
-   "api": "csp_JianPian",
-   "ext": "{\"site\": [\"https://www.whhyn.com\", \"https://www.zxfmj.com\"]}",
-   "searchable": 0,
-   "quickSearch": 0
   },
   {
    "key": "csp_Bili",
@@ -68,24 +121,6 @@
    "type": 3,
    "api": "csp_Bili",
    "ext": "{\"json\": \"https://qist.wyfc.qzz.io/xiaosa/json/GZKT.json\", \"cookie\": \"http://127.0.0.1:9978/file/TVBox/bili_cookie.txt\"}",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_App99",
-   "name": "双星 • 动漫",
-   "type": 3,
-   "api": "csp_App99",
-   "ext": "{\"host\": \"http://111.180.139.119:19987/app/bn\", \"LoginPath\": \"https://9877.kstore.space/app/log\", \"versionName\": \"6.4.9\", \"name\": \"双子星动漫\", \"package\": \"com.haiwang.liangxia.my.ym\", \"buildNumber\": \"2001\", \"buildSignature\": \"A40DA80A59D170CAA950CF15C18C454D47A39B26989D8B640ECD745BA71BF5DC\"}",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_XBPQ",
-   "name": "巴士 • 动漫",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "{\"请求头\": \"https://9877.kstore.space/User-Agent$MOBILE_UA#Accept$text/html#accept-language$zh-CN,zh;q=0.8\", \"分类url\": \"https://dmbus.cc/show-{cateId}--{by}-{class}--{year}-{catePg}.html\", \"分类\": \"国漫$1#日漫$2#欧美动漫$3#电影$4\", \"数组\": \"https://9877.kstore.space/class=\\\"item\\\">&&</li>\", \"简介\": \"https://9877.kstore.space/剧情：&&</p>\", \"标题\": \"title=\\\"&&在线观看\\\"\", \"副标题\": \"https://9877.kstore.space/desc\\\">&&</span>\", \"图片\": \"data-bg=\\\"&&\\\"\", \"搜索url\": \"https://dmbus.cc/s----------.html?wd={wd}\", \"倒序\": \"1\"}",
    "searchable": 0,
    "quickSearch": 0
   },
@@ -308,13 +343,6 @@
    "ext": "https://www.yingm.cc/dm/json/维奇.json"
   },
   {
-   "key": "csp_Czsapp",
-   "name": "🏭️厂长┃直连",
-   "type": 3,
-   "api": "csp_Czsapp",
-   "ext": "https://www.czzy66.com/"
-  },
-  {
    "key": "csp_AppGet",
    "name": "梨瓜｜APP",
    "type": 3,
@@ -330,39 +358,11 @@
    "ext": "http://47.96.82.41:5188/svip/XBPQ/4k影视.json"
   },
   {
-   "key": "csp_HDmoli",
-   "name": "茉莉 • 4K",
-   "type": 3,
-   "api": "csp_HDmoli",
-   "ext": "{\"site\": [\"https://www.hdmoli.me\", \"https://www.hdmoli.org\"]}"
-  },
-  {
    "key": "csp_XBPQ_25",
    "name": "动漫巴士1",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://www.yingm.cc/dm/json/Dm84.json"
-  },
-  {
-   "key": "csp_PanWebShare",
-   "name": "❤蜡笔｜4K",
-   "type": 3,
-   "api": "csp_PanWebShare",
-   "ext": "{\"site\": [\"https://www.fmcf.fun\", \"https://www.mmpanpan.site\", \"http://tvpanpan.site\", \"http://www.tvpanpan.site\"]}"
-  },
-  {
-   "key": "csp_PanWebShare_2",
-   "name": "闪电 • 4K",
-   "type": 3,
-   "api": "csp_PanWebShare",
-   "ext": "{\"site\": [\"http://oo.sduc.site\", \"http://sd.sduc.site\"]}"
-  },
-  {
-   "key": "csp_PanSou",
-   "name": "🦊盘搜┃搜索",
-   "type": 3,
-   "api": "csp_PanSou",
-   "ext": "http://127.0.0.1:9978/file/tvbox/token.txt"
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"
