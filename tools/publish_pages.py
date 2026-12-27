@@ -119,7 +119,8 @@ def main():
         ls = git(["ls-remote", "--heads", "origin", branch], check=False, env=env, retries=4)
         exists = bool(ls.stdout.strip())
         if exists:
-            git(["fetch", "origin", branch], env=env, retries=4)
+            git(["fetch", "origin", "+refs/heads/%s:refs/remotes/origin/%s" % (branch, branch)],
+                env=env, retries=4)
             git(["worktree", "add", "-B", branch, tmp, "origin/" + branch], env=env)
         else:
             git(["worktree", "add", "-B", branch, tmp], env=env)

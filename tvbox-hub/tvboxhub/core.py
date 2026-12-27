@@ -600,7 +600,8 @@ def _l3_probe(task):
         low = text.lower().strip()
         if len(text) < 50 or (any(x in low for x in _L3_ERR) and len(text) < 2000):
             return ("EMPTY", "asset len=%d" % len(text))
-        return ("OK", "asset len=%d" % len(text))
+        # js/py 仅能确认脚本可达，无法确认站点真实内容（依赖脚本可能返回 HTML），标记未验证
+        return ("UNVERIFIED", "asset len=%d (js/py 未执行验证)" % len(text))
     # kind == ext：jar 站点的 ext 配置 URL
     j = _l3_json(text)
     if isinstance(j, dict):
@@ -1078,7 +1079,7 @@ def build_export(t=None, out_dir=None, shard=None, full=None, only_ok=True):
         rows = c.execute(
             "SELECT " + cols + "," + (sub % " AND ch.last_check>=?") +
             " FROM site s WHERE s.verdict='OK' AND COALESCE(s.risk_flags,'')='' "
-            "AND COALESCE(s.verdict_l3,'') NOT IN ('DEAD','EMPTY') "
+            "AND COALESCE(s.verdict_l3,'') NOT IN ('DEAD','EMPTY','UNVERIFIED') "
             "AND EXISTS (SELECT 1 FROM child_site cs JOIN child ch ON ch.id=cs.child_id "
             "WHERE cs.site_id=s.id AND ch.status='ACTIVE' AND COALESCE(ch.risk_flags,'')='' AND ch.last_check>=?)",
             (cutoff, cutoff)).fetchall()

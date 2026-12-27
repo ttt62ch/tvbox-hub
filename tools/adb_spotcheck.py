@@ -82,12 +82,13 @@ def set_api_url(xml, url):
 
 
 def build_site_config(site, base_url, spider):
+    api = C._abs_ref(base_url or "", site["api"] or "") or (site["api"] or "")
     ext = C._abs_ref(base_url or "", site["ext"] or "") or (site["ext"] or "")
     cfg = {
         "spider": spider or "",
         "sites": [{
             "key": "l4", "name": "L4抽查", "type": int(site["type"] or 3),
-            "api": site["api"] or "", "searchable": 1, "quickSearch": 1,
+            "api": api, "searchable": 1, "quickSearch": 1,
             "filterable": 1, "ext": ext,
         }],
         "lives": [], "parses": [],
@@ -110,6 +111,7 @@ def main():
     ap.add_argument("--pkg", default="com.huawei.himovceie")
     ap.add_argument("--activity", default="com.github.tvbox.osc.ui.activity.HomeActivity")
     ap.add_argument("--limit", type=int, default=3)
+    ap.add_argument("--engine", default="", help="可选：jar/js/py/cms，只抽查指定引擎")
     ap.add_argument("--wait", type=int, default=16)
     ap.add_argument("--out", default=os.path.join(PRJ, "data", "device", "spotcheck.json"))
     ap.add_argument("--check-only", action="store_true")
@@ -147,19 +149,22 @@ def main():
 
     # 选 Top N：L3 OK 的 jar 站点，优先内容指纹/多来源
     con = C.con_open()
-    rows = con.execute(
-        "SELECT s.id,s.name,s.api,s.ext,s.type,s.carrier,s.content_hash,s.source_count,ch.url AS base_url "
-        "FROM site s LEFT JOIN child_site cs ON cs.site_id=s.id LEFT JOIN child ch ON ch.id=cs.child_id "
-        "WHERE s.verdict='OK' AND s.verdict_l3='OK' AND s.carrier LIKE 'jar:%' "
-        "AND COALESCE(s.risk_flags,'')='' GROUP BY s.id "
-        "ORDER BY (s.content_hash IS NULL), COALESCE(s.source_count,0) DESC, s.id LIMIT ?",
-        (max(1, a.limit),)).fetchall()
+    q = ("SELECT s.id,s.name,s.api,s.ext,s.type,s.engine,s.carrier,s.content_hash,s.source_count,ch.url AS base_url "
+         "FROM site s LEFT JOIN child_site cs ON cs.site_id=s.id LEFT JOIN child ch ON ch.id=cs.child_id "
+         "WHERE s.verdict='OK' AND s.verdict_l3='OK' AND COALESCE(s.risk_flags,'')='' ")
+    params = []
+    if a.engine:
+        q += "AND s.engine=? "
+        params.append(a.engine)
+    q += ("GROUP BY s.id ORDER BY (s.content_hash IS NULL), COALESCE(s.source_count,0) DESC, s.id LIMIT ?")
+    params.append(max(1, a.limit))
+    rows = con.execute(q, tuple(params)).fetchall()
     mm = C._asset_mirror_map(con)
     tasks = []
     for r in rows:
         site = dict(r)
         site["ext"] = C._abs_ref(r["base_url"] or "", r["ext"] or "") or (r["ext"] or "")
-        spider = C._spider_of(r["carrier"] or "", mm)
+        spider = C._spider_of(r["carrier"] or "", mm) if (r["carrier"] or "").startswith("jar:") else ""
         tasks.append((site, build_site_config(site, r["base_url"], spider)))
     if a.check_only or not tasks:
         res["status"] = "ok"
@@ -186,11 +191,12 @@ def main():
                     "verdict_l3": site.get("verdict_l3"), "result": "", "detail": ""}
             try:
                 xml = set_api_url(orig, url)
+                sh(adb, serial, "am force-stop %s" % a.pkg)
+                time.sleep(1)
                 if not write_prefs(adb, serial, a.pkg, xml, stat):
                     item.update(result="ERROR", detail="write prefs failed")
                     res["results"].append(item)
                     continue
-                sh(adb, serial, "am force-stop %s" % a.pkg)
                 run(adb, serial, "logcat", "-c")
                 sh(adb, serial, "am start -n %s/%s" % (a.pkg, a.activity))
                 time.sleep(max(5, a.wait))
@@ -223,8 +229,9 @@ def main():
             res["results"].append(item)
     finally:
         try:
-            write_prefs(adb, serial, a.pkg, orig, stat)
             sh(adb, serial, "am force-stop %s" % a.pkg)
+            time.sleep(1)
+            write_prefs(adb, serial, a.pkg, orig, stat)
             sh(adb, serial, "am start -n %s/%s" % (a.pkg, a.activity))
             run(adb, serial, "reverse", "--remove", "tcp:8899", timeout=10)
         except Exception:
