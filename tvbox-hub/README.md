@@ -87,9 +87,9 @@ powershell -ExecutionPolicy Bypass -File scripts\register_task.ps1 -Time 12:10
 任务名 `TVBox-Hub-Daily`。查看 `Get-ScheduledTask -TaskName 'TVBox-Hub-Daily'`，
 删除 `Unregister-ScheduledTask -TaskName 'TVBox-Hub-Daily' -Confirm:$false`。
 
-### GitHub Actions 云端每月自动更新（推荐，不依赖本机）
+### GitHub Actions 云端每周自动更新（推荐，不依赖本机）
 
-仓库里的 `.github/workflows/recheck.yml` 已改为每月 1 日（北京时间 12:00）在云端跑统一流水线：
+仓库里的 `.github/workflows/recheck.yml`（`tvbox-weekly`）已改为每周一北京时间 12:00 在云端跑统一流水线；代码改动也会自动触发一次：
 
 `采集 → 探活 → 补抽 → 载体验证 → 修死链 → 归档 → 导出 → 交付物校验 → 提交 → 发布 GitHub Pages`
 
@@ -98,7 +98,7 @@ powershell -ExecutionPolicy Bypass -File scripts\register_task.ps1 -Time 12:10
 2. 打开仓库 `Settings → Pages → Build and deployment → Source`，选择 **GitHub Actions**。
 
 之后不需要电脑开机，也不需要提供 GitHub 密码：Action 使用仓库内置 `GITHUB_TOKEN` 提交，
-并用 `actions/deploy-pages` 发布 `tvbox-hub/dist/mine`。电视端填 Pages 地址下的 `multi.json` 即可。
+并用 `actions/deploy-pages` 发布 `tvbox-hub/dist/mine`。电视端填 Pages 地址下的 **多仓入口** `multi.json`（或别名 `tvbox.json`）即可；不要填 `main.json`/`stash_*.json` 这类单仓文件。
 云端会自动把 `TVBOX_DB` 指向仓库里的 `data/tvbox.db`、把 `TVBOX_PUBLIC_BASE` 指向 Pages 地址。
 
 本地手动校验交付物：
@@ -129,3 +129,10 @@ python -m tvboxhub.validate --dir dist/mine --base https://user.github.io/repo/
 - 客户端验证：`python tools/adb_probe.py --check-only`（无设备优雅返回）；有电视/模拟器时用 `--ip 192.168.1.50:5555 --pkg com.fongmi.android.tv --site-id <id> --wait 20`，结果 JSON 可直接 `import-l3`。
 - 看板：每次导出自动生成 `dist/mine/dashboard.html`，Pages 地址 `https://ttt62ch.github.io/tvbox-hub/dashboard.html`；含 KPI、引擎×状态、来源边际收益、风险标记、L3/L4 覆盖。
 - 当前边界：`tvbox-hub` 每日流水线仍走全量/载体复检，尚未切换到 `probe-due`；ADB 验证需真实设备且配置地址仍需在电视端手动粘贴一次。
+
+## 多仓交付与周更
+
+- 导出同时生成 `multi.json` 与 `tvbox.json`（等价多仓入口），都引用全部校验通过的单仓分片；电视端填 `https://ttt62ch.github.io/tvbox-hub/multi.json`（或 `tvbox.json`），不要填 `main.json` / `stash_*.json` / `loose_*.json`。
+- 本地 `data/settings.json` 的 `public_base` 已设为 Pages 地址，本地导出也会生成真实多仓 URL。
+- 云端 `tvbox-weekly` 每周一北京时间 12:00 自动更新；`tools/**`、`tvbox-hub/tvboxhub/**`、workflow 改动也会触发一次。
+- 发布前校验器会检查两个多仓入口和全部单仓分片，失败自动回滚，不会把坏分片发到 Pages。

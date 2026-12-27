@@ -165,7 +165,7 @@ a.dl:hover{text-decoration:underline}
     <div class="card" style="margin-bottom:12px">
       <b>产物目录</b><div class="mono" id="expDir" style="margin-top:4px">—</div>
       <div class="kv" id="expKv"></div>
-      <div class="hint">上线三步：① 在设置里填「公网基址 public_base」（如 GitHub Pages 地址），或由 GitHub Actions 自动注入；② 把 dist\mine 挂到该地址；③ 电视里填 multi.json 的地址。云端每月自动更新见仓库 .github\workflows\recheck.yml。</div>
+      <div class="hint">上线三步：① 在设置里填「公网基址 public_base」（如 GitHub Pages 地址），或由 GitHub Actions 自动注入；② 把 dist\mine 挂到该地址；③ 电视里填 multi.json（或 tvbox.json）多仓地址，不要填 main.json/stash_*.json 单仓。云端每周一自动更新见仓库 .github\workflows\recheck.yml。</div>
     </div>
     <table><thead><tr><th>文件</th><th>站点数</th><th>大小</th><th>操作</th></tr></thead><tbody id="expBody"></tbody></table>
   </section>

@@ -1,11 +1,17 @@
-name: tvbox-monthly
+name: tvbox-weekly
 
-# 云端全自动：每月 1 日 04:00 UTC（北京时间 12:00）跑统一流水线。
+# 云端全自动：每周一 04:00 UTC（北京时间 12:00）跑统一流水线；代码改动也会触发一次。
 # 电脑不需要开机，也不需要保存 GitHub 密码；同仓库提交用内置 GITHUB_TOKEN。
 # 首次使用前只需在仓库 Settings -> Pages -> Build and deployment -> Source 选择 "GitHub Actions"。
 on:
   schedule:
-    - cron: "0 4 1 * *"
+    - cron: "0 4 * * 1"
+  push:
+    branches: [main]
+    paths:
+      - "tools/**"
+      - "tvbox-hub/tvboxhub/**"
+      - ".github/workflows/recheck.yml"
   workflow_dispatch:
 
 permissions:
@@ -14,7 +20,7 @@ permissions:
   id-token: write
 
 concurrency:
-  group: tvbox-monthly
+  group: tvbox-weekly
   cancel-in-progress: false
 
 jobs:
@@ -71,7 +77,7 @@ jobs:
           if git diff --staged --quiet; then
             echo "no change"
           else
-            git commit -m "auto: monthly update $(date -u +%Y-%m-%d)"
+            git commit -m "auto: weekly update $(date -u +%Y-%m-%d)"
             git push
           fi
 

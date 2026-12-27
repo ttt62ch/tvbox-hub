@@ -919,8 +919,9 @@ def build_export(t=None, out_dir=None, shard=None, full=None, only_ok=True):
     else:
         multi = {"urls": [{"name": f["file"].replace(".json", ""),
                            "url": "https://你的域名/" + f["file"]} for f in files]}
-    json.dump(multi, open(os.path.join(out_dir, "multi.json"), "w", encoding="utf-8"),
-              ensure_ascii=False, indent=1)
+    for root_name in ("multi.json", "tvbox.json"):
+        json.dump(multi, open(os.path.join(out_dir, root_name), "w", encoding="utf-8"),
+                  ensure_ascii=False, indent=1)
     total = sum(f["sites"] for f in files)
     index = {"generated_at": T.now(), "files": files, "total_sites": total, "shard": shard,
              "full": bool(full), "public_base": base, "skipped_sites": len(skipped),

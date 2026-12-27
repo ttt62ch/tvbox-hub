@@ -11,7 +11,7 @@
  "shard": 200,
  "max_files": 0,
  "full_export": false,
- "public_base": "",
+ "public_base": "https://ttt62ch.github.io/tvbox-hub",
  "min_ok_sites": 100,
  "snapshot_keep": 5,
  "port": 8809,

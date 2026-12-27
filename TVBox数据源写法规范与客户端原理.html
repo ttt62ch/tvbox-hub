@@ -1328,7 +1328,7 @@ powershell -ExecutionPolicy Bypass -File scripts\register_task.ps1 -Time 12:10
   </table>
 
   <h3>18.2 云端自动发布</h3>
-  <p>公开仓库：<span class="mono-s">https://github.com/ttt62ch/tvbox-hub</span>；Pages：<span class="mono-s">https://ttt62ch.github.io/tvbox-hub/</span>；电视端多仓地址：<span class="mono-s">https://ttt62ch.github.io/tvbox-hub/multi.json</span>。首次 <span class="mono-s">tvbox-monthly</span> 已成功（build 约 7 分 54 秒、deploy 10 秒），公网 <span class="mono-s">multi.json</span> 返回 113 个单仓地址，<span class="mono-s">main.json</span> 可正常拉取，<span class="mono-s">spider</span> 自动带 <span class="mono-s">img+</span>。之后每月 1 日北京时间 12:00 自动运行，无需本机开机或提供 GitHub 密码。</p>
+  <p>公开仓库：<span class="mono-s">https://github.com/ttt62ch/tvbox-hub</span>；Pages：<span class="mono-s">https://ttt62ch.github.io/tvbox-hub/</span>；电视端多仓入口：<span class="mono-s">https://ttt62ch.github.io/tvbox-hub/multi.json</span>（别名 <span class="mono-s">tvbox.json</span>）。首次云端运行已成功（build 约 7 分 54 秒、deploy 10 秒），公网 <span class="mono-s">multi.json</span> 返回 112 个单仓地址，<span class="mono-s">main.json</span> 可正常拉取，<span class="mono-s">spider</span> 自动带 <span class="mono-s">img+</span>。已改为每周一北京时间 12:00 自动运行，代码改动也会触发，无需本机开机或提供 GitHub 密码。</p>
 
   <div class="callout">
     <b>还没做的边界</b>：Phase 4 的 L3/L4 客户端/ADB 播放验证与看板 UI 尚未实现；<span class="mono-s">tvbox-hub</span> 每日流水线目前仍走全量/载体复检，<span class="mono-s">probe-due</span> 已可作为手动/定时调度入口；内容指纹目前用于聚类与报表，不自动删站。详见 <span class="mono-s">聚合器去重与测活架构设计.md</span> 第 15 节。
@@ -1356,8 +1356,23 @@ powershell -ExecutionPolicy Bypass -File scripts\register_task.ps1 -Time 12:10
   </div>
 </section>
 
+<section id="s20">
+  <h2><span class="num">20</span>交付物改为多仓入口 + 每周更新</h2>
+  <p class="lede">单仓文件是一份配置；多仓入口是一份“子仓清单”，任一子仓暂时不可用不会影响其他子仓加载。项目现在同时生成 <span class="mono-s">multi.json</span> 与 <span class="mono-s">tvbox.json</span> 两个等价多仓入口，电视端只填多仓地址。</p>
+  <table>
+    <thead><tr><th style="width:26%">交付物</th><th>作用</th><th style="width:28%">电视端用法</th></tr></thead>
+    <tbody>
+      <tr><td><span class="mono-s">multi.json</span> / <span class="mono-s">tvbox.json</span></td><td>多仓入口，<span class="mono-s">urls[]</span> 列出全部通过校验的子仓</td><td><b>推荐填这个</b>：<span class="mono-s">https://ttt62ch.github.io/tvbox-hub/multi.json</span></td></tr>
+      <tr><td><span class="mono-s">main.json</span> / <span class="mono-s">stash_*.json</span> / <span class="mono-s">loose_*.json</span></td><td>多仓入口引用的单仓分片，每个分片独立校验</td><td>不要直接填；由多仓入口自动加载</td></tr>
+      <tr><td><span class="mono-s">dashboard.html</span></td><td>聚合器看板（KPI、来源收益、风险、L3/L4 覆盖）</td><td>浏览器查看，不填电视</td></tr>
+    </tbody>
+  </table>
+  <p><b>更新频率</b>：GitHub Actions <span class="mono-s">tvbox-weekly</span> 每周一北京时间 12:00 自动跑完整流水线；代码改动也会触发一次。每次发布前校验器会逐个检查单仓 JSON 与两个多仓入口，任何分片不合法都会回滚，不会把坏分片发到 Pages。本地 <span class="mono-s">settings.json</span> 的 <span class="mono-s">public_base</span> 已指向 Pages，重新生成仓后本地 <span class="mono-s">multi.json</span> 也不再是占位域名。</p>
+  <div class="callout"><b>注意</b>：如果你之前填的是 <span class="mono-s">main.json</span> 或某个 <span class="mono-s">stash_*.json</span>，那确实是单仓；请在电视端改成 <span class="mono-s">multi.json</span>（或 <span class="mono-s">tvbox.json</span>）。</div>
+</section>
+
 <footer>
-  第 11 轮分析 · 数据口径 data/tvbox.db（当前 175 源 / 1133 子仓 / 8672 站点）· 客户端证据 data/clients/*.java、jadx 反编译（data/dec/）、Craft Anything 0.7.0（data/tvbox.cany，100 条证据/6 条 findings）、REA 静态取证（inspect-file-strings / hardening / elf-dependencies）· Phase 4 ADB 回填与看板 · 2026-12-27
+  第 12 轮分析 · 数据口径 data/tvbox.db（当前 175 源 / 1133 子仓 / 8672 站点）· 客户端证据 data/clients/*.java、jadx 反编译（data/dec/）、Craft Anything 0.7.0（data/tvbox.cany，100 条证据/6 条 findings）、REA 静态取证（inspect-file-strings / hardening / elf-dependencies）· 多仓入口 + 周更 · 2026-12-27
 </footer>
 
 </div>

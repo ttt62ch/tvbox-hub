@@ -45,7 +45,8 @@ def validate_export(out_dir, allow_placeholder=False, base="", fetch=False):
         return {"ok": False, "errors": ["目录不存在: %s" % out_dir], "warnings": [], "stats": {}}
 
     names = sorted(f for f in os.listdir(out_dir) if f.endswith(".json"))
-    singles = [f for f in names if f not in ("index.json", "multi.json")]
+    multi_roots = ("multi.json", "tvbox.json")
+    singles = [f for f in names if f not in ("index.json",) + multi_roots]
     if not singles:
         errors.append("没有单仓文件")
 
@@ -125,53 +126,55 @@ def validate_export(out_dir, allow_placeholder=False, base="", fetch=False):
     if no_md5:
         warnings.append("%d 份单仓 spider 未带 ;md5;，jarCache 可能缓存一周" % no_md5)
 
-    # multi.json
-    mp = os.path.join(out_dir, "multi.json")
-    if not os.path.exists(mp):
-        errors.append("缺少 multi.json")
-    else:
+    # multi.json / tvbox.json（两者都是多仓入口，内容应一致）
+    for root in multi_roots:
+        mp = os.path.join(out_dir, root)
+        if not os.path.exists(mp):
+            if root == "multi.json":
+                errors.append("缺少 multi.json")
+            continue
         try:
             m = json.load(open(mp, encoding="utf-8"))
         except Exception as e:
-            errors.append("multi.json 解析失败: %s" % str(e)[:80])
+            errors.append("%s 解析失败: %s" % (root, str(e)[:80]))
             m = None
         if isinstance(m, dict):
             if "sites" in m:
-                errors.append("multi.json 不应包含 sites")
+                errors.append("%s 不应包含 sites" % root)
             urls = m.get("urls")
             if not isinstance(urls, list) or not urls:
-                errors.append("multi.json.urls 缺失或为空")
+                errors.append("%s.urls 缺失或为空" % root)
                 urls = []
             seen_urls, referenced = set(), set()
             base = (base or "").strip().rstrip("/")
             for i, u in enumerate(urls):
                 if not isinstance(u, dict):
-                    errors.append("multi.urls[%d] 不是对象" % i)
+                    errors.append("%s.urls[%d] 不是对象" % (root, i))
                     continue
                 url = u.get("url")
                 if not isinstance(url, str) or not url.strip():
-                    errors.append("multi.urls[%d] 缺 url" % i)
+                    errors.append("%s.urls[%d] 缺 url" % (root, i))
                     continue
                 url = url.strip()
                 if PLACEHOLDER in url:
                     if not allow_placeholder:
-                        errors.append("multi.urls[%d] 仍是占位域名: %s" % (i, url))
+                        errors.append("%s.urls[%d] 仍是占位域名: %s" % (root, i, url))
                 elif not _is_http(url):
-                    errors.append("multi.urls[%d] 不是 http(s): %s" % (i, url))
+                    errors.append("%s.urls[%d] 不是 http(s): %s" % (root, i, url))
                 elif base and not url.startswith(base + "/"):
-                    errors.append("multi.urls[%d] 不以 public_base 开头: %s" % (i, url))
+                    errors.append("%s.urls[%d] 不以 public_base 开头: %s" % (root, i, url))
                 if url in seen_urls:
-                    errors.append("multi.urls[%d] 重复: %s" % (i, url))
+                    errors.append("%s.urls[%d] 重复: %s" % (root, i, url))
                 seen_urls.add(url)
                 fn = os.path.basename(urllib.parse.urlsplit(url).path)
                 if fn not in singles:
-                    errors.append("multi.urls[%d] 指向不存在的单仓: %s" % (i, fn))
+                    errors.append("%s.urls[%d] 指向不存在的单仓: %s" % (root, i, fn))
                 referenced.add(fn)
             missing = sorted(set(singles) - referenced)
             if missing:
-                errors.append("multi.json 未引用单仓: %s" % ", ".join(missing[:8]))
+                errors.append("%s 未引用单仓: %s" % (root, ", ".join(missing[:8])))
         elif m is not None:
-            errors.append("multi.json 顶层不是对象")
+            errors.append("%s 顶层不是对象" % root)
 
     # index.json
     ip = os.path.join(out_dir, "index.json")
@@ -196,7 +199,7 @@ def validate_export(out_dir, allow_placeholder=False, base="", fetch=False):
     # 可选：公网抓取验证
     if fetch and not errors:
         try:
-            m = json.load(open(mp, encoding="utf-8"))
+            m = json.load(open(os.path.join(out_dir, "multi.json"), encoding="utf-8"))
             for u in m.get("urls") or []:
                 url = u.get("url")
                 if not _is_http(url) or PLACEHOLDER in url:
