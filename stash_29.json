@@ -1,252 +1,173 @@
 {
- "spider": "http://box.ufuzi.com/tv/qq/%E7%9F%AD%E5%89%A7%E9%A2%91%E9%81%93/spider.jar",
+ "spider": "https://jijietvbox.lol/jietvbox/spider.jar",
  "sites": [
   {
    "key": "csp_XBPQ",
-   "name": "✨爱看4K短剧✨",
+   "name": "飞快影视",
    "type": 3,
    "api": "csp_XBPQ",
-   "ext": "{\"请求头\": \"User-Agent$MOBILE_UA\", \"编码\": \"UTF-8\", \"主页url\": \"https://wo.ikan4k.com/index.php/vod/show/id/31.html\", \"二次截取\": \"module-items\\\"&&id=\\\"page[替换:module-footer>>module-item]\", \"数组\": \"module-item-pic&&module-item\\\"\", \"标题\": \"title=\\\"&&\\\"\", \"图片\": \"data-original=\\\"&&\\\"\", \"副标题\": \"✨+item-text\\\">&&<\", \"线路数组\": \"dropdown&&</div>\", \"线路标题\": \"✨乐哥推荐✨+<span>&&</+【共+<small>&&<+集】\", \"播放数组\": \"id=\\\"sort-item&&</div>\", \"播放列表\": \"<a&&a>\", \"播放链接\": \"href=\\\"&&\\\"\", \"播放标题\": \"✨+<span>&&</\", \"搜索模式\": \"1\", \"搜索url\": \"https://wo.ikan4k.com/index.php/vod/search/page/{pg}/wd/{wd}.html\", \"简介\": \"✨指间的黑客为您介绍剧情✨+vod_content\\\">&&</span>\", \"分类url\": \"https://wo.ikan4k.com/index.php/vod/show/id/{cateId}/page/{catePg}.html\", \"分类\": \"女频恋爱$32#反转爽剧$33#脑洞悬疑$34#年代穿越$35#古装仙侠$36#现代都市$37\"}",
+   "ext": "https://clun.top/js/s/飞快.json",
    "searchable": 0,
    "quickSearch": 0
   },
   {
    "key": "csp_XBPQ_2",
-   "name": "✨影梦短剧✨",
+   "name": "熊猫影视",
    "type": 3,
    "api": "csp_XBPQ",
-   "ext": "http://box.ufuzi.com/tv/qq/%E7%9F%AD%E5%89%A7%E9%A2%91%E9%81%93/json/影梦短剧.json"
+   "ext": "https://clun.top/js/s/熊猫.json",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
    "key": "csp_XBPQ_3",
-   "name": "✨猎手短剧✨",
+   "name": "秀儿影院",
    "type": 3,
    "api": "csp_XBPQ",
-   "ext": "http://box.ufuzi.com/tv/qq/%E7%9F%AD%E5%89%A7%E9%A2%91%E9%81%93/json/猎手短剧.json"
+   "ext": "https://clun.top/js/s/秀儿.json",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
    "key": "csp_XBPQ_4",
-   "name": "✨安迪短剧✨",
+   "name": "喝茶影视",
    "type": 3,
    "api": "csp_XBPQ",
-   "ext": "http://box.ufuzi.com/tv/qq/%E7%9F%AD%E5%89%A7%E9%A2%91%E9%81%93/json/安迪短剧.json"
+   "ext": "https://clun.top/js/s/喝茶.json",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
    "key": "csp_XBPQ_5",
-   "name": "✨妖狐短剧✨",
+   "name": "布卡影视",
    "type": 3,
    "api": "csp_XBPQ",
-   "ext": "http://box.ufuzi.com/tv/qq/%E7%9F%AD%E5%89%A7%E9%A2%91%E9%81%93/json/妖狐短剧.json"
+   "ext": "https://clun.top/js/s/布卡.json",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
    "key": "csp_XBPQ_6",
-   "name": "✨555短剧✨",
+   "name": "一帆影视",
    "type": 3,
    "api": "csp_XBPQ",
-   "ext": "http://box.ufuzi.com/tv/qq/%E7%9F%AD%E5%89%A7%E9%A2%91%E9%81%93/json/555短剧.json"
+   "ext": "https://clun.top/js/s/一帆.json",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
    "key": "csp_XBPQ_7",
-   "name": "✨PTT短剧✨",
+   "name": "欧乐影视",
    "type": 3,
    "api": "csp_XBPQ",
-   "ext": "http://box.ufuzi.com/tv/qq/%E7%9F%AD%E5%89%A7%E9%A2%91%E9%81%93/json/PTT短剧.json"
+   "ext": "https://clun.top/js/s/欧乐.json",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
    "key": "csp_XBPQ_8",
-   "name": "✨理理短剧✨",
+   "name": "狐狸君",
    "type": 3,
    "api": "csp_XBPQ",
-   "ext": "http://box.ufuzi.com/tv/qq/%E7%9F%AD%E5%89%A7%E9%A2%91%E9%81%93/json/理理短剧.json"
+   "ext": "https://clun.top/js/s/狐狸君.json",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Bili",
+   "name": "少儿 • 教育",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "{\"json\": \"https://qist.wyfc.qzz.io/xiaosa/json/SEJY.json\", \"cookie\": \"http://127.0.0.1:9978/file/TVBox/bili_cookie.txt\"}",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Bili_2",
+   "name": "小学 • 课堂",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "{\"json\": \"https://qist.wyfc.qzz.io/xiaosa/json/XXKT.json\", \"cookie\": \"http://127.0.0.1:9978/file/TVBox/bili_cookie.txt\"}",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Bili_3",
+   "name": "初中 • 课堂",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "{\"json\": \"https://qist.wyfc.qzz.io/xiaosa/json/CZKT.json\", \"cookie\": \"http://127.0.0.1:9978/file/TVBox/bili_cookie.txt\"}",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Bili_4",
+   "name": "高中 • 课堂",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "{\"json\": \"https://qist.wyfc.qzz.io/xiaosa/json/GZKT.json\", \"cookie\": \"http://127.0.0.1:9978/file/TVBox/bili_cookie.txt\"}",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Bili_5",
+   "name": "B站 | Bili[jar]",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "{\"token\": \"https://cnb.cool/fish2035/pg/-/git/raw/main/lib/tokenm.json\", \"type\": \"演唱会#电影#电视剧#帕梅拉#广场舞#纪录片#综艺#鬼畜#音乐#舞蹈#影视#知识#美食#风光#田园#户外#8K#徐云\", \"cookie\": \"\"}",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_JianPian",
+   "name": "🎃荐片┃磁力",
+   "type": 3,
+   "api": "csp_JianPian",
+   "ext": "{\"site\": [\"https://www.whhyn.com\", \"https://www.zxfmj.com\"]}",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_HDmoli",
+   "name": "茉莉 • 4K",
+   "type": 3,
+   "api": "csp_HDmoli",
+   "ext": "{\"site\": [\"https://www.hdmoli.me\", \"https://www.hdmoli.org\"]}"
+  },
+  {
+   "key": "csp_PanWebShare",
+   "name": "❤蜡笔｜4K",
+   "type": 3,
+   "api": "csp_PanWebShare",
+   "ext": "{\"site\": [\"https://www.fmcf.fun\", \"https://www.mmpanpan.site\", \"http://tvpanpan.site\", \"http://www.tvpanpan.site\"]}"
+  },
+  {
+   "key": "csp_PanWebShare_2",
+   "name": "闪电 • 4K",
+   "type": 3,
+   "api": "csp_PanWebShare",
+   "ext": "{\"site\": [\"http://oo.sduc.site\", \"http://sd.sduc.site\"]}"
+  },
+  {
+   "key": "csp_AppFox",
+   "name": "快映 • APP",
+   "type": 3,
+   "api": "csp_AppFox",
+   "ext": "https://qist.wyfc.qzz.io/xiaosa/json/ky4kbgq7b273.json"
   },
   {
    "key": "csp_XBPQ_9",
-   "name": "✨免费短剧✨",
+   "name": "去看动漫",
    "type": 3,
    "api": "csp_XBPQ",
-   "ext": "http://box.ufuzi.com/tv/qq/%E7%9F%AD%E5%89%A7%E9%A2%91%E9%81%93/json/免费短剧.json"
+   "ext": "https://www.yingm.cc/dm/json/去看吧.json"
   },
   {
-   "key": "csp_XBPQ_10",
-   "name": "✨飞飞短剧✨",
+   "key": "csp_AppGet",
+   "name": "梨瓜｜APP",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "http://box.ufuzi.com/tv/qq/%E7%9F%AD%E5%89%A7%E9%A2%91%E9%81%93/json/飞飞短剧.json"
-  },
-  {
-   "key": "csp_XBPQ_11",
-   "name": "✨蚂蚁短剧✨",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "http://box.ufuzi.com/tv/qq/%E7%9F%AD%E5%89%A7%E9%A2%91%E9%81%93/json/蚂蚁短剧.json"
-  },
-  {
-   "key": "csp_XBPQ_12",
-   "name": "✨荔枝短剧✨",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "http://box.ufuzi.com/tv/qq/%E7%9F%AD%E5%89%A7%E9%A2%91%E9%81%93/json/荔枝短剧.json"
-  },
-  {
-   "key": "csp_XBPQ_13",
-   "name": "✨一起看短剧✨",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "http://box.ufuzi.com/tv/qq/%E7%9F%AD%E5%89%A7%E9%A2%91%E9%81%93/json/一起看短剧.json"
-  },
-  {
-   "key": "csp_XBPQ_14",
-   "name": "✨首播短剧✨",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "http://box.ufuzi.com/tv/qq/%E7%9F%AD%E5%89%A7%E9%A2%91%E9%81%93/json/首播短剧.json"
-  },
-  {
-   "key": "csp_XBPQ_15",
-   "name": "✨天龙短剧✨",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "http://box.ufuzi.com/tv/qq/%E7%9F%AD%E5%89%A7%E9%A2%91%E9%81%93/json/天龙短剧.json"
-  },
-  {
-   "key": "csp_XBPQ_16",
-   "name": "✨红果短剧✨",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "{\"分类url\": \"https://www.jinyanw.com/type/{cateId}-{catePg}.html\", \"分类\": \"有声动漫$youshengdongman#女频恋爱$nvpinlianai#翻转爽剧$fanzhuanshuangju#古装仙侠$guzhuangxianxia#年代穿越$niandaichuanyue#脑洞悬疑$naodongxuanyi#现代都市$xiandaidushi\"}"
-  },
-  {
-   "key": "csp_XBPQ_17",
-   "name": "✨爱上短剧✨",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "http://box.ufuzi.com/tv/qq/%E7%9F%AD%E5%89%A7%E9%A2%91%E9%81%93/json/爱上短剧.json"
-  },
-  {
-   "key": "csp_XBPQ_18",
-   "name": "✨短剧网✨",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "http://box.ufuzi.com/tv/qq/%E7%9F%AD%E5%89%A7%E9%A2%91%E9%81%93/json/短剧网.json"
-  },
-  {
-   "key": "csp_XBPQ_19",
-   "name": "✨PP短剧✨",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "http://box.ufuzi.com/tv/qq/%E7%9F%AD%E5%89%A7%E9%A2%91%E9%81%93/json/PP短剧.json"
-  },
-  {
-   "key": "csp_XBPQ_20",
-   "name": "✨blifun短剧✨",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "http://box.ufuzi.com/tv/qq/%E7%9F%AD%E5%89%A7%E9%A2%91%E9%81%93/json/blifun短剧.json"
-  },
-  {
-   "key": "csp_XBPQ_21",
-   "name": "✨cms短剧✨",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "http://box.ufuzi.com/tv/qq/%E7%9F%AD%E5%89%A7%E9%A2%91%E9%81%93/json/cms短剧.json"
-  },
-  {
-   "key": "csp_XBPQ_22",
-   "name": "✨freeOK短剧✨",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "http://box.ufuzi.com/tv/qq/%E7%9F%AD%E5%89%A7%E9%A2%91%E9%81%93/json/freeOK短剧.json"
-  },
-  {
-   "key": "csp_XBPQ_23",
-   "name": "✨七味短剧✨",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "http://box.ufuzi.com/tv/qq/%E7%9F%AD%E5%89%A7%E9%A2%91%E9%81%93/json/七味短剧.json"
-  },
-  {
-   "key": "csp_XBPQ_24",
-   "name": "✨白嫖短剧✨",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "http://box.ufuzi.com/tv/qq/%E7%9F%AD%E5%89%A7%E9%A2%91%E9%81%93/json/白嫖者.json"
-  },
-  {
-   "key": "csp_XBPQ_25",
-   "name": "✨短剧屋✨",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "http://box.ufuzi.com/tv/qq/%E7%9F%AD%E5%89%A7%E9%A2%91%E9%81%93/json/短剧屋.json"
-  },
-  {
-   "key": "csp_XBPQ_26",
-   "name": "✨电视剧网✨",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "http://box.ufuzi.com/tv/qq/%E7%9F%AD%E5%89%A7%E9%A2%91%E9%81%93/json/电视剧网.json"
-  },
-  {
-   "key": "csp_XBPQ_27",
-   "name": "✨老王短剧✨",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "http://box.ufuzi.com/tv/qq/%E7%9F%AD%E5%89%A7%E9%A2%91%E9%81%93/json/老王短剧.json"
-  },
-  {
-   "key": "csp_XBPQ_28",
-   "name": "✨胖虎短剧✨",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "http://box.ufuzi.com/tv/qq/%E7%9F%AD%E5%89%A7%E9%A2%91%E9%81%93/json/胖虎短剧.json"
-  },
-  {
-   "key": "csp_XBPQ_29",
-   "name": "✨奇优短剧✨",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "http://box.ufuzi.com/tv/qq/%E7%9F%AD%E5%89%A7%E9%A2%91%E9%81%93/json/奇优短剧.json"
-  },
-  {
-   "key": "csp_XBPQ_30",
-   "name": "✨大熊短剧✨",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "http://box.ufuzi.com/tv/qq/%E7%9F%AD%E5%89%A7%E9%A2%91%E9%81%93/json/大熊短剧.json"
-  },
-  {
-   "key": "csp_XBPQ_31",
-   "name": "✨毒舌短剧✨",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "http://box.ufuzi.com/tv/qq/%E7%9F%AD%E5%89%A7%E9%A2%91%E9%81%93/json/毒舌短剧.json"
-  },
-  {
-   "key": "csp_XBPQ_32",
-   "name": "✨微云短剧✨",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "http://box.ufuzi.com/tv/qq/%E7%9F%AD%E5%89%A7%E9%A2%91%E9%81%93/json/微云短剧.json"
-  },
-  {
-   "key": "csp_XBPQ_33",
-   "name": "✨一个短剧✨",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "http://box.ufuzi.com/tv/qq/%E7%9F%AD%E5%89%A7%E9%A2%91%E9%81%93/json/一个短剧.json"
-  },
-  {
-   "key": "csp_XBPQ_34",
-   "name": "✨掌心短剧✨",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "http://box.ufuzi.com/tv/qq/%E7%9F%AD%E5%89%A7%E9%A2%91%E9%81%93/json/掌心短剧.json"
-  },
-  {
-   "key": "csp_XBPQ_35",
-   "name": "✨短剧大全✨",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "http://box.ufuzi.com/tv/qq/%E7%9F%AD%E5%89%A7%E9%A2%91%E9%81%93/json/短剧大全.json"
+   "api": "csp_AppGet",
+   "ext": "{\"url\": \"\", \"site\": \"http://apps.liguapp.com/getapi.txt\", \"dataKey\": \"A9f3Zx7Qk2Lm8P1N\", \"dataIv\": \"A9f3Zx7Qk2Lm8P1N\", \"deviceId\": \"\", \"version\": \"\"}",
+   "searchable": 0
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"

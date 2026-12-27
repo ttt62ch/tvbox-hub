@@ -1,108 +1,62 @@
 {
- "spider": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/vox/jar/vox.jar",
+ "spider": "https://jihulab.com/jyqhkd1/kai/-/raw/main/PandaQ240225.jar",
  "sites": [
   {
-   "key": "csp_WebHome",
-   "name": "Ⓜ️网页┃首页",
+   "key": "csp_XBPQ",
+   "name": "🐼┃豆瓣┃预告",
    "type": 3,
-   "api": "csp_WebHome",
-   "ext": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/vox/vox_webhome/ext.json",
+   "api": "csp_XBPQ",
+   "ext": "{\"首页\": \"正在热映\", \"图片代理\": \"\", \"分类url\": \"https://movie.douban.com/{cateId}/;;aRC\", \"分类\": \"即将上映$cinema/later#正在热映$cinema/nowplaying\", \"数组\": \"class=\\\"item mod &&</ul>||正在热映--class=\\\"list-item&&</ul>\", \"图片\": \"src=\\\"&&\\\"\", \"标题\": \"\\\"intro\\\">&&</a>\", \"链接\": \"href=\\\"&&\\\"\", \"副标题\": \"data-score=\\\"&&\\\"+class=\\\"release-date\\\">&&</li>\", \"播放数组\": \"<li class=\\\"video&&</li>\", \"播放列表\": \"<a&&</a>\", \"播放标题\": \"alt=\\\"&&\\\"\", \"播放链接\": \"https://m.douban.com+href=\\\"&&\\\"\"}",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_GuanYing",
-   "name": "😂观影┃[网盘]",
+   "key": "csp_Bttwo",
+   "name": "✌️️┃比特┃影视",
    "type": 3,
-   "api": "csp_GuanYing",
-   "ext": "{\"cookie\": \"\", \"filters\": \"./json/guanying.json\", \"sites\": \"https://www.xn--wcv59z.com,https://www.xn--74qz10cqsltibh40akss.com,https://www.xn--dpqv20e8ug6r8a.com,https://www.xn--10vr61a3xc5x3b.com,https://www.xn--kivn76b41nnhi.com\", \"proxy\": \"noproxy\"}",
+   "api": "csp_Bttwo",
+   "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_Qsxy123",
-   "name": "🛒臻藏┃[网盘]",
+   "key": "csp_Lggys",
+   "name": "💗️┃攻阁┃影视",
    "type": 3,
-   "api": "csp_Qsxy123",
-   "ext": "{\"cookie\": \"\", \"comment\": \"\"}"
-  },
-  {
-   "key": "csp_Qsxy",
-   "name": "🦆鸭臻┃[网盘]",
-   "type": 3,
-   "api": "csp_Qsxy",
-   "ext": "{\"cookie\": \"\", \"comment\": \"\"}"
-  },
-  {
-   "key": "csp_SeedHub",
-   "name": "🎳Seed┃[网盘]",
-   "type": 3,
-   "api": "csp_SeedHub",
-   "ext": "{\"host\": \"https://seedog.cc\"}",
+   "api": "csp_Lggys",
+   "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_Wogg",
-   "name": "😁玩偶┃哥哥",
+   "key": "csp_Freeok",
+   "name": "️️👌┃FreeOK┃影视",
    "type": 3,
-   "api": "csp_Wogg",
-   "ext": "{\"sites\": \"https://www.wogg.net,https://woggpan.888484.xyz\", \"filters\": \"./json/wogg.json\", \"proxy\": \"noproxy\"}",
+   "api": "csp_Freeok",
+   "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_Wobg",
-   "name": "🙄木偶┃[网盘]",
+   "key": "csp_Lvdou",
+   "name": "🪢┃麻瓜┃影视",
    "type": 3,
-   "api": "csp_Wobg",
-   "ext": "{\"sites\": \"https://666.666291.xyz,https://www.muoua.top,https://333.333291.xyz,https://123.666291.xyz\", \"filters\": \"./json/wogg2.json\", \"proxy\": \"noproxy\"}",
+   "api": "csp_Lvdou",
+   "ext": "{\"server\": \"https://4k.ysctv.cn/api.php/app/\", \"mackey\": \"yingshichetvQ4Zi|PHRBxdt7PppocRJ5\"}",
    "quickSearch": 0
   },
   {
-   "key": "csp_Wobg_2",
-   "name": "😲蜡笔┃[网盘]",
+   "key": "csp_Lvdou_2",
+   "name": "⚡┃布蕾┃影视",
    "type": 3,
-   "api": "csp_Wobg",
-   "ext": "{\"sites\": \"http://tvpanpan.site,https://www.mmpanpan.site\", \"filters\": \"./json/wogg2.json\", \"proxy\": \"noproxy\"}",
+   "api": "csp_Lvdou",
+   "ext": "{\"server\": \"http://38.12.25.109:158/api.php/app/\", \"mackey\": \"weZtRbfJDgzyvHiG|YLdoqhUccdDmEPQU\", \"parsekey\": \"mupfinBA986icmAZ|eV7YDmhgzThSiR1s\", \"parseurl\": \"https://maya.x3322.net/api/index?parsesId=5&parsesUrl=\"}",
+   "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_Wobg_3",
-   "name": "🤑闪电┃[网盘]",
+   "key": "csp_AList",
+   "name": "🍰┃小鸭┃网盘",
    "type": 3,
-   "api": "csp_Wobg",
-   "ext": "{\"sites\": \"http://sd.sduc.site,http://shandian.blog\", \"filters\": \"./json/wogg2.json\", \"proxy\": \"noproxy\"}",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_Wobg_4",
-   "name": "😘多多┃[网盘]",
-   "type": 3,
-   "api": "csp_Wobg",
-   "ext": "{\"sites\": \"https://tv.214521.xyz,https://tv.yydsys.cc,https://pan.yydsys.de,https://yydsys.de5.net\", \"filters\": \"./json/wogg2.json\", \"proxy\": \"noproxy\"}",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_Wobg_5",
-   "name": "🤪欧歌┃[网盘]",
-   "type": 3,
-   "api": "csp_Wobg",
-   "ext": "{\"sites\": \"https://woog.430520.xyz,https://woog.nxog.eu.org\", \"filters\": \"./json/wogg2.json\", \"proxy\": \"noproxy\"}",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_Jianpian",
-   "name": "🥺荐片┃[秒播]",
-   "type": 3,
-   "api": "csp_Jianpian",
-   "ext": "{\"filters\": \"./json/jianpian.json\", \"imgUrl\": \"https://img.zgbkz.com\", \"sites\": \"https://api.ztcgi.com\"}",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_BiliJs",
-   "name": "🅱️合集┃[哗哩]",
-   "type": 3,
-   "api": "csp_BiliJs",
-   "ext": "{\"type\": \"./json/bili.json\"}",
-   "quickSearch": 0
+   "api": "csp_AList",
+   "ext": "https://jihulab.com/jyqhkd1/kai/-/raw/main/lib/alist.json"
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"

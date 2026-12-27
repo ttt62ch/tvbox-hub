@@ -1,62 +1,44 @@
 {
- "spider": "https://clun.top/pg.jar",
+ "spider": "https://zhangqun1818.serv00.net/zq/pro.jar?md5=007dddc1aedbbe022544d0fa13d11c92",
  "sites": [
   {
-   "key": "csp_Sukebei",
-   "name": "Sukebei",
+   "key": "csp_ProxySpider",
+   "name": "油管jar",
    "type": 3,
-   "api": "csp_Sukebei",
-   "ext": "null$$$https://sukebei.nyaa.si$$$proxy"
+   "api": "csp_ProxySpider",
+   "ext": "{\"class\": \"YoutubeSpider\", \"ext\": {\"youtube_txt\": \"./ext/youtube0418.txt\"}}"
   },
   {
-   "key": "csp_Eighteen",
-   "name": "🔞18AV(翻）",
+   "key": "csp_ProxySpider_2",
+   "name": "捡的音乐新",
    "type": 3,
-   "api": "csp_Eighteen",
+   "api": "csp_ProxySpider",
+   "ext": "{\"class\": \"Music1\", \"ext\": \"./ext/jdyy.json\"}"
+  },
+  {
+   "key": "csp_ProxySpider_3",
+   "name": "📚 整合小说源",
+   "type": 3,
+   "api": "csp_ProxySpider",
+   "ext": "{\"class\": \"LegadoSpider\", \"ext\": \"./ext/sources.json\"}",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_JavBus",
-   "name": "JavBus",
+   "key": "csp_ProxySpider_4",
+   "name": "虎牙合集",
    "type": 3,
-   "api": "csp_JavBus",
-   "ext": "null$$$https://www.javbus.com$$$proxy"
-  },
-  {
-   "key": "csp_JavDb",
-   "name": "JavDb",
-   "type": 3,
-   "api": "csp_JavDb",
-   "ext": "null$$$https://www.javdb.com$$$proxy"
-  },
-  {
-   "key": "csp_Netflav",
-   "name": "㊙️┃Netflav(墙)",
-   "type": 3,
-   "api": "csp_Netflav"
-  },
-  {
-   "key": "csp_TGYunPan",
-   "name": "[92ms|https://clun.top/fun.json] TG|涩涩",
-   "type": 3,
-   "api": "csp_TGYunPan",
-   "ext": "{\"token\": \"./lib/tokenm.json\", \"json\": \"https://raw.githubusercontent.com/fish2018/lib/main/json/18pan.json\", \"keywords\": \"名称,片名,推荐\", \"channellist\": \"CosMM18,avpush,ribenseyuge1,cilitu,cctav,ppg1314,avab01,SeseAnime,AVnew,jpccav,PornXOS,CCCTAV\", \"proxy\": \"noproxy\", \"danmu\": true}",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_Doll",
-   "name": "玩偶姐姐",
-   "type": 3,
-   "api": "csp_Doll",
+   "api": "csp_ProxySpider",
+   "ext": "{\"class\": \"TxtLiveSpider\", \"ext\": \"./ext/虎牙全集.txt\"}",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_Zuise",
-   "name": "[92ms|https://clun.top/fun.json] 最色",
+   "key": "csp_ProxySpider_5",
+   "name": "哔哩lz",
    "type": 3,
-   "api": "csp_Zuise",
+   "api": "csp_ProxySpider",
+   "ext": "{\"class\": \"Bilibili\"}",
    "searchable": 0,
    "quickSearch": 0
   }

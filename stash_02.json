@@ -1,674 +1,633 @@
 {
- "spider": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/HeChengChaXiu.jar",
+ "spider": "https://ttt62ch.github.io/tvbox-hub/assets/edf3229dc786131c.jar",
  "sites": [
   {
-   "key": "csp_XBPQ",
-   "name": "🐼熊猫影视",
+   "key": "csp_HBXinShiXunCAT",
+   "name": "文才|软件",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/熊猫影视.json"
-  },
-  {
-   "key": "csp_XBPQ_2",
-   "name": "6080",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/6080.json"
-  },
-  {
-   "key": "csp_XBPQ_3",
-   "name": "🚗四个圈影视",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/四个圈影视.json"
-  },
-  {
-   "key": "csp_XBPQ_4",
-   "name": "🍙饭团",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/饭团.json"
-  },
-  {
-   "key": "csp_XBPQ_5",
-   "name": "🚶光棍影视",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/光棍影视.json"
-  },
-  {
-   "key": "csp_XBPQ_6",
-   "name": "看剧吧",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/看剧吧.json"
-  },
-  {
-   "key": "csp_XBPQ_7",
-   "name": "🐰追剧TU",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/追剧TU.json"
-  },
-  {
-   "key": "csp_XBPQ_8",
-   "name": "🤩米爱影视",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/米爱影视.json"
-  },
-  {
-   "key": "csp_XBPQ_9",
-   "name": "🧛‍♀️ppxdm|动漫",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/ppxdm动漫.json"
-  },
-  {
-   "key": "csp_XBPQ_10",
-   "name": "💪子子影视",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/子子影视.json"
-  },
-  {
-   "key": "csp_XBPQ_11",
-   "name": "电影先生",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/电影先生.json",
+   "api": "csp_HBXinShiXunCAT",
+   "ext": "{\"name\":\"文才\",\"host\":\"https://www.sizhengxt.com\"}",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_12",
-   "name": "😉网飞TV",
+   "key": "csp_DoubanCAT",
+   "name": "导航|万事顺遂",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/网飞TV.json"
-  },
-  {
-   "key": "csp_XBPQ_13",
-   "name": "🖐101影视",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/101影视.json"
-  },
-  {
-   "key": "csp_XBPQ_14",
-   "name": "🐝电影蜜蜂",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/电影蜜蜂.json"
-  },
-  {
-   "key": "csp_XBPQ_15",
-   "name": "🤙6v电影",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/6v电影.json"
-  },
-  {
-   "key": "csp_XBPQ_16",
-   "name": " ☺FREEOK ",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/freeok.json"
-  },
-  {
-   "key": "csp_XBPQ_17",
-   "name": "😘libvio ",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/libvio.json"
-  },
-  {
-   "key": "csp_XBPQ_18",
-   "name": "😆素白白 ",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/素白白.json"
-  },
-  {
-   "key": "csp_XBPQ_19",
-   "name": "🤑金曼TV ",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/金曼TV.json"
-  },
-  {
-   "key": "csp_XBPQ_20",
-   "name": "😃蓝光电影网",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/蓝光电影网.json"
-  },
-  {
-   "key": "csp_XBPQ_21",
-   "name": "🤨奈落影院",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/奈落影院.json"
-  },
-  {
-   "key": "csp_XBPQ_22",
-   "name": "😘voflix ",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/voflix.json"
-  },
-  {
-   "key": "csp_XBPQ_23",
-   "name": "无心影视",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/无心影视.json"
-  },
-  {
-   "key": "csp_XBPQ_24",
-   "name": "😁无极影院",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/无极影院.json"
-  },
-  {
-   "key": "csp_XBPQ_25",
-   "name": " ☺大米星球 ",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/大米星球.json"
-  },
-  {
-   "key": "csp_XBPQ_26",
-   "name": "😔假低端 ",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/假低端.json"
-  },
-  {
-   "key": "csp_XBPQ_27",
-   "name": "☺TVB云播 ",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/TV云播.json"
-  },
-  {
-   "key": "csp_XBPQ_28",
-   "name": "😍快看影视 ",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/快看影视.json"
-  },
-  {
-   "key": "csp_XBPQ_29",
-   "name": "😗NIKETV ",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/NIKETV.json"
-  },
-  {
-   "key": "csp_XBPQ_30",
-   "name": "😗看了么 ",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/看了吗.json"
-  },
-  {
-   "key": "csp_XBPQ_31",
-   "name": "❤ 野荷塘",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/野荷塘.json"
-  },
-  {
-   "key": "csp_XBPQ_32",
-   "name": "💛139影视",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/139影视.json"
-  },
-  {
-   "key": "csp_XBPQ_33",
-   "name": "😬圣城影视",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/圣城影视.json"
-  },
-  {
-   "key": "csp_XBPQ_34",
-   "name": "😋COKEMV ",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/COKEMV.json"
-  },
-  {
-   "key": "csp_XBPQ_35",
-   "name": "🍱干饭影视 ",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/干饭影视.json"
-  },
-  {
-   "key": "csp_XBPQ_36",
-   "name": "🙄小狗影院 ",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/小狗影院.json"
-  },
-  {
-   "key": "csp_XBPQ_37",
-   "name": "🙄北川影视 ",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/北川影视.json"
-  },
-  {
-   "key": "csp_XBPQ_38",
-   "name": "🙄全能影视",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/全能影视.json"
-  },
-  {
-   "key": "csp_XBPQ_39",
-   "name": "🍗大豆高清 ",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/大豆高清.json"
-  },
-  {
-   "key": "csp_XBPQ_40",
-   "name": "🤩555 ",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/555.json"
-  },
-  {
-   "key": "csp_XBPQ_41",
-   "name": "🤩美剧天堂",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/美剧天堂.json"
-  },
-  {
-   "key": "csp_XBPQ_42",
-   "name": "🤩美剧窝",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/美剧窝.json"
-  },
-  {
-   "key": "csp_XBPQ_43",
-   "name": "🤩人人美剧",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/人人美剧.json"
-  },
-  {
-   "key": "csp_XBPQ_44",
-   "name": "🤨91美剧",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/91美剧.json"
-  },
-  {
-   "key": "csp_XBPQ_45",
-   "name": "🤩久久美剧网",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/久久美剧网.json"
-  },
-  {
-   "key": "csp_XBPQ_46",
-   "name": "😍人人影视p ",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/人人影视p.json"
-  },
-  {
-   "key": "csp_XBPQ_47",
-   "name": "☘兰花影视 ",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/兰花影视.json"
-  },
-  {
-   "key": "csp_XBPQ_48",
-   "name": "😍达达龟 ",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/达达龟.json"
-  },
-  {
-   "key": "csp_XBPQ_49",
-   "name": "😍胖虎影视 ",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/胖虎影视.json"
-  },
-  {
-   "key": "csp_XBPQ_50",
-   "name": "花花",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/花花.json"
-  },
-  {
-   "key": "csp_XBPQ_51",
-   "name": "极速影院",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/极速影院.json"
-  },
-  {
-   "key": "csp_XBPQ_52",
-   "name": "😆猫影视",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/猫影视.json"
-  },
-  {
-   "key": "csp_XBPQ_53",
-   "name": "👛皮皮影视 ",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/皮皮影视.json"
-  },
-  {
-   "key": "csp_XBPQ_54",
-   "name": "👽美奇影视 ",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/美奇影视.json"
-  },
-  {
-   "key": "csp_XBPQ_55",
-   "name": "😘兄弟影视 ",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/兄弟影视.json"
-  },
-  {
-   "key": "csp_XBPQ_56",
-   "name": "😘落攻阁 ",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/落攻阁.json"
-  },
-  {
-   "key": "csp_XBPQ_57",
-   "name": "白嫖影视",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/白嫖影视.json",
+   "api": "csp_DoubanCAT",
+   "ext": "http://120.46.39.251/tvbox/tvboxqq/小虎斑/json/douban.json",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_58",
-   "name": "💵土豪影视 ",
+   "key": "csp_HBACFunCAT",
+   "name": "A站|点播",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/土豪影视.json"
+   "api": "csp_HBACFunCAT",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_59",
-   "name": "😐爱看影院 ",
+   "key": "csp_HBLiveAiCAT",
+   "name": "虎牙|直播",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/爱看影院.json"
+   "api": "csp_HBLiveAiCAT",
+   "ext": "DyouXDg+VUg=",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_60",
-   "name": "😐秋霞影视",
+   "key": "csp_HBLiveAiCAT_2",
+   "name": "斗鱼|直播",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/秋霞影视.json"
+   "api": "csp_HBLiveAiCAT",
+   "ext": "NCVBWAQ3PUg=",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_61",
-   "name": "😐歪片星球",
+   "key": "csp_HBLiveAiCAT_3",
+   "name": "哔哩|直播",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/歪片星球.json"
+   "api": "csp_HBLiveAiCAT",
+   "ext": "Nw8UGgA+VUg=",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_62",
-   "name": "😙蓝光影院 ",
+   "key": "csp_HBOttLiveCAT",
+   "name": "虎丫|直播",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/蓝光影院.json"
+   "api": "csp_HBOttLiveCAT",
+   "ext": "https://sub.ottiptv.cc/huyayqk.m3u",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_63",
-   "name": "😙莫扎兔 ",
+   "key": "csp_HBOttLiveCAT_2",
+   "name": "逗鱼|直播",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/莫扎兔.json"
+   "api": "csp_HBOttLiveCAT",
+   "ext": "https://sub.ottiptv.cc/douyuyqk.m3u",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_64",
-   "name": "🤨八戒影院",
+   "key": "csp_HBOttLiveCAT_3",
+   "name": "YY|直播",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/八戒影院.json"
+   "api": "csp_HBOttLiveCAT",
+   "ext": "https://sub.ottiptv.cc/yylunbo.m3u",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_65",
-   "name": " 🤞朴樱影视 ",
+   "key": "csp_WoggCAT",
+   "name": "玩偶|4k网盘",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/朴樱影视.json"
+   "api": "csp_WoggCAT",
+   "ext": "{\"site\": \"https://woggpan.888484.xyz/\"}",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_66",
-   "name": "😀思古影视1 ",
+   "key": "csp_MoggCAT",
+   "name": "蜡笔|4k网盘",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/思古影视1.json"
+   "api": "csp_MoggCAT",
+   "ext": "{\"site\": \"https://www.mmpanpan.site/\"}",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_67",
-   "name": "🤨在线之家",
+   "key": "csp_MoggCAT_2",
+   "name": "八零|4k网盘",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/在线之家.json"
+   "api": "csp_MoggCAT",
+   "ext": "{\"site\": \"http://woog.nxog.eu.org/\"}",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_68",
-   "name": "😑西瓜影视",
+   "key": "csp_HBMaiDuiDuiCAT",
+   "name": "粤迷|软件",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/西瓜影视.json"
+   "api": "csp_HBMaiDuiDuiCAT",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_69",
-   "name": " ☺看一看 ",
+   "key": "csp_HBYunDuoCAT",
+   "name": "布布|软件",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/看一看.json"
+   "api": "csp_HBYunDuoCAT",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_70",
-   "name": " 🤩人人筷子",
+   "key": "csp_HBAppQiCAT",
+   "name": "蓝鸟|软件",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/人人筷子.json"
+   "api": "csp_HBAppQiCAT",
+   "ext": "{\"site\": \"https://lanyingjisu.oss-cn-wuhan-lr.aliyuncs.com/lyjszx.txt\", \"dataKey\": \"oW5UxZ5kWVr1DI69\", \"dataIv\": \"oW5UxZ5kWVr1DI69\", \"init\": \"initV122\", \"ua\": \"okhttp/3.10.0\"}",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_71",
-   "name": "🍅番茄影视 ",
+   "key": "csp_HBHanQuanCAT",
+   "name": "韩圈|软件",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/番茄影视.json"
+   "api": "csp_HBHanQuanCAT",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_72",
-   "name": "😆哆咪 ",
+   "key": "csp_HBXinShiXunCAT_2",
+   "name": "视讯|软件",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/哆咪.json"
+   "api": "csp_HBXinShiXunCAT",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_73",
-   "name": "🤩万博剧院 ",
+   "key": "csp_HBMiNOCAT",
+   "name": "秒播|软件",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/万博剧院.json"
+   "api": "csp_HBMiNOCAT",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_74",
-   "name": "😚影渣渣 ",
+   "key": "csp_HBDongPianCAT",
+   "name": "懂片|软件",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/影渣渣.json"
+   "api": "csp_HBDongPianCAT",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_75",
-   "name": "❤ 锐行加速",
+   "key": "csp_HBDubkCAT",
+   "name": "杜北|软件",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/锐行加速.json"
+   "api": "csp_HBDubkCAT",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_76",
-   "name": "😁明帝影视",
+   "key": "csp_HBAppDramaCAT",
+   "name": "河豚|软件",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/明帝影视.json"
+   "api": "csp_HBAppDramaCAT",
+   "ext": "{\"host\": \"\", \"pkg\": \"com.djlxxl.xcydzkj\", \"appName\": \"河豚4K\", \"version\": \"7.0.0.2\", \"decrypt\": \"0\", \"publicKey\": \"MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCr8SzZhjYy+rsya1K09t8d2K50pWFoBkgUqMpKOiW+3IEVKd4eTdvg9RSOjQ82kypL6R9BnsmrS1V8s4PVDwjQbUtYhTPPC9Hz16qY7rpD6m0d2vr09/UpWQ5uOy9PR0QTrsioveZ+DIe9jc3C+zBCu/kZSY/R8stwJoiitki3gwIDAQAB\", \"dataKey\": \"V04XQZNYRWN6T0JODZFIAG5CTZB3PT0=\", \"dataIv\": \"OC1A06E197EF10CF3F6058CA7A803B5E\", \"site\": \"https://az1-1456692500.cos.ap-guangzhou.myqcloud.com/az1.txt\"}",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_77",
-   "name": "😮奇优影视",
+   "key": "csp_HBKanJuAICAT",
+   "name": "看剧|软件",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/奇优影视.json"
+   "api": "csp_HBKanJuAICAT",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_78",
-   "name": "😮冷曦影视",
+   "key": "csp_HBAppYBCAT",
+   "name": "云播|软件",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/冷曦影视.json"
+   "api": "csp_HBAppYBCAT",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_79",
-   "name": "🙄我爱跟剧",
+   "key": "csp_HBAppFoxCAT",
+   "name": "快映|软件",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/我爱跟剧.json"
+   "api": "csp_HBAppFoxCAT",
+   "ext": "http://120.46.39.251/tvbox/tvboxqq/小虎斑/json/ky4kbgq7b273.json",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_80",
-   "name": "😔鸭奈非4K",
+   "key": "csp_HBAppV7CAT",
+   "name": "大师|软件",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/鸭奈非4K.json"
+   "api": "csp_HBAppV7CAT",
+   "ext": "Pzo6HjcFDDABUgkM",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_81",
-   "name": "CHNNETFILX",
+   "key": "csp_HBAppV7CAT_2",
+   "name": "粉猪|软件",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/CHNNETFILX.json"
+   "api": "csp_HBAppV7CAT",
+   "ext": "Pzo6HjcFDDIHBlMM",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_82",
-   "name": "😵音范丝",
+   "key": "csp_HBAppV7CAT_3",
+   "name": "追剧|软件",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/音范丝.json"
+   "api": "csp_HBAppV7CAT",
+   "ext": "Pzo6HjcFDBQDDDxI",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_83",
-   "name": "😐影视大全",
+   "key": "csp_HBAppV7CAT_4",
+   "name": "柚子|软件",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/影视大全.json"
+   "api": "csp_HBAppV7CAT",
+   "ext": "Pzo6HjcFDCwHOQEM",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_84",
-   "name": "😃磁力熊1",
+   "key": "csp_HBAppV7CAT_5",
+   "name": "太奇|软件",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/磁力熊.json"
+   "api": "csp_HBAppV7CAT",
+   "ext": "Pzo6HjcFDDsGKSsM",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_85",
-   "name": "😉大师兄影视",
+   "key": "csp_HBAppV7CAT_6",
+   "name": "零七|软件",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/大师兄影视.json"
+   "api": "csp_HBAppV7CAT",
+   "ext": "Pzo6HjcFDDgAKSsM",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_86",
-   "name": "😗酷茶影视",
+   "key": "csp_HBAppV7CAT_7",
+   "name": "黄人|软件",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/酷茶影视.json"
+   "api": "csp_HBAppV7CAT",
+   "ext": "Pzo6HjcFDCwDKScM",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_87",
-   "name": "😗映迷影院",
+   "key": "csp_HBGuLuCAT",
+   "name": "咕噜|软件",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/映迷影院.json"
+   "api": "csp_HBGuLuCAT",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_88",
-   "name": "😗野菊花电影网",
+   "key": "csp_HBHuangYaCAT",
+   "name": "黄鸭|软件",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/野菊花电影网.json"
+   "api": "csp_HBHuangYaCAT",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_89",
-   "name": "😗批哩㕷哩",
+   "key": "csp_HBJumiTvCAT",
+   "name": "剧迷|软件",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/批哩㕷哩.json"
+   "api": "csp_HBJumiTvCAT"
   },
   {
-   "key": "csp_XBPQ_90",
-   "name": "😗首播影视",
+   "key": "csp_HBAppLYCAT",
+   "name": "戏曲多多|戏曲",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/首播影视.json"
+   "api": "csp_HBAppLYCAT",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_91",
-   "name": "👐起飞影视",
+   "key": "csp_HBAudioBookCAT",
+   "name": "河马|听书",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/起飞影视.json"
+   "api": "csp_HBAudioBookCAT",
+   "ext": "DyUuHTg+VUg=",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_92",
-   "name": "😻app影院",
+   "key": "csp_HBHongGuoCAT",
+   "name": "红果|听书",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/app影院.json"
+   "api": "csp_HBHongGuoCAT",
+   "ext": "DyVBHDtdDEQAUyRHDFALVA==",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_93",
-   "name": "👌ok影院",
+   "key": "csp_HBYouTingCAT",
+   "name": "悦听|听书",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/ok影院.json"
+   "api": "csp_HBYouTingCAT",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_94",
-   "name": " 🦢小鸭看看",
+   "key": "csp_HBTingJinxiaCAT",
+   "name": "堇夏|听书",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/小鸭看看.json"
+   "api": "csp_HBTingJinxiaCAT",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
-   "key": "csp_Push",
-   "name": "阿里 | 推送",
+   "key": "csp_HBTingBokanCAT",
+   "name": "博看|听书",
    "type": 3,
-   "api": "csp_Push",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/dr/lib/token.txt",
+   "api": "csp_HBTingBokanCAT",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_HBQingtingFMCAT",
+   "name": "蜻蜓FM|听书",
+   "type": 3,
+   "api": "csp_HBQingtingFMCAT",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_HBBookYunTingCAT",
+   "name": "云听|听书",
+   "type": 3,
+   "api": "csp_HBBookYunTingCAT",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_HB4KMovieCAT",
+   "name": "四K|网站",
+   "type": 3,
+   "api": "csp_HB4KMovieCAT",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_HBseeSeeCAT",
+   "name": "看客|网站",
+   "type": 3,
+   "api": "csp_HBseeSeeCAT",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_ChangZhangCAT",
+   "name": "厂长|网站",
+   "type": 3,
+   "api": "csp_ChangZhangCAT",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_WexbttwoCAT",
+   "name": "大鼻涕|网站",
+   "type": 3,
+   "api": "csp_WexbttwoCAT",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_FirstAidCAT",
+   "name": "急救|网站",
+   "type": 3,
+   "api": "csp_FirstAidCAT",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_HBIkanBotCAT",
+   "name": "爱看|网站",
+   "type": 3,
+   "api": "csp_HBIkanBotCAT",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_HBxifanCAT",
+   "name": "稀饭|动漫",
+   "type": 3,
+   "api": "csp_HBxifanCAT",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_HBAnimeHuaziCAT",
+   "name": "花子|动漫",
+   "type": 3,
+   "api": "csp_HBAnimeHuaziCAT",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_HBAnimeGiriCAT",
+   "name": "吉里|动漫",
+   "type": 3,
+   "api": "csp_HBAnimeGiriCAT",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_HB4KAnimeCAT",
+   "name": "KKK|动漫",
+   "type": 3,
+   "api": "csp_HB4KAnimeCAT",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_HBAnimeGHGCAT",
+   "name": "漫国|动漫",
+   "type": 3,
+   "api": "csp_HBAnimeGHGCAT",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_HBReJuTVCAT",
+   "name": "热剧|日韩",
+   "type": 3,
+   "api": "csp_HBReJuTVCAT",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_HBWaBiBaBuCAT",
+   "name": "歪比|网站",
+   "type": 3,
+   "api": "csp_HBWaBiBaBuCAT",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_HBNfgcCAT",
+   "name": "奈飞|网站",
+   "type": 3,
+   "api": "csp_HBNfgcCAT",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_HBMeijuMiCAT",
+   "name": "美剧|磁力",
+   "type": 3,
+   "api": "csp_HBMeijuMiCAT",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_HBDianYingGCAT",
+   "name": "电影港|磁力",
+   "type": 3,
+   "api": "csp_HBDianYingGCAT",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_HBSportAiCAT",
+   "name": "看球通|体育",
+   "type": 3,
+   "api": "csp_HBSportAiCAT",
+   "ext": "CxsyWQQ3KhkrCwFYD1E+WSgBWEg=",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_HBSportAiCAT_2",
+   "name": "咖啡|体育",
+   "type": 3,
+   "api": "csp_HBSportAiCAT",
+   "ext": "CxsyWQQ3KhkrCwFYD1A+BDs4AxwEMFMM",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_HBSportAiCAT_3",
+   "name": "瓜子|体育",
+   "type": 3,
+   "api": "csp_HBSportAiCAT",
+   "ext": "CxsyWQQ3KhkrCwFYNFEuAQQCAxwEMFMM",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_HBSportAiCAT_4",
+   "name": "飞球|体育",
+   "type": 3,
+   "api": "csp_HBSportAiCAT",
+   "ext": "CxsyWQQ3KhkrCwFYNA8uGQI4BEQrD14M",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_HBmengyaCAT",
+   "name": "星芽|短剧",
+   "type": 3,
+   "api": "csp_HBmengyaCAT",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_HBhaokanCAT",
+   "name": "好看|短剧",
+   "type": 3,
+   "api": "csp_HBhaokanCAT",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_HBQimaoCAT",
+   "name": "七猫|短剧",
+   "type": 3,
+   "api": "csp_HBQimaoCAT",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_HBWeiguanCAT",
+   "name": "围观|短剧",
+   "type": 3,
+   "api": "csp_HBWeiguanCAT",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_HBManJuCAT",
+   "name": "七猫漫|短剧",
+   "type": 3,
+   "api": "csp_HBManJuCAT",
+   "ext": "DTUUHTg4UEg=",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_HBXiFanJuCAT",
+   "name": "喜番|漫短",
+   "type": 3,
+   "api": "csp_HBXiFanJuCAT",
+   "ext": "CyUUBDg4XEg=",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_HBErGeCAT",
+   "name": "宝宝|儿歌",
+   "type": 3,
+   "api": "csp_HBErGeCAT",
+   "ext": "CxsyWQQ3KhkrCwFYNw8+HzgCLgMrD14M",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_HBErGeCAT_2",
+   "name": "贝贝|儿歌",
+   "type": 3,
+   "api": "csp_HBErGeCAT",
+   "ext": "CxsyWQQ3KhkrCwFYNw8uGQVdLRwEMFMM",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_HBErGeCAT_3",
+   "name": "兔兔|儿歌",
+   "type": 3,
+   "api": "csp_HBErGeCAT",
+   "ext": "CxsyWQQ3KhkrCwFYCiouWQU8Ikw=",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_HBBeiLeHuCAT",
+   "name": "贝乐虎|儿歌",
+   "type": 3,
+   "api": "csp_HBBeiLeHuCAT",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_HBTuXiaoBeiCAT",
+   "name": "兔小贝|儿歌",
+   "type": 3,
+   "api": "csp_HBTuXiaoBeiCAT",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_HBDJ111CAT",
+   "name": "歌曲|歌曲",
+   "type": 3,
+   "api": "csp_HBDJ111CAT",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_HBDjuuCAT",
+   "name": "呦呦DJ|歌曲",
+   "type": 3,
+   "api": "csp_HBDjuuCAT",
    "searchable": 0,
    "quickSearch": 0
   }

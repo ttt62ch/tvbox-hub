@@ -1,42 +1,31 @@
 {
- "spider": "https://android.lushunming.qzz.io/jar/custom_spider.jar",
+ "spider": "https://play.iptv365.org/肥猫/spider.jar",
  "sites": [
   {
-   "key": "csp_Wogg",
-   "name": "玩偶哥哥",
+   "key": "csp_Bili",
+   "name": "🅱┃️哔哩┃合集",
    "type": 3,
-   "api": "csp_Wogg",
-   "ext": "{\"site\": [\"https://woggpan.888484.xyz\", \"https://www.wogg.net\", \"https://www.wogg.live\", \"https://woggpan.xxooo.cf\", \"https://wogg.xxooo.cf\"]}",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_SeedHub",
-   "name": "SeedHub",
-   "type": 3,
-   "api": "csp_SeedHub",
+   "api": "csp_Bili",
+   "ext": "{\"json\": \"http://bili.json\", \"cookie\": \"\"}",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_DianYingYunJi",
-   "name": "电影云集",
+   "key": "csp_Duopan",
+   "name": "⚡┃闪电┃优汐",
    "type": 3,
-   "api": "csp_DianYingYunJi",
+   "api": "csp_Duopan",
+   "ext": "{\"site_urls\": [\"http://1.95.79.193/\"], \"url_key\": \"FeiMaoUC\"}",
+   "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_Libvio",
-   "name": "立播影视",
+   "key": "csp_Duopan_2",
+   "name": "🖍︎┃蜡笔┃影视",
    "type": 3,
-   "api": "csp_Libvio",
-   "ext": "{        \"site\": \"https://www.libvio.app\"      }",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_PanSearch",
-   "name": "盤搜索",
-   "type": 3,
-   "api": "csp_PanSearch",
+   "api": "csp_Duopan",
+   "ext": "{\"site_urls\": [\"https://feimao666.fun\", \"http://feimao888.fun\", \"https://feimo.fun\", \"http://www.labi88.sbs\", \"http://fmao.site\", \"http://fmao.shop\", \"http://xiaocge.fun\"], \"threadinfo\": {\"chunksize\": 512, \"threads\": 16}, \"url_key\": \"Duopan2\"}",
+   "searchable": 0,
    "quickSearch": 0
   }
  ],

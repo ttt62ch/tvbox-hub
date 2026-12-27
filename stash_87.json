@@ -1,21 +1,13 @@
 {
- "spider": "http://120.46.39.251/tvbox/tvboxqq/摸鱼儿/spider.jar",
+ "spider": "http://120.46.39.251/tvbox/tvboxqq/王二小/spider.jar",
  "sites": [
   {
-   "key": "csp_Local",
-   "name": "📁┆文件┆浏览",
+   "key": "csp_NewDouBanGuard",
+   "name": "🐮【更新日期:20261221】🐮",
    "type": 3,
-   "api": "csp_Local",
-   "ext": "http://120.46.39.251/tvbox/tvboxqq/摸鱼儿/json/share.json",
+   "api": "csp_NewDouBanGuard",
+   "ext": "http://120.46.39.251/tvbox/tvboxqq/王二小/txt/20260414181247-ae51abfbfe.txt",
    "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_FishDrive",
-   "name": "🐠┆摸鱼┆媒体库",
-   "type": 3,
-   "api": "csp_FishDrive",
-   "ext": "http://120.46.39.251/tvbox/tvboxqq/摸鱼儿/json/fishdrive.json",
    "quickSearch": 0
   }
  ],

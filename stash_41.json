@@ -1,162 +1,89 @@
 {
- "spider": "https://gitee.com/fuleishu/fulei/raw/master/json/t3.jar",
+ "spider": "https://play.iptv365.org/%E8%8F%9C%E5%A6%AE%E4%B8%9D/spider.jar",
  "sites": [
   {
-   "key": "csp_Czsapp",
-   "name": "⭐厂长 | 影视",
+   "key": "csp_Wogg",
+   "name": "玩偶┃云盘",
    "type": 3,
-   "api": "csp_Czsapp",
-   "ext": "https://cz01.vip"
-  },
-  {
-   "key": "csp_AppQi",
-   "name": "♨️蓝鹰｜4K线路",
-   "type": 3,
-   "api": "csp_AppQi",
-   "ext": "{\"url\": \"http://103.217.190.91:5566\", \"dataKey\": \"hagYExMdMkeWfemK\", \"dataIv\": \"hagYExMdMkeWfemK\", \"init\": \"initV122\", \"ua\": \"okhttp/3.10.0\"}"
-  },
-  {
-   "key": "csp_Jpys",
-   "name": "金牌｜影视",
-   "type": 3,
-   "api": "csp_Jpys",
-   "ext": "https://m.610pkea.com,https://y2s52n7.com,https://m.hkybqufgh.com,https://m.sizhengxt.com,https://m.9zhoukj.com,https://m.sizhengxt.com,https://m.jiabaide.cn",
-   "searchable": 0,
+   "api": "csp_Wogg",
+   "ext": "{\"token\": \"影視天下第一\", \"filter\": \"https://tv.菜妮丝.top/json/wogg.json\"}",
    "quickSearch": 0
-  },
-  {
-   "key": "csp_AppDrama",
-   "name": "天堂｜APP",
-   "type": 3,
-   "api": "csp_AppDrama",
-   "ext": "{\"appName\": \"电影天堂\", \"publicKey\": \"MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCduNEnfxGaLuQRk5ABzXHhPV43zi00sCHjLo8BYc+Wi6xXm2b4v0i28Sq4WlNCKhseft9fz8kO/qLr6/022o1RcuOU7e4GFL3U9WnNODwRBYSYWd+K8nqpI/tAUDmZEBGRWqjrc7x6aMl3A+xpnWkLbPCLsuhbuuUE3tv09oeOpwIDAQAB\", \"dataKey\": \"D2KREWRIBVNAUJJYEDL4VFHOY2Q0PQ==\", \"dataIv\": \"OC1A06E197EF10CF3F6058CA7A803B5E\", \"pkg\": \"com.dytiantang.one\", \"host\": \"\", \"site\": \"https://dyttandroid04-1372779881.cos.ap-shanghai.myqcloud.com/app_dyttandroid.txt\", \"version\": \"3.0.0.7\", \"decrypt\": \"0\"}"
-  },
-  {
-   "key": "csp_PanWebShare",
-   "name": "快映｜4K",
-   "type": 3,
-   "api": "csp_PanWebShare",
-   "ext": "{\"site\": [\"http://38.76.197.172:12521\"]}"
-  },
-  {
-   "key": "csp_PanWebShare_2",
-   "name": "虎斑｜4K",
-   "type": 3,
-   "api": "csp_PanWebShare",
-   "ext": "{\"site\": [\"http://38.76.197.172:16969\"]}"
-  },
-  {
-   "key": "csp_4KZhinan",
-   "name": "指南｜4K",
-   "type": 3,
-   "api": "csp_4KZhinan"
-  },
-  {
-   "key": "csp_RenRen",
-   "name": "人人｜4K",
-   "type": 3,
-   "api": "csp_RenRen"
-  },
-  {
-   "key": "csp_AppSy",
-   "name": "🫠漫国┃动漫┃蓝光",
-   "type": 3,
-   "api": "csp_AppSy",
-   "ext": "{\"site\": \"https://dm-1255775577.cos.ap-guangzhou.myqcloud.com/dmg/api.txt\", \"siteKey\": \"rectangleadsadxa\", \"listKey\": \"aassddwwxxllsx1x\", \"parsesKey\": \"aassddwwxxllsx1x\"}",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_MiSou",
-   "name": "🔍米搜┃4K4K",
-   "type": 3,
-   "api": "csp_MiSou",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_AppDrama_2",
-   "name": "苹果 | 免扫",
-   "type": 3,
-   "api": "csp_AppDrama",
-   "ext": "{\"appName\": \"小苹果\", \"commonKey\": \"ed5fdsgucxumegqa\", \"publicKey\": \"MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCduNEnfxGaLuQRk5ABzXHhPV43zi00sCHjLo8BYc+Wi6xXm2b4v0i28Sq4WlNCKhseft9fz8kO/qLr6/022o1RcuOU7e4GFL3U9WnNODwRBYSYWd+K8nqpI/tAUDmZEBGRWqjrc7x6aMl3A+xpnWkLbPCLsuhbuuUE3tv09oeOpwIDAQAB\", \"dataKey\": \"S0VNDTJHOFHHCNMRAW5IV2TOS2PBPQ==\", \"dataIv\": \"OC1A06E197EF10CF3F6058CA7A803B5E\", \"pkg\": \"com.juechufsh.android.xpg1\", \"host\": \"\", \"site\": \"https://xpgandroid03-1372779881.cos.ap-beijing.myqcloud.com/app_xpg_android.txt\", \"version\": \"1.0.0.3\", \"decrypt\": \"0\"}"
   },
   {
    "key": "csp_Bili",
-   "name": "哔哩｜资源合集",
+   "name": "哔哩┃哔哩",
    "type": 3,
    "api": "csp_Bili",
-   "ext": "{\"json\": \"https://gitee.com/fuleishu/fulei/raw/master/json/B站.png\", \"cookie\": \"http://127.0.0.1:9978/file/TVBox/bili_cookie.txt\"}",
+   "ext": "{\"json\": \"https://tv.菜妮丝.top/json/bili.json\", \"type\": \"帕梅拉#太极拳#广场舞#演唱会\", \"cookie\": \"\"}",
+   "searchable": 0,
    "quickSearch": 0
   },
   {
    "key": "csp_Bili_2",
-   "name": "哔哩｜听书合集",
+   "name": "🅱哔哩┃合集",
    "type": 3,
    "api": "csp_Bili",
-   "ext": "{\"json\": \"https://gitee.com/fuleishu/fulei/raw/master/json/哔哩哔哩听书.json\", \"cookie\": \"http://127.0.0.1:9978/file/TVBox/bili_cookie.txt\"}",
+   "ext": "https://play.iptv365.org/%E8%8F%9C%E5%A6%AE%E4%B8%9D/json/哔哩哔哩合集.json",
    "searchable": 0,
    "quickSearch": 0
   },
   {
    "key": "csp_Bili_3",
-   "name": "哔哩｜相声合集",
+   "name": "🅱哔哩┃戏曲",
    "type": 3,
    "api": "csp_Bili",
-   "ext": "{\"json\": \"https://gitee.com/fuleishu/fulei/raw/master/json/哔哩哔哩相声.json\", \"cookie\": \"http://127.0.0.1:9978/file/TVBox/bili_cookie.txt\"}",
+   "ext": "https://play.iptv365.org/%E8%8F%9C%E5%A6%AE%E4%B8%9D/json/哔哩哔哩戏曲.json",
    "searchable": 0,
    "quickSearch": 0
   },
   {
    "key": "csp_Bili_4",
-   "name": "哔哩｜小品合集",
+   "name": "🅱哔哩┃音乐",
    "type": 3,
    "api": "csp_Bili",
-   "ext": "{\"json\": \"https://gitee.com/fuleishu/fulei/raw/master/json/哔哩哔哩小品.json\", \"cookie\": \"http://127.0.0.1:9978/file/TVBox/bili_cookie.txt\"}",
+   "ext": "https://play.iptv365.org/%E8%8F%9C%E5%A6%AE%E4%B8%9D/json/哔哩哔哩音乐.json",
    "searchable": 0,
    "quickSearch": 0
   },
   {
    "key": "csp_Bili_5",
-   "name": "哔哩｜戏曲合集",
+   "name": "📚少儿┃教育",
    "type": 3,
    "api": "csp_Bili",
-   "ext": "{\"json\": \"https://gitee.com/fuleishu/fulei/raw/master/json/哔哩哔哩戏曲.json\", \"cookie\": \"http://127.0.0.1:9978/file/TVBox/bili_cookie.txt\"}",
+   "ext": "https://play.iptv365.org/%E8%8F%9C%E5%A6%AE%E4%B8%9D/json/哔哩哔哩少儿.json",
    "searchable": 0,
    "quickSearch": 0
   },
   {
    "key": "csp_Bili_6",
-   "name": "少儿｜教育资源",
+   "name": "🌏小学教育",
    "type": 3,
    "api": "csp_Bili",
-   "ext": "{\"json\": \"https://gitee.com/fuleishu/fulei/raw/master/json/少儿教育.json\", \"cookie\": \"http://127.0.0.1:9978/file/TVBox/bili_cookie.txt\"}",
-   "searchable": 0,
-   "quickSearch": 0
+   "ext": "https://play.iptv365.org/%E8%8F%9C%E5%A6%AE%E4%B8%9D/json/哔哩哔哩小学.json",
+   "searchable": 0
   },
   {
    "key": "csp_Bili_7",
-   "name": "小学｜课堂资源",
+   "name": "🌏初中教育",
    "type": 3,
    "api": "csp_Bili",
-   "ext": "{\"json\": \"https://gitee.com/fuleishu/fulei/raw/master/json/小学课堂.json\", \"cookie\": \"http://127.0.0.1:9978/file/TVBox/bili_cookie.txt\"}",
-   "searchable": 0,
-   "quickSearch": 0
+   "ext": "https://play.iptv365.org/%E8%8F%9C%E5%A6%AE%E4%B8%9D/json/哔哩哔哩初中.json",
+   "searchable": 0
   },
   {
    "key": "csp_Bili_8",
-   "name": "初中｜课堂资源",
+   "name": "🌏高中教育",
    "type": 3,
    "api": "csp_Bili",
-   "ext": "{\"json\": \"https://gitee.com/fuleishu/fulei/raw/master/json/初中课堂.json\", \"cookie\": \"http://127.0.0.1:9978/file/TVBox/bili_cookie.txt\"}",
-   "searchable": 0,
-   "quickSearch": 0
+   "ext": "https://play.iptv365.org/%E8%8F%9C%E5%A6%AE%E4%B8%9D/json/哔哩哔哩高中.json",
+   "searchable": 0
   },
   {
-   "key": "csp_Bili_9",
-   "name": "高中｜课堂资源",
+   "key": "csp_XPath",
+   "name": "企鹅┃体育",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "{\"json\": \"https://gitee.com/fuleishu/fulei/raw/master/json/高中课堂.json\", \"cookie\": \"http://127.0.0.1:9978/file/TVBox/bili_cookie.txt\"}",
+   "api": "csp_XPath",
+   "ext": "https://play.iptv365.org/%E8%8F%9C%E5%A6%AE%E4%B8%9D/json/企鹅体育.json",
    "searchable": 0,
    "quickSearch": 0
   }

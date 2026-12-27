@@ -1,154 +1,83 @@
 {
- "spider": "https://yqx.zhuzhubaby.cn/yqx/tv/yqx/yqx.jar",
+ "spider": "https://ncstatic-file.clewm.net/rsrc/2026/1224/23/1fe47d7844b64189bbf88ccaf3cc2254.png",
  "sites": [
   {
-   "key": "csp_XYQHiker",
-   "name": "影农②",
-   "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://u2.fukit.cn/lib/农民影视.json"
-  },
-  {
    "key": "csp_XBPQ",
-   "name": "影视⑧",
+   "name": "🧿片吧｜影视",
    "type": 3,
    "api": "csp_XBPQ",
-   "ext": "https://u2.fukit.cn/lib/厂长影视.json"
+   "ext": "{\"数组\": \"class=\\\"stui-vodlist__box&&</div>\", \"副标题\": \"class=\\\"pic-text text-right\\\">&&</span>\", \"线路数组\": \"class=\\\"stui-vodlist__head&&</h4>[排序:红牛]\", \"线路标题\": \"\\\">&&</span>\", \"播放数组\": \"class=\\\"stui-content__playlist clearfix&&</ul>\", \"搜索url\": \"https://www.pbpb.tv/index.php/ajax/suggest?mid=1&wd={wd}\", \"搜索模式\": \"0\", \"搜索链接前缀\": \"https://www.pbpb.tv/html/\", \"搜索链接后缀\": \".html\", \"简介\": \"style=\\\"display:none;\\\">&&</span>\", \"播放列表\": \"<li&&</li>\", \"播放标题\": \"html\\\">&&</a>\", \"免嗅\": \"1\", \"分类\": \"电影$1#电视剧$2#动漫$3#综艺$4\", \"分类url\": \"https://www.pbpb.tv/class/{cateId}-{area}-{by}-{全部}-{lang}----{catePg}---{year}.html\", \"筛选\": \"1\"}"
   },
   {
    "key": "csp_XBPQ_2",
-   "name": "🧿大师┃影视",
+   "name": "🤣哆啦┃新番社",
    "type": 3,
    "api": "csp_XBPQ",
-   "ext": "{\"分类url\": \"https://www.dsxysproo.com/dqvodshow/{cateId}-{area}--{class}-----{catePg}---{year}.html\", \"分类\": \"电视剧$2#电影$1#动漫$4#综艺$3\"}",
+   "ext": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox2@main/json/DLXFS.json",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_AppYsV2",
-   "name": "555|CJ3",
+   "key": "csp_PanWebShare",
+   "name": "仅限测试用",
    "type": 3,
-   "api": "csp_AppYsV2",
-   "ext": "https://wu5cn.com/api.php/app/"
+   "api": "csp_PanWebShare",
+   "ext": "{\"site\": [\"https://ogkk.nxog.eu.org\"]}"
   },
   {
-   "key": "csp_XYQHiker_2",
-   "name": "星空影院|no",
+   "key": "csp_PanWebShare_2",
+   "name": "谨防上当受骗",
    "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://u2.fukit.cn/lib/星空影院灬no.json"
+   "api": "csp_PanWebShare",
+   "ext": "{\"site\": [\"https://woog.nxog.eu.org\"]}"
   },
   {
-   "key": "csp_XYQHiker_3",
-   "name": "策驰影院网|no",
+   "key": "csp_Market",
+   "name": "🛒本地包更新",
    "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://u2.fukit.cn/lib/策驰影院网灬no.json"
+   "api": "csp_Market",
+   "ext": "https://xn--tkh-mf3g9f.v.nxog.top/zm/sd?b=欧歌tkh",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
-   "key": "csp_XYQHiker_4",
-   "name": "策驰影院网|ad",
+   "key": "csp_PanWebShare_3",
+   "name": "❤八零｜4K弹幕",
    "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://u2.fukit.cn/lib/策驰影院网灬ad.json"
+   "api": "csp_PanWebShare",
+   "ext": "{\"site\": [\"https://ogkk.nxog.eu.org\", \"https://ogk0.nxog.eu.org\", \"https://ogkk.nxog.fun\", \"https://ogkk.430520.xyz\", \"https://ogwo.nxog.eu.org\"]}"
   },
   {
-   "key": "csp_XYQHiker_5",
-   "name": "蚂蚁影院|no",
+   "key": "csp_PanWebShare_4",
+   "name": "❤玩偶｜4K",
    "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://u2.fukit.cn/lib/蚂蚁影院灬no.json"
-  },
-  {
-   "key": "csp_XYQHiker_6",
-   "name": "剧集屋|no",
-   "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://u2.fukit.cn/lib/剧集屋灬no.json"
-  },
-  {
-   "key": "csp_XYQHiker_7",
-   "name": "片库|ad",
-   "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://u2.fukit.cn/lib/片库灬ad.json"
-  },
-  {
-   "key": "csp_XYQHiker_8",
-   "name": "麻花影视",
-   "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://u2.fukit.cn/lib/麻花影视.json"
-  },
-  {
-   "key": "csp_XYQHiker_9",
-   "name": "界影视大全",
-   "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://u2.fukit.cn/lib/界影视大全.json"
-  },
-  {
-   "key": "csp_XYQHiker_10",
-   "name": "Auete|可",
-   "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://u2.fukit.cn/lib/Auete.json"
-  },
-  {
-   "key": "csp_XYQHiker_11",
-   "name": "HDmoli影视|可",
-   "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://u2.fukit.cn/lib/HDmoli影视灬御.json"
+   "api": "csp_PanWebShare",
+   "ext": "{\"site\": [\"https://ogwo.nxog.eu.org\", \"https://ogk0.nxog.eu.org\", \"https://woog.nxog.fun\"]}"
   },
   {
    "key": "csp_XBPQ_3",
-   "name": "影视工厂|御-无推荐",
+   "name": "🧿养生｜知识",
    "type": 3,
    "api": "csp_XBPQ",
-   "ext": "{\"分类url\": \"https://www.alkywg.com/\"}"
+   "ext": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox2@main/XBPQ/养生堂.json",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
-   "key": "csp_XYQHiker_12",
-   "name": "飞快TV|御",
+   "key": "csp_Market_2",
+   "name": "🛒本地包更新",
    "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://u2.fukit.cn/lib/飞快TV灬御.json"
+   "api": "csp_Market",
+   "ext": "https://xn--b-p70d.v.nxog.top/zm/sd?b=装b",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
-   "key": "csp_XYQHiker_13",
-   "name": "韩剧TV|御",
+   "key": "csp_PanWebShare_5",
+   "name": "❤玩偶｜4K",
    "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://u2.fukit.cn/lib/韩剧TV灬御.json"
-  },
-  {
-   "key": "csp_XYQHiker_14",
-   "name": "韩片网|御",
-   "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://u2.fukit.cn/lib/韩片网灬御.json"
-  },
-  {
-   "key": "csp_XYQHiker_15",
-   "name": "在线观看网|御",
-   "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://u2.fukit.cn/lib/在线观看网灬御.json"
-  },
-  {
-   "key": "csp_XYQHiker_16",
-   "name": "白羊影视|御",
-   "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://u2.fukit.cn/lib/白羊影视灬御.json"
-  },
-  {
-   "key": "csp_XBPQ_4",
-   "name": "video影视|御-主页别点",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "{\"分类url\": \"http://www.zycxsw.com/\"}"
+   "api": "csp_PanWebShare",
+   "ext": "{\"site\": [\"https://woog.nxog.eu.org\", \"https://ogkk.nxog.eu.org\", \"https://woog.nxog.fun\"]}"
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"

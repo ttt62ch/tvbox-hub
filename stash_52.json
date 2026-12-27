@@ -1,89 +1,55 @@
 {
- "spider": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/jar/custom_spider.jar",
+ "spider": "https://lz.qaiu.top/parser?url=https://souluoshou.lanzouc.com/ijHi64f1682h",
  "sites": [
   {
-   "key": "csp_Star",
-   "name": "星星",
-   "type": 3,
-   "api": "csp_Star",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_Wogg",
-   "name": "玩偶",
-   "type": 3,
-   "api": "csp_Wogg",
-   "ext": "{\"token\": \"影視天下第一\", \"filter\": \"./json/wogg.json\"}",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_Jianpian",
-   "name": "賤賤",
-   "type": 3,
-   "api": "csp_Jianpian",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/json/jianpian.json",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_XPathMacFilter",
-   "name": "獨播",
-   "type": 3,
-   "api": "csp_XPathMacFilter",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/json/duboku.json",
-   "quickSearch": 0
-  },
-  {
    "key": "csp_Bili",
-   "name": "哔哩",
+   "name": "📚少儿｜教育",
    "type": 3,
    "api": "csp_Bili",
-   "ext": "{\"json\": \"./json/bili.json\", \"type\": \"帕梅拉#太极拳#广场舞#演唱会\", \"cookie\": \"\"}",
+   "ext": "{\"json\": \"https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/lib/少儿教育.png\", \"cookie\": \"https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/lib/blc.png\"}",
+   "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_AList",
-   "name": "网盘",
+   "key": "csp_Bili_2",
+   "name": "📚小学｜教育",
    "type": 3,
-   "api": "csp_AList",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/json/alist.json",
+   "api": "csp_Bili",
+   "ext": "{\"json\": \"https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/lib/小学课堂.png\", \"cookie\": \"https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/lib/blc.png\"}",
+   "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_WebDAV",
-   "name": "云盘",
+   "key": "csp_Bili_3",
+   "name": "📚初中｜教育",
    "type": 3,
-   "api": "csp_WebDAV",
-   "ext": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/json/webdav.json",
+   "api": "csp_Bili",
+   "ext": "{\"json\": \"https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/lib/初中课堂.png\", \"cookie\": \"https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/lib/blc.png\"}",
+   "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_YiSo",
-   "name": "易搜",
+   "key": "csp_Bili_4",
+   "name": "📚高中｜教育",
    "type": 3,
-   "api": "csp_YiSo",
+   "api": "csp_Bili",
+   "ext": "{\"json\": \"https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/lib/高中课堂.png\", \"cookie\": \"https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/lib/blc.png\"}",
+   "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_UpYun",
-   "name": "雲搜",
+   "key": "csp_PanWebShare",
+   "name": "🌐二小｜4K自扫",
    "type": 3,
-   "api": "csp_UpYun",
-   "quickSearch": 0
+   "api": "csp_PanWebShare",
+   "ext": "{\"site\": [\"http://www.wexwp.cc\", \"https://www.2xiaopan.one\", \"https://www.wexwp.cc\"]}"
   },
   {
-   "key": "csp_XiaoZhiTiao",
-   "name": "紙條搜",
+   "key": "csp_PanWebShare_2",
+   "name": "🌐至臻｜4K自扫",
    "type": 3,
-   "api": "csp_XiaoZhiTiao",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_Zhaozy",
-   "name": "找資源",
-   "type": 3,
-   "api": "csp_Zhaozy",
-   "ext": "影視天下第一$$$test2$$$test2",
-   "quickSearch": 0
+   "api": "csp_PanWebShare",
+   "ext": "{\"site\": [\"https://sp.zzzy.shop\", \"https://www.zhizhen8.click\", \"https://www.zhizhen1.top\", \"https://www.mihdr.top\"]}"
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"

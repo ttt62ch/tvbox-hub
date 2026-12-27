@@ -1,183 +1,99 @@
 {
- "spider": "https://jihulab.com/ymz1231/jar/-/raw/main/Bili.jar",
+ "spider": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/vox/jar/vox.jar",
  "sites": [
   {
-   "key": "csp_Bili",
-   "name": "🌏幼儿启蒙",
+   "key": "csp_GuanYing",
+   "name": "😂观影┃[网盘]",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "https://jihulab.com/ymz1231/json/-/raw/main/幼儿启蒙.json",
-   "searchable": 0
+   "api": "csp_GuanYing",
+   "ext": "{\"cookie\": \"\", \"filters\": \"./json/guanying.json\", \"sites\": \"https://www.xn--wcv59z.com,https://www.xn--74qz10cqsltibh40akss.com,https://www.xn--dpqv20e8ug6r8a.com,https://www.xn--10vr61a3xc5x3b.com,https://www.xn--kivn76b41nnhi.com\", \"proxy\": \"noproxy\"}",
+   "quickSearch": 0
   },
   {
-   "key": "csp_Bili_2",
-   "name": "🌏益智┃动画",
+   "key": "csp_Qsxy123",
+   "name": "🛒臻藏┃[网盘]",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "https://jihulab.com/ymz1231/json/-/raw/main/益智动画.json",
+   "api": "csp_Qsxy123",
+   "ext": "{\"cookie\": \"\", \"comment\": \"\"}"
+  },
+  {
+   "key": "csp_Qsxy",
+   "name": "🦆鸭臻┃[网盘]",
+   "type": 3,
+   "api": "csp_Qsxy",
+   "ext": "{\"cookie\": \"\", \"comment\": \"\"}"
+  },
+  {
+   "key": "csp_WebHome",
+   "name": "Ⓜ️网页┃首页",
+   "type": 3,
+   "api": "csp_WebHome",
+   "ext": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/vox/vox_webhome/ext.json",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_Bili_3",
-   "name": "🌏幼小衔接",
+   "key": "csp_Wogg",
+   "name": "😁玩偶┃哥哥",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "https://jihulab.com/ymz1231/json/-/raw/main/幼小衔接.json",
-   "searchable": 0
-  },
-  {
-   "key": "csp_Bili_4",
-   "name": "🌏小灯塔",
-   "type": 3,
-   "api": "csp_Bili",
-   "ext": "https://jihulab.com/ymz1231/json/-/raw/main/小灯塔百科.json",
-   "searchable": 0
-  },
-  {
-   "key": "csp_Bili_5",
-   "name": "🌏小灯塔科学",
-   "type": 3,
-   "api": "csp_Bili",
-   "ext": "https://jihulab.com/ymz1231/json/-/raw/main/小灯塔科学.json",
-   "searchable": 0
-  },
-  {
-   "key": "csp_Bili_6",
-   "name": "🌏小灯塔地理",
-   "type": 3,
-   "api": "csp_Bili",
-   "ext": "https://jihulab.com/ymz1231/json/-/raw/main/小灯塔地理.json",
-   "searchable": 0
-  },
-  {
-   "key": "csp_Bili_7",
-   "name": "🌏小灯塔国学",
-   "type": 3,
-   "api": "csp_Bili",
-   "ext": "https://jihulab.com/ymz1231/json/-/raw/main/小灯塔国学.json",
-   "searchable": 0
-  },
-  {
-   "key": "csp_Bili_8",
-   "name": "🌏小灯塔人文",
-   "type": 3,
-   "api": "csp_Bili",
-   "ext": "https://jihulab.com/ymz1231/json/-/raw/main/小灯塔人文.json",
-   "searchable": 0
-  },
-  {
-   "key": "csp_Bili_9",
-   "name": "🌏儿童拼音",
-   "type": 3,
-   "api": "csp_Bili",
-   "ext": "https://jihulab.com/ymz1231/json/-/raw/main/儿童拼音.json",
-   "searchable": 0
-  },
-  {
-   "key": "csp_Bili_10",
-   "name": "🌏儿童识字",
-   "type": 3,
-   "api": "csp_Bili",
-   "ext": "https://jihulab.com/ymz1231/json/-/raw/main/儿童识字.json",
-   "searchable": 0
-  },
-  {
-   "key": "csp_Bili_11",
-   "name": "🌏儿童英语",
-   "type": 3,
-   "api": "csp_Bili",
-   "ext": "https://jihulab.com/ymz1231/json/-/raw/main/儿童英语.json",
-   "searchable": 0
-  },
-  {
-   "key": "csp_Bili_12",
-   "name": "🌏儿童硬笔",
-   "type": 3,
-   "api": "csp_Bili",
-   "ext": "https://jihulab.com/ymz1231/json/-/raw/main/儿童硬笔.json",
-   "searchable": 0
-  },
-  {
-   "key": "csp_Bili_13",
-   "name": "🌏儿童思维",
-   "type": 3,
-   "api": "csp_Bili",
-   "ext": "https://jihulab.com/ymz1231/json/-/raw/main/儿童思维.json",
-   "searchable": 0
-  },
-  {
-   "key": "csp_Bili_14",
-   "name": "🌏儿童口才",
-   "type": 3,
-   "api": "csp_Bili",
-   "ext": "https://jihulab.com/ymz1231/json/-/raw/main/儿童口才.json",
-   "searchable": 0
-  },
-  {
-   "key": "csp_Bili_15",
-   "name": "🌏儿童编程",
-   "type": 3,
-   "api": "csp_Bili",
-   "ext": "https://jihulab.com/ymz1231/json/-/raw/main/儿童编程.json",
-   "searchable": 0
-  },
-  {
-   "key": "csp_Bili_16",
-   "name": "🌏儿童武术",
-   "type": 3,
-   "api": "csp_Bili",
-   "ext": "https://jihulab.com/ymz1231/json/-/raw/main/儿童武术.json",
-   "searchable": 0
-  },
-  {
-   "key": "csp_Bili_17",
-   "name": "🌏兴趣培养",
-   "type": 3,
-   "api": "csp_Bili",
-   "ext": "https://jihulab.com/ymz1231/json/-/raw/main/兴趣培养.json",
-   "searchable": 0
-  },
-  {
-   "key": "csp_Bili_18",
-   "name": "🌏小学教育",
-   "type": 3,
-   "api": "csp_Bili",
-   "ext": "https://jihulab.com/ymz1231/json/-/raw/main/哔哩哔哩小学.json",
-   "searchable": 0
-  },
-  {
-   "key": "csp_Bili_19",
-   "name": "🌏初中教育",
-   "type": 3,
-   "api": "csp_Bili",
-   "ext": "https://jihulab.com/ymz1231/json/-/raw/main/哔哩哔哩初中.json",
-   "searchable": 0
-  },
-  {
-   "key": "csp_Bili_20",
-   "name": "🌏高中教育",
-   "type": 3,
-   "api": "csp_Bili",
-   "ext": "https://jihulab.com/ymz1231/json/-/raw/main/哔哩哔哩高中.json",
-   "searchable": 0
-  },
-  {
-   "key": "csp_Bili_21",
-   "name": "🅱️央视┃经典",
-   "type": 3,
-   "api": "csp_Bili",
-   "ext": "https://jihulab.com/ymz1231/json/-/raw/main/央视经典.json",
-   "searchable": 0,
+   "api": "csp_Wogg",
+   "ext": "{\"sites\": \"https://www.wogg.net,https://woggpan.888484.xyz\", \"filters\": \"./json/wogg.json\", \"proxy\": \"noproxy\"}",
    "quickSearch": 0
   },
   {
-   "key": "csp_Push",
-   "name": "▶┃推送┃磁力",
+   "key": "csp_Wobg",
+   "name": "🙄木偶┃[网盘]",
    "type": 3,
-   "api": "csp_Push",
-   "ext": "https://agit.ai/Yoursmile7/TVBox/raw/branch/master/token.txt",
-   "searchable": 0,
+   "api": "csp_Wobg",
+   "ext": "{\"sites\": \"https://666.666291.xyz,https://www.muoua.top,https://333.333291.xyz,https://123.666291.xyz\", \"filters\": \"./json/wogg2.json\", \"proxy\": \"noproxy\"}",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Wobg_2",
+   "name": "😲蜡笔┃[网盘]",
+   "type": 3,
+   "api": "csp_Wobg",
+   "ext": "{\"sites\": \"http://tvpanpan.site,https://www.mmpanpan.site\", \"filters\": \"./json/wogg2.json\", \"proxy\": \"noproxy\"}",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Wobg_3",
+   "name": "🤑闪电┃[网盘]",
+   "type": 3,
+   "api": "csp_Wobg",
+   "ext": "{\"sites\": \"http://sd.sduc.site,http://shandian.blog\", \"filters\": \"./json/wogg2.json\", \"proxy\": \"noproxy\"}",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Wobg_4",
+   "name": "😘多多┃[网盘]",
+   "type": 3,
+   "api": "csp_Wobg",
+   "ext": "{\"sites\": \"https://tv.214521.xyz,https://tv.yydsys.cc,https://pan.yydsys.de,https://yydsys.de5.net\", \"filters\": \"./json/wogg2.json\", \"proxy\": \"noproxy\"}",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Wobg_5",
+   "name": "🤪欧歌┃[网盘]",
+   "type": 3,
+   "api": "csp_Wobg",
+   "ext": "{\"sites\": \"https://woog.430520.xyz,https://woog.nxog.eu.org\", \"filters\": \"./json/wogg2.json\", \"proxy\": \"noproxy\"}",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Jianpian",
+   "name": "🥺荐片┃[秒播]",
+   "type": 3,
+   "api": "csp_Jianpian",
+   "ext": "{\"filters\": \"./json/jianpian.json\", \"imgUrl\": \"https://img.zgbkz.com\", \"sites\": \"https://api.ztcgi.com\"}",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_BiliJs",
+   "name": "🅱️合集┃[哗哩]",
+   "type": 3,
+   "api": "csp_BiliJs",
+   "ext": "{\"type\": \"./json/bili.json\"}",
    "quickSearch": 0
   }
  ],

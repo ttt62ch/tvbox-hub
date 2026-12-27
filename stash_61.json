@@ -1,55 +1,37 @@
 {
- "spider": "https://wget.la/https://raw.githubusercontent.com/yw88075/tvbox/main/HeChengChaXiu.jar",
+ "spider": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/moyu/jar/1.jar",
  "sites": [
   {
-   "key": "csp_Bili",
-   "name": "🔥哔哩┃综合🔥",
+   "key": "csp_Gying",
+   "name": "👀┆观影┆4K",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "{\"json\": \"./ext/bili.json\", \"cookie\": \"\"}",
+   "api": "csp_Gying",
+   "ext": "{\"cookie\": \"browser_pow=deleted; app_auth=40caK5CDl3H_uAsXjfvfTycGqi8fBJv9gTNxVkbaDiE6iXAqp2u09AcGM8JmVfYuonYU; browser_verified=37a6d2e7cdabd51ae0fb0103\", \"site\": [\"https://www.教父.com\", \"https://www.星际穿越.com\", \"https://www.楚门的世界.com\", \"https://www.泰坦尼克号.com\", \"https://www.盗梦空间.com\", \"https://www.肖申克的救赎.com\", \"https://www.阿甘正传.com\", \"https://www.黑客帝国.com\"]}",
    "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ",
-   "name": "🔥网飞TV🔥",
+   "key": "csp_App88",
+   "name": "🦉┆夜猫┆4K",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://wget.la/https://raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/%E7%BD%91%E9%A3%9ETV.json"
+   "api": "csp_App88",
+   "ext": "AVFajDdoXBlHfCE8c4buB6vfUJ0r4ldjBpDb2ZBvOtkiMtYb0vN24/JsLIpwY2PYGxQOWTUQea5b3mhnbMJmAoQ="
   },
   {
-   "key": "csp_XBPQ_2",
-   "name": "🔥电影蜜蜂🔥",
+   "key": "csp_Local",
+   "name": "📁┆文件┆其他",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://wget.la/https://raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/%E7%94%B5%E5%BD%B1%E8%9C%9C%E8%9C%82.json"
+   "api": "csp_Local",
+   "ext": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/moyu/ext/2.json",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_3",
-   "name": "🔥冷曦影视🔥",
+   "key": "csp_FishDrive",
+   "name": "🐠┆媒体库┆其他",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://wget.la/https://raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/%E5%86%B7%E6%9B%A6%E5%BD%B1%E8%A7%86.json"
-  },
-  {
-   "key": "csp_XBPQ_4",
-   "name": "🔥美剧天堂🔥",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://wget.la/https://raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/%E7%BE%8E%E5%89%A7%E5%A4%A9%E5%A0%82.json"
-  },
-  {
-   "key": "csp_XBPQ_5",
-   "name": "🔥美剧窝🔥",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://wget.la/https://raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/%E7%BE%8E%E5%89%A7%E7%AA%9D.json"
-  },
-  {
-   "key": "csp_XBPQ_6",
-   "name": "🔥app影院🔥",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://wget.la/https://raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/app%E5%BD%B1%E9%99%A2.json"
+   "api": "csp_FishDrive",
+   "ext": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/moyu/ext/9.json",
+   "quickSearch": 0
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"

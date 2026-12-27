@@ -1,40 +1,19 @@
 {
- "spider": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/feimao/jar/1.jpg",
+ "spider": "https://jihulab.com/jyqhkd/kd/-/raw/main/fan.txt",
  "sites": [
   {
-   "key": "csp_Duopan",
-   "name": "⚡┃闪电┃优汐",
+   "key": "csp_AppMao",
+   "name": "☀南坊┃App",
    "type": 3,
-   "api": "csp_Duopan",
-   "ext": "{\"site_urls\": [\"http://sd.sduc.site/\", \"http://sd.sduc.site/\"], \"threadinfo\": {\"chunksize\": 512, \"threads\": 16}, \"url_key\": \"FeiMaoUC\"}",
-   "searchable": 0,
-   "quickSearch": 0
+   "api": "csp_AppMao",
+   "ext": "FbjCcU1KqpC5pkRX4Q3D+NciPclIFs4EHzRV89m3pENRS6PivxPrlXvH/4efUSWwUCWwwk8srkIDSXN9RIJkSCZPJqnRikLRakBH0XBB6uNlX6XgMjhUKBTbBXopnsWdvXX6OowIBLQ78wghs3yRbgJxOYvrglBVIeI4cTcDGxixtMJ+yL0zE9g1d+N2RH4JERZh3CoYXSO1hH420ARbjt08lerroREmfGoT8JEGfTFW3MrK3hWueIyRsyOllsj/P87VXSxEVLnwNm4fos8lCFL74+azvs61n89svqg="
   },
   {
-   "key": "csp_AppGet",
-   "name": "🫛┃蔬菜┃APP",
+   "key": "csp_AList",
+   "name": "🍰小鸭┃网盘",
    "type": 3,
-   "api": "csp_AppGet",
-   "ext": "https://allinadmin.oss-cn-hangzhou.aliyuncs.com/bk/9.txt|88689667dce61725",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_Jpys",
-   "name": "🥇️┃金牌┃影视",
-   "type": 3,
-   "api": "csp_Jpys",
-   "ext": "https://y2s52n7.com",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_Jianpian",
-   "name": "🎬┃荐片┃影视",
-   "type": 3,
-   "api": "csp_Jianpian",
-   "ext": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/feimao/ext/6.json",
-   "searchable": 0,
+   "api": "csp_AList",
+   "ext": "{\"vodPic\": \"https://s1.imagehub.cc/images/2023/11/13/98b4ce8284509da2525ddb9d8aac83a0.th.jpeg\", \"drives\": [{\"name\": \"🦆托盘\", \"server\": \"https://pan.mediy.cn/\"}]}",
    "quickSearch": 0
   }
  ],

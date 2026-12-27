@@ -1,91 +1,47 @@
 {
- "spider": "https://play.iptv365.org/%E8%8F%9C%E5%A6%AE%E4%B8%9D/spider.jar",
+ "spider": "https://www.252035.xyz/p/pg.jar",
  "sites": [
   {
-   "key": "csp_Wogg",
-   "name": "玩偶┃云盘",
+   "key": "csp_TGDouban",
+   "name": "TG豆瓣",
    "type": 3,
-   "api": "csp_Wogg",
-   "ext": "{\"token\": \"影視天下第一\", \"filter\": \"https://tv.菜妮丝.top/json/wogg.json\"}",
+   "api": "csp_TGDouban",
+   "ext": "{\"token\": \"./lib/tokenm.json\", \"json\": \"./lib/tgsearch.json\", \"keywords\": \"名称,片名,推荐\", \"tgsearch_url\": \"http://127.0.0.1:10199\", \"tgsearch_media_url\": \"http://127.0.0.1:10199\", \"channellist\": \"tgsearchers3,leoziyuan,peccxinpd,yydf_hzl,vip115hot,clouddriveresources,q66share,yggpan,xiangxiunbb,oscardianying,dianying4k,wfysfx02,quarkfree,ucwpzy,ucquark,mcph860,mcph608,xunleibl,taoxgzy,yunpanx,kkxlzy,mcph086,dianyingshare,quark_movies,zyfx2022,alyp_1,quanziyuanshe,hdhhd21,guoman4k,duan_ju,q_dianying,q_dianshiju,sharepanfilms,mcph01,jdjdn1111,panjclub,baicaozy,yunpan189,tianyirigeng,cloudtianyi,tyysypzypd,txtyzy,kuakeclound,tyypzhpd,zyfb123,xx123pan,zyzhpd123,yingshifenxiang123,yp123pan,wp123zy115:oneonefivewpfx,lsp115,qukanmovie,channel_shares_115,share4115,ysxb48,aliyun:zaihuayun,sharealiyun,aliyun_4k_movies,aliyunys,qixingzhenren,yunpanuc,ucshare,ucwangpan\", \"proxy\": \"proxy\", \"douban\": \"./lib/douban.json\", \"danmu\": true}",
+   "searchable": 0,
    "quickSearch": 0
   },
   {
    "key": "csp_Bili",
-   "name": "哔哩┃哔哩",
+   "name": "B站 | Bili[jar]",
    "type": 3,
    "api": "csp_Bili",
-   "ext": "{\"json\": \"https://tv.菜妮丝.top/json/bili.json\", \"type\": \"帕梅拉#太极拳#广场舞#演唱会\", \"cookie\": \"\"}",
+   "ext": "{\"type\": \"演唱会#电影#电视剧#帕梅拉#广场舞#纪录片#综艺#鬼畜#音乐#舞蹈#影视#知识#美食#风光#田园#户外#8K#徐云\", \"cookie\": \"\"}",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_TGYunPanLocal",
+   "name": "TG频道搜索",
+   "type": 3,
+   "api": "csp_TGYunPanLocal",
+   "ext": "{\"token\": \"./lib/tokenm.json\", \"json\": \"./lib/tgsearch.json\", \"keywords\": \"名称,片名,推荐\", \"tgsearch_url\": \"http://127.0.0.1:10199\", \"tgsearch_media_url\": \"http://127.0.0.1:10199\", \"channellist\": \"tgsearchers3,leoziyuan,peccxinpd,yydf_hzl,vip115hot,clouddriveresources,q66share,yggpan,xiangxiunbb,oscardianying,dianying4k,wfysfx02,quarkfree,ucwpzy,ucquark,mcph860,mcph608,xunleibl,taoxgzy,yunpanx,kkxlzy,mcph086,dianyingshare,quark_movies,zyfx2022,alyp_1,quanziyuanshe,hdhhd21,guoman4k,duan_ju,q_dianying,q_dianshiju,sharepanfilms,mcph01,jdjdn1111,panjclub,baicaozy,yunpan189,tianyirigeng,cloudtianyi,tyysypzypd,txtyzy,kuakeclound,tyypzhpd,zyfb123,xx123pan,zyzhpd123,yingshifenxiang123,yp123pan,wp123zy115:oneonefivewpfx,lsp115,qukanmovie,channel_shares_115,share4115,ysxb48,aliyun:zaihuayun,sharealiyun,aliyun_4k_movies,aliyunys,qixingzhenren,yunpanuc,ucshare,ucwangpan\", \"proxy\": \"proxy\", \"danmu\": true}",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_Bili_2",
-   "name": "📚少儿┃教育",
+   "key": "csp_TGYunPan",
+   "name": "TG群组搜索",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "https://play.iptv365.org/%E8%8F%9C%E5%A6%AE%E4%B8%9D/json/哔哩哔哩少儿.json",
+   "api": "csp_TGYunPan",
+   "ext": "{\"token\": \"./lib/tokenm.json\", \"json\": \"./lib/tgsearch.json\", \"keywords\": \"名称,片名,推荐\", \"tgsearch_url\": \"http://127.0.0.1:10199\", \"tgsearch_media_url\": \"http://127.0.0.1:10199\", \"channellist\": \"tgsearchers3,KFCYeah,tianyifc,BaiduCloudDisk,txtyzy,peccxinpd,gotopan,PanjClub,kkxlzy,baicaoZY,yggpan,zaihuayun,Q66Share,Oscar_4Kmovies,shareAliyun,alyp_1,Quark_Movies,XiangxiuNBB,ydypzyfx,ucquark,xx123pan,zyfb123,tyypzhpd,tianyirigeng,cloudtianyi,hdhhd21,Lsp115,qixingzhenren,tyysypzypd,vip115hot,wp123zy,yunpan189,yydf_hzl,leoziyuan\", \"proxy\": \"noproxy\", \"danmu\": true}",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_Bili_3",
-   "name": "🌏小学教育",
+   "key": "csp_Guazi",
+   "name": "瓜子|App",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "https://play.iptv365.org/%E8%8F%9C%E5%A6%AE%E4%B8%9D/json/哔哩哔哩小学.json",
+   "api": "csp_Guazi",
    "searchable": 0
-  },
-  {
-   "key": "csp_Bili_4",
-   "name": "🌏初中教育",
-   "type": 3,
-   "api": "csp_Bili",
-   "ext": "https://play.iptv365.org/%E8%8F%9C%E5%A6%AE%E4%B8%9D/json/哔哩哔哩初中.json",
-   "searchable": 0
-  },
-  {
-   "key": "csp_Bili_5",
-   "name": "🌏高中教育",
-   "type": 3,
-   "api": "csp_Bili",
-   "ext": "https://play.iptv365.org/%E8%8F%9C%E5%A6%AE%E4%B8%9D/json/哔哩哔哩高中.json",
-   "searchable": 0
-  },
-  {
-   "key": "csp_Bili_6",
-   "name": "🅱哔哩┃合集",
-   "type": 3,
-   "api": "csp_Bili",
-   "ext": "https://play.iptv365.org/%E8%8F%9C%E5%A6%AE%E4%B8%9D/json/哔哩哔哩合集.json",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_Bili_7",
-   "name": "🅱哔哩┃戏曲",
-   "type": 3,
-   "api": "csp_Bili",
-   "ext": "https://play.iptv365.org/%E8%8F%9C%E5%A6%AE%E4%B8%9D/json/哔哩哔哩戏曲.json",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_Bili_8",
-   "name": "🅱哔哩┃音乐",
-   "type": 3,
-   "api": "csp_Bili",
-   "ext": "https://play.iptv365.org/%E8%8F%9C%E5%A6%AE%E4%B8%9D/json/哔哩哔哩音乐.json",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_XPath",
-   "name": "企鹅┃体育",
-   "type": 3,
-   "api": "csp_XPath",
-   "ext": "https://play.iptv365.org/%E8%8F%9C%E5%A6%AE%E4%B8%9D/json/企鹅体育.json",
-   "searchable": 0,
-   "quickSearch": 0
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"

@@ -38,29 +38,11 @@
    "quickSearch": 0
   },
   {
-   "key": "csp_AppQi",
-   "name": "🐼┃肥猫┃APP",
-   "type": 3,
-   "api": "csp_AppQi",
-   "ext": "https://lanyingjisu.oss-cn-wuhan-lr.aliyuncs.com/lyjszx.txt|oW5UxZ5kWVr1DI69",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
    "key": "csp_AppDrama2",
    "name": "🍚┃干饭┃APP",
    "type": 3,
    "api": "csp_AppDrama2",
    "ext": "{\"appName\": \"小苹果\", \"publicKey\": \"MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCduNEnfxGaLuQRk5ABzXHhPV43zi00sCHjLo8BYc+Wi6xXm2b4v0i28Sq4WlNCKhseft9fz8kO/qLr6/022o1RcuOU7e4GFL3U9WnNODwRBYSYWd+K8nqpI/tAUDmZEBGRWqjrc7x6aMl3A+xpnWkLbPCLsuhbuuUE3tv09oeOpwIDAQAB\", \"dataKey\": \"S0VNDTJHOFHHCNMRAW5IV2TOS2PBPQ==\", \"dataIv\": \"OC1A06E197EF10CF3F6058CA7A803B5E\", \"pkg\": \"com.juechufsh.android.xpg1\", \"host\": \"\", \"site\": \"https://xpgandroid03-1372779881.cos.ap-beijing.myqcloud.com/app_xpg_android.txt\", \"version\": \"1.0.0.3\", \"decrypt\": \"0\"}",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_AppQi_2",
-   "name": "📀┃光盘┃APP",
-   "type": 3,
-   "api": "csp_AppQi",
-   "ext": "http://103.217.190.91:5566|hagYExMdMkeWfemK",
    "searchable": 0,
    "quickSearch": 0
   },
@@ -88,42 +70,6 @@
    "type": 3,
    "api": "csp_AppDrama2",
    "ext": "{\"appName\": \"橘汁\", \"publicKey\": \"MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCr8SzZhjYy+rsya1K09t8d2K50pWFoBkgUqMpKOiW+3IEVKd4eTdvg9RSOjQ82kypL6R9BnsmrS1V8s4PVDwjQbUtYhTPPC9Hz16qY7rpD6m0d2vr09/UpWQ5uOy9PR0QTrsioveZ+DIe9jc3C+zBCu/kZSY/R8stwJoiitki3gwIDAQAB\", \"dataKey\": \"OW1WBLFZCLJ0WTNJQMRSZ2DYSGNBPT0=\", \"dataIv\": \"OC1A06E197EF10CF3F6058CA7A803B5E\", \"pkg\": \"com.mxj.wylcjbxyx\", \"host\": \"\", \"site\": \"https://123-1349250429.cos.ap-shanghai.myqcloud.com/app.txt\", \"version\": \"3.0.2.4\", \"decrypt\": \"1\"}",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_Jpys",
-   "name": "🥇️┃金牌┃影视",
-   "type": 3,
-   "api": "csp_Jpys",
-   "ext": "https://m.vv3nwjk.com",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_AppGet",
-   "name": "🐷┃方舟┃动漫",
-   "type": 3,
-   "api": "csp_AppGet",
-   "ext": "https://www.cyfz.top|e72cdfd629e8895d",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_AppGet_2",
-   "name": "🍠┃番薯┃动漫",
-   "type": 3,
-   "api": "csp_AppGet",
-   "ext": "https://app.omofun1.top|66dc309cbeeca454",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_Music",
-   "name": "🎤世纪┃音乐",
-   "type": 3,
-   "api": "csp_Music",
-   "ext": "http://www.yyugg.com|play",
    "searchable": 0,
    "quickSearch": 0
   }

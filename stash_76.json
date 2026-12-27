@@ -1,44 +1,21 @@
 {
- "spider": "http://ysys.lic10.cn/ys/config/jar/jar/260831.jar",
+ "spider": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/feimao/jar/1.jpg",
  "sites": [
   {
-   "key": "csp_AppSxGuard",
-   "name": "💡溢彩┃秒播",
+   "key": "csp_Duopan",
+   "name": "⚡┃闪电┃优汐",
    "type": 3,
-   "api": "csp_AppSxGuard",
-   "ext": "rfOb1uAWbkRHp7hdxprG9un3+TfN183v1zIyaYDoDAIaLw5L8Dp8+v88LrEL3dBzrmWbdMBX0WNm7HtkQuw0AIzUurGBVyPqCKzDmbriATuukhctJlsLo8KxCw=="
-  },
-  {
-   "key": "csp_AppTTGuard",
-   "name": "👀萌米┃多线",
-   "type": 3,
-   "api": "csp_AppTTGuard",
-   "ext": "uqGL1bNENEIVq+dC1p/Y9uWjuA=="
-  },
-  {
-   "key": "csp_BiliGuard",
-   "name": "📚少儿┃教育",
-   "type": 3,
-   "api": "csp_BiliGuard",
-   "ext": "http://ysys.lic10.cn/ys/config/json/少儿教育.json",
+   "api": "csp_Duopan",
+   "ext": "{\"site_urls\": [\"http://sd.sduc.site/\", \"http://sd.sduc.site/\"], \"threadinfo\": {\"chunksize\": 512, \"threads\": 16}, \"url_key\": \"FeiMaoUC\"}",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_BiliGuard_2",
-   "name": "📚小学┃课堂",
+   "key": "csp_Jianpian",
+   "name": "🎬┃荐片┃影视",
    "type": 3,
-   "api": "csp_BiliGuard",
-   "ext": "http://ysys.lic10.cn/ys/config/js/小学课堂.json",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_BiliGuard_3",
-   "name": "📚高中┃课堂",
-   "type": 3,
-   "api": "csp_BiliGuard",
-   "ext": "http://ysys.lic10.cn/ys/config/json/高中课堂.json",
+   "api": "csp_Jianpian",
+   "ext": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/feimao/ext/6.json",
    "searchable": 0,
    "quickSearch": 0
   }

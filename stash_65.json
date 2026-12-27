@@ -1,51 +1,36 @@
 {
- "spider": "https://play.iptv365.org/白嫖/spider.jar",
+ "spider": "http://zhangqun1818.serv00.net/zq/pro.jar?md5=007dddc1aedbbe022544d0fa13d11c92",
  "sites": [
   {
-   "key": "csp_WebTVB",
-   "name": "影视|云播",
+   "key": "csp_ProxySpider",
+   "name": "油管jar",
    "type": 3,
-   "api": "csp_WebTVB",
-   "ext": "http://www.tvyb03.com",
-   "quickSearch": 0
+   "api": "csp_ProxySpider",
+   "ext": "{\"class\": \"YoutubeSpider\", \"ext\": {\"youtube_txt\": \"http://zhangqun1818.serv00.net/zq/youtube0418.txt\"}}"
   },
   {
-   "key": "csp_WebNM",
-   "name": "影视|农民",
+   "key": "csp_ProxySpider_2",
+   "name": "捡的音乐新",
    "type": 3,
-   "api": "csp_WebNM",
-   "ext": "https://m.wwgz.cn"
+   "api": "csp_ProxySpider",
+   "ext": "{\"class\": \"Music1\", \"ext\": \"http://zhangqun1818.serv00.net/zq/jdyy.json\"}"
   },
   {
-   "key": "csp_Web608",
-   "name": "影视|视觉",
+   "key": "csp_ProxySpider_3",
+   "name": "📚 整合小说源",
    "type": 3,
-   "api": "csp_Web608",
-   "ext": "https://www.6080z.com",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_WebYJ",
-   "name": "影视|哔嘀",
-   "type": 3,
-   "api": "csp_WebYJ",
-   "ext": "https://www.yjys01.com",
+   "api": "csp_ProxySpider",
+   "ext": "{\"class\": \"LegadoSpider\", \"ext\": \"http://zhangqun1818.serv00.net/zq/sources.json\"}",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_Xifan",
-   "name": "动漫|稀饭",
+   "key": "csp_ProxySpider_4",
+   "name": "虎牙合集",
    "type": 3,
-   "api": "csp_Xifan",
-   "ext": "公众号:影视资源站"
-  },
-  {
-   "key": "csp_BookTing",
-   "name": "休闲|听书",
-   "type": 3,
-   "api": "csp_BookTing",
-   "ext": "https://m.365ting.com#公众号#影视资源站",
+   "api": "csp_ProxySpider",
+   "ext": "{\"class\": \"TxtLiveSpider\", \"ext\": \"./虎牙全集.txt\"}",
+   "searchable": 0,
    "quickSearch": 0
   }
  ],

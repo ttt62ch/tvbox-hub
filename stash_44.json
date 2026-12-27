@@ -1,155 +1,72 @@
 {
- "spider": "https://ttt62ch.github.io/tvbox-hub/assets/b6b211136a730d4d.jar",
+ "spider": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/huban/jar/1.jar",
  "sites": [
   {
-   "key": "csp_Bili",
-   "name": "休闲|B站",
+   "key": "csp_DoubanCAT",
+   "name": "导航|万事顺遂",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "http://120.46.39.251/tvbox/tvboxqq/少儿频道/json/bili.json",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_Bili_2",
-   "name": "🌏幼儿启蒙",
-   "type": 3,
-   "api": "csp_Bili",
-   "ext": "http://120.46.39.251/tvbox/tvboxqq/少儿频道/json/幼儿启蒙.json",
-   "searchable": 0
-  },
-  {
-   "key": "csp_Bili_3",
-   "name": "🌏益智┃动画",
-   "type": 3,
-   "api": "csp_Bili",
-   "ext": "http://120.46.39.251/tvbox/tvboxqq/少儿频道/json/益智动画.json",
+   "api": "csp_DoubanCAT",
+   "ext": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/huban/ext/2.json",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_Bili_4",
-   "name": "🌏幼小衔接",
+   "key": "csp_HBAnimeTsukimiCAT",
+   "name": "赏月|动漫",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "http://120.46.39.251/tvbox/tvboxqq/少儿频道/json/幼小衔接.json",
-   "searchable": 0
+   "api": "csp_HBAnimeTsukimiCAT"
   },
   {
-   "key": "csp_Bili_5",
-   "name": "🌏小灯塔",
+   "key": "csp_HBSACAT",
+   "name": "SA|弹幕",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "http://120.46.39.251/tvbox/tvboxqq/少儿频道/json/小灯塔百科.json"
+   "api": "csp_HBSACAT"
   },
   {
-   "key": "csp_Bili_6",
-   "name": "🌏小灯塔科学",
+   "key": "csp_HBHeMaCAT",
+   "name": "河马|弹幕",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "http://120.46.39.251/tvbox/tvboxqq/少儿频道/json/小灯塔科学.json",
-   "searchable": 0
+   "api": "csp_HBHeMaCAT"
   },
   {
-   "key": "csp_Bili_7",
-   "name": "🌏小灯塔地理",
+   "key": "csp_HBcms10CAT",
+   "name": "360|弹幕",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "http://120.46.39.251/tvbox/tvboxqq/少儿频道/json/小灯塔地理.json",
-   "searchable": 0
+   "api": "csp_HBcms10CAT",
+   "ext": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/huban/ext/9.json",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
-   "key": "csp_Bili_8",
-   "name": "🌏小灯塔国学",
+   "key": "csp_HBcms10CAT_2",
+   "name": "摩崖|弹幕",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "http://120.46.39.251/tvbox/tvboxqq/少儿频道/json/小灯塔国学.json",
-   "searchable": 0
+   "api": "csp_HBcms10CAT",
+   "ext": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/huban/ext/11.json",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
-   "key": "csp_Bili_9",
-   "name": "🌏小灯塔人文",
+   "key": "csp_HBcms10CAT_3",
+   "name": "天堂采集|弹幕",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "http://120.46.39.251/tvbox/tvboxqq/少儿频道/json/小灯塔人文.json",
-   "searchable": 0
+   "api": "csp_HBcms10CAT",
+   "ext": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/huban/ext/12.json",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
-   "key": "csp_Bili_10",
-   "name": "🌏儿童拼音",
+   "key": "csp_HBFengYeCAT",
+   "name": "枫叶|弹幕",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "http://120.46.39.251/tvbox/tvboxqq/少儿频道/json/儿童拼音.json",
-   "searchable": 0
+   "api": "csp_HBFengYeCAT"
   },
   {
-   "key": "csp_Bili_11",
-   "name": "🌏儿童识字",
+   "key": "csp_HBcms10CAT_4",
+   "name": "如意|采集",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "http://120.46.39.251/tvbox/tvboxqq/少儿频道/json/儿童识字.json",
-   "searchable": 0
-  },
-  {
-   "key": "csp_Bili_12",
-   "name": "🌏儿童英语",
-   "type": 3,
-   "api": "csp_Bili",
-   "ext": "http://120.46.39.251/tvbox/tvboxqq/少儿频道/json/儿童英语.json",
-   "searchable": 0
-  },
-  {
-   "key": "csp_Bili_13",
-   "name": "🌏儿童硬笔",
-   "type": 3,
-   "api": "csp_Bili",
-   "ext": "http://120.46.39.251/tvbox/tvboxqq/少儿频道/json/儿童硬笔.json",
-   "searchable": 0
-  },
-  {
-   "key": "csp_Bili_14",
-   "name": "🌏儿童思维",
-   "type": 3,
-   "api": "csp_Bili",
-   "ext": "http://120.46.39.251/tvbox/tvboxqq/少儿频道/json/儿童思维.json",
-   "searchable": 0
-  },
-  {
-   "key": "csp_Bili_15",
-   "name": "🌏儿童口才",
-   "type": 3,
-   "api": "csp_Bili",
-   "ext": "http://120.46.39.251/tvbox/tvboxqq/少儿频道/json/儿童口才.json",
-   "searchable": 0
-  },
-  {
-   "key": "csp_Bili_16",
-   "name": "🌏儿童编程",
-   "type": 3,
-   "api": "csp_Bili",
-   "ext": "http://120.46.39.251/tvbox/tvboxqq/少儿频道/json/儿童编程.json",
-   "searchable": 0
-  },
-  {
-   "key": "csp_Bili_17",
-   "name": "🌏儿童武术",
-   "type": 3,
-   "api": "csp_Bili",
-   "ext": "http://120.46.39.251/tvbox/tvboxqq/少儿频道/json/儿童武术.json",
-   "searchable": 0
-  },
-  {
-   "key": "csp_Bili_18",
-   "name": "🌏兴趣培养",
-   "type": 3,
-   "api": "csp_Bili",
-   "ext": "http://120.46.39.251/tvbox/tvboxqq/少儿频道/json/兴趣培养.json"
-  },
-  {
-   "key": "csp_Bili_19",
-   "name": "🅱️央视┃经典",
-   "type": 3,
-   "api": "csp_Bili",
-   "ext": "http://120.46.39.251/tvbox/tvboxqq/少儿频道/json/央视经典.json",
+   "api": "csp_HBcms10CAT",
+   "ext": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/huban/ext/24.json",
    "searchable": 0,
    "quickSearch": 0
   }

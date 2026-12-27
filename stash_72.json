@@ -15,33 +15,6 @@
    "api": "csp_Guazi",
    "ext": "{\"site\": [\"https://sdapi.wjwyms.com\", \"https://apinew.uozvr.com\", \"https://apinew.qksov.com\", \"https://apinew.qwepe.com\"]}",
    "quickSearch": 0
-  },
-  {
-   "key": "csp_Bili",
-   "name": "🧒┆少儿┆教育",
-   "type": 3,
-   "api": "csp_Bili",
-   "ext": "{\"json\": \"https://nos.netease.com/ysf/89370c8ddf36b5e1beb4d71adb921bda.txt\"}",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_Bili_2",
-   "name": "📚┆小学┆课堂",
-   "type": 3,
-   "api": "csp_Bili",
-   "ext": "{\"json\": \"https://nos.netease.com/ysf/d7a21cf34ede56f5c686ecfba5fc7e3f.txt\"}",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_Bili_3",
-   "name": "📐┆初中┆课堂",
-   "type": 3,
-   "api": "csp_Bili",
-   "ext": "{\"json\": \"https://nos.netease.com/ysf/8f55d520f8d70056695740ef151744a7.txt\"}",
-   "searchable": 0,
-   "quickSearch": 0
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"

@@ -1,37 +1,11 @@
 {
- "spider": "http://zhangqun1818.serv00.net/zq/pro.jar?md5=007dddc1aedbbe022544d0fa13d11c92",
+ "spider": "https://ttt62ch.github.io/tvbox-hub/assets/59854dd7049cc5fa.jar",
  "sites": [
   {
-   "key": "csp_ProxySpider",
-   "name": "油管jar",
+   "key": "csp_MiNO",
+   "name": "🍂┃MiNO┃影视",
    "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "{\"class\": \"YoutubeSpider\", \"ext\": {\"youtube_txt\": \"http://zhangqun1818.serv00.net/zq/youtube0418.txt\"}}"
-  },
-  {
-   "key": "csp_ProxySpider_2",
-   "name": "捡的音乐新",
-   "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "{\"class\": \"Music1\", \"ext\": \"http://zhangqun1818.serv00.net/zq/jdyy.json\"}"
-  },
-  {
-   "key": "csp_ProxySpider_3",
-   "name": "📚 整合小说源",
-   "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "{\"class\": \"LegadoSpider\", \"ext\": \"http://zhangqun1818.serv00.net/zq/sources.json\"}",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_ProxySpider_4",
-   "name": "虎牙合集",
-   "type": 3,
-   "api": "csp_ProxySpider",
-   "ext": "{\"class\": \"TxtLiveSpider\", \"ext\": \"./虎牙全集.txt\"}",
-   "searchable": 0,
-   "quickSearch": 0
+   "api": "csp_MiNO"
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"

@@ -1,385 +1,7 @@
 {
  "sites": [
   {
-   "key": "cms_cdn.jsdmirror.com",
-   "name": "🥇永乐｜影视",
-   "type": 3,
-   "api": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox@main/js/永乐视频.js",
-   "searchable": 0
-  },
-  {
-   "key": "cms_cdn.jsdmirror.com_2",
-   "name": "🥇金牌｜影视",
-   "type": 3,
-   "api": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox@main/js/金牌影院.js",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_cdn.jsdmirror.com_3",
-   "name": "🥇海龟｜影视",
-   "type": 3,
-   "api": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox@main/js/海龟.js",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_cdn.jsdmirror.com_4",
-   "name": "🥇鬼片｜影视",
-   "type": 3,
-   "api": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox@main/js/鬼片之家.js",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_cdn.jsdmirror.com_5",
-   "name": "🥇爱看┃影视",
-   "type": 3,
-   "api": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox@main/js/爱看机器人.js",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_cdn.jsdmirror.com_6",
-   "name": "🥇月光┃影视",
-   "type": 3,
-   "api": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox@main/js/月光影视.js",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_cdn.jsdmirror.com_7",
-   "name": "🥇星辰┃影视",
-   "type": 3,
-   "api": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox@main/js/星辰影院.js",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_cdn.jsdmirror.com_8",
-   "name": "🥇耐看┃影视",
-   "type": 3,
-   "api": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox@main/js/耐看.js",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_cdn.jsdmirror.com_9",
-   "name": "🥇播库┃影视",
-   "type": 3,
-   "api": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox@main/js/VmOlRys8_vip.js",
-   "searchable": 0
-  },
-  {
-   "key": "cms_cdn.jsdmirror.com_10",
-   "name": "🥇枫叶┃影视",
-   "type": 3,
-   "api": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox@main/js/FY.js",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_5sbxmjnw9n.coze.site",
-   "name": "🌸聚合｜短剧",
-   "type": 3,
-   "api": "https://5sbxmjnw9n.coze.site/api/files/preview?name=jhdj.js"
-  },
-  {
-   "key": "cms_cdn.jsdmirror.com_11",
-   "name": "🐢采集｜合集",
-   "type": 3,
-   "api": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox@main/js/drpy2.min.js",
-   "ext": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox@main/js/采集之王.js?type=url&params=https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox@main/json/采集静态.json",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_cdn.jsdmirror.com_12",
-   "name": "🥇荐片｜影视",
-   "type": 3,
-   "api": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox@main/js/荐片.js",
-   "searchable": 0
-  },
-  {
-   "key": "cms_cdn.jsdmirror.com_13",
-   "name": "🥇毒舌｜影视",
-   "type": 3,
-   "api": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox@main/js/毒舌影视.js",
-   "searchable": 0
-  },
-  {
-   "key": "cms_cdn.jsdmirror.com_14",
-   "name": "🥇剧迷｜影视",
-   "type": 3,
-   "api": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox@main/js/高清剧迷.js",
-   "searchable": 0
-  },
-  {
-   "key": "cms_xhztv.top",
-   "name": "动漫 | AGE",
-   "type": 3,
-   "api": "http://xhztv.top/dc/%E5%8A%A8%E6%BC%AB%E9%A2%91%E9%81%93/lib/drpy.min.js",
-   "ext": "http://xhztv.top/dc/%E5%8A%A8%E6%BC%AB%E9%A2%91%E9%81%93/lib/AGE动漫.js",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_xhztv.top_2",
-   "name": "动漫 | 妮可动漫",
-   "type": 3,
-   "api": "http://xhztv.top/dc/%E5%8A%A8%E6%BC%AB%E9%A2%91%E9%81%93/lib/drpy.min.js",
-   "ext": "http://xhztv.top/dc/%E5%8A%A8%E6%BC%AB%E9%A2%91%E9%81%93/lib/妮可动漫.js",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_xhztv.top_3",
-   "name": "动漫 | 去看吧",
-   "type": 3,
-   "api": "http://xhztv.top/dc/%E5%8A%A8%E6%BC%AB%E9%A2%91%E9%81%93/lib/drpy.min.js",
-   "ext": "http://xhztv.top/dc/%E5%8A%A8%E6%BC%AB%E9%A2%91%E9%81%93/lib/去看吧.js",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_xhztv.top_4",
-   "name": "动漫 | 异世界",
-   "type": 3,
-   "api": "http://xhztv.top/dc/%E5%8A%A8%E6%BC%AB%E9%A2%91%E9%81%93/lib/drpy.min.js",
-   "ext": "http://xhztv.top/dc/%E5%8A%A8%E6%BC%AB%E9%A2%91%E9%81%93/lib/异世界.js",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_xhztv.top_5",
-   "name": "影视 | 网飞",
-   "type": 3,
-   "api": "http://xhztv.top/dc/%E7%A5%9E%E4%BB%99/lib/drpy.min.js",
-   "ext": "http://xhztv.top/dc/%E7%A5%9E%E4%BB%99/lib/网飞TV.js",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_xhztv.top_6",
-   "name": "影视 | 不开心",
-   "type": 3,
-   "api": "http://xhztv.top/dc/%E7%A5%9E%E4%BB%99/lib/drpy.min.js",
-   "ext": "http://xhztv.top/dc/%E7%A5%9E%E4%BB%99/lib/不开心.js",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_xhztv.top_7",
-   "name": "影视 | 追剧迷",
-   "type": 3,
-   "api": "http://xhztv.top/dc/%E7%A5%9E%E4%BB%99/lib/drpy.min.js",
-   "ext": "http://xhztv.top/dc/%E7%A5%9E%E4%BB%99/lib/追剧迷.js",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_xhztv.top_8",
-   "name": "影视 | 两个磁力",
-   "type": 3,
-   "api": "http://xhztv.top/dc/%E7%A5%9E%E4%BB%99/lib/drpy.min.js",
-   "ext": "http://xhztv.top/dc/%E7%A5%9E%E4%BB%99/lib/两个磁力.js",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_xhztv.top_9",
-   "name": "体育 | 310看球",
-   "type": 3,
-   "api": "http://xhztv.top/dc/%E7%A5%9E%E4%BB%99/lib/drpy.min.js",
-   "ext": "http://xhztv.top/dc/%E7%A5%9E%E4%BB%99/lib/310直播.js",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_xhztv.top_10",
-   "name": "体育 | JRKAN直播",
-   "type": 3,
-   "api": "http://xhztv.top/dc/%E7%A5%9E%E4%BB%99/lib/drpy.min.js",
-   "ext": "http://xhztv.top/dc/%E7%A5%9E%E4%BB%99/lib/JRKAN直播.js",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_xhztv.top_11",
-   "name": "直播 | 综合直播",
-   "type": 3,
-   "api": "http://xhztv.top/dc/%E7%A5%9E%E4%BB%99/lib/drpy.min.js",
-   "ext": "http://xhztv.top/dc/%E7%A5%9E%E4%BB%99/lib/JustLive.js",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_xhztv.top_12",
-   "name": "直播 | 斗鱼",
-   "type": 3,
-   "api": "http://xhztv.top/dc/%E7%A5%9E%E4%BB%99/lib/drpy.min.js",
-   "ext": "http://xhztv.top/dc/%E7%A5%9E%E4%BB%99/lib/斗鱼直播.js",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_xhztv.top_13",
-   "name": "直播 | 虎牙",
-   "type": 3,
-   "api": "http://xhztv.top/dc/%E7%A5%9E%E4%BB%99/lib/drpy.min.js",
-   "ext": "http://xhztv.top/dc/%E7%A5%9E%E4%BB%99/lib/虎牙直播.js",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_xhztv.top_14",
-   "name": "直播 | 哔哩哔哩",
-   "type": 3,
-   "api": "http://xhztv.top/dc/%E7%A5%9E%E4%BB%99/lib/drpy.min.js",
-   "ext": "http://xhztv.top/dc/%E7%A5%9E%E4%BB%99/lib/哔哩直播.js",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_xhztv.top_15",
-   "name": "动漫 | AnFuns",
-   "type": 3,
-   "api": "http://xhztv.top/dc/%E7%A5%9E%E4%BB%99/lib/drpy.min.js",
-   "ext": "http://xhztv.top/dc/%E7%A5%9E%E4%BB%99/lib/AnFuns.js",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_xhztv.top_16",
-   "name": "动漫 | NT动漫",
-   "type": 3,
-   "api": "http://xhztv.top/dc/%E7%A5%9E%E4%BB%99/lib/drpy.min.js",
-   "ext": "http://xhztv.top/dc/%E7%A5%9E%E4%BB%99/lib/NT动漫.js",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_xhztv.top_17",
-   "name": "动漫 | 58动漫",
-   "type": 3,
-   "api": "http://xhztv.top/dc/%E7%A5%9E%E4%BB%99/lib/drpy.min.js",
-   "ext": "http://xhztv.top/dc/%E7%A5%9E%E4%BB%99/lib/58动漫.js",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_xhztv.top_18",
-   "name": "动漫 | 路漫漫",
-   "type": 3,
-   "api": "http://xhztv.top/dc/%E7%A5%9E%E4%BB%99/lib/drpy.min.js",
-   "ext": "http://xhztv.top/dc/%E7%A5%9E%E4%BB%99/lib/路漫漫.js",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_xhztv.top_19",
-   "name": "动漫 | 动漫岛",
-   "type": 3,
-   "api": "http://xhztv.top/dc/%E7%A5%9E%E4%BB%99/lib/drpy.min.js",
-   "ext": "http://xhztv.top/dc/%E7%A5%9E%E4%BB%99/lib/动漫岛.js",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_xhztv.top_20",
-   "name": "动漫 | 爱弹幕",
-   "type": 3,
-   "api": "http://xhztv.top/dc/%E7%A5%9E%E4%BB%99/lib/drpy.min.js",
-   "ext": "http://xhztv.top/dc/%E7%A5%9E%E4%BB%99/lib/爱弹幕.js",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_xhztv.top_21",
-   "name": "动漫 | 曲奇动漫",
-   "type": 3,
-   "api": "http://xhztv.top/dc/%E7%A5%9E%E4%BB%99/lib/drpy.min.js",
-   "ext": "http://xhztv.top/dc/%E7%A5%9E%E4%BB%99/lib/曲奇动漫.js",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_xhztv.top_22",
-   "name": "动漫 | 奇米动漫",
-   "type": 3,
-   "api": "http://xhztv.top/dc/%E7%A5%9E%E4%BB%99/lib/drpy.min.js",
-   "ext": "http://xhztv.top/dc/%E7%A5%9E%E4%BB%99/lib/奇米动漫.js",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_xhztv.top_23",
-   "name": "动漫 | 怡萱动漫",
-   "type": 3,
-   "api": "http://xhztv.top/dc/%E7%A5%9E%E4%BB%99/lib/drpy.min.js",
-   "ext": "http://xhztv.top/dc/%E7%A5%9E%E4%BB%99/lib/怡萱动漫.js",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_xhztv.top_24",
-   "name": "教育 | 儿童启蒙",
-   "type": 3,
-   "api": "http://xhztv.top/dc/%E7%A5%9E%E4%BB%99/lib/drpy.min.js",
-   "ext": "http://xhztv.top/dc/%E7%A5%9E%E4%BB%99/lib/兔小贝.js",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
    "key": "cms_clun.top",
-   "name": "豆瓣[py]",
-   "type": 3,
-   "api": "https://clun.top/py/douban.py",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_clun.top_2",
-   "name": "直播[py]",
-   "type": 3,
-   "api": "https://clun.top/py/yangshipin.py",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_clun.top_3",
-   "name": "短剧[py]",
-   "type": 3,
-   "api": "https://clun.top/py/shortfilm.py",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_clun.top_4",
-   "name": "枫叶[py]",
-   "type": 3,
-   "api": "https://clun.top/py/maple.py",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_clun.top_5",
-   "name": "剧踪[py]",
-   "type": 3,
-   "api": "https://clun.top/py/juzong.py",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_clun.top_6",
-   "name": "红果[py]",
-   "type": 3,
-   "api": "https://clun.top/py/hongguo.py",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_clun.top_7",
    "name": "瓜子[py]",
    "type": 3,
    "api": "https://clun.top/py/guazi.py",
@@ -387,7 +9,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_clun.top_8",
+   "key": "cms_clun.top_2",
    "name": "片库[py]",
    "type": 3,
    "api": "https://clun.top/py/pianku4k.py",
@@ -395,7 +17,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_clun.top_9",
+   "key": "cms_clun.top_3",
    "name": "华视[py]",
    "type": 3,
    "api": "https://clun.top/py/huavod.py",
@@ -403,7 +25,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_clun.top_10",
+   "key": "cms_clun.top_4",
    "name": "如意[py]",
    "type": 3,
    "api": "https://clun.top/py/ruyishipin.py",
@@ -411,7 +33,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_clun.top_11",
+   "key": "cms_clun.top_5",
    "name": "酷客[py]",
    "type": 3,
    "api": "https://clun.top/py/8kvod.py",
@@ -419,7 +41,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_clun.top_12",
+   "key": "cms_clun.top_6",
    "name": "河豚[py]",
    "type": 3,
    "api": "https://clun.top/py/pufferfish.py",
@@ -427,7 +49,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_clun.top_13",
+   "key": "cms_clun.top_7",
    "name": "蛋蛋[py]",
    "type": 3,
    "api": "https://clun.top/py/ddmf.py",
@@ -435,7 +57,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_clun.top_14",
+   "key": "cms_clun.top_8",
    "name": "PPnix[py]",
    "type": 3,
    "api": "https://clun.top/py/ppnix.py",
@@ -443,7 +65,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_clun.top_15",
+   "key": "cms_clun.top_9",
    "name": "LIBVIO[py]",
    "type": 3,
    "api": "https://clun.top/py/libvio.py",
@@ -451,7 +73,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_clun.top_16",
+   "key": "cms_clun.top_10",
    "name": "歪比巴卜[py]",
    "type": 3,
    "api": "https://clun.top/py/wbbb.py",
@@ -459,7 +81,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_clun.top_17",
+   "key": "cms_clun.top_11",
    "name": "可可追剧[py]",
    "type": 3,
    "api": "https://clun.top/py/kkys.py",
@@ -467,7 +89,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_clun.top_18",
+   "key": "cms_clun.top_12",
    "name": "布布追剧[py]",
    "type": 3,
    "api": "https://clun.top/py/bubuzhuiju.py",
@@ -475,7 +97,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_clun.top_19",
+   "key": "cms_clun.top_13",
    "name": "袋鼠影视[py]",
    "type": 3,
    "api": "https://clun.top/py/dsystv.py",
@@ -484,7 +106,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_clun.top_20",
+   "key": "cms_clun.top_14",
    "name": "山楂影视[py]",
    "type": 3,
    "api": "https://clun.top/py/shanzha.py",
@@ -492,7 +114,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_clun.top_21",
+   "key": "cms_clun.top_15",
    "name": "奇优影视[py]",
    "type": 3,
    "api": "https://clun.top/py/qiyoudy.py",
@@ -500,7 +122,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_clun.top_22",
+   "key": "cms_clun.top_16",
    "name": "阳光影视[py]",
    "type": 3,
    "api": "https://clun.top/py/yangguang.py",
@@ -508,7 +130,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_clun.top_23",
+   "key": "cms_clun.top_17",
    "name": "骚火影视[py]",
    "type": 3,
    "api": "https://clun.top/py/saohuo.py",
@@ -516,7 +138,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_clun.top_24",
+   "key": "cms_clun.top_18",
    "name": "多多影视[py]",
    "type": 3,
    "api": "https://clun.top/py/duoduo.py",
@@ -524,7 +146,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_clun.top_25",
+   "key": "cms_clun.top_19",
    "name": "欧乐影院[py]",
    "type": 3,
    "api": "https://clun.top/py/oule.py",
@@ -532,7 +154,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_clun.top_26",
+   "key": "cms_clun.top_20",
    "name": "荐片[js]",
    "type": 3,
    "api": "https://clun.top/js/荐片.js",
@@ -540,7 +162,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_clun.top_27",
+   "key": "cms_clun.top_21",
    "name": "金牌[js]",
    "type": 3,
    "api": "https://clun.top/js/金牌影视.js",
@@ -548,7 +170,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_clun.top_28",
+   "key": "cms_clun.top_22",
    "name": "apple[js]",
    "type": 3,
    "api": "https://clun.top/js/apple.js",
@@ -556,7 +178,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_clun.top_29",
+   "key": "cms_clun.top_23",
    "name": "聚合短剧[js]",
    "type": 3,
    "api": "https://clun.top/js/聚合短剧.js",
@@ -564,7 +186,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_clun.top_30",
+   "key": "cms_clun.top_24",
    "name": "番茄动漫[py]",
    "type": 3,
    "api": "https://clun.top/py/fqdm.py",
@@ -572,7 +194,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_clun.top_31",
+   "key": "cms_clun.top_25",
    "name": "高清电影[py]",
    "type": 3,
    "api": "https://clun.top/py/高清电影.py",
@@ -580,7 +202,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_clun.top_32",
+   "key": "cms_clun.top_26",
    "name": "金牌影院[py]",
    "type": 3,
    "api": "https://clun.top/py/goldmedal.py",
@@ -588,7 +210,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_clun.top_33",
+   "key": "cms_clun.top_27",
    "name": "奇优动漫[py]",
    "type": 3,
    "api": "https://clun.top/py/奇优动漫.py",
@@ -596,7 +218,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_clun.top_34",
+   "key": "cms_clun.top_28",
    "name": "粤漫动漫[py]",
    "type": 3,
    "api": "https://clun.top/py/粤漫.py",
@@ -604,7 +226,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_clun.top_35",
+   "key": "cms_clun.top_29",
    "name": "界影视[py]",
    "type": 3,
    "api": "https://clun.top/py/jieyingshi.py",
@@ -612,7 +234,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_clun.top_36",
+   "key": "cms_clun.top_30",
    "name": "爱瓜TV[py]",
    "type": 3,
    "api": "https://clun.top/py/aigua.py",
@@ -620,7 +242,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_clun.top_37",
+   "key": "cms_clun.top_31",
    "name": "国外剧情[py]",
    "type": 3,
    "api": "https://clun.top/py/guowaiju.py",
@@ -628,15 +250,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_clun.top_38",
-   "name": "偷乐短剧[py]",
-   "type": 3,
-   "api": "https://clun.top/py/偷乐短剧.py",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_clun.top_39",
+   "key": "cms_clun.top_32",
    "name": "嗨皮影视[py]",
    "type": 3,
    "api": "https://clun.top/py/嗨皮影视.py",
@@ -644,7 +258,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_clun.top_40",
+   "key": "cms_clun.top_33",
    "name": "云端影视[py]",
    "type": 3,
    "api": "https://clun.top/py/云端影视.py",
@@ -652,7 +266,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_clun.top_41",
+   "key": "cms_clun.top_34",
    "name": "云速影视[py]",
    "type": 3,
    "api": "https://clun.top/py/云速影视.py",
@@ -660,7 +274,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_clun.top_42",
+   "key": "cms_clun.top_35",
    "name": "农牧影视[py]",
    "type": 3,
    "api": "https://clun.top/py/农民影视.py",
@@ -668,7 +282,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_clun.top_43",
+   "key": "cms_clun.top_36",
    "name": "文才影视[py]",
    "type": 3,
    "api": "https://clun.top/py/文才影视.py",
@@ -677,7 +291,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_clun.top_44",
+   "key": "cms_clun.top_37",
    "name": "4KAV[py]",
    "type": 3,
    "api": "https://clun.top/py/4KAV.py",
@@ -685,7 +299,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_clun.top_45",
+   "key": "cms_clun.top_38",
    "name": "YYMP3[py]",
    "type": 3,
    "api": "https://clun.top/py/yymp3.py",
@@ -693,7 +307,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_clun.top_46",
+   "key": "cms_clun.top_39",
    "name": "KTV歌厅",
    "type": 3,
    "api": "https://clun.top/lib/drpy2.min.js",
@@ -702,7 +316,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_clun.top_47",
+   "key": "cms_clun.top_40",
    "name": "🐼️┃电视┃直播",
    "type": 3,
    "api": "https://clun.top/lib/live2vod.js",
@@ -711,7 +325,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_clun.top_48",
+   "key": "cms_clun.top_41",
    "name": "MiFun｜动漫",
    "type": 3,
    "api": "https://clun.top/py/mifun.py",
@@ -719,7 +333,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_clun.top_49",
+   "key": "cms_clun.top_42",
    "name": "樱花｜动漫",
    "type": 3,
    "api": "https://clun.top/py/yinhuaone.py",
@@ -810,15 +424,6 @@
   },
   {
    "key": "cms_gh-proxy.com_11",
-   "name": "影视 | 南瓜影视[js]",
-   "type": 3,
-   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/南瓜影视.js",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_gh-proxy.com_12",
    "name": "影视 | Auete[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -827,7 +432,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.com_13",
+   "key": "cms_gh-proxy.com_12",
    "name": "影视 | cokemv[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -836,7 +441,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.com_14",
+   "key": "cms_gh-proxy.com_13",
    "name": "影视 | LIBVIO[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -845,7 +450,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.com_15",
+   "key": "cms_gh-proxy.com_14",
    "name": "影视 | voflix[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -854,7 +459,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.com_16",
+   "key": "cms_gh-proxy.com_15",
    "name": "影视 | 两个BT[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -863,7 +468,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.com_17",
+   "key": "cms_gh-proxy.com_16",
    "name": "影视 | 量子影视[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -872,7 +477,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.com_18",
+   "key": "cms_gh-proxy.com_17",
    "name": "影视 | 农民影视[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -881,7 +486,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.com_19",
+   "key": "cms_gh-proxy.com_18",
    "name": "影视 | 在线之家[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -890,7 +495,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.com_20",
+   "key": "cms_gh-proxy.com_19",
    "name": "影视 | 量子资源[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -899,7 +504,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.com_21",
+   "key": "cms_gh-proxy.com_20",
    "name": "影视 | 369影视[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -908,7 +513,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.com_22",
+   "key": "cms_gh-proxy.com_21",
    "name": "影视 | 热播库[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -917,7 +522,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.com_23",
+   "key": "cms_gh-proxy.com_22",
    "name": "影视 | 蛋蛋剧[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -926,7 +531,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.com_24",
+   "key": "cms_gh-proxy.com_23",
    "name": "影视 | B站影视[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -935,7 +540,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.com_25",
+   "key": "cms_gh-proxy.com_24",
    "name": "影视 | 凌云影视[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -944,7 +549,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.com_26",
+   "key": "cms_gh-proxy.com_25",
    "name": "影视 | 孜然影视[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -953,7 +558,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.com_27",
+   "key": "cms_gh-proxy.com_26",
    "name": "影视 | 我爱跟剧[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -962,7 +567,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.com_28",
+   "key": "cms_gh-proxy.com_27",
    "name": "影视 | 干饭影视[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -971,7 +576,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.com_29",
+   "key": "cms_gh-proxy.com_28",
    "name": "影视 | 秋霞影视[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -980,16 +585,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.com_30",
-   "name": "影视 | 阿布影院[js]",
-   "type": 3,
-   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/阿布影院.js",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_gh-proxy.com_31",
+   "key": "cms_gh-proxy.com_29",
    "name": "影视 | 电影先生[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -998,7 +594,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.com_32",
+   "key": "cms_gh-proxy.com_30",
    "name": "影视 | 落攻阁影视[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -1007,7 +603,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.com_33",
+   "key": "cms_gh-proxy.com_31",
    "name": "影视 | 69美剧[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -1016,7 +612,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.com_34",
+   "key": "cms_gh-proxy.com_32",
    "name": "影视 | 兄弟影视[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -1025,7 +621,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.com_35",
+   "key": "cms_gh-proxy.com_33",
    "name": "影视 | 4k剧院[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -1034,7 +630,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.com_36",
+   "key": "cms_gh-proxy.com_34",
    "name": "影视 | 爱迪影视[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -1043,7 +639,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.com_37",
+   "key": "cms_gh-proxy.com_35",
    "name": "影视 | 539影视[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -1052,7 +648,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.com_38",
+   "key": "cms_gh-proxy.com_36",
    "name": "影视 | 333影视[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -1061,7 +657,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.com_39",
+   "key": "cms_gh-proxy.com_37",
    "name": "影视 | 996影视[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -1070,7 +666,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.com_40",
+   "key": "cms_gh-proxy.com_38",
    "name": "影视 | 188影视[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -1079,7 +675,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.com_41",
+   "key": "cms_gh-proxy.com_39",
    "name": "影视 | 哔嘀影视[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -1088,7 +684,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.com_42",
+   "key": "cms_gh-proxy.com_40",
    "name": "影视 | 7喜影院[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -1097,7 +693,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.com_43",
+   "key": "cms_gh-proxy.com_41",
    "name": "影视 | 18哈[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -1106,7 +702,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.com_44",
+   "key": "cms_gh-proxy.com_42",
    "name": "影视 | 567电影院[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -1115,7 +711,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.com_45",
+   "key": "cms_gh-proxy.com_43",
    "name": "影视 | Fun4K[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -1124,7 +720,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.com_46",
+   "key": "cms_gh-proxy.com_44",
    "name": "影视 | KOK影院[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -1133,16 +729,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.com_47",
-   "name": "影视 | TVB云播[js]",
-   "type": 3,
-   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/TVB云播.js",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_gh-proxy.com_48",
+   "key": "cms_gh-proxy.com_45",
    "name": "影视 | UrleBird[飞][js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -1151,16 +738,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.com_49",
-   "name": "影视 | 爱看影院[js]",
-   "type": 3,
-   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/爱看影院.js",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_gh-proxy.com_50",
+   "key": "cms_gh-proxy.com_46",
    "name": "影视 | 北川影视[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -1169,7 +747,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.com_51",
+   "key": "cms_gh-proxy.com_47",
    "name": "影视 | 尘落影视[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -1178,7 +756,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.com_52",
+   "key": "cms_gh-proxy.com_48",
    "name": "影视 | 达达龟[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -1187,7 +765,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.com_53",
+   "key": "cms_gh-proxy.com_49",
    "name": "影视 | 蛋蛋赞[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -1196,7 +774,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.com_54",
+   "key": "cms_gh-proxy.com_50",
    "name": "影视 | 多瑙影视[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -1205,7 +783,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.com_55",
+   "key": "cms_gh-proxy.com_51",
    "name": "影视 | 剧迷su[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -1214,7 +792,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.com_56",
+   "key": "cms_gh-proxy.com_52",
    "name": "影视 | 看韩剧[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -1223,7 +801,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.com_57",
+   "key": "cms_gh-proxy.com_53",
    "name": "影视 | 看了么[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -1232,16 +810,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.com_58",
-   "name": "影视 | 蓝光影院[js]",
-   "type": 3,
-   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/蓝光影院.js",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_gh-proxy.com_59",
+   "key": "cms_gh-proxy.com_54",
    "name": "影视 | 首播影院[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -1250,7 +819,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.com_60",
+   "key": "cms_gh-proxy.com_55",
    "name": "影视 | 小白菜电影[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -1259,7 +828,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.com_61",
+   "key": "cms_gh-proxy.com_56",
    "name": "影视 | 影视工场[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -1268,7 +837,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.com_62",
+   "key": "cms_gh-proxy.com_57",
    "name": "影视 | 影视之家[V2][js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -1277,16 +846,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.com_63",
-   "name": "影视 | 悠久影院[js]",
-   "type": 3,
-   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/悠久影院.js",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_gh-proxy.com_64",
+   "key": "cms_gh-proxy.com_58",
    "name": "影视 | 中国人线上看[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -1295,7 +855,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.com_65",
+   "key": "cms_gh-proxy.com_59",
    "name": "影视 | 555电影[V2]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -1304,7 +864,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.com_66",
+   "key": "cms_gh-proxy.com_60",
    "name": "影视 | 69美剧[V2]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -1313,7 +873,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.com_67",
+   "key": "cms_gh-proxy.com_61",
    "name": "影视 | cokemv[V2]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -1322,7 +882,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.com_68",
+   "key": "cms_gh-proxy.com_62",
    "name": "影视 | UM电影[V2]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -1331,16 +891,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.com_69",
-   "name": "影视 | 爱迪[V2][js]",
-   "type": 3,
-   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/爱迪[V2].js",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_gh-proxy.com_70",
+   "key": "cms_gh-proxy.com_63",
    "name": "影视 | 宝片[V2]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -1349,7 +900,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.com_71",
+   "key": "cms_gh-proxy.com_64",
    "name": "影视 | 刺桐[V2][js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -1358,7 +909,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.com_72",
+   "key": "cms_gh-proxy.com_65",
    "name": "影视 | 咕噜[V2]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -1367,7 +918,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.com_73",
+   "key": "cms_gh-proxy.com_66",
    "name": "影视 | 吼吼[V2]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -1376,7 +927,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.com_74",
+   "key": "cms_gh-proxy.com_67",
    "name": "影视 | 曲奇影视[V2]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -1385,7 +936,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.com_75",
+   "key": "cms_gh-proxy.com_68",
    "name": "影视 | 影探[V2]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -1394,7 +945,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.com_76",
+   "key": "cms_gh-proxy.com_69",
    "name": "影视 | 北极狐[V2]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -1403,16 +954,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.com_77",
-   "name": "影视 | 大米星球[V2]",
-   "type": 3,
-   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/大米星球[V2].js",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_gh-proxy.com_78",
+   "key": "cms_gh-proxy.com_70",
    "name": "影视 | 奈飞狗[V2]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -1421,7 +963,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.com_79",
+   "key": "cms_gh-proxy.com_71",
    "name": "影视 | 思古影视[V2]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -1430,25 +972,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.com_80",
-   "name": "影视 | 映迷[V2]",
-   "type": 3,
-   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/映迷[V2].js",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_gh-proxy.com_81",
-   "name": "影视 | 美益达[V2]",
-   "type": 3,
-   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/美益达[V2].js",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_gh-proxy.com_82",
+   "key": "cms_gh-proxy.com_72",
    "name": "影视 | 落攻阁影视[V2]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -1457,16 +981,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.com_83",
-   "name": "影视 | 西门[V2]",
-   "type": 3,
-   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/西门[V2].js",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_gh-proxy.com_84",
+   "key": "cms_gh-proxy.com_73",
    "name": "影视 | 路人甲[V2]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -1475,7 +990,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.com_85",
+   "key": "cms_gh-proxy.com_74",
    "name": "影视 | 鑫鑫[V2]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -1484,7 +999,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.com_86",
+   "key": "cms_gh-proxy.com_75",
    "name": "官源 | 360[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -1493,7 +1008,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.com_87",
+   "key": "cms_gh-proxy.com_76",
    "name": "百忙无果[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -1502,7 +1017,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.com_88",
+   "key": "cms_gh-proxy.com_77",
    "name": "腾云驾雾[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -1511,7 +1026,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.com_89",
+   "key": "cms_gh-proxy.com_78",
    "name": "奇珍异兽[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -1520,7 +1035,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.com_90",
+   "key": "cms_gh-proxy.com_79",
    "name": "官源 | 搜狗[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -1529,44 +1044,35 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.com_91",
-   "name": "优酷[js]",
-   "type": 3,
-   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/优酷.js",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_gh-proxy.com_92",
+   "key": "cms_gh-proxy.com_80",
    "name": "4KHDR[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/4khdr.js"
   },
   {
-   "key": "cms_gh-proxy.com_93",
+   "key": "cms_gh-proxy.com_81",
    "name": "磁力 | 极影网[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/jiyingw.js"
   },
   {
-   "key": "cms_gh-proxy.com_94",
+   "key": "cms_gh-proxy.com_82",
    "name": "MP4电影[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/mp4us.js"
   },
   {
-   "key": "cms_gh-proxy.com_95",
+   "key": "cms_gh-proxy.com_83",
    "name": "电影港[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/dygang.js"
   },
   {
-   "key": "cms_gh-proxy.com_96",
+   "key": "cms_gh-proxy.com_84",
    "name": "酷吧[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -1574,14 +1080,14 @@
    "searchable": 0
   },
   {
-   "key": "cms_gh-proxy.com_97",
+   "key": "cms_gh-proxy.com_85",
    "name": "新版6v[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/xb6v.js"
   },
   {
-   "key": "cms_gh-proxy.com_98",
+   "key": "cms_gh-proxy.com_86",
    "name": "美剧迷[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -1589,15 +1095,7 @@
    "searchable": 0
   },
   {
-   "key": "cms_gh-proxy.com_99",
-   "name": "低端[js]",
-   "type": 3,
-   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
-   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/ddys.js",
-   "searchable": 0
-  },
-  {
-   "key": "cms_gh-proxy.com_100",
+   "key": "cms_gh-proxy.com_87",
    "name": "libvio[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -1605,7 +1103,7 @@
    "searchable": 0
   },
   {
-   "key": "cms_gh-proxy.com_101",
+   "key": "cms_gh-proxy.com_88",
    "name": "团长[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -1613,7 +1111,7 @@
    "searchable": 0
   },
   {
-   "key": "cms_gh-proxy.com_102",
+   "key": "cms_gh-proxy.com_89",
    "name": "dydhhy[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -1621,7 +1119,7 @@
    "searchable": 0
   },
   {
-   "key": "cms_gh-proxy.com_103",
+   "key": "cms_gh-proxy.com_90",
    "name": "97tvs[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -1629,7 +1127,7 @@
    "searchable": 0
   },
   {
-   "key": "cms_gh-proxy.com_104",
+   "key": "cms_gh-proxy.com_91",
    "name": "rrdyw[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -1637,7 +1135,7 @@
    "searchable": 0
   },
   {
-   "key": "cms_gh-proxy.com_105",
+   "key": "cms_gh-proxy.com_92",
    "name": "校长[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -1645,7 +1143,7 @@
    "searchable": 0
   },
   {
-   "key": "cms_gh-proxy.com_106",
+   "key": "cms_gh-proxy.com_93",
    "name": "人人搜[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -1653,7 +1151,7 @@
    "searchable": 0
   },
   {
-   "key": "cms_gh-proxy.com_107",
+   "key": "cms_gh-proxy.com_94",
    "name": "奇妙搜[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -1661,7 +1159,7 @@
    "searchable": 0
   },
   {
-   "key": "cms_gh-proxy.com_108",
+   "key": "cms_gh-proxy.com_95",
    "name": "爱盘搜[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -1669,7 +1167,7 @@
    "searchable": 0
   },
   {
-   "key": "cms_gh-proxy.com_109",
+   "key": "cms_gh-proxy.com_96",
    "name": "趣盘搜[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -1677,7 +1175,7 @@
    "searchable": 0
   },
   {
-   "key": "cms_gh-proxy.com_110",
+   "key": "cms_gh-proxy.com_97",
    "name": "meow搜[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
@@ -1685,19 +1183,546 @@
    "searchable": 0
   },
   {
-   "key": "cms_gh-proxy.com_111",
+   "key": "cms_gh-proxy.com_98",
    "name": "磁力 | 磁力熊[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/磁力熊[磁].js"
   },
   {
-   "key": "cms_gh-proxy.com_112",
+   "key": "cms_gh-proxy.com_99",
    "name": "磁力 | 6V新版[js]",
    "type": 3,
    "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/6V新版[磁].js"
+  },
+  {
+   "key": "cms_gh-proxy.com_100",
+   "name": "少儿 | 童趣[js]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/童趣.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.com_101",
+   "name": "少儿 | 兔小贝[js]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/兔小贝.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.com_102",
+   "name": "少儿 | 有声绘本[js]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/有声绘本网.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.com_103",
+   "name": "弹幕 | 哔哩合集[js]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/我的哔哩.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.com_104",
+   "name": "哔哩直播[js]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/哔哩直播.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.com_105",
+   "name": "弹幕 | 哔哩影视[js]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/哔哩影视.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.com_106",
+   "name": "弹幕 | JustLive[js]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/JustLive.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.com_107",
+   "name": "直播 | 斗鱼[js]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/斗鱼直播.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.com_108",
+   "name": "虎牙直播(JS)",
+   "type": 3,
+   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/虎牙直播.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.com_109",
+   "name": "310直播",
+   "type": 3,
+   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/310直播.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.com_110",
+   "name": "体育 | JRKAN直播[js]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy.min.js",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/JRKAN直播.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.com_111",
+   "name": "体育 | 抓饭体育[js]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy.min.js",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/抓饭体育.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.com_112",
+   "name": "电视 | 好趣网[js]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/好趣网.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.com_113",
+   "name": "相声 | 相声随身听[js]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/相声随身听.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.com_114",
+   "name": "评书 | 评书随身听[js]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/评书随身听.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.com_115",
+   "name": "格斗 | 武享吧[js]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/武享吧.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.com_116",
+   "name": "网盘 | Alist[js]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/alist.min.js",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/alist.json",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.com_117",
+   "name": "动漫 | 58动漫[js]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/58动漫.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.com_118",
+   "name": "动漫 | AGE动漫[js]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/AGE动漫.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.com_119",
+   "name": "动漫 | AnFuns[js]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/AnFuns.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.com_120",
+   "name": "动漫 | Anime1动畫[js]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/Anime1动畫.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.com_121",
+   "name": "动漫 | NT动漫[js]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/NT动漫.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.com_122",
+   "name": "动漫 | NyaFun[js]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/NyaFun.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.com_123",
+   "name": "动漫 | 爱弹幕[js]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/爱弹幕.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.com_124",
+   "name": "动漫 | 动漫岛[js]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/动漫岛.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.com_125",
+   "name": "动漫 | 奇米动漫[js]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/奇米动漫.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.com_126",
+   "name": "动漫 | 去看吧[js]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/去看吧.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.com_127",
+   "name": "动漫 | 曲奇动漫[js]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/曲奇动漫.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.com_128",
+   "name": "动漫 | 异世界动漫[js]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/异世界动漫.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.com_129",
+   "name": "动漫 | 怡萱动漫[js]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/怡萱动漫.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.com_130",
+   "name": "音频 | A8音乐[js]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/A8音乐.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.com_131",
+   "name": "音频 | DJ音乐[js]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/DJ音乐.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.com_132",
+   "name": "音频 | 啦啦DJ[js]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/啦啦DJ.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.com_133",
+   "name": "音频 | 清风DJ[js]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/清风DJ.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.com_134",
+   "name": "广播 | 广播迷FM[js]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/广播迷FM.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.com_135",
+   "name": "广播 | 蜻蜓FM[js]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/蜻蜓FM.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.com_136",
+   "name": "听书 | i275听书[js]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/i275听书.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.com_137",
+   "name": "听书 | 爱上你听书[js]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/爱上你听书网.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.com_138",
+   "name": "听书 | 博看听书[js]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/博看听书.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.com_139",
+   "name": "听书 | 海洋听书[js]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/海洋听书.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.com_140",
+   "name": "听书 | 六月听书[js]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/六月听书.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.com_141",
+   "name": "听书 | 有声小说[js]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/有声小说吧.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.com_142",
+   "name": "聚合 | 播客[js]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/播客.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.com_143",
+   "name": "聚合 | 短视频[js]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/短视频.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.com_144",
+   "name": "聚合 | 酷6网[js]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/酷6网.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.com_145",
+   "name": "聚合 | 网易公版[js]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/网易公版影像.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.com_146",
+   "name": "MV | 爱车MV[js]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/爱车MV.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.com_147",
+   "name": "MV | 酷奇[js]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/酷奇MV.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.com_148",
+   "name": "影视 | 爱看机器人[js]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/爱看机器人.js"
+  },
+  {
+   "key": "cms_gh-proxy.com_149",
+   "name": "影视 | 爱看机器人2[js]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/ikanbot2.js"
+  },
+  {
+   "key": "cms_gh-proxy.com_150",
+   "name": "影视 | 百度测试[js]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/jsapi2.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.com_151",
+   "name": "影视 | 139影视[js]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/139影视.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.com_152",
+   "name": "影视 | 348电影网[js]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/348电影网.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.com_153",
+   "name": "影视 | 4K电影网[js]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/4K电影网.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.com_154",
+   "name": "影视 | JangoIndex[js]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/JangoIndex.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.com_155",
+   "name": "影视 | NY影院[js]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/NY影院.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.com_156",
+   "name": "影视 | 被窝电影[js]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/被窝电影.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.com_157",
+   "name": "影视 | 厂长资源[js]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/厂长资源.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.com_158",
+   "name": "影视 | 楚门影院[js]",
+   "type": 3,
+   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/js/楚门影院.js",
+   "searchable": 0,
+   "quickSearch": 0
   }
  ],
- "notice": "自建仓 · cms/js/py（无需 spider） · 第 2/10 片"
+ "notice": "自建仓 · cms/js/py（无需 spider） · 第 2/7 片"
 }

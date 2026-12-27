@@ -1,48 +1,27 @@
 {
- "spider": "https://jihulab.com/jyqhkd/kd/-/raw/main/fan.txt",
+ "spider": "https://wget.la/https://raw.githubusercontent.com/yw88075/tvbox/main/HeChengChaXiu.jar",
  "sites": [
   {
-   "key": "csp_WoGG",
-   "name": "🎈玩偶┃4K弹幕",
+   "key": "csp_XBPQ",
+   "name": "🔥电影蜜蜂🔥",
    "type": 3,
-   "api": "csp_WoGG",
-   "ext": "http://127.0.0.1:9978/file/tvbox/token.txt"
+   "api": "csp_XBPQ",
+   "ext": "https://wget.la/https://raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/%E7%94%B5%E5%BD%B1%E8%9C%9C%E8%9C%82.json"
   },
   {
-   "key": "csp_AppMao",
-   "name": "☀南坊┃App",
+   "key": "csp_XBPQ_2",
+   "name": "🔥美剧天堂🔥",
    "type": 3,
-   "api": "csp_AppMao",
-   "ext": "FbjCcU1KqpC5pkRX4Q3D+NciPclIFs4EHzRV89m3pENRS6PivxPrlXvH/4efUSWwUCWwwk8srkIDSXN9RIJkSCZPJqnRikLRakBH0XBB6uNlX6XgMjhUKBTbBXopnsWdvXX6OowIBLQ78wghs3yRbgJxOYvrglBVIeI4cTcDGxixtMJ+yL0zE9g1d+N2RH4JERZh3CoYXSO1hH420ARbjt08lerroREmfGoT8JEGfTFW3MrK3hWueIyRsyOllsj/P87VXSxEVLnwNm4fos8lCFL74+azvs61n89svqg="
+   "api": "csp_XBPQ",
+   "ext": "https://wget.la/https://raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/%E7%BE%8E%E5%89%A7%E5%A4%A9%E5%A0%82.json"
   },
   {
-   "key": "csp_Auete",
-   "name": "🏂奥特┃直连",
+   "key": "csp_Bili",
+   "name": "🔥哔哩┃综合🔥",
    "type": 3,
-   "api": "csp_Auete",
-   "ext": "https://haozhansou.com/"
-  },
-  {
-   "key": "csp_AList",
-   "name": "🍰小鸭┃网盘",
-   "type": 3,
-   "api": "csp_AList",
-   "ext": "{\"vodPic\": \"https://s1.imagehub.cc/images/2023/11/13/98b4ce8284509da2525ddb9d8aac83a0.th.jpeg\", \"drives\": [{\"name\": \"🦆托盘\", \"server\": \"https://pan.mediy.cn/\"}]}",
+   "api": "csp_Bili",
+   "ext": "{\"json\": \"./ext/bili.json\", \"cookie\": \"\"}",
    "quickSearch": 0
-  },
-  {
-   "key": "csp_YiSo",
-   "name": "☁️易搜┃4K搜",
-   "type": 3,
-   "api": "csp_YiSo",
-   "ext": "http://127.0.0.1:9978/file/tvbox/token.txt"
-  },
-  {
-   "key": "csp_Zhaozy",
-   "name": "🐺资源┃搜索",
-   "type": 3,
-   "api": "csp_Zhaozy",
-   "ext": "http://127.0.0.1:9978/file/tvbox/token.txt"
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"

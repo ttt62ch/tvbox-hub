@@ -1,148 +1,88 @@
 {
- "spider": "https://gh-proxy.com/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/custom_spider.jar",
+ "spider": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/jar/custom_spider.jar",
  "sites": [
   {
-   "key": "csp_DyGod",
-   "name": "🧲电影天堂",
+   "key": "csp_Wogg",
+   "name": "玩偶",
    "type": 3,
-   "api": "csp_DyGod"
+   "api": "csp_Wogg",
+   "ext": "{\"token\": \"影視天下第一\", \"filter\": \"./json/wogg.json\"}",
+   "quickSearch": 0
   },
   {
-   "key": "csp_QnMp4",
-   "name": "🧲七妹",
+   "key": "csp_Bili",
+   "name": "哔哩",
    "type": 3,
-   "api": "csp_QnMp4"
+   "api": "csp_Bili",
+   "ext": "{\"json\": \"./json/bili.json\", \"type\": \"帕梅拉#太极拳#广场舞#演唱会\", \"cookie\": \"\"}",
+   "quickSearch": 0
   },
   {
-   "key": "csp_BLSGod",
-   "name": "🧲80S影视",
+   "key": "csp_Star",
+   "name": "星星",
    "type": 3,
-   "api": "csp_BLSGod"
+   "api": "csp_Star",
+   "quickSearch": 0
   },
   {
-   "key": "csp_JianPian",
-   "name": "🔨荐片",
+   "key": "csp_Jianpian",
+   "name": "賤賤",
    "type": 3,
-   "api": "csp_JianPian"
+   "api": "csp_Jianpian",
+   "ext": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/json/jianpian.json",
+   "quickSearch": 0
   },
   {
-   "key": "csp_Ikanbot",
-   "name": "👾Ikanbot",
+   "key": "csp_XPathMacFilter",
+   "name": "獨播",
    "type": 3,
-   "api": "csp_Ikanbot",
-   "ext": "https://www2.ikanbot.com"
+   "api": "csp_XPathMacFilter",
+   "ext": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/json/duboku.json",
+   "quickSearch": 0
   },
   {
-   "key": "csp_XYQHiker",
-   "name": "🎻戏曲多多",
+   "key": "csp_AList",
+   "name": "网盘",
    "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/戏曲多多.json"
+   "api": "csp_AList",
+   "ext": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/json/alist.json",
+   "quickSearch": 0
   },
   {
-   "key": "csp_XYQHiker_2",
-   "name": "🛎风铃动漫(XYQH)",
+   "key": "csp_WebDAV",
+   "name": "云盘",
    "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/风铃动漫.json"
+   "api": "csp_WebDAV",
+   "ext": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/json/webdav.json",
+   "quickSearch": 0
   },
   {
-   "key": "csp_XYQHiker_3",
-   "name": "🌸樱花动漫(XYQH)",
+   "key": "csp_YiSo",
+   "name": "易搜",
    "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/樱花动漫.json"
+   "api": "csp_YiSo",
+   "quickSearch": 0
   },
   {
-   "key": "csp_XYQHiker_4",
-   "name": "🔭去看吧动漫(XYQH)",
+   "key": "csp_UpYun",
+   "name": "雲搜",
    "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/去看吧动漫.json"
+   "api": "csp_UpYun",
+   "quickSearch": 0
   },
   {
-   "key": "csp_XYQHiker_5",
-   "name": "🙀嗷呜动漫(XYQH)",
+   "key": "csp_XiaoZhiTiao",
+   "name": "紙條搜",
    "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/嗷呜动漫.json"
+   "api": "csp_XiaoZhiTiao",
+   "quickSearch": 0
   },
   {
-   "key": "csp_XYQHiker_6",
-   "name": "🚌动漫巴士(XYQH)",
+   "key": "csp_Zhaozy",
+   "name": "找資源",
    "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/动漫巴士.json"
-  },
-  {
-   "key": "csp_XYQHiker_7",
-   "name": "路漫漫(XYQH)",
-   "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/路漫漫.json"
-  },
-  {
-   "key": "csp_XYQHiker_8",
-   "name": "番茶动漫(XYQH)",
-   "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/番茶动漫.json"
-  },
-  {
-   "key": "csp_XYQHiker_9",
-   "name": "AGE动漫(XYQH)",
-   "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/age动漫.json"
-  },
-  {
-   "key": "csp_XYQHiker_10",
-   "name": "🎬短剧五五",
-   "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/短剧五五.json"
-  },
-  {
-   "key": "csp_XYQHiker_11",
-   "name": "🔥骚火电影VIP(XYQH)",
-   "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/骚火电影VIP.json"
-  },
-  {
-   "key": "csp_XYQHiker_12",
-   "name": "爱看电影(XYQH)",
-   "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/爱看电影.json"
-  },
-  {
-   "key": "csp_XYQHiker_13",
-   "name": "低端影视(XYQH)",
-   "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/低端影视.json"
-  },
-  {
-   "key": "csp_XYQHiker_14",
-   "name": "🔍看影网(XYQH)",
-   "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/看影网.json"
-  },
-  {
-   "key": "csp_XYQHiker_15",
-   "name": "好影快看(XYQH)",
-   "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/好影快看.json"
-  },
-  {
-   "key": "csp_XYQHiker_16",
-   "name": "🐠斗鱼直播(XYQH)",
-   "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/斗鱼直播.json",
+   "api": "csp_Zhaozy",
+   "ext": "影視天下第一$$$test2$$$test2",
    "quickSearch": 0
   }
  ],

@@ -1,12 +1,12 @@
 {
- "spider": "https://gh-proxy.com/https://github.com/lemonguo121/BoxRes/raw/main/Myuse/lib/fm.jar",
+ "spider": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/wangerxiao/jar/1.jpg",
  "sites": [
   {
-   "key": "csp_Push",
-   "name": "🛴┃手机┃推送",
+   "key": "csp_NewDouBanGuard",
+   "name": "🐮【更新日期:20261215】🐮",
    "type": 3,
-   "api": "csp_Push",
-   "ext": "http://127.0.0.1:9978/file/tvbox/token.txt+4k|auto|fhd",
+   "api": "csp_NewDouBanGuard",
+   "ext": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/wangerxiao/ext/2.txt",
    "searchable": 0,
    "quickSearch": 0
   }
