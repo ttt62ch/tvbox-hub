@@ -30,6 +30,7 @@ def main():
     ap.add_argument("--manifest", default=os.path.join(T.ROOT, "data", "assets.json"),
                     help="镜像清单 JSON（提交到仓库后云端导出也会改写 spider）")
     ap.add_argument("--apply", action="store_true")
+    ap.add_argument("--skip-existing", action="store_true", help="跳过 asset 表里已 OK 且已有 mirror_url 的载体")
     ap.add_argument("--timeout", type=int, default=20)
     a = ap.parse_args()
 
@@ -44,6 +45,10 @@ def main():
             continue
         seen.add(car)
         urls.append(car)
+    if a.skip_existing:
+        done = {r["origin_url"] for r in con.execute(
+            "SELECT origin_url FROM asset WHERE status='OK' AND COALESCE(mirror_url,'')!=''")}
+        urls = [u for u in urls if u not in done]
     urls = urls[:max(0, a.limit)] if a.limit else urls
     print("asset-mirror: carriers=%d apply=%s base=%s" % (len(urls), a.apply, a.base or "(empty)"))
     if not a.apply:

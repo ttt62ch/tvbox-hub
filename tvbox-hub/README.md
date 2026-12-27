@@ -161,6 +161,22 @@ python -m tvboxhub.validate --dir dist/mine --base https://user.github.io/repo/
 - 重新注册：`powershell -ExecutionPolicy Bypass -File tvbox-hub\scripts\register_task.ps1 -Weekly -TaskName TVBox-Hub-Weekly -Time 12:10`。
 - 原 `TVBox-Hub-Daily` 每日任务已停用（可随时启用）；云端 `tvbox-weekly` 仍独立每周一 12:00 运行。
 
+## 发布方式：本地为主 + GitHub Pages（gh-pages 分支）
+
+当前采用方案 A：**本地完成采集、复检、导出和 jar 镜像，GitHub 只做静态托管**。
+
+- 本地定时任务：`TVBox-Hub-Weekly` → `tvbox-hub/scripts/run_weekly.ps1`
+  1. `tools/asset_mirror.py --limit 5 --apply --skip-existing --out tvbox-hub/dist/mine/assets --base https://ttt62ch.github.io/tvbox-hub/assets --manifest data/assets.json`
+  2. `python -m tvboxhub --auto --no-browser`
+  3. `python -m tvboxhub.validate --dir dist/mine --base https://ttt62ch.github.io/tvbox-hub/`
+  4. `tools/publish_pages.py --dist tvbox-hub/dist/mine --branch gh-pages`
+- GitHub Pages：`Settings → Pages → Source = gh-pages 分支 /`（不是 GitHub Actions）
+- 云端 `tvbox-weekly` 工作流已禁用，避免和本地任务重复推送；仅作为手动备用
+- 本地 Git 凭据：Windows Credential Manager + `gh auth git-credential`；gh 配置已放在默认用户配置目录，计划任务无需交互登录
+- `publish_pages.py` 只推送 `dist/mine`（JSON、assets、dashboard、`.nojekyll`）到 `gh-pages`，不改 `main`，不推送数据库
+- 电脑关机时不会更新；可手动执行 `Start-ScheduledTask -TaskName 'TVBox-Hub-Weekly'`
+- 电视端地址不变：`https://ttt62ch.github.io/tvbox-hub/multi.json`
+
 ## L3/L4 真机验证操作步骤
 
 1. 电视/盒子开启「开发者选项 → USB 调试/网络调试」，与电脑同一局域网。
