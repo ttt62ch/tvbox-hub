@@ -89,32 +89,8 @@
    "url": "https://ttt62ch.github.io/tvbox-hub/stash_22.json"
   },
   {
-   "name": "loose_01",
-   "url": "https://ttt62ch.github.io/tvbox-hub/loose_01.json"
-  },
-  {
-   "name": "loose_02",
-   "url": "https://ttt62ch.github.io/tvbox-hub/loose_02.json"
-  },
-  {
-   "name": "loose_03",
-   "url": "https://ttt62ch.github.io/tvbox-hub/loose_03.json"
-  },
-  {
-   "name": "loose_04",
-   "url": "https://ttt62ch.github.io/tvbox-hub/loose_04.json"
-  },
-  {
-   "name": "loose_05",
-   "url": "https://ttt62ch.github.io/tvbox-hub/loose_05.json"
-  },
-  {
-   "name": "loose_06",
-   "url": "https://ttt62ch.github.io/tvbox-hub/loose_06.json"
-  },
-  {
-   "name": "loose_07",
-   "url": "https://ttt62ch.github.io/tvbox-hub/loose_07.json"
+   "name": "loose",
+   "url": "https://ttt62ch.github.io/tvbox-hub/loose.json"
   }
  ]
 }

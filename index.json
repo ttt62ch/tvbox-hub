@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27 20:26:06",
+ "generated_at": "2026-12-27 20:42:59",
  "files": [
   {
    "file": "main.json",
@@ -112,42 +112,12 @@
    "jar": "https://jihulab.com/jyqhkd1/kai/-/raw/main/PandaQ240225.jar"
   },
   {
-   "file": "loose_01.json",
-   "sites": 200,
-   "jar": ""
-  },
-  {
-   "file": "loose_02.json",
-   "sites": 200,
-   "jar": ""
-  },
-  {
-   "file": "loose_03.json",
-   "sites": 200,
-   "jar": ""
-  },
-  {
-   "file": "loose_04.json",
-   "sites": 200,
-   "jar": ""
-  },
-  {
-   "file": "loose_05.json",
-   "sites": 200,
-   "jar": ""
-  },
-  {
-   "file": "loose_06.json",
-   "sites": 200,
-   "jar": ""
-  },
-  {
-   "file": "loose_07.json",
-   "sites": 128,
+   "file": "loose.json",
+   "sites": 86,
    "jar": ""
   }
  ],
- "total_sites": 1896,
+ "total_sites": 654,
  "shard": 200,
  "full": false,
  "public_base": "https://ttt62ch.github.io/tvbox-hub",
