@@ -7,13 +7,16 @@
 import argparse
 import concurrent.futures as cf
 import collections
+import hashlib
 import html
 import json
 import os
 import re
 import shutil
 import sqlite3
+import subprocess
 import sys
+import tempfile
 import threading
 import time
 import urllib.parse
@@ -686,10 +689,129 @@ def _l3_check_body(text, ctype=""):
     return "EMPTY"
 
 
+def _l3_js_rule_target(ext_url, timeout):
+    """下载 drpy 规则 JS，用 Node vm 执行并提取 host/homeUrl/url；返回 (target, kind, detail)"""
+    try:
+        st, body, ct, ms, err = T.fetch(ext_url, timeout=timeout)
+    except Exception as e:
+        return "", "DEAD", "js rule %s:%s" % (type(e).__name__, str(e)[:60])
+    if st != 200 or not body:
+        return "", "DEAD", "js rule http=%s" % st
+    text = T.decode(body)
+    key = hashlib.md5(ext_url.encode("utf-8", "replace")).hexdigest()[:12]
+    path = os.path.join(tempfile.gettempdir(), "tvbox_l3_%s.js" % key)
+    try:
+        with open(path, "w", encoding="utf-8") as f:
+            f.write(text)
+    except Exception as e:
+        return "", "UNKNOWN", "js write:%s" % str(e)[:50]
+    runner = os.path.join(PRJ, "tools", "l3_js_runner.js")
+    node = shutil.which("node") or "node"
+    try:
+        p = subprocess.run([node, runner, path], capture_output=True, timeout=8,
+                           text=True, encoding="utf-8", errors="replace")
+        line = (p.stdout or "").strip().splitlines()[-1] if (p.stdout or "").strip() else ""
+        j = json.loads(line) if line else None
+    except Exception as e:
+        j = None
+        err = str(e)[:60]
+    if not isinstance(j, dict) or not j.get("ok"):
+        return "", "UNKNOWN", "js rule exec fail:%s" % str((j or {}).get("error") or err)[:60]
+    r = j.get("rule") or {}
+    host = (r.get("host") or "").strip()
+    home = (r.get("homeUrl") or r.get("url") or "").strip()
+    if not host and not home:
+        return "", "UNKNOWN", "js rule no host/url"
+    base = host or home
+    u = home or host
+    if not re.match(r"^https?://", u, re.I):
+        if re.match(r"^https?://", base, re.I):
+            u = urllib.parse.urljoin(base if base.endswith("/") else base + "/", u.lstrip("/"))
+        else:
+            return "", "UNKNOWN", "js rule bad url"
+    cid = "1"
+    cu = r.get("class_url")
+    if isinstance(cu, str) and cu.strip():
+        cid = cu.split("&")[0].split("#")[0].strip() or "1"
+    u = (u.replace("fyclass", cid).replace("fypage", "1").replace("**", "1")
+          .replace("{cateId}", cid).replace("{catePg}", "1").replace("{pg}", "1"))
+    u = re.sub(r"\{[^}]+\}", "", u)
+    if not re.match(r"^https?://", u, re.I):
+        return "", "UNKNOWN", "js rule unresolved"
+    return u, "TARGET", "js rule %s" % u[:70]
+
+
+def _l3_py_script(api_url, timeout):
+    """下载 Python 爬虫脚本并缓存到本地；返回 (path, error)"""
+    key = hashlib.md5(api_url.encode("utf-8", "replace")).hexdigest()[:12]
+    path = os.path.join(tempfile.gettempdir(), "tvbox_l3_%s.py" % key)
+    if os.path.exists(path) and os.path.getsize(path) > 100:
+        return path, ""
+    try:
+        st, body, ct, ms, err = T.fetch(api_url, timeout=timeout)
+    except Exception as e:
+        return "", "py script %s:%s" % (type(e).__name__, str(e)[:60])
+    if st != 200 or not body:
+        return "", "py script http=%s" % st
+    text = T.decode(body)
+    if len(text) < 100 or "def " not in text:
+        return "", "py script invalid len=%d" % len(text)
+    tmp = path + ".tmp%d" % threading.get_ident()
+    with open(tmp, "w", encoding="utf-8") as f:
+        f.write(text)
+    os.replace(tmp, path)
+    return path, ""
+
+
+def _l3_py_exec(api_url, ext, timeout):
+    """真实执行 TVBox Python 爬虫：init(ext) -> homeContent/categoryContent 是否有列表"""
+    path, err = _l3_py_script(api_url, timeout)
+    if not path:
+        return ("DEAD", err)
+    runner = os.path.join(PRJ, "tools", "l3_py_runner.py")
+    try:
+        p = subprocess.run([sys.executable, runner, path, ext or ""],
+                           capture_output=True, timeout=max(8, timeout + 4),
+                           text=True, encoding="utf-8", errors="replace")
+        out = (p.stdout or "").strip().splitlines()
+        j = json.loads(out[-1]) if out else None
+    except subprocess.TimeoutExpired:
+        return ("EMPTY", "py timeout")
+    except Exception as e:
+        return ("ERROR", "py exec %s:%s" % (type(e).__name__, str(e)[:60]))
+    if not isinstance(j, dict):
+        return ("ERROR", "py no result")
+    r = j.get("result")
+    detail = str(j.get("detail") or "")[:120]
+    if r == "OK":
+        return ("OK", "py " + detail)
+    if r == "EMPTY":
+        return ("EMPTY", "py " + detail)
+    return ("ERROR", "py " + detail)
+
+
 def _l3_probe(task):
     kind, url, timeout = task
     if kind == "unknown":
         return ("UNKNOWN", "no probeable ext")
+    if kind == "js_rule":
+        target, tk, detail = _l3_js_rule_target(url, timeout)
+        if tk != "TARGET":
+            return (tk, detail)
+        try:
+            st, body, ct, ms, err = T.fetch(target, timeout=timeout)
+        except Exception as e:
+            return ("DEAD", "js target %s:%s" % (type(e).__name__, str(e)[:60]))
+        if st != 200 or not body:
+            return ("DEAD", "js target http=%s" % st)
+        return (_l3_check_body(T.decode(body), ct),
+                "%s len=%d" % (detail, len(body)))
+    if kind == "py_exec":
+        try:
+            api, ext = json.loads(url)
+        except Exception:
+            return ("ERROR", "py payload invalid")
+        return _l3_py_exec(api, ext, timeout)
     if kind == "inline":
         j = _l3_loose_json(url)
         if not isinstance(j, (dict, list)):
@@ -781,6 +903,19 @@ def verify_sites_l3(t=None, limit=0):
                 groups[("unknown", "", 0)].append(r["id"])
         elif eng == "cms" or (r["type"] == 1 and api.startswith("http")):
             groups[("cms", api, 0)].append(r["id"])
+        elif eng == "js":
+            if ext and re.match(r"^https?://", ext, re.I):
+                groups[("js_rule", ext, 0)].append(r["id"])
+            elif raw_ext.startswith("{"):
+                groups[("inline", raw_ext[:4000], 0)].append(r["id"])
+            else:
+                groups[("unknown", "", 0)].append(r["id"])
+        elif eng == "py":
+            if api.startswith("http"):
+                payload = json.dumps([api, raw_ext], ensure_ascii=False)
+                groups[("py_exec", payload, 0)].append(r["id"])
+            else:
+                groups[("unknown", "", 0)].append(r["id"])
         elif ext and re.match(r"^https?://", ext, re.I):
             groups[("asset", ext, 0)].append(r["id"])
         elif api.startswith("http"):
