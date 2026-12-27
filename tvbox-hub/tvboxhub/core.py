@@ -58,6 +58,7 @@ DEFAULTS = {
     "l3_conc": 48,
     "jar_require_l3_ok": True,  # jar 分仓至少 1 个 L3=OK 站点才导出（分仓内其他站点保留）
     "min_shard_sites": 3,       # 单个分仓最少站点数，过小的分仓不导出
+    "l3_strict": True,          # 只导出 L3 探到真实内容的站点（严格质量）
     "snapshot_keep": 5,   # 保留最近 N 份导出快照
     "port": 8809,
     "candidates": [
@@ -518,13 +519,20 @@ def _l3_target(j):
     if any(k in lowkeys for k in ("token", "open_token", "oauth_client_id", "cookie")) and not (
             j.get("分类url") or j.get("主页url")):
         return "", "NEEDS_TOKEN"
-    u = (j.get("分类url") or j.get("主页url") or j.get("url") or j.get("host")
-         or j.get("api") or j.get("接口") or j.get("json"))
+    home = (j.get("主页url") or j.get("host") or j.get("url")
+            or j.get("api") or j.get("接口") or j.get("json"))
+    home = home.split(";;")[0].strip() if isinstance(home, str) else ""
+    u = j.get("分类url") if isinstance(j.get("分类url"), str) else ""
+    if not u.strip():
+        u = home
     if not u or not isinstance(u, str):
         return "", "UNKNOWN"
-    u = u.strip()
+    u = u.split(";;")[0].strip()
     if not re.match(r"^https?://", u, re.I):
-        if "." in u and " " not in u:
+        if re.match(r"^https?://", home, re.I):
+            # 相对分类路径（如 /category/{cateId}/{catePg}/）按主页地址拼成完整 URL
+            u = urllib.parse.urljoin(home if home.endswith("/") else home + "/", u.lstrip("/"))
+        elif "." in u and " " not in u:
             u = "http://" + u
         else:
             return "", "UNKNOWN"
@@ -563,6 +571,9 @@ def _l3_check_body(text, ctype=""):
     if len(t) > 800 and hits >= 2:
         return "OK"
     if len(t) > 3000 and hits >= 1:
+        return "OK"
+    # 自定义规则的采集站（XBPQ 等）：页面不带通用关键字，但有大量条目链接
+    if len(t) > 2000 and low.count("href=") >= 10:
         return "OK"
     return "EMPTY"
 
@@ -1208,6 +1219,7 @@ def build_export(t=None, out_dir=None, shard=None, full=None, only_ok=True):
 
     min_shard = int(s.get("min_shard_sites") or 0)
     require_ok = bool(s.get("jar_require_l3_ok", True))
+    strict = bool(s.get("l3_strict", True))
 
     def _ok_n(items):
         return sum(1 for r in items if r["verdict_l3"] == "OK")
@@ -1215,8 +1227,11 @@ def build_export(t=None, out_dir=None, shard=None, full=None, only_ok=True):
     # 分仓按“已验证内容站点数”优先排序，健康的仓排在前面（main.json 最健康）
     ordered = sorted(groups.items(), key=lambda kv: (-_ok_n(kv[1]), -len(kv[1])))
     for car, items in ordered:
+        if strict:
+            # 严格模式：只导出真正探到内容的站点，避免用户点到“没找到数据”
+            items = [r for r in items if r["verdict_l3"] == "OK"]
         if require_ok and _ok_n(items) == 0:
-            continue  # 整个 jar 载体没有任何 L3=OK 站点，不生成空壳分仓
+            continue  # 整个 jar 载体没有已验证内容站点，不生成空壳分仓
         chunks = [items] if full else [items[i:i + shard] for i in range(0, len(items), shard)]
         spider = _spider_of(car, mirror_map)
         for ch in chunks:
@@ -1235,6 +1250,8 @@ def build_export(t=None, out_dir=None, shard=None, full=None, only_ok=True):
             }, spider)
 
     if loose:
+        if strict:
+            loose = [r for r in loose if r["verdict_l3"] == "OK"]
         chunks = [loose] if full else [loose[i:i + shard] for i in range(0, len(loose), shard)]
         for idx, ch in enumerate(chunks):
             sites = make_sites(ch)
@@ -1284,8 +1301,9 @@ def build_export(t=None, out_dir=None, shard=None, full=None, only_ok=True):
     except Exception:
         _restore_export(snapshot, out_dir)
         raise
-    # L3 内容探活会主动过滤 DEAD/EMPTY/UNKNOWN 站点，允许合理下降；低于 30% 仍回滚保护
-    if prev_total and total < prev_total * 0.3:
+    # L3 内容探活会主动过滤 DEAD/EMPTY/UNKNOWN 站点；严格模式下下降属于预期，只保留绝对质量门
+    drop_guard = 0.0 if s.get("l3_strict", True) else 0.3
+    if drop_guard and prev_total and total < prev_total * drop_guard:
         _restore_export(snapshot, out_dir)
         raise RuntimeError("站点数骤降 %d -> %d，已回滚" % (prev_total, total))
 
@@ -1300,7 +1318,7 @@ def build_export(t=None, out_dir=None, shard=None, full=None, only_ok=True):
         health = {
             "generated_at": T.now(), "export_dir": out_dir, "files": len(files),
             "sites": total, "skipped_sites": len(skipped), "warnings": warnings,
-            "gates": {"min_ok_sites": min_ok, "prev_total": prev_total, "drop_guard": 0.3},
+            "gates": {"min_ok_sites": min_ok, "prev_total": prev_total, "drop_guard": drop_guard},
             "db": {
                 "source": cnt("SELECT COUNT(*) FROM source"),
                 "child": cnt("SELECT COUNT(*) FROM child"),
