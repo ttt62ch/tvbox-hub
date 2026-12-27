@@ -511,22 +511,128 @@ def _l3_json(text):
     return None
 
 
+def _l3_loose_json(text):
+    """宽容解析 ext：去掉字符串外的 // 与 /* */ 注释、尾逗号、单引号键，兼容无引号键"""
+    t = (text or "").strip()
+    if not t:
+        return None
+    j = _l3_json(t)
+    if j is not None:
+        return j
+    out, i, n, instr = [], 0, len(t), False
+    while i < n:
+        ch = t[i]
+        if instr:
+            out.append(ch)
+            if ch == "\\" and i + 1 < n:
+                out.append(t[i + 1])
+                i += 2
+                continue
+            if ch == '"':
+                instr = False
+            i += 1
+            continue
+        if ch == '"':
+            instr = True
+            out.append(ch)
+            i += 1
+            continue
+        if ch == "/" and i + 1 < n and t[i + 1] == "/":
+            while i < n and t[i] != "\n":
+                i += 1
+            continue
+        if ch == "/" and i + 1 < n and t[i + 1] == "*":
+            i += 2
+            while i + 1 < n and not (t[i] == "*" and t[i + 1] == "/"):
+                i += 1
+            i += 2
+            continue
+        out.append(ch)
+        i += 1
+    s = "".join(out).strip()
+    k = [x for x in (s.find("{"), s.find("[")) if x >= 0]
+    if k and min(k) > 0:
+        s = s[min(k):]
+    s = re.sub(r",\s*([}\]])", r"\1", s)
+    try:
+        return json.loads(s)
+    except Exception:
+        pass
+    s2 = re.sub(r"'([^'\\]*)'", r'"\1"', s)
+    s2 = re.sub(r'([{,])(\s*)([A-Za-z_\u4e00-\u9fff][\w\u4e00-\u9fff-]*)(\s*:)', r'\1\2"\3"\4', s2)
+    s2 = re.sub(r",\s*([}\]])", r"\1", s2)
+    try:
+        return json.loads(s2)
+    except Exception:
+        return None
+
+
+_L3_URL_KEYS = ("分类url", "主页url", "siteUrl", "siteurl", "site", "sites",
+                "homeUrl", "homeurl", "home", "baseUrl", "baseurl", "base",
+                "web", "website", "host", "url", "api", "接口", "json",
+                "网址", "域名", "链接", "source", "源")
+
+
+def _l3_pick_url(v):
+    """从字符串/数组/逗号列表/嵌套 dict 中取第一个可用地址"""
+    if isinstance(v, dict):
+        for k in ("slug", "url", "siteUrl", "home", "host", "api"):
+            if isinstance(v.get(k), str) and v[k].strip():
+                return v[k].strip()
+        return ""
+    if isinstance(v, str):
+        s = v.strip()
+        if not s:
+            return ""
+        if s.startswith("[") and s.endswith("]"):
+            try:
+                return _l3_pick_url(json.loads(s))
+            except Exception:
+                pass
+        if "," in s and "://" in s:
+            for part in re.split(r"[,\s]+", s):
+                if re.match(r"^https?://", part, re.I):
+                    return part
+        return s
+    if isinstance(v, list):
+        for x in v:
+            u = _l3_pick_url(x)
+            if u:
+                return u
+    return ""
+
+
 def _l3_target(j):
-    """从 XBPQ/XYQHiker 等 ext JSON 推导首个分类/主页目标 URL；返回 (url, kind)"""
+    """从 XBPQ/XYQHiker/XBiubiu 等 ext JSON 推导首个分类/主页目标 URL；返回 (url, kind)"""
+    if isinstance(j, list):
+        for x in j:
+            if isinstance(x, dict):
+                u, k = _l3_target(x)
+                if u or k not in ("UNKNOWN",):
+                    return u, k
+        return "", "UNKNOWN"
     if not isinstance(j, dict):
         return "", "UNKNOWN"
     lowkeys = {str(k).lower() for k in j.keys()}
-    if any(k in lowkeys for k in ("token", "open_token", "oauth_client_id", "cookie")) and not (
-            j.get("分类url") or j.get("主页url")):
+    has_url = any(k in lowkeys for k in (str(x).lower() for x in _L3_URL_KEYS))
+    tokenish = any(k in lowkeys for k in
+                   ("token", "open_token", "oauth_client_id", "cookie", "cloud-drive"))
+    if not has_url and tokenish:
         return "", "NEEDS_TOKEN"
-    home = (j.get("主页url") or j.get("host") or j.get("url")
-            or j.get("api") or j.get("接口") or j.get("json"))
-    home = home.split(";;")[0].strip() if isinstance(home, str) else ""
+    home = ""
+    for key in ("主页url", "homeUrl", "homeurl", "home", "baseUrl", "baseurl", "base",
+                "siteUrl", "siteurl", "site", "sites", "web", "website",
+                "host", "url", "api", "接口", "json", "网址", "域名", "链接", "source", "源"):
+        if key in j:
+            home = _l3_pick_url(j.get(key))
+            if home:
+                break
     u = j.get("分类url") if isinstance(j.get("分类url"), str) else ""
-    if not u.strip():
+    u = _l3_pick_url(u) if u else ""
+    if not u:
         u = home
-    if not u or not isinstance(u, str):
-        return "", "UNKNOWN"
+    if not u:
+        return "", ("NEEDS_TOKEN" if tokenish else "UNKNOWN")
     u = u.split(";;")[0].strip()
     if not re.match(r"^https?://", u, re.I):
         if re.match(r"^https?://", home, re.I):
@@ -536,6 +642,8 @@ def _l3_target(j):
             u = "http://" + u
         else:
             return "", "UNKNOWN"
+    if re.search(r"^https?://(127\.0\.0\.1|localhost|0\.0\.0\.0)", u, re.I):
+        return "", "LOCAL"
     cid = "1"
     cate = j.get("分类")
     if isinstance(cate, str) and cate:
@@ -583,12 +691,14 @@ def _l3_probe(task):
     if kind == "unknown":
         return ("UNKNOWN", "no probeable ext")
     if kind == "inline":
-        j = _l3_json(url)
-        if not isinstance(j, dict):
+        j = _l3_loose_json(url)
+        if not isinstance(j, (dict, list)):
             return ("UNKNOWN", "inline ext not json")
         target, tk = _l3_target(j)
         if tk == "NEEDS_TOKEN":
             return ("NEEDS_TOKEN", "token config")
+        if tk == "LOCAL":
+            return ("DEAD", "local-only target")
         if not target:
             return ("UNKNOWN", "ext no target")
         try:
@@ -614,11 +724,13 @@ def _l3_probe(task):
         # js/py 仅能确认脚本可达，无法确认站点真实内容（依赖脚本可能返回 HTML），标记未验证
         return ("UNVERIFIED", "asset len=%d (js/py 未执行验证)" % len(text))
     # kind == ext：jar 站点的 ext 配置 URL
-    j = _l3_json(text)
-    if isinstance(j, dict):
+    j = _l3_loose_json(text)
+    if isinstance(j, (dict, list)):
         target, tk = _l3_target(j)
         if tk == "NEEDS_TOKEN":
             return ("NEEDS_TOKEN", "token config")
+        if tk == "LOCAL":
+            return ("DEAD", "local-only target")
         if not target:
             return ("UNKNOWN", "ext no target")
         try:
