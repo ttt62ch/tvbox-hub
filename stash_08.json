@@ -20,6 +20,15 @@
   },
   {
    "key": "csp_HBPQ_2",
+   "name": "可可｜影视",
+   "type": 3,
+   "api": "csp_HBPQ",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/xmbjm/svip/refs/heads/main/XBPQ/可可影视.json",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_HBPQ_3",
    "name": "骚火｜影视",
    "type": 3,
    "api": "csp_HBPQ",
@@ -28,7 +37,7 @@
    "quickSearch": 0
   },
   {
-   "key": "csp_HBPQ_3",
+   "key": "csp_HBPQ_4",
    "name": "哆啦｜新番社",
    "type": 3,
    "api": "csp_HBPQ",
@@ -37,7 +46,7 @@
    "quickSearch": 0
   },
   {
-   "key": "csp_HBPQ_4",
+   "key": "csp_HBPQ_5",
    "name": "狐狸君｜磁力",
    "type": 3,
    "api": "csp_HBPQ",

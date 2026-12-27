@@ -1,29 +1,26 @@
 {
- "spider": "https://play.iptv365.org/%E5%8D%97%E9%A3%8E/spider.jar",
+ "spider": "https://raw.giteeusercontent.com/KYSY1/dyy/raw/master/BH1116.jar",
  "sites": [
   {
-   "key": "csp_Qiwei",
-   "name": "🅿片库",
+   "key": "csp_MacWeb",
+   "name": "麦田┃网页",
    "type": 3,
-   "api": "csp_Qiwei",
-   "ext": "{\"siteUrl\": \"https://www.qwnull.com\", \"commonConfig\": \"https://ghfast.top/raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json\"}",
-   "quickSearch": 0
+   "api": "csp_MacWeb",
+   "ext": "{\"host\": \"https://www.mtyy7.com\", \"detail\": \"/voddetail/{id}.html\", \"search\": \"/vodsearch/{wd}----------{pg}---.html\", \"cat\": \"/vodtype/{tid}.html\"}"
   },
   {
-   "key": "csp_kongbai",
-   "name": "🧸木偶",
+   "key": "csp_MacWeb_2",
+   "name": "66┃大片",
    "type": 3,
-   "api": "csp_kongbai",
-   "ext": "{\"commonConfig\": \"https://ghfast.top/raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json\", \"siteUrl\": \"http://123.666291.xyz\", \"filter\": \"https://ghfast.top/raw.githubusercontent.com/yoursmile66/TVBox/main/json/wogg.json\"}",
-   "quickSearch": 0
+   "api": "csp_MacWeb",
+   "ext": "{\"host\": \"https://www.66dpw.vip\", \"detail\": \"/voddetail/{id}.html\", \"search\": \"/vodsearch/{wd}----------{pg}---.html\", \"cat\": \"/vodtype/{tid}.html\"}"
   },
   {
-   "key": "csp_kongbai_2",
-   "name": "🅾欧哥",
+   "key": "csp_Maccms",
+   "name": "三五┃电影",
    "type": 3,
-   "api": "csp_kongbai",
-   "ext": "{\"commonConfig\": \"https://ghfast.top/raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json\", \"siteUrl\": \"https://woog.nxog.eu.org\", \"filter\": \"https://ghfast.top/raw.githubusercontent.com/yoursmile66/TVBox/main/json/wogg.json\"}",
-   "quickSearch": 0
+   "api": "csp_Maccms",
+   "ext": "{\"host\": \"https://wu5mv.com\", \"detail\": \"/voddetail/{id}.html\", \"search\": \"/vodsearch/{wd}----------{pg}---.html\", \"cat\": \"/vodtype/{tid}.html\"}"
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"

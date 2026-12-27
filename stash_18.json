@@ -1,28 +1,28 @@
 {
- "spider": "https://bitbucket.org/guot55/ygbh/raw/main/pro/jar/vox.jar",
+ "spider": "https://play.iptv365.org/潇洒/spider.jar",
  "sites": [
   {
-   "key": "csp_Leijing",
-   "name": "🐳雷鲸┃网盘",
+   "key": "csp_AppQi",
+   "name": "热剧丨APP",
    "type": 3,
-   "api": "csp_Leijing",
-   "ext": "{\"sites\": \"https://www.leijing.xyz,https://www.leijing1.com,https://leijing.xyz,https://leijing1.com\", \"proxy\": \"noproxy\", \"classes\": \"https://bitbucket.org/guot55/ygbh/raw/main/pro/json/leijing.json\"}"
+   "api": "csp_AppQi",
+   "ext": "{\"url\": \"https://www.rebovod.com\", \"dataKey\": \"8191A7F47B37882F\", \"dataIv\": \"8191A7F47B37882F\"}",
+   "searchable": 0
   },
   {
-   "key": "csp_Wobg",
-   "name": "🤪欧歌┃网盘",
+   "key": "csp_PanWebShare",
+   "name": "快映｜4K",
    "type": 3,
-   "api": "csp_Wobg",
-   "ext": "{\"sites\": \"https://woog.nxog.eu.org\", \"proxy\": \"noproxy\"}",
-   "quickSearch": 0
+   "api": "csp_PanWebShare",
+   "ext": "{\"site\": [\"http://xsayang.fun:12512\"]}"
   },
   {
    "key": "csp_AppGet",
-   "name": "🐷囧囧｜次元",
+   "name": "米饭｜动漫",
    "type": 3,
    "api": "csp_AppGet",
-   "ext": "{\"host\": \"http://ys.xiaos12.cn\", \"datakey\": \"chfgjfrhhf628vw1\"}",
-   "quickSearch": 0
+   "ext": "{\"url\": \"https://get.mymifun.com\", \"dataKey\": \"GETMIFUNGEIMIFUN\", \"dataIv\": \"GETMIFUNGEIMIFUN\"}",
+   "searchable": 0
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"

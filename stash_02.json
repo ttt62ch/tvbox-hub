@@ -1,107 +1,100 @@
 {
- "spider": "https://jijietvbox.lol/jietvbox/spider.jar",
+ "spider": "https://ttt62ch.github.io/tvbox-hub/assets/66c1cd3f1652033b.jar",
  "sites": [
   {
-   "key": "csp_HDmoli",
-   "name": "茉莉 • 4K",
-   "type": 3,
-   "api": "csp_HDmoli",
-   "ext": "{\"site\": [\"https://www.hdmoli.me\", \"https://www.hdmoli.org\"]}"
-  },
-  {
-   "key": "csp_PanWebShare",
-   "name": "闪电 • 4K",
-   "type": 3,
-   "api": "csp_PanWebShare",
-   "ext": "{\"site\": [\"http://oo.sduc.site\", \"http://sd.sduc.site\"]}"
-  },
-  {
    "key": "csp_XBPQ",
-   "name": "飞快影视",
+   "name": "🧿追剧｜影视",
    "type": 3,
    "api": "csp_XBPQ",
-   "ext": "https://clun.top/js/s/飞快.json",
-   "searchable": 0,
+   "ext": "{\"简介\": \"【请不要相信视频中的广告，以免上当受骗！】+&&</div>\", \"分类url\": \"https://zjuba.vip/index.php/vod/show/id/{cateId}/page/{catePg}.html\", \"分类\": \"追剧全部$0#电影$1#电视剧$2#综艺$3#动漫$4#更新$new\"}"
+  },
+  {
+   "key": "csp_Qiwei",
+   "name": "🅿七味",
+   "type": 3,
+   "api": "csp_Qiwei",
+   "ext": "{\"siteUrl\": \"https://www.qwmkv.com\", \"commonConfig\": \"https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json\"}",
    "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_2",
-   "name": "熊猫影视",
+   "key": "csp_Wogg",
+   "name": "👽玩偶",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://clun.top/js/s/熊猫.json",
-   "searchable": 0,
+   "api": "csp_Wogg",
+   "ext": "{\"commonConfig\": \"https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json\", \"siteUrl\": [\"https://woggpan.888484.xyz\", \"https://www.wogg.net\", \"https://wogg.xxooo.cf\", \"http://woggpan.xxooo.cf\"], \"filter\": \"https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/wogg.json\"}",
    "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_3",
-   "name": "秀儿影院",
+   "key": "csp_kongbai",
+   "name": "🧸木偶",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://clun.top/js/s/秀儿.json",
-   "searchable": 0,
+   "api": "csp_kongbai",
+   "ext": "{\"commonConfig\": \"https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json\", \"siteUrl\": [\"https://333.333291.xyz/\", \"https://www.muou.asia\", \"https://666.666291.xyz\", \"https://123.666291.xyz\"], \"filter\": \"https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/wogg.json\"}",
    "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_4",
-   "name": "毒舌影视",
+   "key": "csp_HuaJuan",
+   "name": "❀花卷",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://clun.top/js/s/毒舌.json",
-   "searchable": 0,
+   "api": "csp_HuaJuan",
+   "ext": "{\"commonConfig\": \"https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json\", \"siteUrl\": [\"https://www.hjzhencai.top/\"]}",
    "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_5",
-   "name": "喝茶影视",
+   "key": "csp_kongbai_2",
+   "name": "🐯虎斑",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://clun.top/js/s/喝茶.json",
-   "searchable": 0,
+   "api": "csp_kongbai",
+   "ext": "{\"commonConfig\": \"https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json\", \"siteUrl\": [\"http://38.76.197.172:16969/\"], \"filter\": \"https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/wogg.json\"}",
    "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_6",
-   "name": "布卡影视",
+   "key": "csp_kongbai_3",
+   "name": "😹傻样",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://clun.top/js/s/布卡.json",
-   "searchable": 0,
+   "api": "csp_kongbai",
+   "ext": "{\"commonConfig\": \"https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json\", \"siteUrl\": [\"http://38.76.197.172:12521/\"], \"filter\": \"https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/wogg.json\"}",
    "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_7",
-   "name": "一帆影视",
+   "key": "csp_kongbai_4",
+   "name": "0️⃣歌",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://clun.top/js/s/一帆.json",
-   "searchable": 0,
+   "api": "csp_kongbai",
+   "ext": "{\"commonConfig\": \"https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json\", \"siteUrl\": [\"https://woog.nxog.eu.org\", \"https://ogkk.nxog.eu.org\", \"https://woog.430520.xyz\"], \"filter\": \"https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/wogg.json\"}",
    "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_8",
-   "name": "欧乐影视",
+   "key": "csp_kongbai_5",
+   "name": "🌟多多",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://clun.top/js/s/欧乐.json",
-   "searchable": 0,
+   "api": "csp_kongbai",
+   "ext": "{\"commonConfig\": \"https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json\", \"siteUrl\": [\"https://yydsys.de5.net\", \"https://tv.yydsys.cc\", \"https://tv.214521.xyz\"], \"filter\": \"https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/wogg.json\"}",
    "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_9",
-   "name": "狐狸君",
+   "key": "csp_kongbai_6",
+   "name": "⚡闪电",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://clun.top/js/s/狐狸君.json",
-   "searchable": 0,
+   "api": "csp_kongbai",
+   "ext": "{\"commonConfig\": \"https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json\", \"siteUrl\": [\"http://oo.sduc.site/\", \"https://sduc.cloud/\"], \"filter\": \"https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/wogg.json\"}",
    "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_10",
-   "name": "去看动漫",
+   "key": "csp_Star2",
+   "name": "⭐️剧透社",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://www.yingm.cc/dm/json/去看吧.json"
+   "api": "csp_Star2",
+   "ext": "{\"siteUrl\": \"https://1.star2.cn\", \"commonConfig\": \"https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json\"}",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_FourKZN",
+   "name": "️4️⃣4k指南",
+   "type": 3,
+   "api": "csp_FourKZN",
+   "ext": "{\"siteUrl\": \"https://4kzn.cc\", \"commonConfig\": \"https://gh-proxy.org/https://raw.githubusercontent.com/yoursmile66/TVBox/main/json/peizhi.json\"}",
+   "quickSearch": 0
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"

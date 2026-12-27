@@ -1,28 +1,28 @@
 {
- "spider": "https://play.iptv365.org/天微/spider.jar",
+ "spider": "https://mpimg.cn/down.php/ea7a1ae7d5b3a88329515f918385276a.jar",
  "sites": [
   {
-   "key": "csp_XBPQ",
-   "name": "《嫖嫖🔹秒播》",
+   "key": "csp_Wogg",
+   "name": "玩偶｜4K",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "{\"主页url\": \"https://www.gs4x7nq4.com/\", \"播放请求头\": \"User-Agent$Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/128.0.0.0Safari/537.36\", \"简介\": \"⚠️天微科技特别提醒您⚠️请勿相信影片中的广告，以免上当受骗❗️+</label>&&</div>\", \"嗅探词\": \".mp4#.m3u8#.flv#.m3u8?#.mp4?\", \"影片类型\": \"tags\\\">&&director\\\">\", \"影片状态\": \"bottom\\\">&&</div>\", \"二次截取\": \"videoList\\\":\\\\[&&\\\\]\", \"数组\": \"{&&}[不包含:伦理剧]\", \"图片\": \"https+://ywxohs.com+obs.gduamoe.com&&\\\",\", \"标题\": \"vodName\\\":\\\"&&\\\"\", \"副标题\": \"vodRemarks\\\":\\\"&&\\\"\", \"链接\": \"https://www.gs4x7nq4.com/detail/+vodId\\\":&&,\", \"导演\": \"导演:</div>&&主演\", \"主演\": \"主演:</div>&&别名\", \"线路标题\": \"天微科技\", \"播放数组\": \"listitem\\\">&&info\\\">\", \"播放列表\": \"<a&&</a>\", \"倒序\": \"否\", \"搜索url\": \"https://www.gs4x7nq4.com/vod/search/{wd}\", \"搜索副标题\": \"class=\\\"boottom\\\"*<div>&&</div\", \"分类\": \"电影$1#电视剧$2#综艺$3#动漫$4\", \"分类url\": \"https://www.gs4x7nq4.com/vod/show/id/{cateId}/class/{class}/year/{year}/area/{area}/page/{catePg}\"}",
-   "searchable": 0,
+   "api": "csp_Wogg",
+   "ext": "{\"site\": [\"https://www.wogg.net\", \"https://wogg.xxooo.cf\", \"https://woggpan.xxooo.cf\"]}"
+  },
+  {
+   "key": "csp_PanWebShareKF",
+   "name": "夸父*4K",
+   "type": 3,
+   "api": "csp_PanWebShareKF",
+   "ext": "{\"site\": [\"https://www.kfzy.net\"], \"cookie\": \"bbs_sid=qovfaruectri75sqq38blhqt7o; bbs_token=Bvf498_2FJNbnAe_2Fse39EweDe_2BlQnFYo4s_2FpFtyHueqcGKOssB\"}",
    "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_2",
-   "name": "《奇优🔹秒播》",
+   "key": "csp_PanWebShare123",
+   "name": "123*4K",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://play.iptv365.org/天微/json/qiyou.json"
-  },
-  {
-   "key": "csp_XBPQ_3",
-   "name": "《魔力🔸高清》",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://play.iptv365.org/天微/json/HDmoli.json"
+   "api": "csp_PanWebShare123",
+   "ext": "{\"site\": [\"https://123panfx.com\", \"https://pan1.me\"]}",
+   "quickSearch": 0
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"

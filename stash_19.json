@@ -1,26 +1,30 @@
 {
- "spider": "https://raw.giteeusercontent.com/KYSY1/dyy/raw/master/BH1116.jar",
+ "spider": "http://liucn.cc/box/dc/ou/5b2f258907bc956ee3538c9f5cdf4b83.jpg",
  "sites": [
   {
-   "key": "csp_MacWeb",
-   "name": "麦田┃网页",
+   "key": "csp_PanWebShare",
+   "name": "❤蜡笔｜4K",
    "type": 3,
-   "api": "csp_MacWeb",
-   "ext": "{\"host\": \"https://www.mtyy7.com\", \"detail\": \"/voddetail/{id}.html\", \"search\": \"/vodsearch/{wd}----------{pg}---.html\", \"cat\": \"/vodtype/{tid}.html\"}"
+   "api": "csp_PanWebShare",
+   "ext": "{\"site\": [\"http://xiaocge.fun\", \"http://feimo.fun\", \"https://feimao666.fun\", \"http://feimao888.fun\", \"http://www.labi88.sbs\", \"http://fmao.site\", \"http://fmao.shop\", \"http://xiaocgege.shop\"]}"
   },
   {
-   "key": "csp_MacWeb_2",
-   "name": "66┃大片",
+   "key": "csp_XBPQ",
+   "name": "🧿养生｜知识",
    "type": 3,
-   "api": "csp_MacWeb",
-   "ext": "{\"host\": \"https://www.66dpw.vip\", \"detail\": \"/voddetail/{id}.html\", \"search\": \"/vodsearch/{wd}----------{pg}---.html\", \"cat\": \"/vodtype/{tid}.html\"}"
+   "api": "csp_XBPQ",
+   "ext": "http://liucn.cc/box/dc/ou/lib/养生堂.json",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
-   "key": "csp_Maccms",
-   "name": "三五┃电影",
+   "key": "csp_XBPQ_2",
+   "name": "🧿布卡｜影视",
    "type": 3,
-   "api": "csp_Maccms",
-   "ext": "{\"host\": \"https://wu5mv.com\", \"detail\": \"/voddetail/{id}.html\", \"search\": \"/vodsearch/{wd}----------{pg}---.html\", \"cat\": \"/vodtype/{tid}.html\"}"
+   "api": "csp_XBPQ",
+   "ext": "{\"副标题\": \"欧歌专属\", \"请求头\": \"User-Agent$MOBILE_UA\", \"编码\": \"UTF-8\", \"分类url\": \"https://m.ycblcw.com/;;!H\"}",
+   "searchable": 0,
+   "quickSearch": 0
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"
