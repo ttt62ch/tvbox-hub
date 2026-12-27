@@ -642,11 +642,19 @@ def _spider_of(car, mirror_map=None):
 
 
 def _asset_mirror_map(c):
+    mm = {}
     try:
-        return {r["origin_url"]: r["mirror_url"] for r in c.execute(
-            "SELECT origin_url,mirror_url FROM asset WHERE status='OK' AND COALESCE(mirror_url,'')!=''")}
+        rows = c.execute("SELECT origin_url,mirror_url FROM asset WHERE status='OK' AND COALESCE(mirror_url,'')!=''").fetchall()
+        mm.update({r["origin_url"]: r["mirror_url"] for r in rows})
     except Exception:
-        return {}
+        pass
+    mp = os.path.join(PRJ, "data", "assets.json")
+    try:
+        if os.path.exists(mp):
+            mm.update({k: v for k, v in json.load(open(mp, encoding="utf-8")).items() if k and v})
+    except Exception:
+        pass
+    return mm
 
 
 def refresh_quality(c):

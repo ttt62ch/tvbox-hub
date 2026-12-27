@@ -27,6 +27,8 @@ def main():
     ap.add_argument("--limit", type=int, default=20)
     ap.add_argument("--out", default=os.path.join(T.ROOT, "data", "assets"))
     ap.add_argument("--base", default="", help="镜像公网基址，如 https://cdn.example.com/tvbox-assets")
+    ap.add_argument("--manifest", default=os.path.join(T.ROOT, "data", "assets.json"),
+                    help="镜像清单 JSON（提交到仓库后云端导出也会改写 spider）")
     ap.add_argument("--apply", action="store_true")
     ap.add_argument("--timeout", type=int, default=20)
     a = ap.parse_args()
@@ -78,7 +80,17 @@ def main():
                      ("%s %dB" % (ct or "", len(body)))[:200], os.path.join(a.out, fn)))
         ok += 1
     con.commit()
-    print("asset-mirror: ok=%d fail=%d" % (ok, fail))
+    manifest = {}
+    if os.path.exists(a.manifest):
+        try:
+            manifest = json.load(open(a.manifest, encoding="utf-8"))
+        except Exception:
+            manifest = {}
+    for r in con.execute("SELECT origin_url,mirror_url FROM asset WHERE status='OK' AND COALESCE(mirror_url,'')!=''"):
+        manifest[r["origin_url"]] = r["mirror_url"]
+    os.makedirs(os.path.dirname(os.path.abspath(a.manifest)), exist_ok=True)
+    json.dump(manifest, open(a.manifest, "w", encoding="utf-8"), ensure_ascii=False, indent=1, sort_keys=True)
+    print("asset-mirror: ok=%d fail=%d manifest=%s (%d)" % (ok, fail, a.manifest, len(manifest)))
 
 
 if __name__ == "__main__":

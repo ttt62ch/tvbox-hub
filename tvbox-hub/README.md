@@ -160,3 +160,24 @@ python -m tvboxhub.validate --dir dist/mine --base https://user.github.io/repo/
 - 日志：`tvbox-hub/logs/weekly-YYYY-MM-DD.log`。
 - 重新注册：`powershell -ExecutionPolicy Bypass -File tvbox-hub\scripts\register_task.ps1 -Weekly -TaskName TVBox-Hub-Weekly -Time 12:10`。
 - 原 `TVBox-Hub-Daily` 每日任务已停用（可随时启用）；云端 `tvbox-weekly` 仍独立每周一 12:00 运行。
+
+## L3/L4 真机验证操作步骤
+
+1. 电视/盒子开启「开发者选项 → USB 调试/网络调试」，与电脑同一局域网。
+2. 电脑执行 `adb connect 电视IP:5555`、`adb devices`，确认设备在线；包名可用 `adb shell pm list packages | findstr fongmi` 确认（影视仓通常为 `com.fongmi.android.tv`）。
+3. 在电视里填 `https://ttt62ch.github.io/tvbox-hub/multi.json`，手动打开一个站点并播放一部片。
+4. 电脑执行（把 `<id>`、`<sig_v2>` 换成目标站点，可从 `site` 表查）：
+   `python tools/adb_probe.py --ip 电视IP:5555 --pkg com.fongmi.android.tv --site-id <id> --sig-v2 <sig_v2> --wait 20`
+5. 回填数据库：
+   `python tools/tvbox.py import-l3 --file data/device/l3-result.json`
+6. 注意：`adb_probe.py` 只验证“应用能启动 + logcat 无致命异常 + 出现播放关键词”；L4 必须真实点播，无法在云端无设备自动完成。无设备时脚本返回 `no_device`，不会报错。
+
+## 自建 jar 镜像操作步骤
+
+1. 准备一个公开可读的静态目录：腾讯云 COS / 阿里云 OSS + CDN / Cloudflare R2 / 自建服务器均可；目录例如 `tvbox-assets`，得到基址 `https://你的域名/tvbox-assets`。
+2. 小范围试跑（只下载并写 `asset` 表 + `data/assets.json`，不会自动上传）：
+   `python tools/asset_mirror.py --limit 5 --apply --out data/assets --base https://你的域名/tvbox-assets`
+3. 把 `data/assets/` 里的文件上传到你的 `tvbox-assets` 目录（保持文件名不变）；检查 `data/assets.json` 的 `origin_url -> mirror_url`。
+4. 重新导出：`python -m tvboxhub --auto --no-browser`；生成的 `stash_*.json` 的 `spider` 会改写为镜像地址，`img+` 前缀保留。
+5. 提交 `data/assets.json` 到 GitHub 后，云端每周导出也会自动使用镜像地址（不需要把 jar 提交进仓库）。
+6. 扩大范围：`--limit 0`；只镜像可信来源，注意版权/体积/安全；CMS API 仍不能靠镜像自建，只能多源冗余。
