@@ -153,3 +153,10 @@ python -m tvboxhub.validate --dir dist/mine --base https://user.github.io/repo/
 - 内容去重：`content_hash / content_cluster`；`verify_carriers` 与 `refresh_quality` 回填。
 - 来源独立性：`source_count / independent`，多来源站点评分 +5。
 - 自建载体镜像：`python tools/asset_mirror.py --limit 20 --apply --out data/assets --base https://你的CDN/tvbox-assets`；`asset` 表记录镜像，导出时自动改写 `spider` 为镜像地址（保留 `img+`）。CMS/API 仍为外部多源冗余，不强行自建。
+
+## 本地 Windows 每周定时任务
+
+- 任务名：`TVBox-Hub-Weekly`，每周一 12:10 运行 `tvbox-hub/scripts/run_weekly.ps1`，执行完整流水线（采集→探活→载体验证→修复→归档→导出→写回本地 `data/tvbox.db`）。
+- 日志：`tvbox-hub/logs/weekly-YYYY-MM-DD.log`。
+- 重新注册：`powershell -ExecutionPolicy Bypass -File tvbox-hub\scripts\register_task.ps1 -Weekly -TaskName TVBox-Hub-Weekly -Time 12:10`。
+- 原 `TVBox-Hub-Daily` 每日任务已停用（可随时启用）；云端 `tvbox-weekly` 仍独立每周一 12:00 运行。
