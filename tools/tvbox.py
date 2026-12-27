@@ -478,7 +478,17 @@ CREATE TABLE IF NOT EXISTS site(
   risk_flags TEXT DEFAULT '',
   sig_v2 TEXT, canonical_api TEXT, spider_key TEXT, content_hash TEXT, content_cluster TEXT,
   runtime_ok INT DEFAULT 0, play_ok INT DEFAULT 0, runtime_at TEXT, play_at TEXT, runtime_detail TEXT,
-  score INT DEFAULT 0);
+  score INT DEFAULT 0,
+  verdict_l2 TEXT, verdict_l3 TEXT, verdict_l4 TEXT, verdict_at TEXT,
+  last_success_at TEXT, last_fail_at TEXT, confidence REAL DEFAULT 0,
+  source_count INT DEFAULT 0, independent INT DEFAULT 0);
+CREATE TABLE IF NOT EXISTS carrier(
+  carrier_key TEXT PRIMARY KEY, kind TEXT, url TEXT, verdict TEXT, detail TEXT,
+  last_check TEXT, fail_streak INT DEFAULT 0, sites_n INT DEFAULT 0, classes_n INT DEFAULT 0,
+  md5_ok INT, fp TEXT);
+CREATE TABLE IF NOT EXISTS asset(
+  origin_url TEXT PRIMARY KEY, mirror_url TEXT, kind TEXT, sha256 TEXT, md5 TEXT,
+  size INT, status TEXT DEFAULT 'UNKNOWN', last_check TEXT, detail TEXT, local_path TEXT);
 CREATE TABLE IF NOT EXISTS child_site(child_id INT, site_id INT, PRIMARY KEY(child_id, site_id));
 CREATE TABLE IF NOT EXISTS check_log(
   id INTEGER PRIMARY KEY, target_kind TEXT, target_id INT, ts TEXT,
@@ -519,10 +529,21 @@ def ensure_columns(con):
                          ("content_hash", "TEXT"), ("content_cluster", "TEXT"),
                          ("runtime_ok", "INT DEFAULT 0"), ("play_ok", "INT DEFAULT 0"),
                          ("runtime_at", "TEXT"), ("play_at", "TEXT"),
-                         ("runtime_detail", "TEXT"), ("score", "INT DEFAULT 0")):
+                         ("runtime_detail", "TEXT"), ("score", "INT DEFAULT 0"),
+                         ("verdict_l2", "TEXT"), ("verdict_l3", "TEXT"), ("verdict_l4", "TEXT"),
+                         ("verdict_at", "TEXT"), ("last_success_at", "TEXT"), ("last_fail_at", "TEXT"),
+                         ("confidence", "REAL DEFAULT 0"), ("source_count", "INT DEFAULT 0"),
+                         ("independent", "INT DEFAULT 0")):
             if col not in cols("site"):
                 con.execute("ALTER TABLE site ADD COLUMN %s %s" % (col, typ))
         con.executescript("""
+CREATE TABLE IF NOT EXISTS carrier(
+  carrier_key TEXT PRIMARY KEY, kind TEXT, url TEXT, verdict TEXT, detail TEXT,
+  last_check TEXT, fail_streak INT DEFAULT 0, sites_n INT DEFAULT 0, classes_n INT DEFAULT 0,
+  md5_ok INT, fp TEXT);
+CREATE TABLE IF NOT EXISTS asset(
+  origin_url TEXT PRIMARY KEY, mirror_url TEXT, kind TEXT, sha256 TEXT, md5 TEXT,
+  size INT, status TEXT DEFAULT 'UNKNOWN', last_check TEXT, detail TEXT, local_path TEXT);
 CREATE TABLE IF NOT EXISTS site_alias(
   alias TEXT PRIMARY KEY, site_id INT, kind TEXT, created_at TEXT);
 CREATE TABLE IF NOT EXISTS probe_task(
@@ -751,6 +772,13 @@ def bump(con, table, tid, ok, status, ms, kind, result, target_kind, transient=F
         (st, oks, fails, ts, lo, ms, result[:200], tid))
     con.execute("INSERT INTO check_log(target_kind,target_id,ts,ok,status,latency_ms,kind,result) "
                 "VALUES(?,?,?,?,?,?,?,?)", (target_kind, tid, ts, 1 if ok else 0, status, ms, kind, result[:200]))
+    if table == "site":
+        if ok:
+            con.execute("UPDATE site SET last_success_at=?, confidence=MIN(1.0, COALESCE(confidence,0)+0.15) WHERE id=?",
+                        (ts, tid))
+        else:
+            con.execute("UPDATE site SET last_fail_at=?, confidence=MAX(0.0, COALESCE(confidence,0)-0.25) WHERE id=?",
+                        (ts, tid))
 
 
 def check_child(row, timeout):
@@ -1042,11 +1070,13 @@ def cmd_import_l3(args):
             continue
         sets, vals = [], []
         if "runtime_ok" in x:
-            sets += ["runtime_ok=?", "runtime_at=?"]
-            vals += [1 if x.get("runtime_ok") else 0, x.get("runtime_at") or ts]
+            ro = 1 if x.get("runtime_ok") else 0
+            sets += ["runtime_ok=?", "runtime_at=?", "verdict_l3=?"]
+            vals += [ro, x.get("runtime_at") or ts, "OK" if ro else "FAIL"]
         if "play_ok" in x:
-            sets += ["play_ok=?", "play_at=?"]
-            vals += [1 if x.get("play_ok") else 0, x.get("play_at") or ts]
+            po = 1 if x.get("play_ok") else 0
+            sets += ["play_ok=?", "play_at=?", "verdict_l4=?"]
+            vals += [po, x.get("play_at") or ts, "OK" if po else "FAIL"]
         if "detail" in x or "runtime_detail" in x:
             sets += ["runtime_detail=?"]
             vals += [str(x.get("detail") or x.get("runtime_detail") or "")[:300]]

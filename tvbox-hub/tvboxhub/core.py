@@ -624,16 +624,46 @@ def _abs_ref(base_url, val):
     return v
 
 
-def _spider_of(car):
-    """从 carrier('jar:url') 取 spider；图片伪装 jar 自动加 img+ 前缀"""
+def _spider_of(car, mirror_map=None):
+    """从 carrier('jar:url') 取 spider；图片伪装 jar 自动加 img+ 前缀；支持自建资产镜像"""
     jar = (car or "").split(":", 1)[1].strip() if ":" in (car or "") else ""
     if not jar:
         return ""
-    if jar.startswith("img+"):
+    img = jar.startswith("img+")
+    url = jar[4:] if img else jar
+    if mirror_map and url in mirror_map:
+        url = mirror_map[url]
+        jar = ("img+" if img else "") + url
+    if img:
         return jar
     if re.search(r"\.(jpe?g|png|webp)(\?|$)", jar, re.I):
         return "img+" + jar
     return jar
+
+
+def _asset_mirror_map(c):
+    try:
+        return {r["origin_url"]: r["mirror_url"] for r in c.execute(
+            "SELECT origin_url,mirror_url FROM asset WHERE status='OK' AND COALESCE(mirror_url,'')!=''")}
+    except Exception:
+        return {}
+
+
+def refresh_quality(c):
+    """刷新站点来源独立性、内容簇，供评分/看板使用"""
+    try:
+        c.execute("UPDATE site SET source_count=(SELECT COUNT(DISTINCT ch.source_id) FROM child_site cs "
+                  "JOIN child ch ON ch.id=cs.child_id WHERE cs.site_id=site.id)")
+        c.execute("UPDATE site SET independent=CASE WHEN COALESCE(source_count,0)<=1 THEN 1 ELSE 0 END")
+        c.execute("DELETE FROM content_cluster")
+        c.execute("INSERT INTO content_cluster(cluster_id,sample,sites_n,updated_at) "
+                  "SELECT content_hash,MIN(COALESCE(name,'')),COUNT(*),? FROM site "
+                  "WHERE COALESCE(content_hash,'')!='' GROUP BY content_hash", (T.now(),))
+        c.execute("UPDATE site SET content_cluster=content_hash WHERE COALESCE(content_hash,'')!=''")
+        c.commit()
+        return {"clusters": c.execute("SELECT COUNT(*) FROM content_cluster").fetchone()[0]}
+    except Exception as e:
+        return {"error": str(e)[:160]}
 
 
 def _snapshot_export(out_dir, keep=5):
@@ -689,12 +719,15 @@ def write_dashboard(c, out_dir, health=None):
         runtime_ok = one("SELECT COUNT(*) FROM site WHERE COALESCE(runtime_ok,0)=1")
         play_ok = one("SELECT COUNT(*) FROM site WHERE COALESCE(play_ok,0)=1")
         clusters = one("SELECT COUNT(*) FROM content_cluster")
+        carriers_ok = one("SELECT COUNT(*) FROM carrier WHERE verdict='OK'")
+        assets_ok = one("SELECT COUNT(*) FROM asset WHERE status='OK'")
         dup_ratio = (max(0, raw - sites) / raw) if raw else 0
         kpi = [
             ("来源", sources), ("子仓", children), ("子仓 ACTIVE", child_active),
             ("站点身份", sites), ("sig_v2", v2), ("verdict OK", ok_sites),
             ("引用", raw), ("重复率", "%.1f%%" % (dup_ratio * 100)),
-            ("内容簇", clusters), ("L3 runtime", runtime_ok), ("L4 play", play_ok),
+            ("内容簇", clusters), ("载体 OK", carriers_ok), ("自建资产", assets_ok),
+            ("L3 runtime", runtime_ok), ("L4 play", play_ok),
         ]
         cards = "".join("<div class='kpi'><div class='n'>%s</div><div class='l'>%s</div></div>" % (
             html.escape(str(v)), html.escape(k)) for k, v in kpi)
@@ -779,6 +812,8 @@ def build_export(t=None, out_dir=None, shard=None, full=None, only_ok=True):
     out_dir = out_dir or os.path.join(EXPORT, "mine")
     os.makedirs(out_dir, exist_ok=True)
     c = con_open()
+    refresh_quality(c)
+    mirror_map = _asset_mirror_map(c)
 
     # 站点 -> 来源子仓 URL（优先 ACTIVE、无风险；用于把相对 api/ext 转绝对地址）
     bases = {}
@@ -798,7 +833,8 @@ def build_export(t=None, out_dir=None, shard=None, full=None, only_ok=True):
     cutoff = (datetime.now() - timedelta(days=int(s.get("max_child_age_days") or 7))).strftime("%Y-%m-%d %H:%M:%S")
     fresh_cut = (datetime.now() - timedelta(hours=24)).strftime("%Y-%m-%d %H:%M:%S")
     cols = ("s.id,s.sig,s.sig_v2,s.name,s.api,s.ext,s.type,s.engine,s.searchable,s.quicksearch,"
-            "s.carrier,s.verdict,s.status,s.last_check,s.runtime_ok,s.play_ok,s.content_hash")
+            "s.carrier,s.verdict,s.status,s.last_check,s.runtime_ok,s.play_ok,s.content_hash,"
+            "s.source_count,s.verdict_at,s.verdict_l2")
     sub = ("(SELECT MAX(ch.last_check) FROM child_site cs JOIN child ch ON ch.id=cs.child_id "
            "WHERE cs.site_id=s.id AND ch.status='ACTIVE' AND COALESCE(ch.risk_flags,'')=''%s) AS child_check")
     if only_ok:
@@ -821,7 +857,9 @@ def build_export(t=None, out_dir=None, shard=None, full=None, only_ok=True):
             sc += 15
         if r["content_hash"]:
             sc += 5
-        fresh = r["last_check"] or r["child_check"] or ""
+        if (r["source_count"] or 0) >= 2:
+            sc += 5
+        fresh = r["last_check"] or r["child_check"] or r["verdict_at"] or ""
         if fresh:
             sc += 10 if fresh >= fresh_cut else (5 if fresh >= cutoff else 0)
         return min(100, max(0, sc))
@@ -927,7 +965,7 @@ def build_export(t=None, out_dir=None, shard=None, full=None, only_ok=True):
     ordered = sorted(groups.items(), key=lambda kv: -len(kv[1]))
     for car, items in ordered:
         chunks = [items] if full else [items[i:i + shard] for i in range(0, len(items), shard)]
-        spider = _spider_of(car)
+        spider = _spider_of(car, mirror_map)
         for ch in chunks:
             sites = make_sites(ch)
             if not sites:

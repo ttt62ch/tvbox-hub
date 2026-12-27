@@ -144,3 +144,12 @@ python -m tvboxhub.validate --dir dist/mine --base https://user.github.io/repo/
 - 每日流水线在载体验证后跑 `probe_due`（默认 200 个到期站点），回填 `status/last_check/content_hash`；非 HTTP jar/js 不占 HTTP 队列。
 - 可调设置：`min_score`、`min_active_ratio`、`max_child_age_days`、`due_limit`。
 - 手工命令：`python tools/tvbox.py merge-duplicates`（dry-run）/ `--apply`；`python tools/tvbox.py probe-due --kind site --limit 200`。
+
+## 站点质量六维与自建载体
+
+- 分层存活：`verdict_l2 / verdict_l3 / verdict_l4 / verdict_at`；`verify_carriers` 写 L2，`import-l3` 写 L3/L4。
+- 新鲜度/衰减：`last_success_at / last_fail_at / confidence`，由 `bump` 更新。
+- 载体健康：`carrier` 表记录每个 jar/cms/js/py 载体的 verdict、sites_n、classes_n、md5、fp。
+- 内容去重：`content_hash / content_cluster`；`verify_carriers` 与 `refresh_quality` 回填。
+- 来源独立性：`source_count / independent`，多来源站点评分 +5。
+- 自建载体镜像：`python tools/asset_mirror.py --limit 20 --apply --out data/assets --base https://你的CDN/tvbox-assets`；`asset` 表记录镜像，导出时自动改写 `spider` 为镜像地址（保留 `img+`）。CMS/API 仍为外部多源冗余，不强行自建。

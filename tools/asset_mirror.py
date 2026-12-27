@@ -1,0 +1,85 @@
+# -*- coding: utf-8 -*-
+"""asset_mirror.py —— 自建 jar/脚本载体镜像（Phase 5）
+
+用法：
+  python tools/asset_mirror.py --limit 20 --apply --out data/assets --base https://cdn.example.com/tvbox-assets
+
+说明：
+  - 只镜像 site.carrier 中引用到的 jar 载体（含 img+ 图片封装 jar）；
+  - 下载后计算 sha256/md5、保存到 out 目录，并写入 asset 表；
+  - base 是你自己的对象存储/CDN/服务器上的静态目录地址；导出时 build_export 会把
+    spider 自动改写为 asset.mirror_url（保留 img+ 前缀）；
+  - 默认只 dry-run 列出待镜像载体，--apply 才真正下载写库。
+"""
+import argparse
+import hashlib
+import json
+import os
+import re
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import tvbox as T
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--limit", type=int, default=20)
+    ap.add_argument("--out", default=os.path.join(T.ROOT, "data", "assets"))
+    ap.add_argument("--base", default="", help="镜像公网基址，如 https://cdn.example.com/tvbox-assets")
+    ap.add_argument("--apply", action="store_true")
+    ap.add_argument("--timeout", type=int, default=20)
+    a = ap.parse_args()
+
+    con = T.db()
+    urls = []
+    seen = set()
+    for r in con.execute("SELECT DISTINCT carrier FROM site WHERE carrier LIKE 'jar:%' ORDER BY carrier"):
+        car = (r["carrier"] or "").split(":", 1)[1].strip()
+        if car.startswith("img+"):
+            car = car[4:]
+        if not car.startswith(("http://", "https://")) or car in seen:
+            continue
+        seen.add(car)
+        urls.append(car)
+    urls = urls[:max(0, a.limit)] if a.limit else urls
+    print("asset-mirror: carriers=%d apply=%s base=%s" % (len(urls), a.apply, a.base or "(empty)"))
+    if not a.apply:
+        for u in urls[:10]:
+            print("  ", u)
+        return
+    if not a.base:
+        print("需要 --base（你的静态镜像地址）才能写 mirror_url；本次只下载到本地。")
+    os.makedirs(a.out, exist_ok=True)
+    ok = fail = 0
+    for u in urls:
+        st, body, ct, ms, err = T.fetch(u, timeout=a.timeout)
+        if not body:
+            fail += 1
+            con.execute("INSERT INTO asset(origin_url,kind,status,last_check,detail) VALUES(?,?,?,?,?) "
+                        "ON CONFLICT(origin_url) DO UPDATE SET status='FAIL',last_check=excluded.last_check,detail=excluded.detail",
+                        (u, "jar", "FAIL", T.now(), str(err)[:200]))
+            continue
+        md5 = hashlib.md5(body).hexdigest()
+        sha = hashlib.sha256(body).hexdigest()
+        ext = ".jar"
+        if body[:3] == b"\xff\xd8\xff":
+            ext = ".jpg"
+        elif body[:4] == b"\x89PNG":
+            ext = ".png"
+        fn = md5[:16] + ext
+        open(os.path.join(a.out, fn), "wb").write(body)
+        mirror = (a.base.rstrip("/") + "/" + fn) if a.base else ""
+        con.execute("INSERT INTO asset(origin_url,mirror_url,kind,sha256,md5,size,status,last_check,detail,local_path) "
+                    "VALUES(?,?,?,?,?,?,?,?,?,?) ON CONFLICT(origin_url) DO UPDATE SET "
+                    "mirror_url=excluded.mirror_url,kind=excluded.kind,sha256=excluded.sha256,md5=excluded.md5,"
+                    "size=excluded.size,status=excluded.status,last_check=excluded.last_check,detail=excluded.detail,local_path=excluded.local_path",
+                    (u, mirror, "jar", sha, md5, len(body), "OK", T.now(),
+                     ("%s %dB" % (ct or "", len(body)))[:200], os.path.join(a.out, fn)))
+        ok += 1
+    con.commit()
+    print("asset-mirror: ok=%d fail=%d" % (ok, fail))
+
+
+if __name__ == "__main__":
+    main()

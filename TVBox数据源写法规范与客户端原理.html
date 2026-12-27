@@ -1388,8 +1388,26 @@ powershell -ExecutionPolicy Bypass -File scripts\register_task.ps1 -Time 12:10
   <div class="callout"><b>结论</b>：数据库保留历史用于追溯，但每次发布只输出“当前通过门禁的快照”；死站/过期站/重复站不会进入自建多仓。</div>
 </section>
 
+<section id="s22">
+  <h2><span class="num">22</span>站点质量六维与自建载体镜像</h2>
+  <p class="lede">数据库的基础单元是站点，站点质量不能只靠一个 `verdict=OK`。这一轮把“存活”拆成 L2/L3/L4 分层证据，补上新鲜度、载体表、内容簇、来源独立性，并新增可选的 jar 自建镜像层。</p>
+  <table>
+    <thead><tr><th style="width:20%">维度</th><th>落地字段/表</th><th style="width:30%">作用</th></tr></thead>
+    <tbody>
+      <tr><td>分层存活</td><td>`verdict_l2 / verdict_l3 / verdict_l4 / verdict_at`；`verify_carriers` 写 L2，`import-l3` 写 L3/L4</td><td>不再用一个 OK 同时代表 jar 类存在和 HTTP 200</td></tr>
+      <tr><td>新鲜度/衰减</td><td>`last_success_at / last_fail_at / confidence`，由 `bump` 更新</td><td>过期、连续失败站点自动降权/隔离</td></tr>
+      <tr><td>载体健康</td><td>新增 `carrier` 表：verdict / sites_n / classes_n / md5_ok / fp</td><td>一个 jar 挂掉时，其下站点可整体降级</td></tr>
+      <tr><td>内容去重</td><td>`content_hash / content_cluster`；`verify_carriers` 生成 fp，`refresh_quality` 生成簇</td><td>同内容不同身份可聚类，供评分/看板分析</td></tr>
+      <tr><td>来源独立性</td><td>`source_count / independent`；多来源站点评分 +5</td><td>区分“多来源交叉验证”和“单源孤岛”</td></tr>
+      <tr><td>自建载体</td><td>`asset` 表 + `tools/asset_mirror.py`；导出时改写 `spider` 为镜像地址（保留 `img+`）</td><td>jar/js/py 载体可自建；CMS/API 仍外部多源冗余</td></tr>
+    </tbody>
+  </table>
+  <p>副本库验收：4,785 站点 / 110 份单仓；score 65–85；`source_count&gt;0` 8,530 个站点，`independent=1` 3,950 个；校验器 `ok=true errors=0`。`asset_mirror.py --limit 3` dry-run 正常，`--apply --base` 可下载并写 `mirror_url`。</p>
+  <div class="callout"><b>边界</b>：自建镜像只解决 jar/js/py 载体依赖；CMS/API 和播放地址仍是外部依赖，只能靠多源冗余、测活、评分控制。默认不自动全量镜像，需配置自己的对象存储/CDN 基址，避免把大量 jar 直接提交进 Git 仓库。</div>
+</section>
+
 <footer>
-  第 13 轮分析 · 数据口径 data/tvbox.db（当前 175 源 / 1122 子仓 / 8670 站点）· 客户端证据 data/clients/*.java、jadx 反编译（data/dec/）、Craft Anything 0.7.0（data/tvbox.cany，100 条证据/6 条 findings）、REA 静态取证（inspect-file-strings / hardening / elf-dependencies）· 质量门 + 增量调度 · 2026-12-27
+  第 14 轮分析 · 数据口径 data/tvbox.db（当前 175 源 / 1122 子仓 / 8670 站点）· 客户端证据 data/clients/*.java、jadx 反编译（data/dec/）、Craft Anything 0.7.0（data/tvbox.cany，100 条证据/6 条 findings）、REA 静态取证（inspect-file-strings / hardening / elf-dependencies）· 站点质量六维 + 自建载体 · 2026-12-27
 </footer>
 
 </div>

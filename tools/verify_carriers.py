@@ -141,6 +141,13 @@ def probe(car):
             obj = None
         if isinstance(obj, dict) and any(k in obj for k in ("list", "code", "data", "vod", "vodid")):
             res["verdict"] = "OK"
+            try:
+                sample = [(x.get("vod_id"), x.get("vod_name")) for x in (obj.get("list") or [])[:5]
+                          if isinstance(x, dict)]
+                if sample:
+                    res["fp"] = hashlib.md5(json.dumps(sample, ensure_ascii=False, sort_keys=True).encode("utf-8")).hexdigest()[:16]
+            except Exception:
+                pass
         elif isinstance(obj, list):
             res["verdict"] = "OK"
         else:
@@ -186,6 +193,10 @@ def probe(car):
             res["verdict"] = "OK"
     else:
         res["verdict"] = "OK" if code == 200 else "DEAD"
+    try:
+        res["fp"] = hashlib.md5(blob).hexdigest()[:16]
+    except Exception:
+        pass
     return res
 
 
@@ -241,15 +252,19 @@ def main():
               (r.get("url") or "(空)")[:78], cls, ("| " + r.get("detail", "")) if r.get("detail") else ""))
     json.dump(results, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print("\n明细 -> %s" % OUT)
-    # 回写 site.verdict / site.carrier
-    try:
-        con.execute("ALTER TABLE site ADD COLUMN carrier TEXT")
-    except Exception:
-        pass
-    try:
-        con.execute("ALTER TABLE site ADD COLUMN verdict TEXT")
-    except Exception:
-        pass
+    # 回写 site.verdict / site.carrier / 分层证据 / carrier 表
+    T.ensure_columns(con)
+    ts = T.now()
+    for r in results:
+        ck = "%s:%s" % (r.get("kind") or "", r.get("url") or "")
+        con.execute(
+            "INSERT INTO carrier(carrier_key,kind,url,verdict,detail,last_check,fail_streak,sites_n,classes_n,md5_ok,fp) "
+            "VALUES(?,?,?,?,?,?,?,?,?,?,?) ON CONFLICT(carrier_key) DO UPDATE SET "
+            "verdict=excluded.verdict,detail=excluded.detail,last_check=excluded.last_check,"
+            "sites_n=excluded.sites_n,classes_n=excluded.classes_n,md5_ok=excluded.md5_ok,fp=excluded.fp",
+            (ck, r.get("kind"), r.get("url"), r.get("verdict"), str(r.get("detail") or "")[:200], ts,
+             r.get("fail_streak", 0), r.get("sites", 0), r.get("classes", 0),
+             1 if r.get("md5_ok") is not False else 0, r.get("fp") or ""))
     # 用 site2car 反查
     car2res = {(r["kind"], r.get("url")): r for r in results}
     for sid, key in site2car.items():
@@ -266,7 +281,12 @@ def main():
             cls = site_cls(api or "")
             if cls and cls in (r.get("cls_missing") or []):
                 v = "FAIL"
-        con.execute("UPDATE site SET carrier=?, verdict=? WHERE id=?", (key[0] + ":" + (key[1] or ""), v, sid))
+        con.execute(
+            "UPDATE site SET carrier=?, verdict=?, verdict_l2=?, verdict_at=?, "
+            "last_success_at=CASE WHEN ?='OK' THEN ? ELSE last_success_at END, "
+            "last_fail_at=CASE WHEN ?!='OK' THEN ? ELSE last_fail_at END, "
+            "content_hash=COALESCE(NULLIF(content_hash,''), ?) WHERE id=?",
+            (key[0] + ":" + (key[1] or ""), v, v, ts, v, ts, v, ts, r.get("fp") or "", sid))
     con.commit()
     con.close()
     print("已回写 site.carrier / site.verdict")
