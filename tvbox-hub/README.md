@@ -174,6 +174,19 @@ python -m tvboxhub.validate --dir dist/mine --base https://user.github.io/repo/
 
 ## 自建 jar 镜像操作步骤
 
+### 方案 A：直接放本项目 GitHub Pages（推荐，无需 COS/OSS）
+
+```powershell
+python tools/asset_mirror.py --limit 5 --apply --out tvbox-hub/dist/mine/assets --base https://ttt62ch.github.io/tvbox-hub/assets
+```
+
+- jar 文件放在 `tvbox-hub/dist/mine/assets/`，随 Pages 一起发布；
+- `data/assets.json` 清单提交后，云端导出自动把 `spider` 改写成 `https://ttt62ch.github.io/tvbox-hub/assets/...`；
+- 导出快照会忽略 `assets` 目录，不会重复复制 jar；
+- 建议先 `--limit 5` / `--limit 20`，避免仓库/Pages 体积过大；国内访问慢时再迁移对象存储/CDN。
+
+### 方案 B：自有对象存储 / 服务器
+
 1. 准备一个公开可读的静态目录：腾讯云 COS / 阿里云 OSS + CDN / Cloudflare R2 / 自建服务器均可；目录例如 `tvbox-assets`，得到基址 `https://你的域名/tvbox-assets`。
 2. 小范围试跑（只下载并写 `asset` 表 + `data/assets.json`，不会自动上传）：
    `python tools/asset_mirror.py --limit 5 --apply --out data/assets --base https://你的域名/tvbox-assets`

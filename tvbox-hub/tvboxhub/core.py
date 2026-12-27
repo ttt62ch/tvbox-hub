@@ -684,7 +684,7 @@ def _snapshot_export(out_dir, keep=5):
     dst = os.path.join(snaps, "mine-%s" % time.strftime("%Y%m%d-%H%M%S"))
     if os.path.exists(dst):
         dst += "-%d" % int(time.time() * 1000 % 1000)
-    shutil.copytree(out_dir, dst)
+    shutil.copytree(out_dir, dst, ignore=shutil.ignore_patterns("assets"))
     dirs = sorted([os.path.join(snaps, d) for d in os.listdir(snaps)
                    if os.path.isdir(os.path.join(snaps, d))], reverse=True)
     for old in dirs[max(1, int(keep or 5)):]:
