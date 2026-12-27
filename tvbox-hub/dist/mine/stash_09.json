@@ -1,495 +1,625 @@
 {
- "spider": "https://play.iptv365.org/OK/spider.jar",
+ "spider": "img+http://oss4liview.moji.com/thd_file/2026/01/26/0e8629c873fea38d04bc58cbeb28c3c5.jpg",
  "sites": [
   {
-   "key": "csp_DoubanGuard",
-   "name": "🤓公众号┃OK杰克",
+   "key": "csp_AweSomeGuard",
+   "name": "🤓公众号┃不会唱歌的鱼妖 (关注不迷路)",
    "type": 3,
-   "api": "csp_DoubanGuard",
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"Douban\"}",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_ConfigGuard",
+   "key": "csp_AweSomeGuard_2",
    "name": "👨‍🍳‍配置┃中心",
    "type": 3,
-   "api": "csp_ConfigGuard",
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"Config\"}",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_LocalGuard",
+   "key": "csp_AweSomeGuard_3",
    "name": "🐼本地┃播放",
    "type": 3,
-   "api": "csp_LocalGuard",
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"Local\"}",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_ErXiaoGuard",
-   "name": "🦢二小┃4K",
+   "key": "csp_AweSomeGuard_4",
+   "name": "👦二小┃4K弹幕",
    "type": 3,
-   "api": "csp_ErXiaoGuard"
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"ErXiao\", \"danmu\": true}"
   },
   {
-   "key": "csp_Star2Guard",
-   "name": "🤩双星┃4K",
+   "key": "csp_AweSomeGuard_5",
+   "name": "⭐双星┃4K弹幕",
    "type": 3,
-   "api": "csp_Star2Guard",
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"Star2\", \"danmu\": true}",
    "quickSearch": 0
   },
   {
-   "key": "csp_LibvioGuard",
-   "name": "🌟立播┃4K",
+   "key": "csp_AweSomeGuard_6",
+   "name": "👽玩偶┃4K弹幕",
    "type": 3,
-   "api": "csp_LibvioGuard",
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"Wogg\", \"danmu\": true}",
    "quickSearch": 0
   },
   {
-   "key": "csp_LabiGuard",
-   "name": "👠蜡笔┃4K",
+   "key": "csp_AweSomeGuard_7",
+   "name": "🌟立播┃4K弹幕",
    "type": 3,
-   "api": "csp_LabiGuard"
-  },
-  {
-   "key": "csp_MuouGuard",
-   "name": "🪵木偶┃4K",
-   "type": 3,
-   "api": "csp_MuouGuard"
-  },
-  {
-   "key": "csp_DuoDuoGuard",
-   "name": "🪅多多┃4K",
-   "type": 3,
-   "api": "csp_DuoDuoGuard"
-  },
-  {
-   "key": "csp_XsayangGuard",
-   "name": "💒小飒┃4K",
-   "type": 3,
-   "api": "csp_XsayangGuard"
-  },
-  {
-   "key": "csp_ZhiZhenGuard",
-   "name": "💌至臻┃4K",
-   "type": 3,
-   "api": "csp_ZhiZhenGuard"
-  },
-  {
-   "key": "csp_HuBanGuard",
-   "name": "🐯虎斑┃4K",
-   "type": 3,
-   "api": "csp_HuBanGuard"
-  },
-  {
-   "key": "csp_SeedHubGuard",
-   "name": "🍀种子┃4K",
-   "type": 3,
-   "api": "csp_SeedHubGuard"
-  },
-  {
-   "key": "csp_GuanyingGuard",
-   "name": "🎥光影┃4K",
-   "type": 3,
-   "api": "csp_GuanyingGuard",
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"Libvio\", \"danmu\": true}",
    "quickSearch": 0
   },
   {
-   "key": "csp_YunJiGuard",
-   "name": "🍊云集┃4K",
+   "key": "csp_AweSomeGuard_8",
+   "name": "👠蜡笔┃4K弹幕",
    "type": 3,
-   "api": "csp_YunJiGuard"
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"Labi\", \"danmu\": true}"
   },
   {
-   "key": "csp_Fox4kGuard",
-   "name": "🦊极狐┃4K",
+   "key": "csp_AweSomeGuard_9",
+   "name": "🤖木偶┃4K弹幕",
    "type": 3,
-   "api": "csp_Fox4kGuard"
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"Muou\", \"danmu\": true}"
   },
   {
-   "key": "csp_PantaGuard",
+   "key": "csp_AweSomeGuard_10",
+   "name": "✨多多┃4K弹幕",
+   "type": 3,
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"DuoDuo\", \"danmu\": true}"
+  },
+  {
+   "key": "csp_AweSomeGuard_11",
+   "name": "💒小飒┃4K弹幕",
+   "type": 3,
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"Xsayang\", \"danmu\": true}"
+  },
+  {
+   "key": "csp_AweSomeGuard_12",
+   "name": "💌至臻┃4K弹幕",
+   "type": 3,
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"ZhiZhen\", \"danmu\": true}"
+  },
+  {
+   "key": "csp_AweSomeGuard_13",
+   "name": "🐯虎斑┃4K弹幕",
+   "type": 3,
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"HuBan\", \"danmu\": true}"
+  },
+  {
+   "key": "csp_AweSomeGuard_14",
+   "name": "🍀种子┃4K弹幕",
+   "type": 3,
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"SeedHub\", \"danmu\": true}"
+  },
+  {
+   "key": "csp_AweSomeGuard_15",
+   "name": "🎥光影┃4K弹幕",
+   "type": 3,
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"Guanying\", \"danmu\": true}",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_AweSomeGuard_16",
+   "name": "🍊云集┃4K弹幕",
+   "type": 3,
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"YunJi\", \"danmu\": true}"
+  },
+  {
+   "key": "csp_AweSomeGuard_17",
+   "name": "⭐指南┃4K原盘",
+   "type": 3,
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"Zn4k\"}",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_AweSomeGuard_18",
    "name": "🎸盘他┃4K",
    "type": 3,
-   "api": "csp_PantaGuard"
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"Panta\"}"
   },
   {
-   "key": "csp_HaiMianGuard",
+   "key": "csp_AweSomeGuard_19",
    "name": "🧽海绵┃4K",
    "type": 3,
-   "api": "csp_HaiMianGuard"
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"HaiMian\"}"
   },
   {
-   "key": "csp_LeiJingGuard",
+   "key": "csp_AweSomeGuard_20",
    "name": "🐳雷鲸┃4K",
    "type": 3,
-   "api": "csp_LeiJingGuard"
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"LeiJing\"}"
   },
   {
-   "key": "csp_Time123Guard",
+   "key": "csp_AweSomeGuard_21",
    "name": "🌂123┃4K",
    "type": 3,
-   "api": "csp_Time123Guard",
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"Time123\"}",
    "quickSearch": 0
   },
   {
-   "key": "csp_GuaziGuard",
-   "name": "🍉瓜子┃App",
+   "key": "csp_AweSomeGuard_22",
+   "name": "🍉瓜子┃弹幕",
    "type": 3,
-   "api": "csp_GuaziGuard"
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"Guazi\", \"danmu\": true}"
   },
   {
-   "key": "csp_NmysGuard",
-   "name": "🍓糯米┃秒播",
+   "key": "csp_AweSomeGuard_23",
+   "name": "🌺文才┃弹幕",
    "type": 3,
-   "api": "csp_NmysGuard"
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"Jpys\", \"danmu\": true}"
   },
   {
-   "key": "csp_TianTianGuard",
-   "name": "📺热播┃App",
+   "key": "csp_AweSomeGuard_24",
+   "name": "🍓糯米┃弹幕",
    "type": 3,
-   "api": "csp_TianTianGuard",
-   "ext": "{\"site\": 0}"
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"Nmys\", \"danmu\": true}"
   },
   {
-   "key": "csp_TianTianGuard_2",
-   "name": "👓浪酷┃秒播",
+   "key": "csp_AweSomeGuard_25",
+   "name": "📺热播┃弹幕",
    "type": 3,
-   "api": "csp_TianTianGuard",
-   "ext": "{\"site\": 2}"
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"TianTian\", \"danmu\": true, \"site\": 0}"
   },
   {
-   "key": "csp_XpgGuard",
-   "name": "🍎苹果┃直连",
+   "key": "csp_AweSomeGuard_26",
+   "name": "🦅雄鹰┃弹幕",
    "type": 3,
-   "api": "csp_XpgGuard"
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"XiongYing\", \"danmu\": true}"
   },
   {
-   "key": "csp_YunYunGuard",
-   "name": "☁️云云┃App",
+   "key": "csp_AweSomeGuard_27",
+   "name": "🐵奇奇┃弹幕",
    "type": 3,
-   "api": "csp_YunYunGuard"
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"QiQi\", \"danmu\": true}"
   },
   {
-   "key": "csp_XiongYingGuard",
-   "name": "🦅雄鹰┃App",
+   "key": "csp_AweSomeGuard_28",
+   "name": "👠独播┃弹幕",
    "type": 3,
-   "api": "csp_XiongYingGuard"
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"Duboku\", \"danmu\": true}"
   },
   {
-   "key": "csp_KaFeiGuard",
-   "name": "🍫咖啡┃App",
+   "key": "csp_AweSomeGuard_29",
+   "name": "📔厂长┃弹幕",
    "type": 3,
-   "api": "csp_KaFeiGuard"
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"Czzy\", \"danmu\": true}"
   },
   {
-   "key": "csp_YqsGuard",
-   "name": "📺一起┃秒播",
+   "key": "csp_AweSomeGuard_30",
+   "name": "🌞比特┃弹幕",
    "type": 3,
-   "api": "csp_YqsGuard"
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"Btt\", \"danmu\": true}"
   },
   {
-   "key": "csp_CangShuGuard",
-   "name": "🐹仓鼠┃App",
-   "type": 3,
-   "api": "csp_CangShuGuard"
-  },
-  {
-   "key": "csp_CzzyGuard",
-   "name": "📔厂长┃直连",
-   "type": 3,
-   "api": "csp_CzzyGuard"
-  },
-  {
-   "key": "csp_BttGuard",
-   "name": "🌞比特┃在线",
-   "type": 3,
-   "api": "csp_BttGuard"
-  },
-  {
-   "key": "csp_JianpianGuard",
+   "key": "csp_AweSomeGuard_31",
    "name": "⚔️荐片┃手机",
    "type": 3,
-   "api": "csp_JianpianGuard"
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"Jianpian\", \"danmu\": true}"
   },
   {
-   "key": "csp_HanXiaoQuanGuard",
-   "name": "🦄韩圈┃App",
+   "key": "csp_AweSomeGuard_32",
+   "name": "🦄韩圈┃弹幕",
    "type": 3,
-   "api": "csp_HanXiaoQuanGuard"
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"HanXiaoQuan\", \"danmu\": true}"
   },
   {
-   "key": "csp_MyQuarkGuard",
+   "key": "csp_AweSomeGuard_33",
    "name": "🗽我的┃夸克",
    "type": 3,
-   "api": "csp_MyQuarkGuard",
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"MyQuark\"}",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_MyUcGuard",
+   "key": "csp_AweSomeGuard_34",
    "name": "😼我的┃UC",
    "type": 3,
-   "api": "csp_MyUcGuard",
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"MyUc\"}",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_MyBaiduGuard",
+   "key": "csp_AweSomeGuard_35",
    "name": "☘️我的┃百度",
    "type": 3,
-   "api": "csp_MyBaiduGuard",
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"MyBaidu\"}",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_My123Guard",
+   "key": "csp_AweSomeGuard_36",
    "name": "🌂我的┃123",
    "type": 3,
-   "api": "csp_My123Guard",
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"My123\"}",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_My189Guard",
+   "key": "csp_AweSomeGuard_37",
    "name": "🧽我的┃天逸",
    "type": 3,
-   "api": "csp_My189Guard",
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"My189\"}",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_My115Guard",
+   "key": "csp_AweSomeGuard_38",
    "name": "🌷我的┃115",
    "type": 3,
-   "api": "csp_My115Guard",
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"My115\"}",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_MyAliGuard",
+   "key": "csp_AweSomeGuard_39",
    "name": "🐱我的┃阿里",
    "type": 3,
-   "api": "csp_MyAliGuard",
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"MyAli\"}",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_IkanbotGuard",
-   "name": "⛅️爱看┃直连",
+   "key": "csp_AweSomeGuard_40",
+   "name": "⛅️爱看┃弹幕",
    "type": 3,
-   "api": "csp_IkanbotGuard"
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"Ikanbot\", \"danmu\": true}"
   },
   {
-   "key": "csp_JinliGuard",
-   "name": "🐟锦鲤┃短剧",
+   "key": "csp_AweSomeGuard_41",
+   "name": "🎞️天堂┃弹幕",
    "type": 3,
-   "api": "csp_JinliGuard"
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"Caiji\", \"api\": \"http://caiji.dyttzyapi.com/api.php/provide/vod/from/dyttm3u8/at/m3u8/\", \"danmu\": true}"
   },
   {
-   "key": "csp_AppXYGuard",
+   "key": "csp_AweSomeGuard_42",
+   "name": "📷量子┃弹幕",
+   "type": 3,
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"Caiji\", \"api\": \"https://cj.lziapi.com/api.php/provide/vod/from/lzm3u8/at/m3u8/\", \"danmu\": true}"
+  },
+  {
+   "key": "csp_AweSomeGuard_43",
+   "name": "🦓盒马┃短剧",
+   "type": 3,
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"HeMa\"}"
+  },
+  {
+   "key": "csp_AweSomeGuard_44",
    "name": "💖星芽┃短剧",
    "type": 3,
-   "api": "csp_AppXYGuard"
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"AppXY\"}"
   },
   {
-   "key": "csp_TianQuanGuard",
+   "key": "csp_AweSomeGuard_45",
+   "name": "🧸碎片┃短剧",
+   "type": 3,
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"SuiPian\"}"
+  },
+  {
+   "key": "csp_AweSomeGuard_46",
    "name": "🌸甜圈┃短剧",
    "type": 3,
-   "api": "csp_TianQuanGuard"
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"TianQuan\"}"
   },
   {
-   "key": "csp_YHDMGuard",
-   "name": "🌸樱花┃动漫",
+   "key": "csp_AweSomeGuard_47",
+   "name": "🏖️奥陌┃动漫",
    "type": 3,
-   "api": "csp_YHDMGuard"
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"Omofuns\", \"danmu\": true}"
   },
   {
-   "key": "csp_Xb6vGuard",
+   "key": "csp_AweSomeGuard_48",
+   "name": "🚌巴士┃动漫",
+   "type": 3,
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"Dm84\"}"
+  },
+  {
+   "key": "csp_AweSomeGuard_49",
    "name": "🧲新6V┃磁力",
    "type": 3,
-   "api": "csp_Xb6vGuard"
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"Xb6v\"}"
   },
   {
-   "key": "csp_LivingGuard",
-   "name": "📽️聚合┃直播",
-   "type": 3,
-   "api": "csp_LivingGuard",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_KsLiveGuard",
+   "key": "csp_AweSomeGuard_50",
    "name": "😎快手┃直播",
    "type": 3,
-   "api": "csp_KsLiveGuard",
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"KsLive\"}",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_HuyaGuard",
+   "key": "csp_AweSomeGuard_51",
    "name": "🐯虎牙┃直播",
    "type": 3,
-   "api": "csp_HuyaGuard",
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"Huya\"}",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_GzSportGuard",
+   "key": "csp_AweSomeGuard_52",
    "name": "⚽瓜子┃看球",
    "type": 3,
-   "api": "csp_GzSportGuard",
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"GzSport\"}",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_BookTingGuard",
+   "key": "csp_AweSomeGuard_53",
+   "name": "⚽88┃看球",
+   "type": 3,
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"Kanqiu\"}",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_AweSomeGuard_54",
+   "name": "🎧小脑斧┃库我音乐┃带歌词",
+   "type": 3,
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"AiMusic\"}"
+  },
+  {
+   "key": "csp_AweSomeGuard_55",
+   "name": "🎧易听┃音乐",
+   "type": 3,
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"ShiJiMusic\"}",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_AweSomeGuard_56",
+   "name": "🐕酷狗┃音乐",
+   "type": 3,
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"KuGou\"}",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_AweSomeGuard_57",
    "name": "🎸世界┃听书",
    "type": 3,
-   "api": "csp_BookTingGuard",
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"BookTing\"}",
    "quickSearch": 0
   },
   {
-   "key": "csp_BilimdGuard",
+   "key": "csp_AweSomeGuard_58",
+   "name": "🎤六月┃听书",
+   "type": 3,
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"WeiTing\"}",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_AweSomeGuard_59",
    "name": "🅱哔哩┃影视",
    "type": 3,
-   "api": "csp_BilimdGuard",
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"Bilimd\"}",
    "quickSearch": 0
   },
   {
-   "key": "csp_BiliGuard",
+   "key": "csp_AweSomeGuard_60",
    "name": "🅱哔哩┃合集",
    "type": 3,
-   "api": "csp_BiliGuard",
-   "ext": "{\"json\": \"https://fs-im-kefu.7moor-fs2.com/im/2768a390-5474-11ea-afc9-7b323e3e16c0/YJhVp-4r.bmp\"}",
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"Bili\", \"json\": \"https://storage.7x24cc.com/storage-server/presigned/ss1/a6-online-fileupload/newMediaFile/57EAD2E_773_bili_20251204145747516newMediaFile.bmp\"}",
    "quickSearch": 0
   },
   {
-   "key": "csp_BiliGuard_2",
+   "key": "csp_AweSomeGuard_61",
    "name": "🅱哔哩┃歌曲",
    "type": 3,
-   "api": "csp_BiliGuard",
-   "ext": "{\"json\": \"https://fs-im-kefu.7moor-fs2.com/im/2768a390-5474-11ea-afc9-7b323e3e16c0/DLYuzBTJ.bmp\"}",
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"Bili\", \"json\": \"https://storage.7x24cc.com/storage-server/presigned/ss1/a6-online-fileupload/newMediaFile/28CD73E_773_biliych_20251204150624308newMediaFile.bmp\"}",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_BiliGuard_3",
+   "key": "csp_AweSomeGuard_62",
    "name": "🅱哔哩┃相声",
    "type": 3,
-   "api": "csp_BiliGuard",
-   "ext": "{\"json\": \"https://fs-im-kefu.7moor-fs2.com/im/2768a390-5474-11ea-afc9-7b323e3e16c0/1JTNmUos.bmp\"}",
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"Bili\", \"json\": \"https://storage.7x24cc.com/storage-server/presigned/ss1/a6-online-fileupload/newMediaFile/C7FB4B_773_bilixs_20251204150416832newMediaFile.bmp\"}",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_BiliGuard_4",
+   "key": "csp_AweSomeGuard_63",
    "name": "🅱哔哩┃小品",
    "type": 3,
-   "api": "csp_BiliGuard",
-   "ext": "{\"json\": \"https://fs-im-kefu.7moor-fs2.com/im/2768a390-5474-11ea-afc9-7b323e3e16c0/iO5IVxTF.bmp\"}",
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"Bili\", \"json\": \"https://storage.7x24cc.com/storage-server/presigned/ss1/a6-online-fileupload/newMediaFile/41F4D38_773_bilixp_20251204150443351newMediaFile.bmp\"}",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_BiliGuard_5",
+   "key": "csp_AweSomeGuard_64",
    "name": "📚少儿┃教育",
    "type": 3,
-   "api": "csp_BiliGuard",
-   "ext": "{\"json\": \"https://fs-im-kefu.7moor-fs2.com/im/2768a390-5474-11ea-afc9-7b323e3e16c0/dXwud0cD.bmp\"}",
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"Bili\", \"json\": \"https://storage.7x24cc.com/storage-server/presigned/ss1/a6-online-fileupload/newMediaFile/32EF375_773_bilisejy_20251204150311837newMediaFile.bmp\"}",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_BiliGuard_6",
+   "key": "csp_AweSomeGuard_65",
    "name": "📚小学┃课堂",
    "type": 3,
-   "api": "csp_BiliGuard",
-   "ext": "{\"json\": \"https://fs-im-kefu.7moor-fs2.com/im/2768a390-5474-11ea-afc9-7b323e3e16c0/KQ75Lxp5.bmp\"}",
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"Bili\", \"json\": \"https://storage.7x24cc.com/storage-server/presigned/ss1/a6-online-fileupload/newMediaFile/3753221_773_bilixxkt_20251204150347660newMediaFile.bmp\"}",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_BiliGuard_7",
+   "key": "csp_AweSomeGuard_66",
    "name": "📚初中┃课堂",
    "type": 3,
-   "api": "csp_BiliGuard",
-   "ext": "{\"json\": \"https://fs-im-kefu.7moor-fs2.com/im/2768a390-5474-11ea-afc9-7b323e3e16c0/43ZKwmf_.bmp\"}",
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"Bili\", \"json\": \"https://storage.7x24cc.com/storage-server/presigned/ss1/a6-online-fileupload/newMediaFile/3ED04A6_773_biliczkt_20251204150157889newMediaFile.bmp\"}",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_BiliGuard_8",
+   "key": "csp_AweSomeGuard_67",
    "name": "📚高中┃课堂",
    "type": 3,
-   "api": "csp_BiliGuard",
-   "ext": "{\"json\": \"https://fs-im-kefu.7moor-fs2.com/im/2768a390-5474-11ea-afc9-7b323e3e16c0/mf6984kQ.bmp\"}",
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"Bili\", \"json\": \"https://storage.7x24cc.com/storage-server/presigned/ss1/a6-online-fileupload/newMediaFile/531DD35_773_biligzkt_20251204150243460newMediaFile.bmp\"}",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_AListGuard",
-   "name": "🦋AList",
-   "type": 3,
-   "api": "csp_AListGuard",
-   "ext": "file://TV/alist.json",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_QuPanSouGuard",
+   "key": "csp_AweSomeGuard_68",
    "name": "🤓趣盘┃搜索",
    "type": 3,
-   "api": "csp_QuPanSouGuard",
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"QuPanSou\", \"danmu\": true}",
    "quickSearch": 0
   },
   {
-   "key": "csp_TaiChiGuard",
+   "key": "csp_AweSomeGuard_69",
    "name": "☯️太极┃搜索",
    "type": 3,
-   "api": "csp_TaiChiGuard",
-   "ext": "{\"taichi\": 1}",
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"TaiChi\", \"taichi\": 1}",
    "quickSearch": 0
   },
   {
-   "key": "csp_TaiChiGuard_2",
+   "key": "csp_AweSomeGuard_70",
    "name": "🍬糖果┃搜索",
    "type": 3,
-   "api": "csp_TaiChiGuard",
-   "ext": "{\"taichi\": 2}",
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"TaiChi\", \"taichi\": 2}",
    "quickSearch": 0
   },
   {
-   "key": "csp_YinHaiGuard",
+   "key": "csp_AweSomeGuard_71",
    "name": "🎸音海┃搜索",
    "type": 3,
-   "api": "csp_YinHaiGuard",
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"YinHai\", \"danmu\": true}",
    "quickSearch": 0
   },
   {
-   "key": "csp_AiPanGuard",
+   "key": "csp_AweSomeGuard_72",
+   "name": "🎞️聚盘┃搜索",
+   "type": 3,
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"JuPan\"}",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_AweSomeGuard_73",
    "name": "❤️爱盘┃搜索",
    "type": 3,
-   "api": "csp_AiPanGuard",
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"AiPan\", \"danmu\": true}",
    "quickSearch": 0
   },
   {
-   "key": "csp_YunPanPanGuard",
+   "key": "csp_AweSomeGuard_74",
    "name": "☁️云搜┃搜索",
    "type": 3,
-   "api": "csp_YunPanPanGuard",
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"YunPanPan\", \"danmu\": true}",
    "quickSearch": 0
   },
   {
-   "key": "csp_BdxdGuard",
+   "key": "csp_AweSomeGuard_75",
    "name": "🦈度搜┃搜索",
    "type": 3,
-   "api": "csp_BdxdGuard",
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"Bdxd\", \"danmu\": true}",
    "quickSearch": 0
   },
   {
-   "key": "csp_V2PanGuard",
+   "key": "csp_AweSomeGuard_76",
    "name": "🎾找盘┃搜索",
    "type": 3,
-   "api": "csp_V2PanGuard",
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"V2Pan\", \"danmu\": true}",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_AweSomeGuard_77",
+   "name": "🔍短剧┃搜索",
+   "type": 3,
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"Djps\"}",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_AweSomeGuard_78",
+   "name": "🔍剧搜┃搜索",
+   "type": 3,
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"Djso\"}",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_AweSomeGuard_79",
+   "name": "🛴手机┃推送",
+   "type": 3,
+   "api": "csp_AweSomeGuard",
+   "ext": "{\"sp\": \"Push\", \"danmu\": true}",
+   "searchable": 0,
    "quickSearch": 0
   }
  ],

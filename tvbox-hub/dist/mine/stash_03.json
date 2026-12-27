@@ -2,6 +2,224 @@
  "spider": "img+http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg",
  "sites": [
   {
+   "key": "csp_TgSearchQuark",
+   "name": "☁TgSearchQuark┃网盘",
+   "type": 3,
+   "api": "csp_TgSearchQuark",
+   "ext": "{\"api_urls\": [\"https://so.252035.xyz/api/search\", \"https://s.panhunt.com/api/search\", \"https://pansou.app/api/search\"], \"sources\": [\"夸克\"]}",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_TgSearchBaidu",
+   "name": "☁TgSearchBaidu┃网盘",
+   "type": 3,
+   "api": "csp_TgSearchBaidu",
+   "ext": "{\"api_urls\": [\"https://so.252035.xyz/api/search\", \"https://s.panhunt.com/api/search\", \"https://pansou.app/api/search\"], \"sources\": [\"百度\"]}",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_TgSearch123",
+   "name": "☁TgSearch123┃网盘",
+   "type": 3,
+   "api": "csp_TgSearch123",
+   "ext": "{\"api_urls\": [\"https://so.252035.xyz/api/search\", \"https://s.panhunt.com/api/search\", \"https://pansou.app/api/search\"], \"sources\": [\"123盘\"]}",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_TgSearch189",
+   "name": "☁TgSearch189┃网盘",
+   "type": 3,
+   "api": "csp_TgSearch189",
+   "ext": "{\"api_urls\": [\"https://so.252035.xyz/api/search\", \"https://s.panhunt.com/api/search\", \"https://pansou.app/api/search\"], \"sources\": [\"天翼\"]}",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_TgSearch139",
+   "name": "☁TgSearch139┃网盘",
+   "type": 3,
+   "api": "csp_TgSearch139",
+   "ext": "{\"api_urls\": [\"https://so.252035.xyz/api/search\", \"https://s.panhunt.com/api/search\", \"https://pansou.app/api/search\"], \"sources\": [\"移动\"]}",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_TgSearchMagnet",
+   "name": "☁TgSearchMagnet┃网盘",
+   "type": 3,
+   "api": "csp_TgSearchMagnet",
+   "ext": "{\"api_urls\": [\"https://so.252035.xyz/api/search\", \"https://s.panhunt.com/api/search\", \"https://pansou.app/api/search\"], \"sources\": [\"磁力\"]}",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_KuaKeBa",
+   "name": "夸克吧",
+   "type": 3,
+   "api": "csp_KuaKeBa",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_KuaKeS",
+   "name": "夸克网盘社",
+   "type": 3,
+   "api": "csp_KuaKeS",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_ReBoYingShi",
+   "name": "热播影视4k",
+   "type": 3,
+   "api": "csp_ReBoYingShi",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_XuanFeng",
+   "name": "旋风影视",
+   "type": 3,
+   "api": "csp_XuanFeng",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_NCat",
+   "name": "网飞猫影视",
+   "type": 3,
+   "api": "csp_NCat",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_ChangZhang",
+   "name": "厂长影视",
+   "type": 3,
+   "api": "csp_ChangZhang",
+   "ext": "https://www.czzy.site/",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Zxzj",
+   "name": "在线之家",
+   "type": 3,
+   "api": "csp_Zxzj",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_W55Movie",
+   "name": "555电影",
+   "type": 3,
+   "api": "csp_W55Movie",
+   "ext": "https://w55xy.com/",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_DaGongRen",
+   "name": "打工人电影",
+   "type": 3,
+   "api": "csp_DaGongRen",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_HkTv",
+   "name": "TVB云播影视",
+   "type": 3,
+   "api": "csp_HkTv",
+   "ext": "http://www.hktvyb.vip/",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_NG",
+   "name": "瓜瓜",
+   "type": 3,
+   "api": "csp_NG",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_JustLive",
+   "name": "JustLive",
+   "type": 3,
+   "api": "csp_JustLive",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Ikanbot",
+   "name": "爱看机器人",
+   "type": 3,
+   "api": "csp_Ikanbot",
+   "ext": "{\"box\": \"TVBox\", \"danmu\": false}",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Ddrk",
+   "name": "低端影视",
+   "type": 3,
+   "api": "csp_Ddrk",
+   "ext": "{\"site\":\"https://ddys.info/\"}",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_QxiTv",
+   "name": "七喜影视",
+   "type": 3,
+   "api": "csp_QxiTv",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Glod",
+   "name": "金牌 | 影视",
+   "type": 3,
+   "api": "csp_Glod",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_YunPanBa",
+   "name": "云盘吧",
+   "type": 3,
+   "api": "csp_YunPanBa",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_QiLeSo",
+   "name": "奇乐搜┃搜索",
+   "type": 3,
+   "api": "csp_QiLeSo",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Market",
+   "name": "Market",
+   "type": 3,
+   "api": "csp_Market",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/25175/tvyuan/master/market.json",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_AppYsV2",
+   "name": "[2087ms|御制(无采集)-加速] 555|CJ3",
+   "type": 3,
+   "api": "csp_AppYsV2",
+   "ext": "https://555dy3.com/api.php/app/"
+  },
+  {
+   "key": "csp_AppYsV2_2",
+   "name": "💝分享久久",
+   "type": 3,
+   "api": "csp_AppYsV2",
+   "ext": "http://99cms.jj99.icu:8199/api.php/app/"
+  },
+  {
+   "key": "csp_AppYsV2_3",
+   "name": "五大平台|CJ3",
+   "type": 3,
+   "api": "csp_AppYsV2",
+   "ext": "http://39.105.18.5:5565/api.php/app/"
+  },
+  {
+   "key": "csp_XBPQ",
+   "name": "策驰影院|御",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/25175/tvyuan/master/lib/策驰影院.json"
+  },
+  {
    "key": "csp_XYQHiker",
    "name": "Vidhub视频库",
    "type": 3,
@@ -37,210 +255,210 @@
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/25175/tvyuan/master/lib/御_星辰影院.json"
   },
   {
-   "key": "csp_XBPQ",
+   "key": "csp_XBPQ_2",
    "name": "麦田|app秒播",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/25175/tvyuan/master/lib/麦田秒播.json"
   },
   {
-   "key": "csp_XBPQ_2",
+   "key": "csp_XBPQ_3",
    "name": "明星影院|app秒播",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/25175/tvyuan/master/lib/明星优质埃及影院.json"
   },
   {
-   "key": "csp_XBPQ_3",
+   "key": "csp_XBPQ_4",
    "name": "[2087ms|御制(无采集)-加速] 4K影视|秒播",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/25175/tvyuan/master/lib/4K影视20260402.json"
   },
   {
-   "key": "csp_XBPQ_4",
+   "key": "csp_XBPQ_5",
    "name": "4K在线|秒播",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/25175/tvyuan/master/lib/4K在线.json"
   },
   {
-   "key": "csp_XBPQ_5",
+   "key": "csp_XBPQ_6",
    "name": "[2087ms|御制(无采集)-加速] 4k影视舱|可",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/25175/tvyuan/master/lib/4k影视舱.json"
   },
   {
-   "key": "csp_XBPQ_6",
+   "key": "csp_XBPQ_7",
    "name": "看戏影视|秒播",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/25175/tvyuan/master/lib/看戏影视.json"
   },
   {
-   "key": "csp_XBPQ_7",
+   "key": "csp_XBPQ_8",
    "name": "泥视频|秒播",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/25175/tvyuan/master/lib/泥视频.json"
   },
   {
-   "key": "csp_XBPQ_8",
+   "key": "csp_XBPQ_9",
    "name": "[2087ms|御制(无采集)-加速] 火车太堵|app秒播",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/25175/tvyuan/master/lib/火车太堵.json"
   },
   {
-   "key": "csp_XBPQ_9",
+   "key": "csp_XBPQ_10",
    "name": "欧乐影视|秒播",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/25175/tvyuan/master/lib/欧乐影视.json"
   },
   {
-   "key": "csp_XBPQ_10",
+   "key": "csp_XBPQ_11",
    "name": "[2087ms|御制(无采集)-加速] CNN影视|秒播",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/25175/tvyuan/master/lib/CNN影视.json"
   },
   {
-   "key": "csp_XBPQ_11",
+   "key": "csp_XBPQ_12",
    "name": "[2087ms|御制(无采集)-加速] 拖布影视|秒播",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/25175/tvyuan/master/lib/拖布影视.json"
   },
   {
-   "key": "csp_XBPQ_12",
+   "key": "csp_XBPQ_13",
    "name": "樱花动漫|app秒播",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/25175/tvyuan/master/lib/樱花动漫.json"
   },
   {
-   "key": "csp_XBPQ_13",
+   "key": "csp_XBPQ_14",
    "name": "哆啦a梦|可",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/25175/tvyuan/master/lib/哆啦新番社.json"
   },
   {
-   "key": "csp_XBPQ_14",
+   "key": "csp_XBPQ_15",
    "name": "[2087ms|御制(无采集)-加速] 界影视|可",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/25175/tvyuan/master/lib/界影视.json"
   },
   {
-   "key": "csp_XBPQ_15",
+   "key": "csp_XBPQ_16",
    "name": "影视⑮",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/25175/tvyuan/master/lib/农民影视.json"
   },
   {
-   "key": "csp_XBPQ_16",
+   "key": "csp_XBPQ_17",
    "name": "[2087ms|御制(无采集)-加速] 多多影院|可",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/25175/tvyuan/master/lib/多多.json"
   },
   {
-   "key": "csp_XBPQ_17",
+   "key": "csp_XBPQ_18",
    "name": "[2087ms|御制(无采集)-加速] ️快影|app可",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/25175/tvyuan/master/lib/快影.json"
   },
   {
-   "key": "csp_XBPQ_18",
+   "key": "csp_XBPQ_19",
    "name": "[2087ms|御制(无采集)-加速] FreeOK追剧达人",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/25175/tvyuan/master/lib/freeok追剧达人.json"
   },
   {
-   "key": "csp_XBPQ_19",
+   "key": "csp_XBPQ_20",
    "name": "[2087ms|御制(无采集)-加速] 555影视|app可 ",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/25175/tvyuan/master/lib/555电影.json"
   },
   {
-   "key": "csp_XBPQ_20",
+   "key": "csp_XBPQ_21",
    "name": "[2087ms|御制(无采集)-加速] 爱一帆|app可 ",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/25175/tvyuan/master/lib/爱一帆影视.json"
   },
   {
-   "key": "csp_XBPQ_21",
+   "key": "csp_XBPQ_22",
    "name": "磁力熊|可 ",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/25175/tvyuan/master/lib/磁力熊.json"
   },
   {
-   "key": "csp_XBPQ_22",
+   "key": "csp_XBPQ_23",
    "name": "O乐影视|app可 ",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/25175/tvyuan/master/lib/O乐影视.json"
   },
   {
-   "key": "csp_XBPQ_23",
+   "key": "csp_XBPQ_24",
    "name": "[2087ms|御制(无采集)-加速] 1080|可",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/25175/tvyuan/master/lib/1080.json"
   },
   {
-   "key": "csp_XBPQ_24",
+   "key": "csp_XBPQ_25",
    "name": "多瑙影院|可",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/25175/tvyuan/master/lib/多瑙影院.json"
   },
   {
-   "key": "csp_XBPQ_25",
+   "key": "csp_XBPQ_26",
    "name": "影视⑳",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/25175/tvyuan/master/lib/策驰影视.json"
   },
   {
-   "key": "csp_XBPQ_26",
+   "key": "csp_XBPQ_27",
    "name": "[2087ms|御制(无采集)-加速] vip影视|app秒播",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/25175/tvyuan/master/lib/VIP电影.json"
   },
   {
-   "key": "csp_XBPQ_27",
+   "key": "csp_XBPQ_28",
    "name": "[2087ms|御制(无采集)-加速] 100听书|秒播",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/25175/tvyuan/master/lib/100听书.json"
   },
   {
-   "key": "csp_XBPQ_28",
+   "key": "csp_XBPQ_29",
    "name": "[2087ms|御制(无采集)-加速] 啊哈DJ网|秒播",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/25175/tvyuan/master/lib/啊哈DJ网.json"
   },
   {
-   "key": "csp_XBPQ_29",
+   "key": "csp_XBPQ_30",
    "name": "饭团影视|可",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/25175/tvyuan/master/lib/饭团影视.json"
   },
   {
-   "key": "csp_XBPQ_30",
+   "key": "csp_XBPQ_31",
    "name": "永乐影视",
    "type": 3,
    "api": "csp_XBPQ",
@@ -249,63 +467,63 @@
    "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_31",
+   "key": "csp_XBPQ_32",
    "name": "[2087ms|御制(无采集)-加速] vs影视|可",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/25175/tvyuan/master/lib/VS影视.json"
   },
   {
-   "key": "csp_XBPQ_32",
+   "key": "csp_XBPQ_33",
    "name": "万能影院|可",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/25175/tvyuan/master/lib/万能影院.json"
   },
   {
-   "key": "csp_XBPQ_33",
+   "key": "csp_XBPQ_34",
    "name": "面包影院|可",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/25175/tvyuan/master/lib/面包影视.json"
   },
   {
-   "key": "csp_XBPQ_34",
+   "key": "csp_XBPQ_35",
    "name": "影视⑨",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/25175/tvyuan/master/lib/低端影视.json"
   },
   {
-   "key": "csp_XBPQ_35",
+   "key": "csp_XBPQ_36",
    "name": "APP影院|可",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/25175/tvyuan/master/lib/APP影院.json"
   },
   {
-   "key": "csp_XBPQ_36",
+   "key": "csp_XBPQ_37",
    "name": "[2087ms|御制(无采集)-加速] ️如意影院|可",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/25175/tvyuan/master/lib/如意.json"
   },
   {
-   "key": "csp_XBPQ_37",
+   "key": "csp_XBPQ_38",
    "name": "[2087ms|御制(无采集)-加速] ️火火影视|可",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/25175/tvyuan/master/lib/火火影视.json"
   },
   {
-   "key": "csp_XBPQ_38",
+   "key": "csp_XBPQ_39",
    "name": "[2087ms|御制(无采集)-加速] ️飞飞影视|可",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/25175/tvyuan/master/lib/飞飞影视.json"
   },
   {
-   "key": "csp_XBPQ_39",
+   "key": "csp_XBPQ_40",
    "name": "电影驿站",
    "type": 3,
    "api": "csp_XBPQ",
@@ -314,7 +532,7 @@
    "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_40",
+   "key": "csp_XBPQ_41",
    "name": "[2087ms|御制(无采集)-加速] 03影院",
    "type": 3,
    "api": "csp_XBPQ",
@@ -323,49 +541,49 @@
    "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_41",
+   "key": "csp_XBPQ_42",
    "name": "免费 | 影视",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "{\"线路标题\": \"藤原\", \"分类url\": \"https://www.926dy.com/{cateId}\", \"分类\": \"电影$type/1.html#电视剧$type/2.html#动漫$type/4.html#综艺$type/3.html#短剧$type/34.html#\"}"
   },
   {
-   "key": "csp_XBPQ_42",
+   "key": "csp_XBPQ_43",
    "name": "冠峰 | 4K",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "{\"分类url\": \"https://www.guan-feng.com/\"}"
   },
   {
-   "key": "csp_XBPQ_43",
+   "key": "csp_XBPQ_44",
    "name": "蓝兔 | 4K",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "{\"分类url\": \"https://maihaolian.com/\"}"
   },
   {
-   "key": "csp_XBPQ_44",
+   "key": "csp_XBPQ_45",
    "name": "888影视 | 御-无推荐",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "{\"分类url\": \"https://888mov.com/\"}"
   },
   {
-   "key": "csp_XBPQ_45",
+   "key": "csp_XBPQ_46",
    "name": "人人影视|御-无推荐",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "{\"分类url\": \"https://rrys25.com/\"}"
   },
   {
-   "key": "csp_XBPQ_46",
+   "key": "csp_XBPQ_47",
    "name": "小镇影视",
    "type": 3,
    "api": "csp_XBPQ",
    "ext": "{\"线路数组\": \"<a data-toggle=\\\"tab\\\"&&/a>\", \"线路标题\": \">&&<\", \"分类url\": \"http://dyxz.tv/list/{cateId}_{catePg}.html\", \"分类\": \"电影$1#电视剧$2#动漫$3#综艺$4\"}"
   },
   {
-   "key": "csp_XBPQ_47",
+   "key": "csp_XBPQ_48",
    "name": "🎃片吧┃影视",
    "type": 3,
    "api": "csp_XBPQ",

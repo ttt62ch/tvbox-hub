@@ -1,57 +1,51 @@
 {
- "spider": "img+https://szyyds.cn/tv/x.jpg",
+ "spider": "https://play.iptv365.org/白嫖/spider.jar",
  "sites": [
   {
-   "key": "csp_BiliGuard",
-   "name": "📚少儿┃教育",
+   "key": "csp_WebTVB",
+   "name": "影视|云播",
    "type": 3,
-   "api": "csp_BiliGuard",
-   "ext": "{\"json\": \"https://szyyds.cn/tv/jx/shaoer.txt\"}",
+   "api": "csp_WebTVB",
+   "ext": "http://www.tvyb03.com",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_WebNM",
+   "name": "影视|农民",
+   "type": 3,
+   "api": "csp_WebNM",
+   "ext": "https://m.wwgz.cn"
+  },
+  {
+   "key": "csp_Web608",
+   "name": "影视|视觉",
+   "type": 3,
+   "api": "csp_Web608",
+   "ext": "https://www.6080z.com",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_WebYJ",
+   "name": "影视|哔嘀",
+   "type": 3,
+   "api": "csp_WebYJ",
+   "ext": "https://www.yjys01.com",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_BiliGuard_2",
-   "name": "📚小学┃课堂",
+   "key": "csp_Xifan",
+   "name": "动漫|稀饭",
    "type": 3,
-   "api": "csp_BiliGuard",
-   "ext": "{\"json\": \"https://szyyds.cn/tv/jx/xiaoxue.txt\"}",
-   "searchable": 0,
-   "quickSearch": 0
+   "api": "csp_Xifan",
+   "ext": "公众号:影视资源站"
   },
   {
-   "key": "csp_BiliGuard_3",
-   "name": "📚初中┃课堂",
+   "key": "csp_BookTing",
+   "name": "休闲|听书",
    "type": 3,
-   "api": "csp_BiliGuard",
-   "ext": "{\"json\": \"https://szyyds.cn/tv/jx/chuzhong.txt\"}",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_BiliGuard_4",
-   "name": "📚高中┃课堂",
-   "type": 3,
-   "api": "csp_BiliGuard",
-   "ext": "{\"json\": \"https://szyyds.cn/tv/jx/gaozhong.txt\"}",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_BiliGuard_5",
-   "name": "🅱哔哔演唱会┃弹幕",
-   "type": 3,
-   "api": "csp_BiliGuard",
-   "ext": "{\"json\": \"https://szyyds.cn/tv/jx/bilibiliyanchang.txt\"}",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_BiliGuard_6",
-   "name": "🅱哔哔合集┃弹幕",
-   "type": 3,
-   "api": "csp_BiliGuard",
-   "ext": "{\"json\": \"https://szyyds.cn/tv/jx/bilibiliheji.txt\"}",
+   "api": "csp_BookTing",
+   "ext": "https://m.365ting.com#公众号#影视资源站",
    "quickSearch": 0
   }
  ],

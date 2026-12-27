@@ -1,39 +1,39 @@
 {
- "spider": "http://120.46.39.251/tvbox/tvboxqq/潇洒/spider.jar",
+ "spider": "img+https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/feimao/jar/1.jpg",
  "sites": [
   {
-   "key": "csp_Bili",
-   "name": "少儿 • 教育",
+   "key": "csp_Duopan",
+   "name": "⚡┃闪电┃优汐",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "{\"json\": \"https://pizazz.us.ci/education/json/SEJY.json\", \"cookie\": \"http://127.0.0.1:9978/file/TVBox/bili_cookie.txt\"}",
+   "api": "csp_Duopan",
+   "ext": "{\"site_urls\": [\"http://sd.sduc.site/\", \"http://sd.sduc.site/\"], \"threadinfo\": {\"chunksize\": 512, \"threads\": 16}, \"url_key\": \"FeiMaoUC\"}",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_Bili_2",
-   "name": "小学 • 课堂",
+   "key": "csp_AppGet",
+   "name": "🫛┃蔬菜┃APP",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "{\"json\": \"https://pizazz.us.ci/education/json/XXKT.json\", \"cookie\": \"http://127.0.0.1:9978/file/TVBox/bili_cookie.txt\"}",
+   "api": "csp_AppGet",
+   "ext": "https://allinadmin.oss-cn-hangzhou.aliyuncs.com/bk/9.txt|88689667dce61725",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_Bili_3",
-   "name": "初中 • 课堂",
+   "key": "csp_Jpys",
+   "name": "🥇️┃金牌┃影视",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "{\"json\": \"https://pizazz.us.ci/education/json/CZKT.json\", \"cookie\": \"http://127.0.0.1:9978/file/TVBox/bili_cookie.txt\"}",
+   "api": "csp_Jpys",
+   "ext": "https://y2s52n7.com",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_Bili_4",
-   "name": "高中 • 课堂",
+   "key": "csp_Jianpian",
+   "name": "🎬┃荐片┃影视",
    "type": 3,
-   "api": "csp_Bili",
-   "ext": "{\"json\": \"https://pizazz.us.ci/education/json/GZKT.json\", \"cookie\": \"http://127.0.0.1:9978/file/TVBox/bili_cookie.txt\"}",
+   "api": "csp_Jianpian",
+   "ext": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/feimao/ext/6.json",
    "searchable": 0,
    "quickSearch": 0
   }

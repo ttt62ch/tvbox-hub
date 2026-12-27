@@ -1,36 +1,36 @@
 {
- "spider": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/moyu/jar/1.jar",
+ "spider": "http://zhangqun1818.serv00.net/zq/pro.jar?md5=007dddc1aedbbe022544d0fa13d11c92",
  "sites": [
   {
-   "key": "csp_Gying",
-   "name": "👀┆观影┆4K",
+   "key": "csp_ProxySpider",
+   "name": "油管jar",
    "type": 3,
-   "api": "csp_Gying",
-   "ext": "{\"cookie\": \"browser_pow=deleted; app_auth=40caK5CDl3H_uAsXjfvfTycGqi8fBJv9gTNxVkbaDiE6iXAqp2u09AcGM8JmVfYuonYU; browser_verified=37a6d2e7cdabd51ae0fb0103\", \"site\": [\"https://www.教父.com\", \"https://www.星际穿越.com\", \"https://www.楚门的世界.com\", \"https://www.泰坦尼克号.com\", \"https://www.盗梦空间.com\", \"https://www.肖申克的救赎.com\", \"https://www.阿甘正传.com\", \"https://www.黑客帝国.com\"]}",
-   "quickSearch": 0
+   "api": "csp_ProxySpider",
+   "ext": "{\"class\": \"YoutubeSpider\", \"ext\": {\"youtube_txt\": \"http://zhangqun1818.serv00.net/zq/youtube0418.txt\"}}"
   },
   {
-   "key": "csp_App88",
-   "name": "🦉┆夜猫┆4K",
+   "key": "csp_ProxySpider_2",
+   "name": "捡的音乐新",
    "type": 3,
-   "api": "csp_App88",
-   "ext": "AVFajDdoXBlHfCE8c4buB6vfUJ0r4ldjBpDb2ZBvOtkiMtYb0vN24/JsLIpwY2PYGxQOWTUQea5b3mhnbMJmAoQ="
+   "api": "csp_ProxySpider",
+   "ext": "{\"class\": \"Music1\", \"ext\": \"http://zhangqun1818.serv00.net/zq/jdyy.json\"}"
   },
   {
-   "key": "csp_Local",
-   "name": "📁┆文件┆其他",
+   "key": "csp_ProxySpider_3",
+   "name": "📚 整合小说源",
    "type": 3,
-   "api": "csp_Local",
-   "ext": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/moyu/ext/2.json",
+   "api": "csp_ProxySpider",
+   "ext": "{\"class\": \"LegadoSpider\", \"ext\": \"http://zhangqun1818.serv00.net/zq/sources.json\"}",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_FishDrive",
-   "name": "🐠┆媒体库┆其他",
+   "key": "csp_ProxySpider_4",
+   "name": "虎牙合集",
    "type": 3,
-   "api": "csp_FishDrive",
-   "ext": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/moyu/ext/9.json",
+   "api": "csp_ProxySpider",
+   "ext": "{\"class\": \"TxtLiveSpider\", \"ext\": \"./虎牙全集.txt\"}",
+   "searchable": 0,
    "quickSearch": 0
   }
  ],

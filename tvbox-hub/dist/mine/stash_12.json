@@ -2,6 +2,14 @@
  "spider": "https://gh-proxy.com/https:/raw.githubusercontent.com/gaotianliuyun/gao/master/jar/pg.jar",
  "sites": [
   {
+   "key": "csp_FirstAid",
+   "name": "急救 • 教学",
+   "type": 3,
+   "api": "csp_FirstAid",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
    "key": "csp_Douban",
    "name": "豆瓣",
    "type": 3,

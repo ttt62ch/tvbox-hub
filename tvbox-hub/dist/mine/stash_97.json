@@ -1,11 +1,12 @@
 {
- "spider": "img+https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/fantaiying/jar/1.jpg",
+ "spider": "http://120.46.39.251/tvbox/tvboxqq/王二小/spider.jar",
  "sites": [
   {
-   "key": "csp_SsspGuard",
-   "name": "♻️爱刷┃短视",
+   "key": "csp_NewDouBanGuard",
+   "name": "🐮【更新日期:20261221】🐮",
    "type": 3,
-   "api": "csp_SsspGuard",
+   "api": "csp_NewDouBanGuard",
+   "ext": "http://120.46.39.251/tvbox/tvboxqq/王二小/txt/20260414181247-ae51abfbfe.txt",
    "searchable": 0,
    "quickSearch": 0
   }
