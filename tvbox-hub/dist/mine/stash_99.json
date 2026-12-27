@@ -1,13 +1,12 @@
 {
- "spider": "img+https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/wangerxiao/jar/1.jpg",
+ "spider": "img+http://liucn.cc/box/dc/fan/af3693c54efdb287866bcf0349f605c1.jpg",
  "sites": [
   {
-   "key": "csp_NewDouBanGuard",
-   "name": "🐮【更新日期:20261215】🐮",
+   "key": "csp_S_zpsGuard",
+   "name": "🎈聚盘搜┃四盘",
    "type": 3,
-   "api": "csp_NewDouBanGuard",
-   "ext": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/wangerxiao/ext/2.txt",
-   "searchable": 0,
+   "api": "csp_S_zpsGuard",
+   "ext": "{\"siteUrl\": \"http://107.148.176.74:8383/\"}",
    "quickSearch": 0
   }
  ],

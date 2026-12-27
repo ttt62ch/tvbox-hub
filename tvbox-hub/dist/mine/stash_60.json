@@ -1,64 +1,78 @@
 {
- "spider": "https://clun.top/pg.jar",
+ "spider": "https://lz.qaiu.top/parser?url=https://souluoshou.lanzouc.com/ijHi64f1682h",
  "sites": [
   {
-   "key": "csp_Sukebei",
-   "name": "Sukebei",
+   "key": "csp_App99",
+   "name": "♨️剧圈｜4K线路",
    "type": 3,
-   "api": "csp_Sukebei",
-   "ext": "null$$$https://sukebei.nyaa.si$$$proxy"
+   "api": "csp_App99",
+   "ext": "{\"host\": \"http://124.221.3.182:19987/app/bn\", \"appkey\": \"wWôsn½y¦ûáßwóm_}÷=mçÝm¶Ú\", \"versionName\": \"1.2.0\", \"name\": \"剧圈圈\", \"package\": \"com.qingtangxiaozhuan.xyz\", \"buildNumber\": \"2002\", \"buildSignature\": \"Ó\\u0005\\u0003ÀÃ\\u0003õô.è\\u000fA÷\\u0002\\u0003ûï5\\u000bßw\\u0017M\\u0001Ô\\u001d\\u0001\\u000fýà^Ä\\fN<×Î\\u0002ãx\"}"
   },
   {
-   "key": "csp_Eighteen",
-   "name": "🔞18AV(翻）",
+   "key": "csp_App99_2",
+   "name": "♨️半日｜4K线路",
    "type": 3,
-   "api": "csp_Eighteen",
+   "api": "csp_App99",
+   "ext": "{\"host\": \"http://103.217.190.91:19987/app/bn\", \"appkey\": \"ÛzÛ¼ko[ã½4kV¶÷:vöõí\", \"versionName\": \"3.5.8\", \"name\": \"半日闲\", \"package\": \"com.yf.lelian\", \"buildNumber\": \"2001\", \"buildSignature\": \"\\u0003\\u0003\\u0003Í\\u0000çÐõï@\\u0003Þt\\b]y\\u000b_\\u0002ã\\u0003ã°7ô\\u001dº÷ÏCð\\u001e¸Ð@ïA\\u0003½A\\u0017Â\"}"
+  },
+  {
+   "key": "csp_App99_3",
+   "name": "🌈双星｜动漫",
+   "type": 3,
+   "api": "csp_App99",
+   "ext": "{\"host\": \"http://111.180.139.119:19987/app/bn\", \"LoginPath\": \"https://gh-proxy.com/app/log\", \"appkey\": \"®ë[×nÞãÎ8õý;ÝÍéæôßw\", \"versionName\": \"6.4.9\", \"name\": \"双子星动漫\", \"package\": \"com.haiwang.liangxia.my.ym\", \"buildNumber\": \"2001\", \"buildSignature\": \"\\u0003\\u0003\\u0003Í\\u0000çÐõï@\\u0003Þt\\b]y\\u000b_\\u0002ã\\u0003ã°7ô\\u001dº÷ÏCð\\u001e¸Ð@ïA\\u0003½A\\u0017Â\"}",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_JavBus",
-   "name": "JavBus",
+   "key": "csp_Bili",
+   "name": "📚少儿｜教育",
    "type": 3,
-   "api": "csp_JavBus",
-   "ext": "null$$$https://www.javbus.com$$$proxy"
-  },
-  {
-   "key": "csp_JavDb",
-   "name": "JavDb",
-   "type": 3,
-   "api": "csp_JavDb",
-   "ext": "null$$$https://www.javdb.com$$$proxy"
-  },
-  {
-   "key": "csp_Netflav",
-   "name": "㊙️┃Netflav(墙)",
-   "type": 3,
-   "api": "csp_Netflav"
-  },
-  {
-   "key": "csp_TGYunPan",
-   "name": "[92ms|https://clun.top/fun.json] TG|涩涩",
-   "type": 3,
-   "api": "csp_TGYunPan",
-   "ext": "{\"token\": \"./lib/tokenm.json\", \"json\": \"https://raw.githubusercontent.com/fish2018/lib/main/json/18pan.json\", \"keywords\": \"名称,片名,推荐\", \"channellist\": \"CosMM18,avpush,ribenseyuge1,cilitu,cctav,ppg1314,avab01,SeseAnime,AVnew,jpccav,PornXOS,CCCTAV\", \"proxy\": \"noproxy\", \"danmu\": true}",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_Doll",
-   "name": "玩偶姐姐",
-   "type": 3,
-   "api": "csp_Doll",
+   "api": "csp_Bili",
+   "ext": "{\"json\": \"https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/lib/少儿教育.png\", \"cookie\": \"https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/lib/blc.png\"}",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_Zuise",
-   "name": "[92ms|https://clun.top/fun.json] 最色",
+   "key": "csp_Bili_2",
+   "name": "📚小学｜教育",
    "type": 3,
-   "api": "csp_Zuise",
+   "api": "csp_Bili",
+   "ext": "{\"json\": \"https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/lib/小学课堂.png\", \"cookie\": \"https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/lib/blc.png\"}",
    "searchable": 0,
    "quickSearch": 0
+  },
+  {
+   "key": "csp_Bili_3",
+   "name": "📚初中｜教育",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "{\"json\": \"https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/lib/初中课堂.png\", \"cookie\": \"https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/lib/blc.png\"}",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Bili_4",
+   "name": "📚高中｜教育",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "{\"json\": \"https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/lib/高中课堂.png\", \"cookie\": \"https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/lib/blc.png\"}",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_PanWebShare",
+   "name": "🌐二小｜4K自扫",
+   "type": 3,
+   "api": "csp_PanWebShare",
+   "ext": "{\"site\": [\"http://www.wexwp.cc\", \"https://www.2xiaopan.one\", \"https://www.wexwp.cc\"]}"
+  },
+  {
+   "key": "csp_PanWebShare_2",
+   "name": "🌐至臻｜4K自扫",
+   "type": 3,
+   "api": "csp_PanWebShare",
+   "ext": "{\"site\": [\"https://sp.zzzy.shop\", \"https://www.zhizhen8.click\", \"https://www.zhizhen1.top\", \"https://www.mihdr.top\"]}"
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"

@@ -1,151 +1,154 @@
 {
- "spider": "https://gh-proxy.com/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/custom_spider.jar",
+ "spider": "https://yqx.zhuzhubaby.cn/yqx/tv/yqx/yqx.jar",
  "sites": [
   {
-   "key": "csp_DyGod",
-   "name": "电影天堂｜磁力",
+   "key": "csp_XYQHiker",
+   "name": "农民｜影视",
    "type": 3,
-   "api": "csp_DyGod"
+   "api": "csp_XYQHiker",
+   "ext": "https://u2.fukit.cn/lib/农民影视.json"
   },
   {
-   "key": "csp_QnMp4",
-   "name": "七味｜磁力",
+   "key": "csp_XBPQ",
+   "name": "影视⑧",
    "type": 3,
-   "api": "csp_QnMp4"
+   "api": "csp_XBPQ",
+   "ext": "https://u2.fukit.cn/lib/厂长影视.json"
   },
   {
-   "key": "csp_BLSGod",
-   "name": "🧲80S┃4K",
+   "key": "csp_XBPQ_2",
+   "name": "🧿大师┃影视",
    "type": 3,
-   "api": "csp_BLSGod"
-  },
-  {
-   "key": "csp_JianPian",
-   "name": "荐片 • 磁力",
-   "type": 3,
-   "api": "csp_JianPian",
+   "api": "csp_XBPQ",
+   "ext": "{\"分类url\": \"https://www.dsxysproo.com/dqvodshow/{cateId}-{area}--{class}-----{catePg}---{year}.html\", \"分类\": \"电视剧$2#电影$1#动漫$4#综艺$3\"}",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_Ikanbot",
-   "name": "👾Ikanbot",
+   "key": "csp_AppYsV2",
+   "name": "555|CJ3",
    "type": 3,
-   "api": "csp_Ikanbot",
-   "ext": "https://www2.ikanbot.com"
-  },
-  {
-   "key": "csp_XYQHiker",
-   "name": "🎻戏曲多多",
-   "type": 3,
-   "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/戏曲多多.json"
+   "api": "csp_AppYsV2",
+   "ext": "https://wu5cn.com/api.php/app/"
   },
   {
    "key": "csp_XYQHiker_2",
-   "name": "🛎风铃动漫(XYQH)",
+   "name": "星空影院|no",
    "type": 3,
    "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/风铃动漫.json"
+   "ext": "https://u2.fukit.cn/lib/星空影院灬no.json"
   },
   {
    "key": "csp_XYQHiker_3",
-   "name": "🌸樱花动漫(XYQH)",
+   "name": "策驰影院网|no",
    "type": 3,
    "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/樱花动漫.json"
+   "ext": "https://u2.fukit.cn/lib/策驰影院网灬no.json"
   },
   {
    "key": "csp_XYQHiker_4",
-   "name": "🔭去看吧动漫(XYQH)",
+   "name": "策驰影院网|ad",
    "type": 3,
    "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/去看吧动漫.json"
+   "ext": "https://u2.fukit.cn/lib/策驰影院网灬ad.json"
   },
   {
    "key": "csp_XYQHiker_5",
-   "name": "🙀嗷呜动漫(XYQH)",
+   "name": "蚂蚁影院|no",
    "type": 3,
    "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/嗷呜动漫.json"
+   "ext": "https://u2.fukit.cn/lib/蚂蚁影院灬no.json"
   },
   {
    "key": "csp_XYQHiker_6",
-   "name": "🚌动漫巴士(XYQH)",
+   "name": "剧集屋|no",
    "type": 3,
    "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/动漫巴士.json"
+   "ext": "https://u2.fukit.cn/lib/剧集屋灬no.json"
   },
   {
    "key": "csp_XYQHiker_7",
-   "name": "路漫漫(XYQH)",
+   "name": "片库|ad",
    "type": 3,
    "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/路漫漫.json"
+   "ext": "https://u2.fukit.cn/lib/片库灬ad.json"
   },
   {
    "key": "csp_XYQHiker_8",
-   "name": "番茶动漫(XYQH)",
+   "name": "麻花影视",
    "type": 3,
    "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/番茶动漫.json"
+   "ext": "https://u2.fukit.cn/lib/麻花影视.json"
   },
   {
    "key": "csp_XYQHiker_9",
-   "name": "AGE动漫(XYQH)",
+   "name": "界影视大全",
    "type": 3,
    "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/age动漫.json"
+   "ext": "https://u2.fukit.cn/lib/界影视大全.json"
   },
   {
    "key": "csp_XYQHiker_10",
-   "name": "🎬短剧五五",
+   "name": "Auete|可",
    "type": 3,
    "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/短剧五五.json"
+   "ext": "https://u2.fukit.cn/lib/Auete.json"
   },
   {
    "key": "csp_XYQHiker_11",
-   "name": "🔥骚火电影VIP(XYQH)",
+   "name": "HDmoli影视|可",
    "type": 3,
    "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/骚火电影VIP.json"
+   "ext": "https://u2.fukit.cn/lib/HDmoli影视灬御.json"
+  },
+  {
+   "key": "csp_XBPQ_3",
+   "name": "影视工厂|御-无推荐",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "{\"分类url\": \"https://www.alkywg.com/\"}"
   },
   {
    "key": "csp_XYQHiker_12",
-   "name": "爱看电影(XYQH)",
+   "name": "飞快TV|御",
    "type": 3,
    "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/爱看电影.json"
+   "ext": "https://u2.fukit.cn/lib/飞快TV灬御.json"
   },
   {
    "key": "csp_XYQHiker_13",
-   "name": "低端影视(XYQH)",
+   "name": "韩剧TV|御",
    "type": 3,
    "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/低端影视.json"
+   "ext": "https://u2.fukit.cn/lib/韩剧TV灬御.json"
   },
   {
    "key": "csp_XYQHiker_14",
-   "name": "🔍看影网(XYQH)",
+   "name": "韩片网|御",
    "type": 3,
    "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/看影网.json"
+   "ext": "https://u2.fukit.cn/lib/韩片网灬御.json"
   },
   {
    "key": "csp_XYQHiker_15",
-   "name": "好影快看(XYQH)",
+   "name": "在线观看网|御",
    "type": 3,
    "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/好影快看.json"
+   "ext": "https://u2.fukit.cn/lib/在线观看网灬御.json"
   },
   {
    "key": "csp_XYQHiker_16",
-   "name": "🐠斗鱼直播(XYQH)",
+   "name": "白羊影视|御",
    "type": 3,
    "api": "csp_XYQHiker",
-   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQHiker/斗鱼直播.json",
-   "quickSearch": 0
+   "ext": "https://u2.fukit.cn/lib/白羊影视灬御.json"
+  },
+  {
+   "key": "csp_XBPQ_4",
+   "name": "video影视|御-主页别点",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "{\"分类url\": \"http://www.zycxsw.com/\"}"
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"

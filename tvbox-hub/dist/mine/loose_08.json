@@ -1,98 +1,6 @@
 {
  "sites": [
   {
-   "key": "cms_bitbucket.org",
-   "name": "🍋泥泥┃视频",
-   "type": 3,
-   "api": "https://bitbucket.org/guot55/ygbh/raw/main/pro/js/drpy2.min.js",
-   "ext": "https://bitbucket.org/guot55/ygbh/raw/main/pro/js/泥泥视频.js",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_bitbucket.org_2",
-   "name": "🎉稀饭┃动漫",
-   "type": 3,
-   "api": "https://bitbucket.org/guot55/ygbh/raw/main/pro/js/drpy2.min.js",
-   "ext": "https://bitbucket.org/guot55/ygbh/raw/main/pro/js/稀饭动漫.js",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_bitbucket.org_3",
-   "name": "🥭4K┃影院",
-   "type": 3,
-   "api": "https://bitbucket.org/guot55/ygbh/raw/main/pro/py/4K影院.py"
-  },
-  {
-   "key": "cms_bitbucket.org_4",
-   "name": "😢饭团┃PY",
-   "type": 3,
-   "api": "https://bitbucket.org/guot55/ygbh/raw/main/pro/py/饭团影视.py"
-  },
-  {
-   "key": "cms_bitbucket.org_5",
-   "name": "🥭两个┃BT",
-   "type": 3,
-   "api": "https://bitbucket.org/guot55/ygbh/raw/main/pro/py/两个BT.py"
-  },
-  {
-   "key": "cms_bitbucket.org_6",
-   "name": "🤒盘友┃搜索",
-   "type": 3,
-   "api": "https://bitbucket.org/guot55/ygbh/raw/main/pro/py/盘友圈.py"
-  },
-  {
-   "key": "cms_bitbucket.org_7",
-   "name": "😳米盘┃搜索",
-   "type": 3,
-   "api": "https://bitbucket.org/guot55/ygbh/raw/main/pro/py/米盘搜.py"
-  },
-  {
-   "key": "cms_bitbucket.org_8",
-   "name": "☔爱上┃听书",
-   "type": 3,
-   "api": "https://bitbucket.org/guot55/ygbh/raw/main/pro/js/drpy2.min.js",
-   "ext": "https://bitbucket.org/guot55/ygbh/raw/main/pro/js/爱上听书.js",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_bitbucket.org_9",
-   "name": "🦚采集┃之王",
-   "type": 3,
-   "api": "https://bitbucket.org/guot55/ygbh/raw/main/pro/js/drpy2.min.js",
-   "ext": "https://bitbucket.org/guot55/ygbh/raw/main/pro/js/采集之王.js?type=url&params=.https://bitbucket.org/guot55/ygbh/raw/main/pro/json/采集.json"
-  },
-  {
-   "key": "cms_cj.lziapi.com",
-   "name": "❤量子资源2",
-   "type": 1,
-   "api": "http://cj.lziapi.com/api.php/provide/vod",
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_api.xinlangapi.com",
-   "name": "❤新浪资源",
-   "type": 1,
-   "api": "https://api.xinlangapi.com/xinlangapi.php/provide//vod",
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_app.bfzyapi.com",
-   "name": "🌪️暴风影音",
-   "type": 1,
-   "api": "https://app.bfzyapi.com/api.php/provide/vod",
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_bfzyapi.com",
-   "name": "❤暴风资源",
-   "type": 1,
-   "api": "https://bfzyapi.com/api.php/provide/vod?ac=list",
-   "quickSearch": 0
-  },
-  {
    "key": "cms_ikunzyapi.com",
    "name": "IK",
    "type": 1,
@@ -306,7 +214,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_api.xinlangapi.com_2",
+   "key": "cms_api.xinlangapi.com",
    "name": "新浪资源(切)",
    "type": 1,
    "api": "http://api.xinlangapi.com/xinlangapi.php/provide/vod/"
@@ -593,7 +501,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_cj.lziapi.com_2",
+   "key": "cms_cj.lziapi.com",
    "name": "量子",
    "type": 1,
    "api": "https://cj.lziapi.com/api.php/provide/vod/",
@@ -609,6 +517,14 @@
   },
   {
    "key": "cms_so.yinpai.xyz_2",
+   "name": "✊百度┃推送",
+   "type": 4,
+   "api": "https://so.yinpai.xyz/api.php?type=baidu",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_so.yinpai.xyz_3",
    "name": "☝️优熙┃推送",
    "type": 4,
    "api": "https://so.yinpai.xyz/api.php?type=uc",
@@ -616,7 +532,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_so.yinpai.xyz_3",
+   "key": "cms_so.yinpai.xyz_4",
    "name": "👊夸克┃推送",
    "type": 4,
    "api": "https://so.yinpai.xyz/api.php?type=quark",
@@ -624,7 +540,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_so.yinpai.xyz_4",
+   "key": "cms_so.yinpai.xyz_5",
    "name": "✌️123┃推送",
    "type": 4,
    "api": "https://so.yinpai.xyz/api.php?type=123",
@@ -632,7 +548,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_so.yinpai.xyz_5",
+   "key": "cms_so.yinpai.xyz_6",
    "name": "👍移动┃推送",
    "type": 4,
    "api": "https://so.yinpai.xyz/api.php?type=mobile",
@@ -640,7 +556,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_so.yinpai.xyz_6",
+   "key": "cms_so.yinpai.xyz_7",
    "name": "迅雷|推送",
    "type": 4,
    "api": "https://so.yinpai.xyz/api.php?type=xunlei",
@@ -691,7 +607,7 @@
    "api": "https://jszyapi.com/api.php/provide/vod/at/json"
   },
   {
-   "key": "cms_bfzyapi.com_2",
+   "key": "cms_bfzyapi.com",
    "name": "暴風｜采集",
    "type": 1,
    "api": "https://bfzyapi.com/api.php/provide/vod/"
@@ -898,24 +814,6 @@
    "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/HeChengChaXiu/tvbox/main/hccx/Doubanrebo.js",
    "searchable": 0,
    "quickSearch": 0
-  },
-  {
-   "key": "cms_raw.githubusercontent.co_5",
-   "name": "饭搭子影视",
-   "type": 3,
-   "api": "https://raw.githubusercontent.com/linhua8/tvbox-source/main/fdzys.js"
-  },
-  {
-   "key": "cms_raw.githubusercontent.co_6",
-   "name": "小宝影院",
-   "type": 3,
-   "api": "https://raw.githubusercontent.com/linhua8/tvbox-source/main/ibao.js"
-  },
-  {
-   "key": "cms_raw.githubusercontent.co_7",
-   "name": "香菇影视",
-   "type": 3,
-   "api": "https://raw.githubusercontent.com/linhua8/tvbox-source/main/xiangguys.js"
   },
   {
    "key": "cms_ghfast.top_7",
@@ -1139,7 +1037,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_cj.lziapi.com_3",
+   "key": "cms_cj.lziapi.com_2",
    "name": "🌼量子┃影视🌼",
    "type": 1,
    "api": "https://cj.lziapi.com/api.php/provide/vod/from/lzm3u8"
@@ -1152,7 +1050,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_raw.githubusercontent.co_8",
+   "key": "cms_raw.githubusercontent.co_5",
    "name": "豆瓣[js]",
    "type": 3,
    "api": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/dr_py/libs/drpy2.min.js",
@@ -1161,7 +1059,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_raw.githubusercontent.co_9",
+   "key": "cms_raw.githubusercontent.co_6",
    "name": "奇珍异兽[js]",
    "type": 3,
    "api": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/dr_py/libs/drpy2.min.js",
@@ -1170,7 +1068,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_raw.githubusercontent.co_10",
+   "key": "cms_raw.githubusercontent.co_7",
    "name": "优酷[js]",
    "type": 3,
    "api": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/dr_py/libs/drpy2.min.js",
@@ -1179,7 +1077,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_raw.githubusercontent.co_11",
+   "key": "cms_raw.githubusercontent.co_8",
    "name": "腾云驾雾[js]",
    "type": 3,
    "api": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/dr_py/libs/drpy2.min.js",
@@ -1188,7 +1086,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_raw.githubusercontent.co_12",
+   "key": "cms_raw.githubusercontent.co_9",
    "name": "百忙无果[js]",
    "type": 3,
    "api": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/dr_py/libs/drpy2.min.js",
@@ -1562,6 +1460,141 @@
    "type": 3,
    "api": "https://gitcode.net/qq_32394351/dr_py/-/raw/master/libs/drpy2.min.js",
    "ext": "https://gitcode.net/qq_32394351/dr_py/-/raw/master/js/城市影视.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gitcode.net_42",
+   "name": "影视 | 酷客影院[js]",
+   "type": 3,
+   "api": "https://gitcode.net/qq_32394351/dr_py/-/raw/master/libs/drpy2.min.js",
+   "ext": "https://gitcode.net/qq_32394351/dr_py/-/raw/master/js/酷客影院.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gitcode.net_43",
+   "name": "影视 | 奇优影院[js]",
+   "type": 3,
+   "api": "https://gitcode.net/qq_32394351/dr_py/-/raw/master/libs/drpy2.min.js",
+   "ext": "https://gitcode.net/qq_32394351/dr_py/-/raw/master/js/奇优影院.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gitcode.net_44",
+   "name": "影视 | 厂长资源[js]",
+   "type": 3,
+   "api": "https://gitcode.net/qq_32394351/dr_py/-/raw/master/libs/drpy2.min.js",
+   "ext": "https://gitcode.net/qq_32394351/dr_py/-/raw/master/js/厂长资源.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gitcode.net_45",
+   "name": "影视 | 在线之家[js]",
+   "type": 3,
+   "api": "https://gitcode.net/qq_32394351/dr_py/-/raw/master/libs/drpy2.min.js",
+   "ext": "https://gitcode.net/qq_32394351/dr_py/-/raw/master/js/在线之家.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gitcode.net_46",
+   "name": "影视 | 在线之家2[js]",
+   "type": 3,
+   "api": "https://gitcode.net/qq_32394351/dr_py/-/raw/master/libs/drpy2.min.js",
+   "ext": "https://gitcode.net/qq_32394351/dr_py/-/raw/master/js/zxzjmtv.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gitcode.net_47",
+   "name": "影视 | 稀饭影视[js]",
+   "type": 3,
+   "api": "https://gitcode.net/qq_32394351/dr_py/-/raw/master/libs/drpy2.min.js",
+   "ext": "https://gitcode.net/qq_32394351/dr_py/-/raw/master/js/稀饭影视.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gitcode.net_48",
+   "name": "影视 | 饭团电影[js]",
+   "type": 3,
+   "api": "https://gitcode.net/qq_32394351/dr_py/-/raw/master/libs/drpy2.min.js",
+   "ext": "https://gitcode.net/qq_32394351/dr_py/-/raw/master/js/饭团.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gitcode.net_49",
+   "name": "影视 | 酷云七七[js]",
+   "type": 3,
+   "api": "https://gitcode.net/qq_32394351/dr_py/-/raw/master/libs/drpy2.min.js",
+   "ext": "https://gitcode.net/qq_32394351/dr_py/-/raw/master/js/酷云77.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gitcode.net_50",
+   "name": "影视 | 骚火电影[js]",
+   "type": 3,
+   "api": "https://gitcode.net/qq_32394351/dr_py/-/raw/master/libs/drpy2.min.js",
+   "ext": "https://gitcode.net/qq_32394351/dr_py/-/raw/master/js/骚火电影.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gitcode.net_51",
+   "name": "影视 | 回响影视[js]",
+   "type": 3,
+   "api": "https://gitcode.net/qq_32394351/dr_py/-/raw/master/libs/drpy2.min.js",
+   "ext": "https://gitcode.net/qq_32394351/dr_py/-/raw/master/js/回响影视.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gitcode.net_52",
+   "name": "影视 | 闪影影院[js]",
+   "type": 3,
+   "api": "https://gitcode.net/qq_32394351/dr_py/-/raw/master/libs/drpy2.min.js",
+   "ext": "https://gitcode.net/qq_32394351/dr_py/-/raw/master/js/闪影影院.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gitcode.net_53",
+   "name": "影视 | 电影先生[js]",
+   "type": 3,
+   "api": "https://gitcode.net/qq_32394351/dr_py/-/raw/master/libs/drpy2.min.js",
+   "ext": "https://gitcode.net/qq_32394351/dr_py/-/raw/master/js/电影先生.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gitcode.net_54",
+   "name": "影视 | 冷曦影视[js]",
+   "type": 3,
+   "api": "https://gitcode.net/qq_32394351/dr_py/-/raw/master/libs/drpy2.min.js",
+   "ext": "https://gitcode.net/qq_32394351/dr_py/-/raw/master/js/冷曦影视.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gitcode.net_55",
+   "name": "影视 | 秋霞影院[js]",
+   "type": 3,
+   "api": "https://gitcode.net/qq_32394351/dr_py/-/raw/master/libs/drpy2.min.js",
+   "ext": "https://gitcode.net/qq_32394351/dr_py/-/raw/master/js/秋霞.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gitcode.net_56",
+   "name": "影视 | 凌云影视[js]",
+   "type": 3,
+   "api": "https://gitcode.net/qq_32394351/dr_py/-/raw/master/libs/drpy2.min.js",
+   "ext": "https://gitcode.net/qq_32394351/dr_py/-/raw/master/js/凌云影视.js",
    "searchable": 0,
    "quickSearch": 0
   }

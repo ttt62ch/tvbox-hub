@@ -1,72 +1,62 @@
 {
- "spider": "https://ztha.top/TVBox/ztha.jar",
+ "spider": "https://clun.top/pg.jar",
  "sites": [
   {
-   "key": "csp_AiDjGuard",
-   "name": "❤️AI剧┃弹幕",
+   "key": "csp_Sukebei",
+   "name": "Sukebei",
    "type": 3,
-   "api": "csp_AiDjGuard",
-   "ext": "{\"type\": \"video\", \"name\": \"短剧\", \"danMu\": false}"
+   "api": "csp_Sukebei",
+   "ext": "null$$$https://sukebei.nyaa.si$$$proxy"
   },
   {
-   "key": "csp_BiliGuard",
-   "name": "🎶明星┃MV",
+   "key": "csp_Eighteen",
+   "name": "🔞18AV(翻）",
    "type": 3,
-   "api": "csp_BiliGuard",
-   "ext": "{\"json\": \"./lib/5af5fbe12a88b7c45aa1c21e6551826c.txt\"}",
+   "api": "csp_Eighteen",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_BiliGuard_2",
-   "name": "🅱哔哔合集┃弹幕",
+   "key": "csp_JavBus",
+   "name": "JavBus",
    "type": 3,
-   "api": "csp_BiliGuard",
-   "ext": "{\"json\": \"./lib/0075389dca9afadd4614e9713765ff17.txt\"}",
+   "api": "csp_JavBus",
+   "ext": "null$$$https://www.javbus.com$$$proxy"
+  },
+  {
+   "key": "csp_JavDb",
+   "name": "JavDb",
+   "type": 3,
+   "api": "csp_JavDb",
+   "ext": "null$$$https://www.javdb.com$$$proxy"
+  },
+  {
+   "key": "csp_Netflav",
+   "name": "㊙️┃Netflav(墙)",
+   "type": 3,
+   "api": "csp_Netflav"
+  },
+  {
+   "key": "csp_TGYunPan",
+   "name": "[92ms|https://clun.top/fun.json] TG|涩涩",
+   "type": 3,
+   "api": "csp_TGYunPan",
+   "ext": "{\"token\": \"./lib/tokenm.json\", \"json\": \"https://raw.githubusercontent.com/fish2018/lib/main/json/18pan.json\", \"keywords\": \"名称,片名,推荐\", \"channellist\": \"CosMM18,avpush,ribenseyuge1,cilitu,cctav,ppg1314,avab01,SeseAnime,AVnew,jpccav,PornXOS,CCCTAV\", \"proxy\": \"noproxy\", \"danmu\": true}",
    "quickSearch": 0
   },
   {
-   "key": "csp_BiliGuard_3",
-   "name": "🅱哔哔演唱会┃弹幕",
+   "key": "csp_Doll",
+   "name": "玩偶姐姐",
    "type": 3,
-   "api": "csp_BiliGuard",
-   "ext": "{\"json\": \"./lib/6496356286589c68f52c2f99c0c674c7.txt\"}",
+   "api": "csp_Doll",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_BiliGuard_4",
-   "name": "📚少儿┃教育",
+   "key": "csp_Zuise",
+   "name": "[92ms|https://clun.top/fun.json] 最色",
    "type": 3,
-   "api": "csp_BiliGuard",
-   "ext": "{\"json\": \"./lib/89370c8ddf36b5e1beb4d71adb921bda.txt\"}",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_BiliGuard_5",
-   "name": "📚小学┃课堂",
-   "type": 3,
-   "api": "csp_BiliGuard",
-   "ext": "{\"json\": \"./lib/d7a21cf34ede56f5c686ecfba5fc7e3f.txt\"}",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_BiliGuard_6",
-   "name": "📚初中┃课堂",
-   "type": 3,
-   "api": "csp_BiliGuard",
-   "ext": "{\"json\": \"./lib/8f55d520f8d70056695740ef151744a7.txt\"}",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_BiliGuard_7",
-   "name": "📚高中┃课堂",
-   "type": 3,
-   "api": "csp_BiliGuard",
-   "ext": "{\"json\": \"./lib/c66a4b5356141c49fd45ec51568017b4.txt\"}",
+   "api": "csp_Zuise",
    "searchable": 0,
    "quickSearch": 0
   }

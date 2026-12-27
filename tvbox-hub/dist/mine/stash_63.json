@@ -1,57 +1,67 @@
 {
- "spider": "img+http://oss4liview.moji.com/thd_file/2026/09/24/06cf2230c30d9c26fa46ea79147b330d.jpg",
+ "spider": "http://ysys.lic10.cn/ys/config/jar/jar/260831.jar",
  "sites": [
   {
-   "key": "csp_WexAppV7Guard",
-   "name": "💥咸鱼┃秒播💥",
+   "key": "csp_AppSxGuard",
+   "name": "💡溢彩┃秒播",
    "type": 3,
-   "api": "csp_WexAppV7Guard",
-   "ext": "{\"config\": \"AppV7Xy\", \"proxyImg\": false}",
+   "api": "csp_AppSxGuard",
+   "ext": "rfOb1uAWbkRHp7hdxprG9un3+TfN183v1zIyaYDoDAIaLw5L8Dp8+v88LrEL3dBzrmWbdMBX0WNm7HtkQuw0AIzUurGBVyPqCKzDmbriATuukhctJlsLo8KxCw=="
+  },
+  {
+   "key": "csp_AppTTGuard",
+   "name": "👀萌米┃多线",
+   "type": 3,
+   "api": "csp_AppTTGuard",
+   "ext": "uqGL1bNENEIVq+dC1p/Y9uWjuA=="
+  },
+  {
+   "key": "csp_XiaoZhiTiao",
+   "name": "纸条弹幕┃🍭",
+   "type": 3,
+   "api": "csp_XiaoZhiTiao",
+   "ext": "{\"token\": \"http://127.0.0.1:9978/file/lxhfans/token.txt+4k|auto|fhd\", \"danmu\": true}",
    "quickSearch": 0
   },
   {
-   "key": "csp_WexAppV7Guard_2",
-   "name": "💥柠檬┃秒播💥",
+   "key": "csp_YiSo",
+   "name": "易搜弹幕┃🍭",
    "type": 3,
-   "api": "csp_WexAppV7Guard",
-   "ext": "{\"config\": \"AppV7Xnm\", \"proxyImg\": false}",
+   "api": "csp_YiSo",
+   "ext": "{\"token\": \"http://127.0.0.1:9978/file/lxhfans/token.txt+4k|auto|fhd\", \"danmu\": true}",
    "quickSearch": 0
   },
   {
-   "key": "csp_WexAppV7Guard_3",
-   "name": "💥零七┃秒播💥",
+   "key": "csp_YsjGuard",
+   "name": "🎀异界┃动漫",
    "type": 3,
-   "api": "csp_WexAppV7Guard",
-   "ext": "{\"config\": \"AppV7Llq\", \"proxyImg\": false}",
+   "api": "csp_YsjGuard"
+  },
+  {
+   "key": "csp_BiliGuard",
+   "name": "📚少儿┃教育",
+   "type": 3,
+   "api": "csp_BiliGuard",
+   "ext": "http://ysys.lic10.cn/ys/config/json/少儿教育.json",
+   "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_WexAppV7Guard_4",
-   "name": "💥柿子┃秒播💥",
+   "key": "csp_BiliGuard_2",
+   "name": "📚小学┃课堂",
    "type": 3,
-   "api": "csp_WexAppV7Guard",
-   "ext": "{\"config\": \"AppV7Xsz\", \"proxyImg\": false}",
+   "api": "csp_BiliGuard",
+   "ext": "http://ysys.lic10.cn/ys/config/js/小学课堂.json",
+   "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_LiveAiBiLiGuard",
-   "name": "🅱️哔哩┃直播🅱️",
+   "key": "csp_BiliGuard_3",
+   "name": "📚高中┃课堂",
    "type": 3,
-   "api": "csp_LiveAiBiLiGuard",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_BookAiShiJieGuard",
-   "name": "🎃‍极品┃听书🎃",
-   "type": 3,
-   "api": "csp_BookAiShiJieGuard",
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_SoAiQuPanSheGuard",
-   "name": "🎠趣搜┃百度🎠",
-   "type": 3,
-   "api": "csp_SoAiQuPanSheGuard",
+   "api": "csp_BiliGuard",
+   "ext": "http://ysys.lic10.cn/ys/config/json/高中课堂.json",
+   "searchable": 0,
    "quickSearch": 0
   }
  ],

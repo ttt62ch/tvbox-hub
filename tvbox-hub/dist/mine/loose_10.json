@@ -1,120 +1,28 @@
 {
  "sites": [
   {
-   "key": "cms_notabug.org",
-   "name": "虎牙┃直播",
-   "type": 3,
-   "api": "https://notabug.org/fantaiying/ext/raw/main/drpy2.js",
-   "ext": "https://notabug.org/fantaiying/ext/raw/main/huya2.js",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_notabug.org_2",
-   "name": "斗鱼┃直播",
-   "type": 3,
-   "api": "https://notabug.org/fantaiying/ext/raw/main/drpy2.min.js",
-   "ext": "https://notabug.org/fantaiying/ext/raw/main/斗鱼直播.js",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_notabug.org_3",
-   "name": "有声┃小说",
-   "type": 3,
-   "api": "https://notabug.org/fantaiying/ext/raw/main/drpy2.min.js",
-   "ext": "https://notabug.org/fantaiying/ext/raw/main/有声小说吧.js",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_notabug.org_4",
-   "name": "贱贱┃P2P",
-   "type": 3,
-   "api": "https://notabug.org/fantaiying/ext/raw/main/drpy2.min.js",
-   "ext": "https://notabug.org/fantaiying/ext/raw/main/jp.js"
-  },
-  {
    "key": "cms_jihulab.com",
-   "name": "坤哥视频",
-   "type": 3,
-   "api": "https://jihulab.com/kgsp/tv/raw/box/drpy.min.js",
-   "ext": "https://jihulab.com/kgsp/tv/raw/box/666.js",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_jihulab.com_2",
-   "name": "坤哥视频",
-   "type": 3,
-   "api": "https://jihulab.com/kgsp/tv/raw/box/drpy.min.js",
-   "ext": "https://jihulab.com/kgsp/tv/raw/box/攻阁视频.js"
-  },
-  {
-   "key": "cms_jihulab.com_3",
-   "name": "腾讯视频",
-   "type": 3,
-   "api": "https://jihulab.com/kgsp/tv/raw/box/drpy.min.js",
-   "ext": "https://jihulab.com/kgsp/tv/raw/box/腾讯视频.js"
-  },
-  {
-   "key": "cms_jihulab.com_4",
-   "name": "奇艺视频",
-   "type": 3,
-   "api": "https://jihulab.com/kgsp/tv/raw/box/drpy.min.js",
-   "ext": "https://jihulab.com/kgsp/tv/raw/box/奇艺视频.js"
-  },
-  {
-   "key": "cms_jihulab.com_5",
-   "name": "优酷视频",
-   "type": 3,
-   "api": "https://jihulab.com/kgsp/tv/raw/box/drpy.min.js",
-   "ext": "https://jihulab.com/kgsp/tv/raw/box/优酷视频.js"
-  },
-  {
-   "key": "cms_jihulab.com_6",
-   "name": "芒果视频",
-   "type": 3,
-   "api": "https://jihulab.com/kgsp/tv/raw/box/drpy.min.js",
-   "ext": "https://jihulab.com/kgsp/tv/raw/box/芒果视频.js"
-  },
-  {
-   "key": "cms_jihulab.com_7",
-   "name": "倍伍视频",
-   "type": 3,
-   "api": "https://jihulab.com/kgsp/tv/raw/box/drpy.min.js",
-   "ext": "https://jihulab.com/kgsp/tv/raw/box/倍伍视频.js"
-  },
-  {
-   "key": "cms_jihulab.com_8",
-   "name": "陆玖视频",
-   "type": 3,
-   "api": "https://jihulab.com/kgsp/tv/raw/box/drpy.min.js",
-   "ext": "https://jihulab.com/kgsp/tv/raw/box/陆玖视频.js"
-  },
-  {
-   "key": "cms_jihulab.com_9",
    "name": "南瓜视频",
    "type": 3,
    "api": "https://jihulab.com/kgsp/tv/raw/box/drpy.min.js",
    "ext": "https://jihulab.com/kgsp/tv/raw/box/南瓜视频.js"
   },
   {
-   "key": "cms_jihulab.com_10",
+   "key": "cms_jihulab.com_2",
    "name": "莴苣视频",
    "type": 3,
    "api": "https://jihulab.com/kgsp/tv/raw/box/drpy.min.js",
    "ext": "https://jihulab.com/kgsp/tv/raw/box/莴苣视频.js"
   },
   {
-   "key": "cms_jihulab.com_11",
+   "key": "cms_jihulab.com_3",
    "name": "大米视频",
    "type": 3,
    "api": "https://jihulab.com/kgsp/tv/raw/box/drpy.min.js",
    "ext": "https://jihulab.com/kgsp/tv/raw/box/大米视频.js"
   },
   {
-   "key": "cms_jihulab.com_12",
+   "key": "cms_jihulab.com_4",
    "name": "荐片视频",
    "type": 3,
    "api": "https://jihulab.com/kgsp/tv/raw/box/drpy.min.js",
@@ -1223,6 +1131,78 @@
    "name": "界影",
    "type": 3,
    "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/4440a9a56b6d222647a856452eefb21a.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_179",
+   "name": "丨央视丨",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/2dfd46b7b542f1f4ac34e0af4ec5549b.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_180",
+   "name": "👀耐看┃",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/64822fa89d2b95024b3d621b379dc166.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_181",
+   "name": "🪐星辰",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/a89881364b7134fb2db0ab0ddeffa018.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_182",
+   "name": "♨️人人｜影视",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/人人影视.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_183",
+   "name": "♨️皮虾｜皮皮",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/540e0c721a30390c4f5d2d77b8286905.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_184",
+   "name": "七猫｜短剧",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/fd932d46caef0995cb0b6936f0413946.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_185",
+   "name": "央视｜云聚",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/央库云.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_186",
+   "name": "☀金牌🔹天微",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/金牌影视.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_187",
+   "name": "☀西瓜🔹影院",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/西瓜影视.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_188",
+   "name": "☀呱子🔹影拭",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/瓜娃子.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_189",
+   "name": "☀呱瓜🔹影拭",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/瓜子.py"
+  },
+  {
+   "key": "cms_raw.giteeusercontent.com",
+   "name": "枫叶影院(T3)",
+   "type": 3,
+   "api": "https://raw.giteeusercontent.com/dobebly/img/raw/master/img/mc.png?sb.py"
   }
  ],
  "notice": "自建仓 · cms/js/py（无需 spider） · 第 10/12 片"
