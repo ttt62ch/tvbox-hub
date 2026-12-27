@@ -4,6 +4,7 @@
 复用项目 tools/ 下已验证过的解析与探测逻辑（tvbox.py、verify_carriers.py），
 本模块只做编排与写库，保证 CLI 与桌面应用行为一致。
 """
+import argparse
 import concurrent.futures as cf
 import collections
 import html
@@ -16,6 +17,7 @@ import sys
 import threading
 import time
 import urllib.parse
+from datetime import datetime, timedelta
 
 HUB = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))   # tvbox-hub/
 PRJ = os.path.dirname(HUB)                                           # 项目根 D:\PPT\TV点播软件
@@ -47,6 +49,10 @@ DEFAULTS = {
     "full_export": False,
     "public_base": "",    # 自建仓公网基址，例如 https://user.github.io/repo/
     "min_ok_sites": 100,  # 导出前质量门：verdict=OK 站点下限
+    "min_score": 60,      # 导出站点质量分下限（OK=50 + 状态/新鲜度等）
+    "max_child_age_days": 7,  # 来源子仓最近一次探活超过 N 天则不导出
+    "min_active_ratio": 0.2,  # 子仓 ACTIVE / 非归档 低于该比例则拒绝导出
+    "due_limit": 200,     # 每次流水线增量复检到期站点数
     "snapshot_keep": 5,   # 保留最近 N 份导出快照
     "port": 8809,
     "candidates": [
@@ -782,21 +788,63 @@ def build_export(t=None, out_dir=None, shard=None, full=None, only_ok=True):
         if r["rf"] == "":
             bases.setdefault(r["site_id"], r["url"])
 
-    cols = "s.id,s.sig,s.name,s.api,s.ext,s.type,s.engine,s.searchable,s.quicksearch,s.carrier,s.verdict"
+    total_ch = c.execute("SELECT COUNT(*) FROM child WHERE status!='ARCHIVED'").fetchone()[0]
+    active_ch = c.execute("SELECT COUNT(*) FROM child WHERE status='ACTIVE'").fetchone()[0]
+    ratio = (active_ch / total_ch) if total_ch else 0
+    min_ratio = float(s.get("min_active_ratio") or 0)
+    if only_ok and total_ch and ratio < min_ratio:
+        raise RuntimeError("子仓活跃率 %.2f%% < 质量门 min_active_ratio=%.2f%%，拒绝导出" % (
+            ratio * 100, min_ratio * 100))
+    cutoff = (datetime.now() - timedelta(days=int(s.get("max_child_age_days") or 7))).strftime("%Y-%m-%d %H:%M:%S")
+    fresh_cut = (datetime.now() - timedelta(hours=24)).strftime("%Y-%m-%d %H:%M:%S")
+    cols = ("s.id,s.sig,s.sig_v2,s.name,s.api,s.ext,s.type,s.engine,s.searchable,s.quicksearch,"
+            "s.carrier,s.verdict,s.status,s.last_check,s.runtime_ok,s.play_ok,s.content_hash")
+    sub = ("(SELECT MAX(ch.last_check) FROM child_site cs JOIN child ch ON ch.id=cs.child_id "
+           "WHERE cs.site_id=s.id AND ch.status='ACTIVE' AND COALESCE(ch.risk_flags,'')=''%s) AS child_check")
     if only_ok:
         rows = c.execute(
-            "SELECT " + cols + " FROM site s WHERE s.verdict='OK' AND COALESCE(s.risk_flags,'')='' "
+            "SELECT " + cols + "," + (sub % " AND ch.last_check>=?") +
+            " FROM site s WHERE s.verdict='OK' AND COALESCE(s.risk_flags,'')='' "
             "AND EXISTS (SELECT 1 FROM child_site cs JOIN child ch ON ch.id=cs.child_id "
-            "WHERE cs.site_id=s.id AND ch.status='ACTIVE' AND COALESCE(ch.risk_flags,'')='')"
-        ).fetchall()
+            "WHERE cs.site_id=s.id AND ch.status='ACTIVE' AND COALESCE(ch.risk_flags,'')='' AND ch.last_check>=?)",
+            (cutoff, cutoff)).fetchall()
     else:
-        rows = c.execute("SELECT " + cols + " FROM site s WHERE COALESCE(s.risk_flags,'')=''").fetchall()
-    seen = {}
+        rows = c.execute("SELECT " + cols + "," + (sub % "") +
+                         " FROM site s WHERE COALESCE(s.risk_flags,'')=''").fetchall()
+
+    def _score(r):
+        sc = 50 if r["verdict"] == "OK" else (20 if r["verdict"] == "WARN" else 0)
+        sc += {"ACTIVE": 20, "DEGRADED": 10, "UNKNOWN": 5}.get(r["status"] or "", 0)
+        if r["runtime_ok"]:
+            sc += 10
+        if r["play_ok"]:
+            sc += 15
+        if r["content_hash"]:
+            sc += 5
+        fresh = r["last_check"] or r["child_check"] or ""
+        if fresh:
+            sc += 10 if fresh >= fresh_cut else (5 if fresh >= cutoff else 0)
+        return min(100, max(0, sc))
+
+    best = {}
     for r in rows:
-        seen.setdefault(r["sig"], r)
-    rows = list(seen.values())
+        sc = _score(r)
+        key = r["sig_v2"] or r["sig"]
+        prev = best.get(key)
+        if prev is None or sc > prev[0]:
+            best[key] = (sc, r)
+    if only_ok:
+        min_score = int(s.get("min_score") or 0)
+        picked = [(sc, r) for sc, r in best.values() if sc >= min_score]
+        picked.sort(key=lambda x: (-x[0], x[1]["id"]))
+        rows = [r for sc, r in picked]
+        for sc, r in picked:
+            c.execute("UPDATE site SET score=? WHERE id=?", (sc, r["id"]))
+        c.commit()
+    else:
+        rows = [r for sc, r in best.values()]
     if only_ok and not rows:
-        raise RuntimeError("没有 verdict=OK 且来源子仓 ACTIVE 的可用站点，拒绝导出")
+        raise RuntimeError("没有 verdict=OK、来源子仓 ACTIVE 且质量分达标的可用站点，拒绝导出")
     min_ok = int(s.get("min_ok_sites") or 0)
     if only_ok and len(rows) < min_ok:
         raise RuntimeError("可用站点 %d < 质量门 min_ok_sites=%d，拒绝导出" % (len(rows), min_ok))
@@ -1026,6 +1074,27 @@ def extract_missing(t=None, limit=None):
     return {"children": done, "sites": nsite}
 
 
+def merge_duplicates(t=None):
+    """合并同 sig_v2 的重复站点，收敛数据库身份（导出侧也按 sig_v2 去重）"""
+    con_open()
+    T.cmd_merge_duplicates(argparse.Namespace(apply=True))
+    return {"merged": True}
+
+
+def probe_due(t=None, kind="site", limit=None):
+    """Phase 3 调度接入：按 probe_task 到期队列增量复检，填充 content_hash/status"""
+    s = load_settings()
+    con_open()
+    if limit is None:
+        limit = int(s.get("due_limit") or 0)
+    if limit <= 0:
+        return {"kind": kind, "limit": 0, "skipped": True}
+    ns = argparse.Namespace(kind=kind, limit=limit, conc=int(s.get("conc") or 16),
+                            timeout=int(s.get("timeout") or 12))
+    T.cmd_probe_due(ns)
+    return {"kind": kind, "limit": limit, "skipped": False}
+
+
 def daily(t):
     t0 = time.time()
     out = {}
@@ -1033,6 +1102,16 @@ def daily(t):
     out["probe"] = probe_children(t)
     out["extract"] = extract_missing(t)
     out["verify"] = {k: v for k, v in verify_sites(t).items() if k != "detail"}
+    try:
+        out["probe_due"] = probe_due(t, kind="site")
+    except Exception as e:
+        out["probe_due"] = {"error": str(e)[:200]}
+        t.log_line("增量复检跳过: %s" % str(e)[:120])
+    try:
+        out["merge_duplicates"] = merge_duplicates(t)
+    except Exception as e:
+        out["merge_duplicates"] = {"error": str(e)[:200]}
+        t.log_line("重复站点合并跳过: %s" % str(e)[:120])
     if load_settings()["repair"]:
         out["repair"] = repair_dead(t)
     out["archive"] = archive_dead(t)

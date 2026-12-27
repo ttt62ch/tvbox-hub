@@ -136,3 +136,11 @@ python -m tvboxhub.validate --dir dist/mine --base https://user.github.io/repo/
 - 本地 `data/settings.json` 的 `public_base` 已设为 Pages 地址，本地导出也会生成真实多仓 URL。
 - 云端 `tvbox-weekly` 每周一北京时间 12:00 自动更新；`tools/**`、`tvbox-hub/tvboxhub/**`、workflow 改动也会触发一次。
 - 发布前校验器会检查两个多仓入口和全部单仓分片，失败自动回滚，不会把坏分片发到 Pages。
+
+## 质量门与增量调度
+
+- 导出质量门：`verdict=OK` + 来源子仓 ACTIVE + 无风险 + 子仓最近探活 ≤7 天 + `score>=60`；子仓活跃率低于 `min_active_ratio` 拒绝导出。
+- 导出按 `sig_v2` 去重并写回 `site.score`；每日流水线自动 `merge-duplicates` 收敛重复站点。
+- 每日流水线在载体验证后跑 `probe_due`（默认 200 个到期站点），回填 `status/last_check/content_hash`；非 HTTP jar/js 不占 HTTP 队列。
+- 可调设置：`min_score`、`min_active_ratio`、`max_child_age_days`、`due_limit`。
+- 手工命令：`python tools/tvbox.py merge-duplicates`（dry-run）/ `--apply`；`python tools/tvbox.py probe-due --kind site --limit 200`。

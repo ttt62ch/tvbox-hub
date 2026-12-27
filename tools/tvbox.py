@@ -477,7 +477,8 @@ CREATE TABLE IF NOT EXISTS site(
   ok_streak INT DEFAULT 0, fail_streak INT DEFAULT 0, latency_ms INT, detail TEXT,
   risk_flags TEXT DEFAULT '',
   sig_v2 TEXT, canonical_api TEXT, spider_key TEXT, content_hash TEXT, content_cluster TEXT,
-  runtime_ok INT DEFAULT 0, play_ok INT DEFAULT 0, runtime_at TEXT, play_at TEXT, runtime_detail TEXT);
+  runtime_ok INT DEFAULT 0, play_ok INT DEFAULT 0, runtime_at TEXT, play_at TEXT, runtime_detail TEXT,
+  score INT DEFAULT 0);
 CREATE TABLE IF NOT EXISTS child_site(child_id INT, site_id INT, PRIMARY KEY(child_id, site_id));
 CREATE TABLE IF NOT EXISTS check_log(
   id INTEGER PRIMARY KEY, target_kind TEXT, target_id INT, ts TEXT,
@@ -518,7 +519,7 @@ def ensure_columns(con):
                          ("content_hash", "TEXT"), ("content_cluster", "TEXT"),
                          ("runtime_ok", "INT DEFAULT 0"), ("play_ok", "INT DEFAULT 0"),
                          ("runtime_at", "TEXT"), ("play_at", "TEXT"),
-                         ("runtime_detail", "TEXT")):
+                         ("runtime_detail", "TEXT"), ("score", "INT DEFAULT 0")):
             if col not in cols("site"):
                 con.execute("ALTER TABLE site ADD COLUMN %s %s" % (col, typ))
         con.executescript("""
@@ -843,12 +844,16 @@ def cmd_probe_due(args):
     """按 probe_task 优先级复检到期目标；新站立即、DEGRADED 2h、ACTIVE 24h、DEAD 72h"""
     con = db()
     kind = getattr(args, "kind", "site") or "site"
-    if con.execute("SELECT COUNT(*) c FROM probe_task").fetchone()["c"] == 0:
-        for r in con.execute("SELECT id,status FROM site").fetchall():
-            schedule_probe(con, "site", r["id"], r["status"] or "UNKNOWN", "backfill")
-        for r in con.execute("SELECT id,status FROM child").fetchall():
-            schedule_probe(con, "child", r["id"], r["status"] or "UNKNOWN", "backfill")
-        con.commit()
+    # 补齐缺少调度任务的站点/子仓；非 HTTP 的 jar/js 无独立地址，不进入 HTTP 复检队列
+    for r in con.execute("SELECT s.id,s.status,s.engine,s.api FROM site s LEFT JOIN probe_task t "
+                         "ON t.target_kind='site' AND t.target_id=s.id WHERE t.target_id IS NULL").fetchall():
+        if r["engine"] in ("jar", "js") and not (r["api"] or "").startswith(("http://", "https://")):
+            continue
+        schedule_probe(con, "site", r["id"], r["status"] or "UNKNOWN", "backfill")
+    for r in con.execute("SELECT c.id,c.status FROM child c LEFT JOIN probe_task t "
+                         "ON t.target_kind='child' AND t.target_id=c.id WHERE t.target_id IS NULL").fetchall():
+        schedule_probe(con, "child", r["id"], r["status"] or "UNKNOWN", "backfill")
+    con.commit()
     lim = int(getattr(args, "limit", 0) or 200)
     q = ("SELECT target_kind,target_id FROM probe_task WHERE done_at IS NULL AND due_at<=? "
          "AND (?='all' OR target_kind=?) ORDER BY priority,due_at LIMIT ?")
@@ -975,6 +980,35 @@ def cmd_dedupe_report(args):
     if getattr(args, "out", ""):
         json.dump(out, open(args.out, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         print("写出:", args.out)
+
+
+def cmd_merge_duplicates(args):
+    """合并同 sig_v2 的重复站点；默认 dry-run，--apply 才写库"""
+    con = db()
+    groups = con.execute(
+        "SELECT sig_v2, GROUP_CONCAT(id) ids FROM site WHERE sig_v2 IS NOT NULL AND sig_v2!='' "
+        "GROUP BY sig_v2 HAVING COUNT(*)>1").fetchall()
+    vrank = {"OK": 0, "WARN": 1, "FAIL": 2, "DEAD": 3}
+    srank = {"ACTIVE": 0, "DEGRADED": 1, "UNKNOWN": 2, "DEAD": 3}
+    pairs = []
+    for g in groups:
+        ids = [int(x) for x in g["ids"].split(",") if x]
+        rows = con.execute("SELECT id,verdict,status FROM site WHERE id IN (%s)" % ",".join("?" * len(ids)), ids).fetchall()
+        rows = sorted(rows, key=lambda r: (vrank.get(r["verdict"], 9), srank.get(r["status"], 9), r["id"]))
+        keep = rows[0]["id"]
+        for r in rows[1:]:
+            pairs.append((keep, r["id"]))
+    print("merge-duplicates: groups=%d pairs=%d apply=%s" % (len(groups), len(pairs), bool(args.apply)))
+    if not args.apply or not pairs:
+        return
+    for keep, dup in pairs:
+        con.execute("INSERT OR IGNORE INTO child_site(child_id,site_id) SELECT child_id,? FROM child_site WHERE site_id=?", (keep, dup))
+        con.execute("DELETE FROM child_site WHERE site_id=?", (dup,))
+        con.execute("UPDATE site_alias SET site_id=? WHERE site_id=?", (keep, dup))
+        con.execute("DELETE FROM probe_task WHERE target_kind='site' AND target_id=?", (dup,))
+        con.execute("DELETE FROM site WHERE id=?", (dup,))
+    con.commit()
+    print("merge-duplicates: merged=%d" % len(pairs))
 
 
 def cmd_import_l3(args):
@@ -1268,7 +1302,7 @@ def main():
     ap = argparse.ArgumentParser()
     sub = ap.add_subparsers(dest="cmd", required=True)
     for name in ("init", "ingest", "ingest-uz", "ingest-multi", "recheck",
-                 "probe-due", "dedupe-report", "import-l3", "publish", "stats"):
+                 "probe-due", "dedupe-report", "merge-duplicates", "import-l3", "publish", "stats"):
         sp = sub.add_parser(name)
         sp.add_argument("--timeout", type=int, default=8)
         sp.add_argument("--conc", type=int, default=24)
@@ -1289,13 +1323,16 @@ def main():
             sp.add_argument("--json", action="store_true")
             sp.add_argument("--top", type=int, default=15)
             sp.add_argument("--out", default="")
+        if name == "merge-duplicates":
+            sp.add_argument("--apply", action="store_true")
         if name == "import-l3":
             sp.add_argument("--file", required=True)
     args = ap.parse_args()
     {"init": cmd_init, "ingest": cmd_ingest, "ingest-uz": cmd_ingest_uz,
      "ingest-multi": cmd_ingest_multi, "recheck": cmd_recheck,
      "probe-due": cmd_probe_due, "dedupe-report": cmd_dedupe_report,
-     "import-l3": cmd_import_l3, "publish": cmd_publish, "stats": cmd_stats}[args.cmd](args)
+     "merge-duplicates": cmd_merge_duplicates, "import-l3": cmd_import_l3,
+     "publish": cmd_publish, "stats": cmd_stats}[args.cmd](args)
 
 
 if __name__ == "__main__":

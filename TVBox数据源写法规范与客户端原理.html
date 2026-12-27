@@ -1371,8 +1371,25 @@ powershell -ExecutionPolicy Bypass -File scripts\register_task.ps1 -Time 12:10
   <div class="callout"><b>注意</b>：如果你之前填的是 <span class="mono-s">main.json</span> 或某个 <span class="mono-s">stash_*.json</span>，那确实是单仓；请在电视端改成 <span class="mono-s">multi.json</span>（或 <span class="mono-s">tvbox.json</span>）。</div>
 </section>
 
+<section id="s21">
+  <h2><span class="num">21</span>质量门禁、增量调度与身份收敛</h2>
+  <p class="lede">“OK 不等于永远能播”。这一轮把发布门禁从“verdict=OK”升级为“OK + 来源新鲜 + 质量分 + 活跃率”，并把增量调度与重复身份合并接进每日流水线。</p>
+  <table>
+    <thead><tr><th style="width:24%">机制</th><th>规则</th><th style="width:28%">效果</th></tr></thead>
+    <tbody>
+      <tr><td>质量分 score</td><td>OK=50；站点状态 ACTIVE=20 / DEGRADED=10 / UNKNOWN=5；runtime_ok +10；play_ok +15；content_hash +5；24h 新鲜 +10</td><td>导出站点分数 65–80，`min_score=60` 才发布</td></tr>
+      <tr><td>新鲜度门</td><td>来源子仓 `last_check` 超过 `max_child_age_days=7` 不导出</td><td>避免拿过期子仓的旧 verdict 发布</td></tr>
+      <tr><td>活跃率门</td><td>子仓 ACTIVE / 非归档 &lt; `min_active_ratio=0.2` 拒绝导出</td><td>防止上游大面积失效时发出半残仓</td></tr>
+      <tr><td>身份收敛</td><td>导出按 `sig_v2` 去重；每日流水线自动 `merge-duplicates`；新增 CLI dry-run/--apply</td><td>副本库 114 组 / 140 个重复站点合并，8,670 → 8,530</td></tr>
+      <tr><td>增量调度</td><td>每日流水线在载体验证后跑 `probe_due`（默认 200 个到期站点）；非 HTTP jar/js 不进队列</td><td>副本库生成 3,671 条 probe_task，实测到期任务完成，`content_hash` 开始回填</td></tr>
+    </tbody>
+  </table>
+  <p>副本库导出：4,870 → 4,785 站点（去重 + 质量门 + 新鲜度），110 份单仓，校验器 <span class="mono-s">ok=true errors=0</span>。L3/L4 仍需真实设备跑 <span class="mono-s">adb_probe.py</span> 后 <span class="mono-s">import-l3</span> 回填，是当前唯一未自动化的质量层。</p>
+  <div class="callout"><b>结论</b>：数据库保留历史用于追溯，但每次发布只输出“当前通过门禁的快照”；死站/过期站/重复站不会进入自建多仓。</div>
+</section>
+
 <footer>
-  第 12 轮分析 · 数据口径 data/tvbox.db（当前 175 源 / 1133 子仓 / 8672 站点）· 客户端证据 data/clients/*.java、jadx 反编译（data/dec/）、Craft Anything 0.7.0（data/tvbox.cany，100 条证据/6 条 findings）、REA 静态取证（inspect-file-strings / hardening / elf-dependencies）· 多仓入口 + 周更 · 2026-12-27
+  第 13 轮分析 · 数据口径 data/tvbox.db（当前 175 源 / 1122 子仓 / 8670 站点）· 客户端证据 data/clients/*.java、jadx 反编译（data/dec/）、Craft Anything 0.7.0（data/tvbox.cany，100 条证据/6 条 findings）、REA 静态取证（inspect-file-strings / hardening / elf-dependencies）· 质量门 + 增量调度 · 2026-12-27
 </footer>
 
 </div>
