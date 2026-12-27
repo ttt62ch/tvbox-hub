@@ -53,6 +53,9 @@ DEFAULTS = {
     "max_child_age_days": 7,  # 来源子仓最近一次探活超过 N 天则不导出
     "min_active_ratio": 0.2,  # 子仓 ACTIVE / 非归档 低于该比例则拒绝导出
     "due_limit": 200,     # 每次流水线增量复检到期站点数
+    "l3_enabled": True,   # L3 站点内容探活：验证目标站/接口是否真的返回内容
+    "l3_timeout": 8,
+    "l3_conc": 48,
     "snapshot_keep": 5,   # 保留最近 N 份导出快照
     "port": 8809,
     "candidates": [
@@ -122,7 +125,8 @@ def ensure_cols(c):
     except Exception:
         pass
     for table, col in (("site", "carrier"), ("site", "verdict"),
-                       ("site", "risk_flags"), ("child", "risk_flags")):
+                       ("site", "risk_flags"), ("child", "risk_flags"),
+                       ("site", "verdict_l3"), ("site", "l3_at"), ("site", "l3_detail")):
         try:
             c.execute("ALTER TABLE %s ADD COLUMN %s TEXT" % (table, col))
         except Exception:
@@ -477,6 +481,213 @@ def verify_sites(t=None):
         t.log_line("载体验证完成：OK %d / DEAD %d / FAIL %d / WARN %d，可用站点 %d" % (
             agg.get("OK", 0), agg.get("DEAD", 0), agg.get("FAIL", 0), agg.get("WARN", 0), ok_sites))
     return {"carriers": len(res), "ok_sites": ok_sites, "agg": dict(agg), "detail": res}
+
+
+# ---------------------------------------------------------------- 2b L3 站点内容探活
+_L3_HINTS = ("vod", "play", "detail", "module", "video", "cover", "poster", "item", "播放", "在线", "剧集")
+_L3_ERR = ("404 not found", "页面不存在", "域名过期", "无法访问", "forbidden", "access denied")
+
+
+def _l3_json(text):
+    t = (text or "").strip()
+    if not t:
+        return None
+    for cand in (t, re.sub(r",\s*([}\]])", r"\1", t)):
+        try:
+            j = json.loads(cand)
+            if isinstance(j, (dict, list)):
+                return j
+        except Exception:
+            pass
+    m = re.search(r"\{.*\}", t, re.S)
+    if m:
+        try:
+            return json.loads(re.sub(r",\s*([}\]])", r"\1", m.group(0)))
+        except Exception:
+            pass
+    return None
+
+
+def _l3_target(j):
+    """从 XBPQ/XYQHiker 等 ext JSON 推导首个分类/主页目标 URL；返回 (url, kind)"""
+    if not isinstance(j, dict):
+        return "", "UNKNOWN"
+    lowkeys = {str(k).lower() for k in j.keys()}
+    if any(k in lowkeys for k in ("token", "open_token", "oauth_client_id", "cookie")) and not (
+            j.get("分类url") or j.get("主页url")):
+        return "", "NEEDS_TOKEN"
+    u = (j.get("分类url") or j.get("主页url") or j.get("url") or j.get("host")
+         or j.get("api") or j.get("接口") or j.get("json"))
+    if not u or not isinstance(u, str):
+        return "", "UNKNOWN"
+    u = u.strip()
+    if not re.match(r"^https?://", u, re.I):
+        if "." in u and " " not in u:
+            u = "http://" + u
+        else:
+            return "", "UNKNOWN"
+    cid = "1"
+    cate = j.get("分类")
+    if isinstance(cate, str) and cate:
+        parts = cate.split("#")[0].split("$")
+        if len(parts) >= 2 and parts[1].strip():
+            cid = parts[1].strip()
+    u = (u.replace("{cateId}", cid).replace("{catePg}", "1").replace("{pg}", "1")
+          .replace("{area}", "").replace("{class}", "").replace("{year}", "").replace("{sort}", ""))
+    u = re.sub(r"\{[^}]+\}", "", u)
+    return (u, "TARGET") if re.match(r"^https?://", u, re.I) else ("", "UNKNOWN")
+
+
+def _l3_check_body(text, ctype=""):
+    t = (text or "").strip()
+    if len(t) < 120:
+        return "EMPTY"
+    low = t.lower()
+    if low.startswith("{") or low.startswith("["):
+        j = _l3_json(t)
+        if isinstance(j, dict):
+            for k in ("list", "data", "result", "items", "vod"):
+                v = j.get(k)
+                if isinstance(v, list) and v:
+                    return "OK"
+                if isinstance(v, dict) and (v.get("list") or v.get("data")):
+                    return "OK"
+        elif isinstance(j, list) and j:
+            return "OK"
+        return "EMPTY"
+    if any(x in low for x in _L3_ERR) and len(t) < 3000:
+        return "EMPTY"
+    hits = sum(1 for x in _L3_HINTS if x in low)
+    if len(t) > 800 and hits >= 2:
+        return "OK"
+    if len(t) > 3000 and hits >= 1:
+        return "OK"
+    return "EMPTY"
+
+
+def _l3_probe(task):
+    kind, url, timeout = task
+    if kind == "unknown":
+        return ("UNKNOWN", "no probeable ext")
+    if kind == "inline":
+        j = _l3_json(url)
+        if not isinstance(j, dict):
+            return ("UNKNOWN", "inline ext not json")
+        target, tk = _l3_target(j)
+        if tk == "NEEDS_TOKEN":
+            return ("NEEDS_TOKEN", "token config")
+        if not target:
+            return ("UNKNOWN", "ext no target")
+        try:
+            st, body, ct, ms, err = T.fetch(target, timeout=timeout)
+        except Exception as e:
+            return ("DEAD", "target %s:%s" % (type(e).__name__, str(e)[:60]))
+        if st != 200 or not body:
+            return ("DEAD", "target http=%s" % st)
+        return (_l3_check_body(T.decode(body), ct), "target %s len=%d" % (target[:70], len(body)))
+    try:
+        st, body, ct, ms, err = T.fetch(url, timeout=timeout)
+    except Exception as e:
+        return ("DEAD", "%s:%s" % (type(e).__name__, str(e)[:80]))
+    if st != 200 or not body:
+        return ("DEAD", "http=%s %s" % (st, (err or "")[:60]))
+    text = T.decode(body)
+    if kind == "cms":
+        return (_l3_check_body(text, ct), "cms len=%d" % len(body))
+    if kind == "asset":
+        low = text.lower().strip()
+        if len(text) < 50 or (any(x in low for x in _L3_ERR) and len(text) < 2000):
+            return ("EMPTY", "asset len=%d" % len(text))
+        return ("OK", "asset len=%d" % len(text))
+    # kind == ext：jar 站点的 ext 配置 URL
+    j = _l3_json(text)
+    if isinstance(j, dict):
+        target, tk = _l3_target(j)
+        if tk == "NEEDS_TOKEN":
+            return ("NEEDS_TOKEN", "token config")
+        if not target:
+            return ("UNKNOWN", "ext no target")
+        try:
+            st2, body2, ct2, ms2, err2 = T.fetch(target, timeout=timeout)
+        except Exception as e:
+            return ("DEAD", "target %s:%s" % (type(e).__name__, str(e)[:60]))
+        if st2 != 200 or not body2:
+            return ("DEAD", "target http=%s" % st2)
+        return (_l3_check_body(T.decode(body2), ct2), "target %s len=%d" % (target[:70], len(body2)))
+    low = text.lower().strip()
+    if low.startswith("<!doctype") or low.startswith("<html"):
+        return ("EMPTY", "ext returned html")
+    if "token" in low or len(text) < 200:
+        return ("NEEDS_TOKEN", "token/text ext")
+    return ("UNKNOWN", "ext plain len=%d" % len(text))
+
+
+def verify_sites_l3(t=None, limit=0):
+    """L3 站点内容探活：验证站点目标站/接口是否真的返回内容，过滤空壳站点"""
+    s = load_settings()
+    c = con_open()
+    ensure_cols(c)
+    ts = T.now()
+    bases = {}
+    for r in c.execute(
+            "SELECT cs.site_id, ch.url FROM child_site cs JOIN child ch ON ch.id=cs.child_id "
+            "ORDER BY CASE WHEN COALESCE(ch.risk_flags,'')='' THEN 0 ELSE 1 END, "
+            "CASE ch.status WHEN 'ACTIVE' THEN 0 ELSE 1 END, ch.id"):
+        bases.setdefault(r["site_id"], r["url"])
+    rows = c.execute(
+        "SELECT id,name,api,ext,engine,type FROM site "
+        "WHERE verdict='OK' AND COALESCE(risk_flags,'')=''").fetchall()
+    groups = collections.defaultdict(list)
+    for r in rows:
+        base = bases.get(r["id"]) or ""
+        api = _abs_ref(base, r["api"] or "") or (r["api"] or "")
+        raw_ext = (r["ext"] or "").strip()
+        ext = _abs_ref(base, raw_ext) if raw_ext else ""
+        eng = (r["engine"] or "").lower()
+        if api.startswith("csp_") or eng == "jar":
+            if not raw_ext:
+                groups[("unknown", "", 0)].append(r["id"])
+            elif raw_ext.startswith("{"):
+                groups[("inline", raw_ext[:4000], 0)].append(r["id"])
+            elif ext and re.match(r"^https?://", ext, re.I):
+                groups[("ext", ext, 0)].append(r["id"])
+            else:
+                groups[("unknown", "", 0)].append(r["id"])
+        elif eng == "cms" or (r["type"] == 1 and api.startswith("http")):
+            groups[("cms", api, 0)].append(r["id"])
+        elif ext and re.match(r"^https?://", ext, re.I):
+            groups[("asset", ext, 0)].append(r["id"])
+        elif api.startswith("http"):
+            groups[("asset", api, 0)].append(r["id"])
+        else:
+            groups[("unknown", "", 0)].append(r["id"])
+    keys = list(groups.keys())
+    if limit and limit > 0:
+        keys = keys[:limit]
+    timeout = int(s.get("l3_timeout") or 10)
+    tasks = [(k[0], k[1], timeout) for k in keys]
+    results = {}
+    if t:
+        t.step("L3 内容探活 %d 个配置（覆盖 %d 站点）" % (len(keys), sum(len(groups[k]) for k in keys)))
+    with cf.ThreadPoolExecutor(max_workers=int(s.get("l3_conc") or 24)) as ex:
+        for i, (k, res) in enumerate(zip(keys, ex.map(_l3_probe, tasks)), 1):
+            results[k] = res
+            if t and i % 50 == 0:
+                t.progress(i, len(keys), "L3 探活 %d/%d" % (i, len(keys)))
+    agg = collections.Counter()
+    for k in keys:
+        v, detail = results[k]
+        ids = groups[k]
+        agg[v] += len(ids)
+        for sid in ids:
+            c.execute("UPDATE site SET verdict_l3=?, l3_at=?, l3_detail=? WHERE id=?",
+                      (v, ts, str(detail)[:180], sid))
+    c.commit()
+    if t:
+        t.log_line("L3 内容探活完成：OK %d / DEAD %d / EMPTY %d / NEEDS_TOKEN %d / UNKNOWN %d" % (
+            agg.get("OK", 0), agg.get("DEAD", 0), agg.get("EMPTY", 0),
+            agg.get("NEEDS_TOKEN", 0), agg.get("UNKNOWN", 0)))
+    return {"groups": len(keys), "agg": dict(agg), "detail": results}
 
 
 # ---------------------------------------------------------------- 3 修复死链
@@ -858,13 +1069,14 @@ def build_export(t=None, out_dir=None, shard=None, full=None, only_ok=True):
     fresh_cut = (datetime.now() - timedelta(hours=24)).strftime("%Y-%m-%d %H:%M:%S")
     cols = ("s.id,s.sig,s.sig_v2,s.name,s.api,s.ext,s.type,s.engine,s.searchable,s.quicksearch,"
             "s.carrier,s.verdict,s.status,s.last_check,s.runtime_ok,s.play_ok,s.content_hash,"
-            "s.source_count,s.verdict_at,s.verdict_l2")
+            "s.source_count,s.verdict_at,s.verdict_l2,s.verdict_l3")
     sub = ("(SELECT MAX(ch.last_check) FROM child_site cs JOIN child ch ON ch.id=cs.child_id "
            "WHERE cs.site_id=s.id AND ch.status='ACTIVE' AND COALESCE(ch.risk_flags,'')=''%s) AS child_check")
     if only_ok:
         rows = c.execute(
             "SELECT " + cols + "," + (sub % " AND ch.last_check>=?") +
             " FROM site s WHERE s.verdict='OK' AND COALESCE(s.risk_flags,'')='' "
+            "AND COALESCE(s.verdict_l3,'') NOT IN ('DEAD','EMPTY') "
             "AND EXISTS (SELECT 1 FROM child_site cs JOIN child ch ON ch.id=cs.child_id "
             "WHERE cs.site_id=s.id AND ch.status='ACTIVE' AND COALESCE(ch.risk_flags,'')='' AND ch.last_check>=?)",
             (cutoff, cutoff)).fetchall()
@@ -881,6 +1093,12 @@ def build_export(t=None, out_dir=None, shard=None, full=None, only_ok=True):
             sc += 15
         if r["content_hash"]:
             sc += 5
+        if r["verdict_l3"] == "OK":
+            sc += 10
+        elif r["verdict_l3"] == "NEEDS_TOKEN":
+            sc += 3
+        elif r["verdict_l3"] == "UNKNOWN":
+            sc -= 5
         if (r["source_count"] or 0) >= 2:
             sc += 5
         fresh = r["last_check"] or r["child_check"] or r["verdict_at"] or ""
@@ -1049,7 +1267,8 @@ def build_export(t=None, out_dir=None, shard=None, full=None, only_ok=True):
     except Exception:
         _restore_export(snapshot, out_dir)
         raise
-    if prev_total and total < prev_total * 0.7:
+    # L3 内容探活会主动过滤 DEAD/EMPTY 站点，允许合理下降；低于 50% 仍回滚保护
+    if prev_total and total < prev_total * 0.5:
         _restore_export(snapshot, out_dir)
         raise RuntimeError("站点数骤降 %d -> %d，已回滚" % (prev_total, total))
 
@@ -1164,6 +1383,12 @@ def daily(t):
     out["probe"] = probe_children(t)
     out["extract"] = extract_missing(t)
     out["verify"] = {k: v for k, v in verify_sites(t).items() if k != "detail"}
+    if load_settings().get("l3_enabled", True):
+        try:
+            out["l3"] = {k: v for k, v in verify_sites_l3(t).items() if k != "detail"}
+        except Exception as e:
+            out["l3"] = {"error": str(e)[:200]}
+            t.log_line("L3 内容探活跳过: %s" % str(e)[:120])
     try:
         out["probe_due"] = probe_due(t, kind="site")
     except Exception as e:

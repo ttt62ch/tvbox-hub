@@ -25,6 +25,7 @@ def _run_once(kind):
         "probe": lambda x: core.probe_children(x),
         "verify": lambda x: {k: v for k, v in core.verify_sites(x).items() if k != "detail"},
         "repair": lambda x: core.repair_dead(x),
+        "l3": lambda x: {k: v for k, v in core.verify_sites_l3(x).items() if k != "detail"},
         "export": lambda x: {k: v for k, v in core.build_export(x).items() if k != "index"},
     }[kind]
     t.log_line("开始任务 %s" % kind)

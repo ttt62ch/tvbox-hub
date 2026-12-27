@@ -52,6 +52,33 @@ def dex_has_class(blob, cls):
     return False
 
 
+def dex_defined_classes(dex):
+    """解析 dex class_defs，返回实际定义的类描述符集合（避免把字符串常量误判为类）"""
+    import struct
+    try:
+        string_ids_size, string_ids_off = struct.unpack_from("<II", dex, 56)
+        type_ids_size, type_ids_off = struct.unpack_from("<II", dex, 64)
+        class_defs_size, class_defs_off = struct.unpack_from("<II", dex, 96)
+
+        def gs(idx):
+            off = struct.unpack_from("<I", dex, string_ids_off + idx * 4)[0]
+            i = off
+            while dex[i] & 0x80:
+                i += 1
+            i += 1
+            end = dex.index(b"\x00", i)
+            return dex[i:end].decode("utf-8", "replace")
+
+        types = [gs(struct.unpack_from("<I", dex, type_ids_off + i * 4)[0]) for i in range(type_ids_size)]
+        out = set()
+        for i in range(class_defs_size):
+            cidx = struct.unpack_from("<I", dex, class_defs_off + i * 32)[0]
+            out.add(types[cidx])
+        return out
+    except Exception:
+        return set()
+
+
 def inspect_zip(blob):
     """返回 (是否zip, dex字节, 条目数, 内部文件名列表)"""
     if blob[:4] != PK:
@@ -171,15 +198,12 @@ def probe(car):
     res.update(zip=iszip, dex_bytes=len(dex))
     if iszip:
         res["classes"] = n
-        # 加固/加壳 jar（如 wexguard）类被加密在 .guard 资源里，静态 dex 检查会误判缺类，跳过类检查
-        protected = any(str(x).endswith(".guard") or "wexguard" in str(x).lower() for x in names) or (b"DexNative" in dex)
-        if protected:
-            res["protected"] = True
-            res["detail"] = ((res.get("detail") or "") + " protected").strip()
-        elif kind == "jar" and dex:
+        if kind == "jar" and dex:
+            defined = dex_defined_classes(dex)
+            simple = {d.rsplit("/", 1)[-1][:-1] for d in defined if d.endswith(";")}
             clss = [site_cls(s["api"]) for s in car["sites"] if site_cls(s["api"])]
             uniq = sorted(set(clss))
-            found = [c for c in uniq if dex_has_class(dex, c)]
+            found = [c for c in uniq if c in simple]
             res["cls_total"] = len(uniq)
             res["cls_found"] = len(found)
             res["cls_missing"] = [c for c in uniq if c not in found]

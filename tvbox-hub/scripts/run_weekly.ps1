@@ -80,8 +80,21 @@ try {
         ForEach-Object { "$_" } | Out-File -FilePath $log -Append -Encoding utf8
     $pcode = $LASTEXITCODE
     Log ("publish pages end, exit=" + $pcode)
-    exit $pcode
+    if ($pcode -ne 0) { exit $pcode }
 } catch {
     Log ("publish pages error: " + $_.Exception.Message)
     exit 1
 }
+
+# 5) 可选 L4 真机抽查（需设置 TVBOX_L4_SPOTCHECK=1，并可设 TVBOX_ADB_IP=机顶盒IP:5555；失败不阻断）
+if ($env:TVBOX_L4_SPOTCHECK -eq '1') {
+    Log ("l4 spotcheck start, ip=" + $env:TVBOX_ADB_IP)
+    try {
+        & $py (Join-Path $proj 'tools\adb_spotcheck.py') --ip $env:TVBOX_ADB_IP --limit 3 2>&1 |
+            ForEach-Object { "$_" } | Out-File -FilePath $log -Append -Encoding utf8
+        Log ("l4 spotcheck end, exit=" + $LASTEXITCODE)
+    } catch {
+        Log ("l4 spotcheck error: " + $_.Exception.Message)
+    }
+}
+exit 0
