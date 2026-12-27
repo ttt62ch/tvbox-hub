@@ -56,6 +56,8 @@ DEFAULTS = {
     "l3_enabled": True,   # L3 站点内容探活：验证目标站/接口是否真的返回内容
     "l3_timeout": 8,
     "l3_conc": 48,
+    "jar_require_l3_ok": True,  # jar 站点必须 L3=OK 才导出，避免整仓“没找到数据”
+    "min_shard_sites": 3,       # 单个分仓最少站点数，过小的分仓不导出
     "snapshot_keep": 5,   # 保留最近 N 份导出快照
     "port": 8809,
     "candidates": [
@@ -1083,6 +1085,9 @@ def build_export(t=None, out_dir=None, shard=None, full=None, only_ok=True):
     else:
         rows = c.execute("SELECT " + cols + "," + (sub % "") +
                          " FROM site s WHERE COALESCE(s.risk_flags,'')=''").fetchall()
+    if only_ok and s.get("jar_require_l3_ok", True):
+        # jar 站点只保留 L3 内容探活 OK 的；UNKNOWN/NEEDS_TOKEN 容易整仓无内容
+        rows = [r for r in rows if not (r["carrier"] or "").startswith("jar:") or r["verdict_l3"] == "OK"]
 
     def _score(r):
         sc = 50 if r["verdict"] == "OK" else (20 if r["verdict"] == "WARN" else 0)
@@ -1204,6 +1209,7 @@ def build_export(t=None, out_dir=None, shard=None, full=None, only_ok=True):
                   ensure_ascii=False, indent=1)
         files.append({"file": name, "sites": len(body.get("sites") or []), "jar": spider})
 
+    min_shard = int(s.get("min_shard_sites") or 0)
     ordered = sorted(groups.items(), key=lambda kv: -len(kv[1]))
     for car, items in ordered:
         chunks = [items] if full else [items[i:i + shard] for i in range(0, len(items), shard)]
@@ -1211,6 +1217,8 @@ def build_export(t=None, out_dir=None, shard=None, full=None, only_ok=True):
         for ch in chunks:
             sites = make_sites(ch)
             if not sites:
+                continue
+            if min_shard > 1 and len(sites) < min_shard:
                 continue
             name = "main.json" if not files else "stash_%02d.json" % (len(files) + 1)
             write_file(name, {
@@ -1224,6 +1232,8 @@ def build_export(t=None, out_dir=None, shard=None, full=None, only_ok=True):
         for idx, ch in enumerate(chunks):
             sites = make_sites(ch)
             if not sites:
+                continue
+            if min_shard > 1 and len(sites) < min_shard:
                 continue
             if not files and len(chunks) == 1:
                 nm = "main.json"
@@ -1267,8 +1277,8 @@ def build_export(t=None, out_dir=None, shard=None, full=None, only_ok=True):
     except Exception:
         _restore_export(snapshot, out_dir)
         raise
-    # L3 内容探活会主动过滤 DEAD/EMPTY 站点，允许合理下降；低于 50% 仍回滚保护
-    if prev_total and total < prev_total * 0.5:
+    # L3 内容探活会主动过滤 DEAD/EMPTY/UNKNOWN 站点，允许合理下降；低于 30% 仍回滚保护
+    if prev_total and total < prev_total * 0.3:
         _restore_export(snapshot, out_dir)
         raise RuntimeError("站点数骤降 %d -> %d，已回滚" % (prev_total, total))
 
@@ -1283,7 +1293,7 @@ def build_export(t=None, out_dir=None, shard=None, full=None, only_ok=True):
         health = {
             "generated_at": T.now(), "export_dir": out_dir, "files": len(files),
             "sites": total, "skipped_sites": len(skipped), "warnings": warnings,
-            "gates": {"min_ok_sites": min_ok, "prev_total": prev_total, "drop_guard": 0.7},
+            "gates": {"min_ok_sites": min_ok, "prev_total": prev_total, "drop_guard": 0.3},
             "db": {
                 "source": cnt("SELECT COUNT(*) FROM source"),
                 "child": cnt("SELECT COUNT(*) FROM child"),
