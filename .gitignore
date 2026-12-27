@@ -25,3 +25,6 @@ tvbox-hub/data/snapshots/
 /data/tvbox.cany/
 /tvbox-hub/dist/
 /dist/
+
+# 本地运行报告不进入 main
+/tvbox-hub/data/reports/
