@@ -1,28 +1,201 @@
 {
- "spider": "https://play.iptv365.org/天微/spider.jar",
+ "spider": "https://raw.giteeusercontent.com/KYSY1/dyy/raw/master/BH1116.jar",
  "sites": [
   {
-   "key": "csp_XBPQ",
-   "name": "《嫖嫖🔹秒播》",
+   "key": "csp_MacWeb",
+   "name": "麦田┃网页",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "{\"主页url\": \"https://www.gs4x7nq4.com/\", \"播放请求头\": \"User-Agent$Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/128.0.0.0Safari/537.36\", \"简介\": \"⚠️天微科技特别提醒您⚠️请勿相信影片中的广告，以免上当受骗❗️+</label>&&</div>\", \"嗅探词\": \".mp4#.m3u8#.flv#.m3u8?#.mp4?\", \"影片类型\": \"tags\\\">&&director\\\">\", \"影片状态\": \"bottom\\\">&&</div>\", \"二次截取\": \"videoList\\\":\\\\[&&\\\\]\", \"数组\": \"{&&}[不包含:伦理剧]\", \"图片\": \"https+://ywxohs.com+obs.gduamoe.com&&\\\",\", \"标题\": \"vodName\\\":\\\"&&\\\"\", \"副标题\": \"vodRemarks\\\":\\\"&&\\\"\", \"链接\": \"https://www.gs4x7nq4.com/detail/+vodId\\\":&&,\", \"导演\": \"导演:</div>&&主演\", \"主演\": \"主演:</div>&&别名\", \"线路标题\": \"天微科技\", \"播放数组\": \"listitem\\\">&&info\\\">\", \"播放列表\": \"<a&&</a>\", \"倒序\": \"否\", \"搜索url\": \"https://www.gs4x7nq4.com/vod/search/{wd}\", \"搜索副标题\": \"class=\\\"boottom\\\"*<div>&&</div\", \"分类\": \"电影$1#电视剧$2#综艺$3#动漫$4\", \"分类url\": \"https://www.gs4x7nq4.com/vod/show/id/{cateId}/class/{class}/year/{year}/area/{area}/page/{catePg}\"}",
+   "api": "csp_MacWeb",
+   "ext": "{\"host\": \"https://www.mtyy7.com\", \"detail\": \"/voddetail/{id}.html\", \"search\": \"/vodsearch/{wd}----------{pg}---.html\", \"cat\": \"/vodtype/{tid}.html\"}"
+  },
+  {
+   "key": "csp_MacWeb_2",
+   "name": "66┃大片",
+   "type": 3,
+   "api": "csp_MacWeb",
+   "ext": "{\"host\": \"https://www.66dpw.vip\", \"detail\": \"/voddetail/{id}.html\", \"search\": \"/vodsearch/{wd}----------{pg}---.html\", \"cat\": \"/vodtype/{tid}.html\"}"
+  },
+  {
+   "key": "csp_Maccms",
+   "name": "三五┃电影",
+   "type": 3,
+   "api": "csp_Maccms",
+   "ext": "{\"host\": \"https://wu5mv.com\", \"detail\": \"/voddetail/{id}.html\", \"search\": \"/vodsearch/{wd}----------{pg}---.html\", \"cat\": \"/vodtype/{tid}.html\"}"
+  },
+  {
+   "key": "csp_AppRJ",
+   "name": "🏜┃潮流┃APP",
+   "type": 3,
+   "api": "csp_AppRJ",
+   "ext": "http://v.rbotv.cn",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_2",
-   "name": "《奇优🔹秒播》",
+   "key": "csp_Bili",
+   "name": "🅱┃️哔哩┃合集",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://play.iptv365.org/天微/json/qiyou.json"
+   "api": "csp_Bili",
+   "ext": "{\"json\": \"https://nos.netease.com/ysf/0075389dca9afadd4614e9713765ff17.txt\", \"cookie\": \"\"}",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_3",
-   "name": "《魔力🔸高清》",
+   "key": "csp_Bili_2",
+   "name": "📚┃少儿┃教育",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://play.iptv365.org/天微/json/HDmoli.json"
+   "api": "csp_Bili",
+   "ext": "{\"json\": \"https://img2.gelonghui.com/library/1903b-eb0f1675-2437-4e72-bcf0-427b1626d79fnull\", \"cookie\": \"\"}",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Bili_3",
+   "name": "📚┃小学┃课堂",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "{\"json\": \"https://img2.gelonghui.com/library/a1140-144855fe-3eaa-44f3-b689-6812c233de54null\", \"cookie\": \"\"}",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Bili_4",
+   "name": "📚┃初中┃课堂",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "{\"json\": \"https://img2.gelonghui.com/library/ba156-73e16cad-8257-4f33-b8c0-e051e72e546dnull\", \"cookie\": \"\"}",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Bili_5",
+   "name": "📚┃高中┃课堂",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "{\"json\": \"https://img2.gelonghui.com/library/e44b3-4a82ab48-e014-49b2-bb66-ee5207e8f195null\", \"cookie\": \"\"}",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Douban",
+   "name": "🎬首页｜热播",
+   "type": 3,
+   "api": "csp_Douban",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_PianKu8",
+   "name": "💡山楂┃影视",
+   "type": 3,
+   "api": "csp_PianKu8",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_HeMa",
+   "name": "盒马┃零九",
+   "type": 3,
+   "api": "csp_HeMa",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_AppXY",
+   "name": "星丫┃零十",
+   "type": 3,
+   "api": "csp_AppXY",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Kanqiu",
+   "name": "⚾┃看球┃直播",
+   "type": 3,
+   "api": "csp_Kanqiu"
+  },
+  {
+   "key": "csp_GuaziTY",
+   "name": "🏀┃瓜子┃体育",
+   "type": 3,
+   "api": "csp_GuaziTY",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_SaoHuo",
+   "name": "🔥┃火火┃影视",
+   "type": 3,
+   "api": "csp_SaoHuo",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Feiyu",
+   "name": "💡飞娱┃影视",
+   "type": 3,
+   "api": "csp_Feiyu"
+  },
+  {
+   "key": "csp_AppDrama",
+   "name": "天堂┃十八",
+   "type": 3,
+   "api": "csp_AppDrama",
+   "ext": "{\"appName\": \"电影天堂\", \"publicKey\": \"MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCduNEnfxGaLuQRk5ABzXHhPV43zi00sCHjLo8BYc+Wi6xXm2b4v0i28Sq4WlNCKhseft9fz8kO/qLr6/022o1RcuOU7e4GFL3U9WnNODwRBYSYWd+K8nqpI/tAUDmZEBGRWqjrc7x6aMl3A+xpnWkLbPCLsuhbuuUE3tv09oeOpwIDAQAB\", \"dataKey\": \"D2KREWRIBVNAUJJYEDL4VFHOY2Q0PQ==\", \"dataIv\": \"OC1A06E197EF10CF3F6058CA7A803B5E\", \"commonKey\": \"ed5fdsgucxumegqa\", \"pkg\": \"com.dytiantang.one\", \"host\": \"\", \"site\": \"https://dyttandroid04-1372779881.cos.ap-shanghai.myqcloud.com/app_dyttandroid.txt\", \"version\": \"3.0.0.7\", \"decrypt\": \"0\"}"
+  },
+  {
+   "key": "csp_Jianpian",
+   "name": "🎬┃荐片┃影视",
+   "type": 3,
+   "api": "csp_Jianpian",
+   "ext": "https://api.ztcgi.com",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_AppTe",
+   "name": "🦆┃天鹅┃APP",
+   "type": 3,
+   "api": "csp_AppTe",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_YunZhenXiang",
+   "name": "秒播┃二三",
+   "type": 3,
+   "api": "csp_YunZhenXiang",
+   "ext": "{\"index_url\": \"https://ss.trgfd.cn/cache/index/com.baiyunvideo.app.json\", \"key_api\": \"https://www.tangsan.fun/zx.php\"}"
+  },
+  {
+   "key": "csp_Tounimabi",
+   "name": "八戒┃二四",
+   "type": 3,
+   "api": "csp_Tounimabi"
+  },
+  {
+   "key": "csp_YXZB",
+   "name": "游戏┃直播",
+   "type": 3,
+   "api": "csp_YXZB",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_FirstAid",
+   "name": "🚑┃急救┃教学",
+   "type": 3,
+   "api": "csp_FirstAid",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Kugou",
+   "name": "🐾┃酷狗┃音乐",
+   "type": 3,
+   "api": "csp_Kugou",
+   "ext": "{\"classes\": [{\"type_name\": \"酷狗\", \"type_id\": \"kugou\"}]}",
+   "searchable": 0,
+   "quickSearch": 0
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"

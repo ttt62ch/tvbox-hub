@@ -1,0 +1,63 @@
+{
+ "spider": "https://jihulab.com/jyqhkd1/kai/-/raw/main/PandaQ240225.jar",
+ "sites": [
+  {
+   "key": "csp_XBPQ",
+   "name": "🐼┃豆瓣┃预告",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "{\"首页\": \"正在热映\", \"图片代理\": \"\", \"分类url\": \"https://movie.douban.com/{cateId}/;;aRC\", \"分类\": \"即将上映$cinema/later#正在热映$cinema/nowplaying\", \"数组\": \"class=\\\"item mod &&</ul>||正在热映--class=\\\"list-item&&</ul>\", \"图片\": \"src=\\\"&&\\\"\", \"标题\": \"\\\"intro\\\">&&</a>\", \"链接\": \"href=\\\"&&\\\"\", \"副标题\": \"data-score=\\\"&&\\\"+class=\\\"release-date\\\">&&</li>\", \"播放数组\": \"<li class=\\\"video&&</li>\", \"播放列表\": \"<a&&</a>\", \"播放标题\": \"alt=\\\"&&\\\"\", \"播放链接\": \"https://m.douban.com+href=\\\"&&\\\"\"}",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Bttwo",
+   "name": "✌️️┃比特┃影视",
+   "type": 3,
+   "api": "csp_Bttwo",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Lggys",
+   "name": "💗️┃攻阁┃影视",
+   "type": 3,
+   "api": "csp_Lggys",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Freeok",
+   "name": "️️👌┃FreeOK┃影视",
+   "type": 3,
+   "api": "csp_Freeok",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Lvdou",
+   "name": "🪢┃麻瓜┃影视",
+   "type": 3,
+   "api": "csp_Lvdou",
+   "ext": "{\"server\": \"https://4k.ysctv.cn/api.php/app/\", \"mackey\": \"yingshichetvQ4Zi|PHRBxdt7PppocRJ5\"}",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Lvdou_2",
+   "name": "⚡┃布蕾┃影视",
+   "type": 3,
+   "api": "csp_Lvdou",
+   "ext": "{\"server\": \"http://38.12.25.109:158/api.php/app/\", \"mackey\": \"weZtRbfJDgzyvHiG|YLdoqhUccdDmEPQU\", \"parsekey\": \"mupfinBA986icmAZ|eV7YDmhgzThSiR1s\", \"parseurl\": \"https://maya.x3322.net/api/index?parsesId=5&parsesUrl=\"}",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_AList",
+   "name": "🍰┃小鸭┃网盘",
+   "type": 3,
+   "api": "csp_AList",
+   "ext": "https://jihulab.com/jyqhkd1/kai/-/raw/main/lib/alist.json"
+  }
+ ],
+ "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"
+}

@@ -1,0 +1,74 @@
+{
+ "spider": "https://raw.githubusercontent.com/XiaoYiChaHang/tvbox/main/JAR/XiaoYiChaHang.jar",
+ "sites": [
+  {
+   "key": "csp_XBPQ",
+   "name": "🅱️茶秀非凡|T追剧",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "https://raw.githubusercontent.com/XiaoYiChaHang/tvbox/main/xBPQ/非凡资源网.json"
+  },
+  {
+   "key": "csp_XBPQ_2",
+   "name": "🅱️奇优影视|T追剧",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "https://raw.githubusercontent.com/XiaoYiChaHang/tvbox/main/xBPQ/奇优影视.json"
+  },
+  {
+   "key": "csp_Bili",
+   "name": "👀看演唱会",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "https://raw.githubusercontent.com/XiaoYiChaHang/tvbox/main/xBPQ/看演唱会.json",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Bili_2",
+   "name": "👀相声小品",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "https://raw.githubusercontent.com/XiaoYiChaHang/tvbox/main/xBPQ/相声小品.json",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Bili_3",
+   "name": "️🅱天下美食",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "https://raw.githubusercontent.com/XiaoYiChaHang/tvbox/main/xBPQ/天下美食.json",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Bili_4",
+   "name": "🅱儿童乐园",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "https://raw.githubusercontent.com/XiaoYiChaHang/tvbox/main/xBPQ/儿童乐园.json",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Bili_5",
+   "name": "🅱学习课堂",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "https://raw.githubusercontent.com/XiaoYiChaHang/tvbox/main/xBPQ/学习课堂.json",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Bili_6",
+   "name": "🅱戏曲杂苑",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "https://raw.githubusercontent.com/XiaoYiChaHang/tvbox/main/xBPQ/戏曲杂苑.json",
+   "searchable": 0,
+   "quickSearch": 0
+  }
+ ],
+ "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"
+}

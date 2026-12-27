@@ -1,0 +1,27 @@
+{
+ "spider": "http://box.ufuzi.com/tv/qq/%E7%9F%AD%E5%89%A7%E9%A2%91%E9%81%93/spider.jar",
+ "sites": [
+  {
+   "key": "csp_XBPQ",
+   "name": "✨猎手短剧✨",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "http://box.ufuzi.com/tv/qq/%E7%9F%AD%E5%89%A7%E9%A2%91%E9%81%93/json/猎手短剧.json"
+  },
+  {
+   "key": "csp_XBPQ_2",
+   "name": "✨妖狐短剧✨",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "http://box.ufuzi.com/tv/qq/%E7%9F%AD%E5%89%A7%E9%A2%91%E9%81%93/json/妖狐短剧.json"
+  },
+  {
+   "key": "csp_XBPQ_3",
+   "name": "✨PTT短剧✨",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "http://box.ufuzi.com/tv/qq/%E7%9F%AD%E5%89%A7%E9%A2%91%E9%81%93/json/PTT短剧.json"
+  }
+ ],
+ "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"
+}

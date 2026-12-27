@@ -1,0 +1,186 @@
+{
+ "spider": "https://jihulab.com/z-blog/xh2/raw/main/lib/HeChengChaXiu.jar",
+ "sites": [
+  {
+   "key": "csp_XBPQ",
+   "name": "影视⑭",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "https://jihulab.com/z-blog/xh2/raw/main/lib/奇优影视.json"
+  },
+  {
+   "key": "csp_Bili",
+   "name": "🎧哔哩｜音乐",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "https://jihulab.com/z-blog/xh2/raw/main/lib/哔哩音乐.json",
+   "searchable": 0
+  },
+  {
+   "key": "csp_Bili_2",
+   "name": "🅱幼小｜衔接",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "https://jihulab.com/z-blog/xh2/raw/main/lib/哔哩幼小.json",
+   "searchable": 0
+  },
+  {
+   "key": "csp_Bili_3",
+   "name": "🅱小学｜教育",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "https://jihulab.com/z-blog/xh2/raw/main/lib/哔哩小学.json",
+   "searchable": 0
+  },
+  {
+   "key": "csp_Bili_4",
+   "name": "🅱初中｜教育",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "https://jihulab.com/z-blog/xh2/raw/main/lib/哔哩初中.json",
+   "searchable": 0
+  },
+  {
+   "key": "csp_Bili_5",
+   "name": "🅱高中｜教育",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "https://jihulab.com/z-blog/xh2/raw/main/lib/哔哩高中.json",
+   "searchable": 0
+  },
+  {
+   "key": "csp_Bili_6",
+   "name": "🅱相声｜小品",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "https://jihulab.com/z-blog/xh2/raw/main/lib/哔哩相声.json",
+   "searchable": 0
+  },
+  {
+   "key": "csp_Bili_7",
+   "name": "🅱天下｜美食",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "https://jihulab.com/z-blog/xh2/raw/main/lib/哔哩美食.json",
+   "searchable": 0
+  },
+  {
+   "key": "csp_Bili_8",
+   "name": "🅱戏曲｜杂苑",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "https://jihulab.com/z-blog/xh2/raw/main/lib/哔哩戏曲.json",
+   "searchable": 0
+  },
+  {
+   "key": "csp_XPathAli",
+   "name": "🅱️玩偶哥哥|T追剧",
+   "type": 3,
+   "api": "csp_XPathAli",
+   "ext": "https://jihulab.com/z-blog/xh2/raw/main/lib/玩偶哥哥.json"
+  },
+  {
+   "key": "csp_Hdhive",
+   "name": "🅱️网盘影巢|T追剧",
+   "type": 3,
+   "api": "csp_Hdhive",
+   "ext": "b4242bebe6f144d3aa6a2cd842ac65aa"
+  },
+  {
+   "key": "csp_XBPQ_2",
+   "name": "🅱️热播之家|T追剧",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "https://jihulab.com/z-blog/xh2/raw/main/lib/热播之家.json"
+  },
+  {
+   "key": "csp_XBPQ_3",
+   "name": "影视⑰",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "https://jihulab.com/z-blog/xh2/raw/main/lib/TVB云播.json"
+  },
+  {
+   "key": "csp_360",
+   "name": "🅱️360 官源|T追剧",
+   "type": 3,
+   "api": "csp_360",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_IQIYI",
+   "name": "🅱️奇艺官源|T追剧",
+   "type": 3,
+   "api": "csp_IQIYI",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_QQ",
+   "name": "🅱️腾讯官源|T追剧",
+   "type": 3,
+   "api": "csp_QQ",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_MGTV",
+   "name": "🅱️芒果官源|T追剧",
+   "type": 3,
+   "api": "csp_MGTV",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_YOUKU",
+   "name": "🅱️优酷官源|T追剧",
+   "type": 3,
+   "api": "csp_YOUKU",
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_XPath",
+   "name": "🅱️音范磁力|T追剧",
+   "type": 3,
+   "api": "csp_XPath",
+   "ext": "https://jihulab.com/z-blog/xh2/raw/main/lib/音范磁力.json"
+  },
+  {
+   "key": "csp_XPathAli_2",
+   "name": "🅱️蚂蚁磁力|T追剧",
+   "type": 3,
+   "api": "csp_XPathAli",
+   "ext": "https://jihulab.com/z-blog/xh2/raw/main/lib/蚂蚁磁力.json"
+  },
+  {
+   "key": "csp_Zhaozy",
+   "name": "🔍阿里|找资源",
+   "type": 3,
+   "api": "csp_Zhaozy",
+   "ext": "b4242bebe6f144d3aa6a2cd842ac65aa$$$ygfxz$$$66666"
+  },
+  {
+   "key": "csp_CCTV",
+   "name": "📺央视｜大全",
+   "type": 3,
+   "api": "csp_CCTV",
+   "ext": "https://jihulab.com/z-blog/xh2/raw/main/lib/央视大全.json",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_Bili_9",
+   "name": "📺央视｜经典",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "https://jihulab.com/z-blog/xh2/raw/main/lib/哔哩经典.json",
+   "searchable": 0
+  },
+  {
+   "key": "csp_Bili_10",
+   "name": "🅱兴趣｜健身",
+   "type": 3,
+   "api": "csp_Bili",
+   "ext": "https://jihulab.com/z-blog/xh2/raw/main/lib/哔哩健身.json",
+   "searchable": 0
+  }
+ ],
+ "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"
+}

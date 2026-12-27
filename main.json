@@ -95,6 +95,22 @@
    "ext": "{\"直接播放\": \"1\", \"图片\": \"data-src=\\\"&&\\\"\", \"分类\": \"中國AV$china-av#日本片商$japan-producer#素人自拍$amateur#中國$china#台灣$taiwan#日本$japan#東南亞$se-asia#韓國$korea#香港$hongkon#Cosplay$cosplay#主播$streamer#主觀視角$first-person-pov#凌辱$bdsm#劇情$drama#多P$threesome#探花$91-tanhua#流出$released#無碼$uncensored#百合$lesbian#野外露出$exhibitionists#OL$office-lady#動漫$ac#古裝$costume#女僕$maid#學生$student#旗袍$cheongsam#獸耳$kemonomimi#瑜伽褲$yoga-pants#真理褲$dolfin-shorts#空姐$flight-attendant#絲襪$pantyhose#護士$nurse#過膝襪$knee-socks\", \"分类url\": \"https://ppp.porn/categories/{cateId}/{catePg}/\"}",
    "searchable": 0,
    "quickSearch": 0
+  },
+  {
+   "key": "csp_XBPQ_14",
+   "name": "肉视频",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/lib/肉视频.json"
+  },
+  {
+   "key": "csp_XBPQ_15",
+   "name": "911爆料网",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "{\"作者\": \"✨集✨\", \"发布地址\": \"https://hljdh.co/,https://bean.hbmkuelb.com/homeway.html\", \"站名\": \"911爆料网\", \"编码\": \"UTF-8\", \"请求头\": \"User-Agent$MOBILE_UA\", \"主页url\": \"https://argue.hbmkuelb.com\", \"首页\": \"200\", \"起始页\": \"1\", \"分类url\": \"/category/{cateId}/{catePg}/;;mrcRA\", \"分类\": \"最新爆料$jrgb#精选大瓜$rmgb#猎奇吃瓜$blqw#TOP5大瓜$rlph#社会热点$ssdbl#海角社区$hjsq#每日大赛$mrds#校园吃瓜$xyss#明星吃瓜$mxhl#网红爆料$whbl#反差爆料$bgzq#网黄福利$fljq#午夜剧场$crfys#探花经典$thjx#禁漫天堂$dmhv#吃瓜精选$slec#重口调教$zksr#精选连载$crlz\", \"数组\": \"dateModified&&</a\", \"图片\": \"https://v2.api-m.com/api/meinvpic?return=302\", \"标题\": \"headline\\\">&&<\", \"副标题\": \"datePublished*>&&<\", \"链接\": \"href=\\\"&&\\\"\", \"简介\": \"og:description\\\" content=\\\"&&\\\"\", \"线路二次截取\": \"\", \"线路数组\": \"data-config='&&</div\", \"线路标题\": \"爆料\", \"播放数组\": \"data-config='&&</div\", \"播放列表\": \"{&&}}\", \"播放标题\": \"\\\"&&\\\"\", \"播放链接\": \"url\\\":\\\"&&\\\"\", \"搜索url\": \"/search/{wd}/{pg}/\", \"搜索模式\": \"1\"}",
+   "searchable": 0,
+   "quickSearch": 0
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"
