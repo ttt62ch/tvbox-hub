@@ -1,5 +1,4 @@
 {
- "spider": "https://ttt62ch.github.io/tvbox-hub/assets/59854dd7049cc5fa.jar",
  "sites": [
   {
    "key": "csp_PanCms",
@@ -64,5 +63,6 @@
    "ext": "{\"host\": \"https://323433ssdfd.top\", \"block\": [\"PO蓝光\", \"CO4K\", \"ZJ4k\", \"NB蓝光\"]}"
   }
  ],
- "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-28"
+ "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 第 1/1 片",
+ "spider": "https://ttt62ch.github.io/tvbox-hub/assets/59854dd7049cc5fa.jar"
 }

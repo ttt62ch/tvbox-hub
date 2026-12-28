@@ -1,5 +1,4 @@
 {
- "spider": "https://raw.giteeusercontent.com/KYSY1/dyy/raw/master/BH1116.jar",
  "sites": [
   {
    "key": "csp_MacWeb",
@@ -30,5 +29,6 @@
    "ext": "{\"host\": \"https://wu5mv.com\", \"detail\": \"/voddetail/{id}.html\", \"search\": \"/vodsearch/{wd}----------{pg}---.html\", \"cat\": \"/vodtype/{tid}.html\"}"
   }
  ],
- "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-28"
+ "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 第 1/1 片",
+ "spider": "https://raw.giteeusercontent.com/KYSY1/dyy/raw/master/BH1116.jar"
 }

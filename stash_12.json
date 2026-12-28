@@ -1,5 +1,4 @@
 {
- "spider": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/HeChengChaXiu.jar",
  "sites": [
   {
    "key": "csp_XBPQ",
@@ -23,5 +22,6 @@
    "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/影视大全.json"
   }
  ],
- "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-28"
+ "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 第 1/1 片",
+ "spider": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/HeChengChaXiu.jar"
 }

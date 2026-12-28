@@ -1,5 +1,4 @@
 {
- "spider": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/pangmao/jar/aidaox-20260911-111534.jar",
  "sites": [
   {
    "key": "csp_FishCloud",
@@ -51,5 +50,6 @@
    "ext": "{\"sites\": \"https://20.90kan.cc\"}"
   }
  ],
- "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-28"
+ "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 第 1/1 片",
+ "spider": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/pangmao/jar/aidaox-20260911-111534.jar"
 }

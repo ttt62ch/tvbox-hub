@@ -1,5 +1,4 @@
 {
- "spider": "https://ttt62ch.github.io/tvbox-hub/assets/8a21559775ba9aa8.jar",
  "sites": [
   {
    "key": "csp_XBiubiu",
@@ -30,5 +29,6 @@
    "ext": "http://home.jundie.top:81/TVBox/MaooXP/huya2.json"
   }
  ],
- "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-28"
+ "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 第 1/1 片",
+ "spider": "https://ttt62ch.github.io/tvbox-hub/assets/8a21559775ba9aa8.jar"
 }
