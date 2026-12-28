@@ -37,64 +37,11 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_xhztv.top",
-   "name": "🟢A·🐠斗鱼直播",
-   "type": 3,
-   "api": "http://xhztv.top/xhz/js/lib/drpy2.min.js",
-   "ext": "http://xhztv.top/xhz/js/斗鱼直播.js",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_xhztv.top_2",
-   "name": "🟢A·JRKAN直播",
-   "type": 3,
-   "api": "http://xhztv.top/xhz/js/lib/drpy.min.js",
-   "ext": "http://xhztv.top/xhz/js/JRKAN直播.js",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
    "key": "cms_szyyds.cn",
    "name": "爱奇艺",
    "type": 3,
    "api": "https://szyyds.cn/js/6F02.js",
    "ext": "https://szyyds.cn/js/3c16.js",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_gh-proxy.org",
-   "name": "钛金影视",
-   "type": 3,
-   "api": "https://gh-proxy.org/https://raw.github.com/tly824/tvbox/master/lib/drpy2.min.js",
-   "ext": "https://gh-proxy.org/https://raw.github.com/tly824/tvbox/master/js/drpy.js",
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_gh-proxy.org_2",
-   "name": "爱奇艺",
-   "type": 3,
-   "api": "https://gh-proxy.org/https://raw.github.com/tly824/TvBoxx/master/js/drpy2.min.js",
-   "ext": "https://gh-proxy.org/https://raw.github.com/tly824/TvBoxx/master/js/iqiyi.js",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_gh-proxy.org_3",
-   "name": "360影视",
-   "type": 3,
-   "api": "https://gh-proxy.org/https://raw.github.com/tly824/TvBoxx/master/js/drpy2.min.js",
-   "ext": "https://gh-proxy.org/https://raw.github.com/tly824/TvBoxx/master/js/360.js",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_gh-proxy.org_4",
-   "name": "搜狗影视",
-   "type": 3,
-   "api": "https://gh-proxy.org/https://raw.github.com/tly824/TvBoxx/master/js/drpy2.min.js",
-   "ext": "https://gh-proxy.org/https://raw.github.com/tly824/TvBoxx/master/js/sogou.js",
    "searchable": 0,
    "quickSearch": 0
   },
@@ -117,7 +64,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.org_5",
+   "key": "cms_gh-proxy.org",
    "name": "🅱️分享豆瓣",
    "type": 3,
    "api": "https://gh-proxy.org/https://raw.githubusercontent.com/maoystv/api/refs/heads/main/JS/drpy2.min.js",
@@ -126,7 +73,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.org_6",
+   "key": "cms_gh-proxy.org_2",
    "name": "🇨🇳分享直播",
    "type": 3,
    "api": "https://gh-proxy.org/https://raw.githubusercontent.com/maoystv/api/refs/heads/main/JS/drpy2.min.js",
@@ -135,7 +82,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.org_7",
+   "key": "cms_gh-proxy.org_3",
    "name": "💝分享双星",
    "type": 3,
    "api": "https://gh-proxy.org/https://raw.githubusercontent.com/maoystv/api/refs/heads/main/JS/drpy2.min.js",
@@ -144,7 +91,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.org_8",
+   "key": "cms_gh-proxy.org_4",
    "name": "💖分享瓜子-",
    "type": 3,
    "api": "https://gh-proxy.org/https://raw.githubusercontent.com/maoystv/api/refs/heads/main/JS/drpy2.min.js",
@@ -166,6 +113,59 @@
    "type": 3,
    "api": "https://gh-proxy.com/https://raw.githubusercontent.com/IY-CPU/IY/main/lib/drpy2.min.js",
    "ext": "https://fastlink.cokey.xyz/f/MAmbcW/%E5%A5%87%E5%BC%82.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_xhztv.top",
+   "name": "🟢A·🐠斗鱼直播",
+   "type": 3,
+   "api": "http://xhztv.top/xhz/js/lib/drpy2.min.js",
+   "ext": "http://xhztv.top/xhz/js/斗鱼直播.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_xhztv.top_2",
+   "name": "🟢A·JRKAN直播",
+   "type": 3,
+   "api": "http://xhztv.top/xhz/js/lib/drpy.min.js",
+   "ext": "http://xhztv.top/xhz/js/JRKAN直播.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.org_5",
+   "name": "钛金影视",
+   "type": 3,
+   "api": "https://gh-proxy.org/https://raw.github.com/tly824/tvbox/master/lib/drpy2.min.js",
+   "ext": "https://gh-proxy.org/https://raw.github.com/tly824/tvbox/master/js/drpy.js",
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.org_6",
+   "name": "爱奇艺",
+   "type": 3,
+   "api": "https://gh-proxy.org/https://raw.github.com/tly824/TvBoxx/master/js/drpy2.min.js",
+   "ext": "https://gh-proxy.org/https://raw.github.com/tly824/TvBoxx/master/js/iqiyi.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.org_7",
+   "name": "360影视",
+   "type": 3,
+   "api": "https://gh-proxy.org/https://raw.github.com/tly824/TvBoxx/master/js/drpy2.min.js",
+   "ext": "https://gh-proxy.org/https://raw.github.com/tly824/TvBoxx/master/js/360.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.org_8",
+   "name": "搜狗影视",
+   "type": 3,
+   "api": "https://gh-proxy.org/https://raw.github.com/tly824/TvBoxx/master/js/drpy2.min.js",
+   "ext": "https://gh-proxy.org/https://raw.github.com/tly824/TvBoxx/master/js/sogou.js",
    "searchable": 0,
    "quickSearch": 0
   },
