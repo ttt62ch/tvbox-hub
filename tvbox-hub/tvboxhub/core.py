@@ -696,6 +696,29 @@ def _l3_check_body(text, ctype=""):
     return "EMPTY"
 
 
+def _l3_rule_match(j, html):
+    """校验 XBPQ/XYQHiker 规则的『数组』选择器能否匹配页面条目；返回 (ok, detail) 或 None（无法判断）"""
+    if not isinstance(j, dict):
+        return None
+    arr = j.get("数组")
+    if not isinstance(arr, str) or not arr.strip():
+        return None
+    seg = arr.split("||")[0]
+    if "--" in seg:
+        seg = seg.split("--", 1)[1]
+    parts = [x for x in seg.split("&&") if x]
+    if not parts:
+        return None
+    prefix = parts[0]
+    # 过短或含正则元字符的选择器无法安全校验，跳过避免误杀
+    if len(prefix) < 4 or re.search(r"[\[\]()\\^$*+?|]", prefix):
+        return None
+    cnt = (html or "").count(prefix)
+    if cnt < 2:
+        return (False, "rule 数组未匹配(%s x%d)" % (prefix[:24], cnt))
+    return (True, "rule 数组 x%d" % cnt)
+
+
 def _l3_js_rule_target(ext_url, timeout):
     """下载 drpy 规则 JS，用 Node vm 执行并提取 host/homeUrl/url；返回 (target, kind, detail)"""
     try:
@@ -836,7 +859,11 @@ def _l3_probe(task):
             return ("DEAD", "target %s:%s" % (type(e).__name__, str(e)[:60]))
         if st != 200 or not body:
             return ("DEAD", "target http=%s" % st)
-        return (_l3_check_body(T.decode(body), ct), "target %s len=%d" % (target[:70], len(body)))
+        text2 = T.decode(body)
+        rv, rd = _l3_rule_match(j, text2) or (None, "")
+        if rv is False:
+            return ("EMPTY", "%s %s len=%d" % (rd, target[:60], len(body)))
+        return (_l3_check_body(text2, ct), "target %s len=%d%s" % (target[:70], len(body), (" " + rd) if rd else ""))
     try:
         st, body, ct, ms, err = T.fetch(url, timeout=timeout)
     except Exception as e:
@@ -868,7 +895,11 @@ def _l3_probe(task):
             return ("DEAD", "target %s:%s" % (type(e).__name__, str(e)[:60]))
         if st2 != 200 or not body2:
             return ("DEAD", "target http=%s" % st2)
-        return (_l3_check_body(T.decode(body2), ct2), "target %s len=%d" % (target[:70], len(body2)))
+        text2 = T.decode(body2)
+        rv, rd = _l3_rule_match(j, text2) or (None, "")
+        if rv is False:
+            return ("EMPTY", "%s %s len=%d" % (rd, target[:60], len(body2)))
+        return (_l3_check_body(text2, ct2), "target %s len=%d%s" % (target[:70], len(body2), (" " + rd) if rd else ""))
     low = text.lower().strip()
     if low.startswith("<!doctype") or low.startswith("<html"):
         return ("EMPTY", "ext returned html")
