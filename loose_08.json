@@ -1,0 +1,164 @@
+{
+ "sites": [
+  {
+   "key": "cms_gh.zrfme.com",
+   "name": "💝分享高清",
+   "type": 3,
+   "api": "https://gh.zrfme.com/https:/raw.githubusercontent.com/maoystv/6/main/PY/高清点播.py",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh.zrfme.com_2",
+   "name": "💝分享影院",
+   "type": 3,
+   "api": "https://gh.zrfme.com/https:/raw.githubusercontent.com/maoystv/6/main/PY/VS影院.py",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh.zrfme.com_3",
+   "name": "💝分享奇艺",
+   "type": 3,
+   "api": "https://gh.zrfme.com/https:/raw.githubusercontent.com/maoystv/6/main/PY/爱奇艺.py",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh.zrfme.com_4",
+   "name": "💝分享优酷",
+   "type": 3,
+   "api": "https://gh.zrfme.com/https:/raw.githubusercontent.com/maoystv/6/main/PY/优酷视频.py",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.com",
+   "name": "哔哩｜直播",
+   "type": 3,
+   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/xmbjm/svip/refs/heads/main/py/哔哩直播.py",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_cdn.jsdmirror.com",
+   "name": "🥇片库丨影视",
+   "type": 3,
+   "api": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox2@main/py/pianku4k.py",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_bitbucket.org",
+   "name": "😢饭团┃PY",
+   "type": 3,
+   "api": "https://bitbucket.org/guot55/ygbh/raw/main/pro/py/饭团影视.py"
+  },
+  {
+   "key": "cms_gh-proxy.org",
+   "name": "红果 • 短剧",
+   "type": 3,
+   "api": "https://gh-proxy.org/https://raw.githubusercontent.com/qist/tvbox/refs/heads/master/py/红果短剧.py",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_clun.top",
+   "name": "直播[py]",
+   "type": 3,
+   "api": "https://clun.top/py/yangshipin.py",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_clun.top_2",
+   "name": "短剧[py]",
+   "type": 3,
+   "api": "https://clun.top/py/shortfilm.py",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_clun.top_3",
+   "name": "剧踪[py]",
+   "type": 3,
+   "api": "https://clun.top/py/juzong.py",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_clun.top_4",
+   "name": "红果[py]",
+   "type": 3,
+   "api": "https://clun.top/py/hongguo.py",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_clun.top_5",
+   "name": "片库[py]",
+   "type": 3,
+   "api": "https://clun.top/py/pianku4k.py",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_clun.top_6",
+   "name": "布布追剧[py]",
+   "type": 3,
+   "api": "https://clun.top/py/bubuzhuiju.py",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_clun.top_7",
+   "name": "袋鼠影视[py]",
+   "type": 3,
+   "api": "https://clun.top/py/dsystv.py",
+   "ext": "{\"host\": \"https://dsystv.com\"}",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_clun.top_8",
+   "name": "奇优影视[py]",
+   "type": 3,
+   "api": "https://clun.top/py/qiyoudy.py",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_clun.top_9",
+   "name": "金牌影院[py]",
+   "type": 3,
+   "api": "https://clun.top/py/goldmedal.py",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_clun.top_10",
+   "name": "爱瓜TV[py]",
+   "type": 3,
+   "api": "https://clun.top/py/aigua.py",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_clun.top_11",
+   "name": "樱花｜动漫",
+   "type": 3,
+   "api": "https://clun.top/py/yinhuaone.py",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_fastlink.cokey.xyz",
+   "name": "Acfun",
+   "type": 3,
+   "api": "https://fastlink.cokey.xyz/f/XB4Oik/Acfun.py",
+   "searchable": 0,
+   "quickSearch": 0
+  }
+ ],
+ "notice": "自建仓 · Python 爬虫站 · 第 3/11 片"
+}

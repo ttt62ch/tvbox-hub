@@ -1,0 +1,125 @@
+{
+ "sites": [
+  {
+   "key": "cms_chigua.eu.org",
+   "name": "🌇｜哔哩｜直播",
+   "type": 3,
+   "api": "https://chigua.eu.org/py/哔哩直播.py"
+  },
+  {
+   "key": "cms_gh-proxy.org",
+   "name": "🦋 一个区(py)｜🔞",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/一个区.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_2",
+   "name": "🦋 香蕉视频(py)｜🔞",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/香蕉视频_2.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_3",
+   "name": "🦋 kemono(py)｜🔞",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/kemono.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_4",
+   "name": "剧踪[py]",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/juzong.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_5",
+   "name": "红果[py]",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/hongguo.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_6",
+   "name": "片库[py]",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/pianku4k.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_7",
+   "name": "袋鼠影视[py]",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/dsystv.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_8",
+   "name": "奇优影视[py]",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/qiyoudy.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_9",
+   "name": "番茄动漫[py]",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/fqdm.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_10",
+   "name": "爱瓜TV[py]",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/aigua.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_11",
+   "name": "山木",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/山有木兮.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_12",
+   "name": "高清点播",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/323eba3848f29250c407a014113c784a.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_13",
+   "name": "青麦",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/ae21421b9e2ae3f513f4518db5ca030c.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_14",
+   "name": "云播",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/50044f29473ab3d13de5d21fdf224154.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_15",
+   "name": "♨️巴卜｜4K线路",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/yb.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_16",
+   "name": "Acfun",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/Acfun.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_17",
+   "name": "哔哩4K",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/哔哩影视.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_18",
+   "name": "我的哔哩",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/我的哔哩影视.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_19",
+   "name": "丨央视丨",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/2dfd46b7b542f1f4ac34e0af4ec5549b.py"
+  }
+ ],
+ "notice": "自建仓 · Python 爬虫站 · 第 7/11 片"
+}

@@ -1,0 +1,159 @@
+{
+ "sites": [
+  {
+   "key": "cms_120.46.39.251",
+   "name": "世界 • 听书",
+   "type": 3,
+   "api": "http://120.46.39.251/tvbox/tvboxqq/潇洒/api/世界听书.py",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_cnb.cool",
+   "name": "🐬[追剧]爱奇艺.py",
+   "type": 3,
+   "api": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/haitun/ext/爱奇艺.py",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_cnb.cool_2",
+   "name": "🐬[追剧]优酷视频.py",
+   "type": 3,
+   "api": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/haitun/ext/优酷视频.py",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_cnb.cool_3",
+   "name": "🐬[其他]星梦Asmr.py",
+   "type": 3,
+   "api": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/haitun/ext/星梦Asmr.py",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_cnb.cool_4",
+   "name": "🐬[追剧]果果短剧",
+   "type": 3,
+   "api": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/haitun/ext/果果短剧.py",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_cnb.cool_5",
+   "name": "🐬[追剧]6080新视觉",
+   "type": 3,
+   "api": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/haitun/ext/6080新视觉.py",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_cnb.cool_6",
+   "name": "🐬[追剧]6080影视",
+   "type": 3,
+   "api": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/haitun/ext/6080影视.py",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_cnb.cool_7",
+   "name": "🐬[追剧]EcoHub影视.py",
+   "type": 3,
+   "api": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/haitun/ext/EcoHub影视.py",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_cnb.cool_8",
+   "name": "🐬[追剧]电影侠.py",
+   "type": 3,
+   "api": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/haitun/ext/电影侠.py",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_cnb.cool_9",
+   "name": "🐬[追剧]一起影视.py",
+   "type": 3,
+   "api": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/haitun/ext/一起影视.py",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.org",
+   "name": "🥇华数｜影视",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/华数.py",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_play.iptv365.org",
+   "name": "哔哩｜直播",
+   "type": 3,
+   "api": "https://play.iptv365.org/潇洒/api/BLZB.py",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_150.158.52.248",
+   "name": "咕噜1080",
+   "type": 3,
+   "api": "http://150.158.52.248/tgyg/py/咕噜1080p.py",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_150.158.52.248_2",
+   "name": "九合一版.py",
+   "type": 3,
+   "api": "http://150.158.52.248/tgyg/py/九合一版.py",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_clun.top",
+   "name": "[92ms|https://clun.top/fun.json] 黄豆短剧[py]",
+   "type": 3,
+   "api": "https://clun.top/js/ss/huangdou.py",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_clun.top_2",
+   "name": "[92ms|https://clun.top/fun.json] 乱伦仓库[py]",
+   "type": 3,
+   "api": "https://clun.top/js/ss/rolizxwnoble.py",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_clun.top_3",
+   "name": "[92ms|https://clun.top/fun.json] 少妇喝了[py]",
+   "type": 3,
+   "api": "https://clun.top/js/ss/shaofu36.py",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_mpimg.cn",
+   "name": "👖裤佬丨央视丨PY",
+   "type": 3,
+   "api": "https://mpimg.cn/down.php/2dfd46b7b542f1f4ac34e0af4ec5549b.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_2",
+   "name": "B站｜星源",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/哔哩合集.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_3",
+   "name": "📺哔哩｜点播",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/哔哩直播.py"
+  }
+ ],
+ "notice": "自建仓 · Python 爬虫站 · 第 6/11 片"
+}

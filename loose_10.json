@@ -1,0 +1,159 @@
+{
+ "sites": [
+  {
+   "key": "cms_meow.668yun.top",
+   "name": "短剧搜",
+   "type": 3,
+   "api": "https://meow.668yun.top/c/ngxlqOPlzeGo/短剧搜.py",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_meow.668yun.top_2",
+   "name": "Emby",
+   "type": 3,
+   "api": "https://meow.668yun.top/api/s/l43GNls2iZsvr6em51X5xr66DTRrhdZJ/Emby4K.py",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_mpimg.cn",
+   "name": "小鹿",
+   "type": 3,
+   "api": "https://mpimg.cn/down.php/2c4900efe3f58cf239fdbbf28f787f59.py",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_mpimg.cn_2",
+   "name": "爱影视",
+   "type": 3,
+   "api": "https://mpimg.cn/down.php/efe726ad69c79898714773fc6ab499af.py",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_meow.668yun.top_3",
+   "name": "红果",
+   "type": 3,
+   "api": "https://meow.668yun.top/api/s/75EKQrnPG4inVvDlqfph3ygaFWsZdMv5/红果.py",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_mpimg.cn_3",
+   "name": "全看影院",
+   "type": 3,
+   "api": "https://mpimg.cn/down.php/dd661a252935cd30df6aa185e23d4488.py",
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_mpimg.cn_4",
+   "name": "山楂影视",
+   "type": 3,
+   "api": "https://mpimg.cn/down.php/e02034214f0705bfe1e5f4d936f0925f.py",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_meow.668yun.top_4",
+   "name": "西瓜",
+   "type": 3,
+   "api": "https://meow.668yun.top/api/s/Kp2S08TE7dpIwYVKnJWyFPfdioM6FVTw/西瓜官方（有部分 4k）.py",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_meow.668yun.top_5",
+   "name": "移动",
+   "type": 3,
+   "api": "https://meow.668yun.top/api/s/OWI0MAGzodWnJqBlFEC9C1nJ2g1MmOr9/移动4k.py",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_mpimg.cn_5",
+   "name": "橘汁",
+   "type": 3,
+   "api": "https://mpimg.cn/down.php/9a77fbfdf66962bb95202e05bc5d551f.py",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_pan.vron.cn",
+   "name": "高清点播",
+   "type": 3,
+   "api": "https://pan.vron.cn/down.php/323eba3848f29250c407a014113c784a.py",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_mpimg.cn_6",
+   "name": "咕噜",
+   "type": 3,
+   "api": "https://mpimg.cn/down.php/2542f809bfd6602273ad747965ce77f9.py",
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_mpimg.cn_7",
+   "name": "青麦",
+   "type": 3,
+   "api": "https://mpimg.cn/down.php/ae21421b9e2ae3f513f4518db5ca030c.py",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_mpimg.cn_8",
+   "name": "动漫",
+   "type": 3,
+   "api": "https://mpimg.cn/down.php/37a8852cebefc099a91b65fcccb5a375.py"
+  },
+  {
+   "key": "cms_pan.vron.cn_2",
+   "name": "云播",
+   "type": 3,
+   "api": "https://pan.vron.cn/down.php/50044f29473ab3d13de5d21fdf224154.py",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_mpimg.cn_9",
+   "name": "巴卜",
+   "type": 3,
+   "api": "https://mpimg.cn/down.php/6f7f933b02ae7a30553c474642e92347.py",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_meow.668yun.top_6",
+   "name": "哔哩4K",
+   "type": 3,
+   "api": "https://meow.668yun.top/api/s/unDwdM3nZBachMqnrGmG3bQDcvsubkpb/哔哩影视.py",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_meow.668yun.top_7",
+   "name": "我的哔哩",
+   "type": 3,
+   "api": "https://meow.668yun.top/api/s/d26yObEbm8rr5LbHYgdJg2OsfmN3Skue/我的哔哩影视.py",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_pan.vron.cn_3",
+   "name": "🦐华数",
+   "type": 3,
+   "api": "https://pan.vron.cn/down.php/10b39f7bc2521aea8a4a091a0d86e2da.py",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_mpimg.cn_10",
+   "name": "丨央视丨",
+   "type": 3,
+   "api": "https://mpimg.cn/down.php/a01436462aacba707ad6b678fe42cfa1.py"
+  }
+ ],
+ "notice": "自建仓 · Python 爬虫站 · 第 5/11 片"
+}

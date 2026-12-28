@@ -1,10 +1,16 @@
 {
- "generated_at": "2026-12-28 17:09:36",
+ "generated_at": "2026-12-29 05:32:59",
  "files": [
   {
    "file": "main.json",
-   "name": "主仓·采集直连(92站)",
-   "sites": 92,
+   "name": "主仓·采集直连01(20站)",
+   "sites": 20,
+   "jar": ""
+  },
+  {
+   "file": "loose_01.json",
+   "name": "主仓·采集直连02(11站)",
+   "sites": 11,
    "jar": ""
   },
   {
@@ -86,20 +92,92 @@
    "jar": "https://play.iptv365.org/潇洒/spider.jar"
   },
   {
-   "file": "loose_01.json",
-   "name": "JS规则仓(77站)",
-   "sites": 77,
+   "file": "loose_02.json",
+   "name": "JS规则仓01(20站)",
+   "sites": 20,
    "jar": ""
   },
   {
-   "file": "loose_02.json",
-   "name": "Python爬虫仓01(200站)",
-   "sites": 200,
+   "file": "loose_03.json",
+   "name": "JS规则仓02(20站)",
+   "sites": 20,
+   "jar": ""
+  },
+  {
+   "file": "loose_04.json",
+   "name": "JS规则仓03(20站)",
+   "sites": 20,
+   "jar": ""
+  },
+  {
+   "file": "loose_05.json",
+   "name": "JS规则仓04(17站)",
+   "sites": 17,
+   "jar": ""
+  },
+  {
+   "file": "loose_06.json",
+   "name": "Python爬虫仓01(20站)",
+   "sites": 20,
+   "jar": ""
+  },
+  {
+   "file": "loose_07.json",
+   "name": "Python爬虫仓02(20站)",
+   "sites": 20,
+   "jar": ""
+  },
+  {
+   "file": "loose_08.json",
+   "name": "Python爬虫仓03(20站)",
+   "sites": 20,
+   "jar": ""
+  },
+  {
+   "file": "loose_09.json",
+   "name": "Python爬虫仓04(20站)",
+   "sites": 20,
+   "jar": ""
+  },
+  {
+   "file": "loose_10.json",
+   "name": "Python爬虫仓05(20站)",
+   "sites": 20,
+   "jar": ""
+  },
+  {
+   "file": "loose_11.json",
+   "name": "Python爬虫仓06(20站)",
+   "sites": 20,
+   "jar": ""
+  },
+  {
+   "file": "loose_12.json",
+   "name": "Python爬虫仓07(20站)",
+   "sites": 20,
+   "jar": ""
+  },
+  {
+   "file": "loose_13.json",
+   "name": "Python爬虫仓08(20站)",
+   "sites": 20,
+   "jar": ""
+  },
+  {
+   "file": "loose_14.json",
+   "name": "Python爬虫仓09(20站)",
+   "sites": 20,
+   "jar": ""
+  },
+  {
+   "file": "loose_15.json",
+   "name": "Python爬虫仓10(20站)",
+   "sites": 20,
    "jar": ""
   }
  ],
- "total_sites": 442,
- "shard": 200,
+ "total_sites": 381,
+ "shard": 20,
  "full": false,
  "public_base": "https://ttt62ch.github.io/tvbox-hub",
  "skipped_sites": 0,

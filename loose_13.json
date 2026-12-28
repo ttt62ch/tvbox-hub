@@ -1,0 +1,125 @@
+{
+ "sites": [
+  {
+   "key": "cms_gh-proxy.org",
+   "name": "👀耐看┃",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/64822fa89d2b95024b3d621b379dc166.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_2",
+   "name": "七猫｜短剧",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/fd932d46caef0995cb0b6936f0413946.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_3",
+   "name": "央视｜云聚",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/央库云.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_4",
+   "name": "😢饭团┃PY",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/饭团影视.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_5",
+   "name": "🥇央视丨影视",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/央视.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_6",
+   "name": "🏠短剧┃搜1",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/7e246e896fa4cf52866921b818d7e8cb.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_7",
+   "name": "🎬七猫┃短剧",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/qmdj.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_8",
+   "name": "❤小哩｜4K测试",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/bl.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_9",
+   "name": "央视频",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/py_央视频.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_10",
+   "name": "蝴蝶影院",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/蝴蝶影院.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_11",
+   "name": "👌茶杯狐丨[1080p影视]",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/apiv343茶杯狐.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_12",
+   "name": "📺央视大全[🍵]",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/apiv4169央视大全.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_13",
+   "name": "👌DJ音乐网丨[音乐]",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/apiv4289DJ音乐网.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_14",
+   "name": "🙈桦树|[少儿]",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/apiv4519桦树.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_15",
+   "name": "👌少儿教育丨[教育学习]",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/apiv4579少儿教育.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_16",
+   "name": "👌儿童编程丨[教育学习]",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/apiv4599儿童编程.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_17",
+   "name": "👌儿童识字丨[教育学习]",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/apiv4619儿童识字.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_18",
+   "name": "👌儿童拼音.丨[教育学习]",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/apiv4639儿童拼音.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_19",
+   "name": "👌儿童硬笔.丨[教育学习]",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/apiv4659儿童硬笔.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_20",
+   "name": "👌儿童口才.丨[教育学习]",
+   "type": 3,
+   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/apiv4679儿童口才.py"
+  }
+ ],
+ "notice": "自建仓 · Python 爬虫站 · 第 8/11 片"
+}
