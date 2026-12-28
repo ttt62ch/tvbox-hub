@@ -1,26 +1,26 @@
 {
- "spider": "https://raw.giteeusercontent.com/KYSY1/dyy/raw/master/BH1116.jar",
+ "spider": "https://gh-proxy.com/https:/raw.githubusercontent.com/HeChengChaXiu/tvbox/main/hccx/HeChengChaXiu.jar",
  "sites": [
   {
-   "key": "csp_MacWeb",
-   "name": "麦田┃网页",
+   "key": "csp_XPathAli",
+   "name": "🅱️玩偶哥哥|T追剧",
    "type": 3,
-   "api": "csp_MacWeb",
-   "ext": "{\"host\": \"https://www.mtyy7.com\", \"detail\": \"/voddetail/{id}.html\", \"search\": \"/vodsearch/{wd}----------{pg}---.html\", \"cat\": \"/vodtype/{tid}.html\"}"
+   "api": "csp_XPathAli",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/HeChengChaXiu/tvbox/main/hccx/玩偶哥哥.json"
   },
   {
-   "key": "csp_MacWeb_2",
-   "name": "66┃大片",
+   "key": "csp_XBPQ",
+   "name": "🅱️奇优影视|T追剧",
    "type": 3,
-   "api": "csp_MacWeb",
-   "ext": "{\"host\": \"https://www.66dpw.vip\", \"detail\": \"/voddetail/{id}.html\", \"search\": \"/vodsearch/{wd}----------{pg}---.html\", \"cat\": \"/vodtype/{tid}.html\"}"
+   "api": "csp_XBPQ",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/HeChengChaXiu/tvbox/main/hccx/奇优影视.json"
   },
   {
-   "key": "csp_Maccms",
-   "name": "三五┃电影",
+   "key": "csp_XBPQ_2",
+   "name": "🅱️热播之家|T追剧",
    "type": 3,
-   "api": "csp_Maccms",
-   "ext": "{\"host\": \"https://wu5mv.com\", \"detail\": \"/voddetail/{id}.html\", \"search\": \"/vodsearch/{wd}----------{pg}---.html\", \"cat\": \"/vodtype/{tid}.html\"}"
+   "api": "csp_XBPQ",
+   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/HeChengChaXiu/tvbox/main/hccx/热播之家.json"
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-28"

@@ -1,33 +1,33 @@
 {
- "spider": "http://home.jundie.top:81/TVBox/0712.jar",
+ "spider": "https://jihulab.com/z-blog/xh2/raw/main/lib/HeChengChaXiu.jar",
  "sites": [
   {
-   "key": "csp_XBiubiu",
-   "name": "🔷LIBVIO(XB)",
+   "key": "csp_XBPQ",
+   "name": "影视⑭",
    "type": 3,
-   "api": "csp_XBiubiu",
-   "ext": "http://home.jundie.top:81/TVBox/MaooXB/LIBVIO.json"
+   "api": "csp_XBPQ",
+   "ext": "https://jihulab.com/z-blog/xh2/raw/main/lib/奇优影视.json"
   },
   {
-   "key": "csp_XBiubiu_2",
-   "name": "⭐️大米星球(XB)",
+   "key": "csp_XPathAli",
+   "name": "🅱️玩偶哥哥|T追剧",
    "type": 3,
-   "api": "csp_XBiubiu",
-   "ext": "http://home.jundie.top:81/TVBox/MaooXB/dmxq.json"
+   "api": "csp_XPathAli",
+   "ext": "https://jihulab.com/z-blog/xh2/raw/main/lib/玩偶哥哥.json"
   },
   {
-   "key": "csp_XBiubiu_3",
-   "name": "📮哔嘀影视(XB)",
+   "key": "csp_XBPQ_2",
+   "name": "🅱️热播之家|T追剧",
    "type": 3,
-   "api": "csp_XBiubiu",
-   "ext": "http://home.jundie.top:81/TVBox/MaooXB/bdys.json"
+   "api": "csp_XBPQ",
+   "ext": "https://jihulab.com/z-blog/xh2/raw/main/lib/热播之家.json"
   },
   {
-   "key": "csp_XPathMacFilter",
-   "name": "🐯虎牙(XPF)",
+   "key": "csp_XPath",
+   "name": "🅱️音范磁力|T追剧",
    "type": 3,
-   "api": "csp_XPathMacFilter",
-   "ext": "http://home.jundie.top:81/TVBox/MaooXP/huya2.json"
+   "api": "csp_XPath",
+   "ext": "https://jihulab.com/z-blog/xh2/raw/main/lib/音范磁力.json"
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-28"

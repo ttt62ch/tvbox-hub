@@ -1,27 +1,31 @@
 {
- "spider": "https://bitbucket.org/guot55/ygbh/raw/main/pro/jar/vox.jar",
+ "spider": "https://ttt62ch.github.io/tvbox-hub/assets/edf3229dc786131c.jar",
  "sites": [
   {
-   "key": "csp_Leijing",
-   "name": "🐳雷鲸┃网盘",
+   "key": "csp_WoggCAT",
+   "name": "玩偶|4k网盘",
    "type": 3,
-   "api": "csp_Leijing",
-   "ext": "{\"sites\": \"https://www.leijing.xyz,https://www.leijing1.com,https://leijing.xyz,https://leijing1.com\", \"proxy\": \"noproxy\", \"classes\": \"https://bitbucket.org/guot55/ygbh/raw/main/pro/json/leijing.json\"}"
-  },
-  {
-   "key": "csp_Wobg",
-   "name": "🤪欧歌┃网盘",
-   "type": 3,
-   "api": "csp_Wobg",
-   "ext": "{\"sites\": \"https://woog.nxog.eu.org\", \"proxy\": \"noproxy\"}",
+   "api": "csp_WoggCAT",
+   "ext": "{\"site\": \"https://woggpan.888484.xyz/\"}",
+   "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "csp_AppGet",
-   "name": "🐷囧囧｜次元",
+   "key": "csp_MoggCAT",
+   "name": "八零|4k网盘",
    "type": 3,
-   "api": "csp_AppGet",
-   "ext": "{\"host\": \"http://ys.xiaos12.cn\", \"datakey\": \"chfgjfrhhf628vw1\"}",
+   "api": "csp_MoggCAT",
+   "ext": "{\"site\": \"http://woog.nxog.eu.org/\"}",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_HBXinShiXunCAT",
+   "name": "文才|软件",
+   "type": 3,
+   "api": "csp_HBXinShiXunCAT",
+   "ext": "{\"name\":\"文才\",\"host\":\"https://www.sizhengxt.com\"}",
+   "searchable": 0,
    "quickSearch": 0
   }
  ],

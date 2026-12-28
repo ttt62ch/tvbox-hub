@@ -1,33 +1,33 @@
 {
- "spider": "https://jihulab.com/z-blog/xh2/raw/main/lib/HeChengChaXiu.jar",
+ "spider": "https://raw.giteeusercontent.com/KYSY1/dyy/raw/master/BH1116.jar",
  "sites": [
   {
-   "key": "csp_XBPQ",
-   "name": "影视⑭",
+   "key": "csp_MacWeb",
+   "name": "麦田┃网页",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://jihulab.com/z-blog/xh2/raw/main/lib/奇优影视.json"
+   "api": "csp_MacWeb",
+   "ext": "{\"host\": \"https://www.mtyy7.com\", \"detail\": \"/voddetail/{id}.html\", \"search\": \"/vodsearch/{wd}----------{pg}---.html\", \"cat\": \"/vodtype/{tid}.html\"}"
   },
   {
-   "key": "csp_XBPQ_2",
-   "name": "🅱️热播之家|T追剧",
+   "key": "csp_MacWeb_2",
+   "name": "66┃大片",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://jihulab.com/z-blog/xh2/raw/main/lib/热播之家.json"
+   "api": "csp_MacWeb",
+   "ext": "{\"host\": \"https://www.66dpw.vip\", \"detail\": \"/voddetail/{id}.html\", \"search\": \"/vodsearch/{wd}----------{pg}---.html\", \"cat\": \"/vodtype/{tid}.html\"}"
   },
   {
-   "key": "csp_XPath",
-   "name": "🅱️音范磁力|T追剧",
+   "key": "csp_MacWeb_3",
+   "name": "追影┃猫猫",
    "type": 3,
-   "api": "csp_XPath",
-   "ext": "https://jihulab.com/z-blog/xh2/raw/main/lib/音范磁力.json"
+   "api": "csp_MacWeb",
+   "ext": "{\"host\": \"https://zhuiyingmiao2.com\", \"detail\": \"/voddetail/{id}.html\", \"search\": \"/vodsearch/{wd}----------{pg}---.html\", \"cat\": \"/vodtype/{tid}.html\"}"
   },
   {
-   "key": "csp_XPathAli",
-   "name": "🅱️蚂蚁磁力|T追剧",
+   "key": "csp_Maccms",
+   "name": "三五┃电影",
    "type": 3,
-   "api": "csp_XPathAli",
-   "ext": "https://jihulab.com/z-blog/xh2/raw/main/lib/蚂蚁磁力.json"
+   "api": "csp_Maccms",
+   "ext": "{\"host\": \"https://wu5mv.com\", \"detail\": \"/voddetail/{id}.html\", \"search\": \"/vodsearch/{wd}----------{pg}---.html\", \"cat\": \"/vodtype/{tid}.html\"}"
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-28"

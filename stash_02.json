@@ -2,13 +2,6 @@
  "spider": "https://ttt62ch.github.io/tvbox-hub/assets/66c1cd3f1652033b.jar",
  "sites": [
   {
-   "key": "csp_XBPQ",
-   "name": "🧿追剧｜影视",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "{\"简介\": \"【请不要相信视频中的广告，以免上当受骗！】+&&</div>\", \"分类url\": \"https://zjuba.vip/index.php/vod/show/id/{cateId}/page/{catePg}.html\", \"分类\": \"追剧全部$0#电影$1#电视剧$2#综艺$3#动漫$4#更新$new\"}"
-  },
-  {
    "key": "csp_Qiwei",
    "name": "🅿七味",
    "type": 3,

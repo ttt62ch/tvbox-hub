@@ -1,67 +1,68 @@
 {
- "spider": "https://ttt62ch.github.io/tvbox-hub/assets/59854dd7049cc5fa.jar",
+ "spider": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/HeChengChaXiu.jar",
  "sites": [
   {
-   "key": "csp_PanCms",
-   "name": "💖┃至臻┃4K💖",
+   "key": "csp_XBPQ",
+   "name": "🐝电影蜜蜂",
    "type": 3,
-   "api": "csp_PanCms",
-   "ext": "{\"site\":[\"http://118.89.172.248:22776\"],\"name\":\"网盘CMS\"}",
-   "quickSearch": 0
+   "api": "csp_XBPQ",
+   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/电影蜜蜂.json"
   },
   {
-   "key": "csp_HjZhenCai",
-   "name": "💖┃花卷┃4K💖",
+   "key": "csp_XBPQ_2",
+   "name": "😃蓝光电影网",
    "type": 3,
-   "api": "csp_HjZhenCai",
-   "ext": "{\"site\":\"https://www.hjzhencai.top,https://www.huanjuanwp.shop,https://www.aihuajuan.top\"}"
+   "api": "csp_XBPQ",
+   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/蓝光电影网.json"
   },
   {
-   "key": "csp_PanCms_2",
-   "name": "💖┃木偶┃4K💖",
+   "key": "csp_XBPQ_3",
+   "name": "🤨奈落影院",
    "type": 3,
-   "api": "csp_PanCms",
-   "ext": "{\"site\":[\"https://www.muoua.top\",\"https://666.666291.xyz\",\"https://333.333291.xyz\",\"https://www.muou.asia\"],\"name\":\"网盘CMS\"}",
-   "quickSearch": 0
+   "api": "csp_XBPQ",
+   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/奈落影院.json"
   },
   {
-   "key": "csp_PanCms_3",
-   "name": "💖┃多多┃4K💖",
+   "key": "csp_XBPQ_4",
+   "name": "😍快看影视 ",
    "type": 3,
-   "api": "csp_PanCms",
-   "ext": "{\"site\":[\"https://tv.yydsys.top\",\"https://tv.yydsys.cc\",\"https://tv.214521.xyz\"],\"name\":\"网盘CMS\"}",
-   "quickSearch": 0
+   "api": "csp_XBPQ",
+   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/快看影视.json"
   },
   {
-   "key": "csp_PanCms_4",
-   "name": "💖┃快映┃4K💖",
+   "key": "csp_XBPQ_5",
+   "name": "🤩美剧天堂",
    "type": 3,
-   "api": "csp_PanCms",
-   "ext": "{\"site\":[\"http://38.76.197.172:12521\"],\"name\":\"网盘CMS\"}",
-   "quickSearch": 0
+   "api": "csp_XBPQ",
+   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/美剧天堂.json"
   },
   {
-   "key": "csp_PanCms_5",
-   "name": "💖┃虎斑┃4K💖",
+   "key": "csp_XBPQ_6",
+   "name": "😘兄弟影视 ",
    "type": 3,
-   "api": "csp_PanCms",
-   "ext": "{\"site\":[\"http://38.76.197.172:16969\"],\"name\":\"网盘CMS\"}",
-   "quickSearch": 0
+   "api": "csp_XBPQ",
+   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/兄弟影视.json"
   },
   {
-   "key": "csp_Star2",
-   "name": "💖┃剧透┃4K💖",
+   "key": "csp_XBPQ_7",
+   "name": "🤨八戒影院",
    "type": 3,
-   "api": "csp_Star2",
-   "ext": "{\"site\":[\"https://1.star2.cn\"],\"name\":\"剧透社\"}",
-   "quickSearch": 0
+   "api": "csp_XBPQ",
+   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/八戒影院.json"
   },
   {
-   "key": "csp_YunDuo",
-   "name": "🍂┃大鹅┃1080P",
+   "key": "csp_XBPQ_8",
+   "name": "😵音范丝",
    "type": 3,
-   "api": "csp_YunDuo",
-   "ext": "{\"host\": \"https://323433ssdfd.top\", \"block\": [\"PO蓝光\", \"CO4K\", \"ZJ4k\", \"NB蓝光\"]}"
+   "api": "csp_XBPQ",
+   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/音范丝.json"
+  },
+  {
+   "key": "csp_XBPQ_9",
+   "name": "😐影视大全",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/影视大全.json"
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-28"
