@@ -2,119 +2,67 @@
  "urls": [
   {
    "name": "主仓·采集直连01(20站)",
-   "url": "https://ttt62ch.github.io/tvbox-hub/main.json?v=202612290532"
+   "url": "https://ttt62ch.github.io/tvbox-hub/main.json?v=202612290541"
   },
   {
-   "name": "主仓·采集直连02(11站)",
-   "url": "https://ttt62ch.github.io/tvbox-hub/loose_01.json?v=202612290532"
+   "name": "主仓·采集直连02(10站)",
+   "url": "https://ttt62ch.github.io/tvbox-hub/loose_01.json?v=202612290541"
   },
   {
-   "name": "网盘4K(11站)",
-   "url": "https://ttt62ch.github.io/tvbox-hub/stash_01.json?v=202612290532"
+   "name": "网盘4K(9站)",
+   "url": "https://ttt62ch.github.io/tvbox-hub/stash_01.json?v=202612290541"
   },
   {
-   "name": "规则采集(10站)",
-   "url": "https://ttt62ch.github.io/tvbox-hub/stash_02.json?v=202612290532"
+   "name": "网盘搜索(5站)",
+   "url": "https://ttt62ch.github.io/tvbox-hub/stash_02.json?v=202612290541"
   },
   {
-   "name": "网盘搜索(8站)",
-   "url": "https://ttt62ch.github.io/tvbox-hub/stash_03.json?v=202612290532"
+   "name": "网盘搜索-2(3站)",
+   "url": "https://ttt62ch.github.io/tvbox-hub/stash_03.json?v=202612290541"
   },
   {
-   "name": "网盘搜索-2(7站)",
-   "url": "https://ttt62ch.github.io/tvbox-hub/stash_04.json?v=202612290532"
+   "name": "规则采集(4站)",
+   "url": "https://ttt62ch.github.io/tvbox-hub/stash_04.json?v=202612290541"
   },
   {
-   "name": "规则采集-2(6站)",
-   "url": "https://ttt62ch.github.io/tvbox-hub/stash_05.json?v=202612290532"
-  },
-  {
-   "name": "网盘4K-2(6站)",
-   "url": "https://ttt62ch.github.io/tvbox-hub/stash_06.json?v=202612290532"
+   "name": "网盘4K-2(4站)",
+   "url": "https://ttt62ch.github.io/tvbox-hub/stash_05.json?v=202612290541"
   },
   {
    "name": "网盘4K-3(5站)",
-   "url": "https://ttt62ch.github.io/tvbox-hub/stash_07.json?v=202612290532"
+   "url": "https://ttt62ch.github.io/tvbox-hub/stash_06.json?v=202612290541"
   },
   {
-   "name": "网页规则(4站)",
-   "url": "https://ttt62ch.github.io/tvbox-hub/stash_08.json?v=202612290532"
-  },
-  {
-   "name": "网页规则-2(4站)",
-   "url": "https://ttt62ch.github.io/tvbox-hub/stash_09.json?v=202612290532"
-  },
-  {
-   "name": "网盘4K-4(3站)",
-   "url": "https://ttt62ch.github.io/tvbox-hub/stash_10.json?v=202612290532"
-  },
-  {
-   "name": "网盘搜索-3(3站)",
-   "url": "https://ttt62ch.github.io/tvbox-hub/stash_11.json?v=202612290532"
-  },
-  {
-   "name": "规则采集-3(3站)",
-   "url": "https://ttt62ch.github.io/tvbox-hub/stash_12.json?v=202612290532"
-  },
-  {
-   "name": "JAR其他(3站)",
-   "url": "https://ttt62ch.github.io/tvbox-hub/stash_13.json?v=202612290532"
+   "name": "网页规则(3站)",
+   "url": "https://ttt62ch.github.io/tvbox-hub/stash_07.json?v=202612290541"
   },
   {
    "name": "JS规则仓01(20站)",
-   "url": "https://ttt62ch.github.io/tvbox-hub/loose_02.json?v=202612290532"
+   "url": "https://ttt62ch.github.io/tvbox-hub/loose_02.json?v=202612290541"
   },
   {
-   "name": "JS规则仓02(20站)",
-   "url": "https://ttt62ch.github.io/tvbox-hub/loose_03.json?v=202612290532"
-  },
-  {
-   "name": "JS规则仓03(20站)",
-   "url": "https://ttt62ch.github.io/tvbox-hub/loose_04.json?v=202612290532"
-  },
-  {
-   "name": "JS规则仓04(17站)",
-   "url": "https://ttt62ch.github.io/tvbox-hub/loose_05.json?v=202612290532"
+   "name": "JS规则仓02(11站)",
+   "url": "https://ttt62ch.github.io/tvbox-hub/loose_03.json?v=202612290541"
   },
   {
    "name": "Python爬虫仓01(20站)",
-   "url": "https://ttt62ch.github.io/tvbox-hub/loose_06.json?v=202612290532"
+   "url": "https://ttt62ch.github.io/tvbox-hub/loose_04.json?v=202612290541"
   },
   {
    "name": "Python爬虫仓02(20站)",
-   "url": "https://ttt62ch.github.io/tvbox-hub/loose_07.json?v=202612290532"
+   "url": "https://ttt62ch.github.io/tvbox-hub/loose_05.json?v=202612290541"
   },
   {
    "name": "Python爬虫仓03(20站)",
-   "url": "https://ttt62ch.github.io/tvbox-hub/loose_08.json?v=202612290532"
+   "url": "https://ttt62ch.github.io/tvbox-hub/loose_06.json?v=202612290541"
   },
   {
    "name": "Python爬虫仓04(20站)",
-   "url": "https://ttt62ch.github.io/tvbox-hub/loose_09.json?v=202612290532"
+   "url": "https://ttt62ch.github.io/tvbox-hub/loose_07.json?v=202612290541"
   },
   {
-   "name": "Python爬虫仓05(20站)",
-   "url": "https://ttt62ch.github.io/tvbox-hub/loose_10.json?v=202612290532"
-  },
-  {
-   "name": "Python爬虫仓06(20站)",
-   "url": "https://ttt62ch.github.io/tvbox-hub/loose_11.json?v=202612290532"
-  },
-  {
-   "name": "Python爬虫仓07(20站)",
-   "url": "https://ttt62ch.github.io/tvbox-hub/loose_12.json?v=202612290532"
-  },
-  {
-   "name": "Python爬虫仓08(20站)",
-   "url": "https://ttt62ch.github.io/tvbox-hub/loose_13.json?v=202612290532"
-  },
-  {
-   "name": "Python爬虫仓09(20站)",
-   "url": "https://ttt62ch.github.io/tvbox-hub/loose_14.json?v=202612290532"
-  },
-  {
-   "name": "Python爬虫仓10(20站)",
-   "url": "https://ttt62ch.github.io/tvbox-hub/loose_15.json?v=202612290532"
+   "name": "Python爬虫仓05(9站)",
+   "url": "https://ttt62ch.github.io/tvbox-hub/loose_08.json?v=202612290541"
   }
  ]
 }

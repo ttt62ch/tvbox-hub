@@ -1,57 +1,38 @@
 {
  "sites": [
   {
-   "key": "csp_HBPQ",
-   "name": "家庭｜养生",
+   "key": "csp_Wobg",
+   "name": "🙄木偶┃[网盘]",
    "type": 3,
-   "api": "csp_HBPQ",
-   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/xmbjm/svip/refs/heads/main/json/YST.json",
-   "searchable": 0,
+   "api": "csp_Wobg",
+   "ext": "{\"sites\": \"https://666.666291.xyz,https://www.muoua.top,https://333.333291.xyz,https://123.666291.xyz\", \"filters\": \"./json/wogg2.json\", \"proxy\": \"noproxy\"}",
    "quickSearch": 0
   },
   {
-   "key": "csp_AppGet",
-   "name": "可达｜APP",
+   "key": "csp_Wobg_2",
+   "name": "😲蜡笔┃[网盘]",
    "type": 3,
-   "api": "csp_AppGet",
-   "ext": "{\"url\": \"https://ledayy.com\", \"dataKey\": \"hjjp68c2okw12345\", \"dataIv\": \"hjjp68c2okw12345\", \"deviceId\": \"24bba8caeff7b3a63a486806bd7130fca\", \"version\": \"102\"}",
-   "searchable": 0
-  },
-  {
-   "key": "csp_HBPQ_2",
-   "name": "可可｜影视",
-   "type": 3,
-   "api": "csp_HBPQ",
-   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/xmbjm/svip/refs/heads/main/XBPQ/可可影视.json",
-   "searchable": 0,
+   "api": "csp_Wobg",
+   "ext": "{\"sites\": \"http://tvpanpan.site,https://www.mmpanpan.site\", \"filters\": \"./json/wogg2.json\", \"proxy\": \"noproxy\"}",
    "quickSearch": 0
   },
   {
-   "key": "csp_HBPQ_3",
-   "name": "骚火｜影视",
+   "key": "csp_Wobg_3",
+   "name": "😘多多┃[网盘]",
    "type": 3,
-   "api": "csp_HBPQ",
-   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/xmbjm/svip/refs/heads/main/XBPQ/骚火影视.json",
-   "searchable": 0,
+   "api": "csp_Wobg",
+   "ext": "{\"sites\": \"https://tv.214521.xyz,https://tv.yydsys.cc,https://pan.yydsys.de,https://yydsys.de5.net\", \"filters\": \"./json/wogg2.json\", \"proxy\": \"noproxy\"}",
    "quickSearch": 0
   },
   {
-   "key": "csp_HBPQ_4",
-   "name": "哆啦｜新番社",
+   "key": "csp_Wobg_4",
+   "name": "🤪欧歌┃[网盘]",
    "type": 3,
-   "api": "csp_HBPQ",
-   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/xmbjm/svip/refs/heads/main/XBPQ/哆啦新番社.json",
-   "searchable": 0,
+   "api": "csp_Wobg",
+   "ext": "{\"sites\": \"https://woog.430520.xyz,https://woog.nxog.eu.org\", \"filters\": \"./json/wogg2.json\", \"proxy\": \"noproxy\"}",
    "quickSearch": 0
-  },
-  {
-   "key": "csp_HBPQ_5",
-   "name": "狐狸君｜磁力",
-   "type": 3,
-   "api": "csp_HBPQ",
-   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/xmbjm/svip/refs/heads/main/XBPQ/狐狸君.json"
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 第 1/1 片",
- "spider": "https://gh-proxy.com/https:/raw.githubusercontent.com/xmbjm/svip/refs/heads/main/svip.jar"
+ "spider": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/vox/jar/vox.jar"
 }

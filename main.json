@@ -70,6 +70,14 @@
    "api": "https://apibfzy.com/api.php/provide/vod/"
   },
   {
+   "key": "cms_api.ddapi.cc",
+   "name": "[92ms|https://clun.top/fun.json] 滴滴 | 采集",
+   "type": 1,
+   "api": "https://api.ddapi.cc/api.php/provide/vod/",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
    "key": "cms_154.219.117.232_9981",
    "name": "影视 | 建安",
    "type": 1,
@@ -96,6 +104,12 @@
    "api": "https://xkykmovie.com/api/maccms"
   },
   {
+   "key": "cms_bf.xoxowin86cisyap.com",
+   "name": "暴风资源2",
+   "type": 1,
+   "api": "http://bf.xoxowin86cisyap.com/api.php/provide/vod"
+  },
+  {
    "key": "cms_www.huyaapi.com_2",
    "name": "虎牙|点播",
    "type": 1,
@@ -115,20 +129,6 @@
    "type": 1,
    "api": "https://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8/",
    "quickSearch": 0
-  },
-  {
-   "key": "cms_qp.69mini.com",
-   "name": "💝分享迷你",
-   "type": 1,
-   "api": "http://qp.69mini.com/api.php/provide/vod/",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_dy.7772888.xyz",
-   "name": "💝分享爬虫",
-   "type": 1,
-   "api": "https://dy.7772888.xyz/api.php/tvbox"
   }
  ],
  "notice": "自建仓 · CMS 采集接口 · 第 1/2 片"
