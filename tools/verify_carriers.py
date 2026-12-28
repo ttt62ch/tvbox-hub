@@ -208,7 +208,11 @@ def probe(car):
             res["cls_found"] = len(found)
             res["cls_missing"] = [c for c in uniq if c not in found]
     # 判定
-    if kind == "jar":
+    if kind == "jar" and dex and ("本地文件MD5".encode() in dex and "开始检查本地文件".encode() in dex):
+        # 自更新 jar：运行时下载 JSON 指定的 jar 并校验 MD5，上游不一致时会直接失败，无法静态保证
+        res["verdict"] = "FAIL"
+        res["detail"] = "自更新 jar（运行时下载 MD5 校验不稳定）"
+    elif kind == "jar":
         ok = iszip and dex and (res["md5_ok"] is not False)
         if not iszip:
             res["verdict"] = "FAIL"; res["detail"] = "不是 zip/jar（%s）" % res["detail"]

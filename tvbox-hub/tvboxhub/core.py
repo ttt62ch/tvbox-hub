@@ -62,6 +62,13 @@ DEFAULTS = {
     "jar_require_l3_ok": True,  # jar 分仓至少 1 个 L3=OK 站点才导出（分仓内其他站点保留）
     "min_shard_sites": 3,       # 单个分仓最少站点数，过小的分仓不导出
     "l3_strict": True,          # 只导出 L3 探到真实内容的站点（严格质量）
+    "jar_blacklist": [          # 自更新 jar：运行时下载 JSON 指定的 jar 并校验 MD5，上游不一致会直接失败
+        "jijietvbox.lol/jietvbox/spider.jar",
+        "ncstatic-file.clewm.net/rsrc/2026/1224/23/1fe47d7844b64189bbf88ccaf3cc2254.png",
+        "ncstatic-file.clewm.net/rsrc/2026/0406/21/5b2f258907bc956ee3538c9f5cdf4b83.jpg",
+        "liucn.cc/box/dc/ou/5b2f258907bc956ee3538c9f5cdf4b83.jpg",
+        "mpimg.cn/down.php/ea7a1ae7d5b3a88329515f918385276a.jar",
+    ],
     "snapshot_keep": 5,   # 保留最近 N 份导出快照
     "port": 8809,
     "candidates": [
@@ -1473,7 +1480,10 @@ def build_export(t=None, out_dir=None, shard=None, full=None, only_ok=True):
 
     # 分仓按“已验证内容站点数”优先排序，健康的仓排在前面（main.json 最健康）
     ordered = sorted(groups.items(), key=lambda kv: (-_ok_n(kv[1]), -len(kv[1])))
+    blacklist = [str(x).lower() for x in (s.get("jar_blacklist") or []) if str(x).strip()]
     for car, items in ordered:
+        if any(b in car.lower() for b in blacklist):
+            continue
         if strict:
             # 严格模式：只导出真正探到内容的站点，避免用户点到“没找到数据”
             items = [r for r in items if r["verdict_l3"] == "OK"]
