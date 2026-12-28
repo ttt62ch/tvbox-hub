@@ -1,36 +1,27 @@
 {
- "spider": "https://ncstatic-file.clewm.net/rsrc/2026/0406/21/5b2f258907bc956ee3538c9f5cdf4b83.jpg",
+ "spider": "https://raw.giteeusercontent.com/KYSY1/dyy/raw/master/BH1116.jar",
  "sites": [
   {
-   "key": "csp_PanWebShare",
-   "name": "❤夸快｜4K",
+   "key": "csp_MacWeb",
+   "name": "麦田┃网页",
    "type": 3,
-   "api": "csp_PanWebShare",
-   "ext": "{\"site\": [\"https://ogkk.nxog.eu.org\", \"https://ogkk.nxog.fun\", \"https://woog.歌.de5.net\"]}"
+   "api": "csp_MacWeb",
+   "ext": "{\"host\": \"https://www.mtyy7.com\", \"detail\": \"/voddetail/{id}.html\", \"search\": \"/vodsearch/{wd}----------{pg}---.html\", \"cat\": \"/vodtype/{tid}.html\"}"
   },
   {
-   "key": "csp_QnMp4",
-   "name": "🎃七味｜磁力",
+   "key": "csp_MacWeb_2",
+   "name": "66┃大片",
    "type": 3,
-   "api": "csp_QnMp4",
-   "ext": "{\"url\": \"https://www.pkmp4.xyz,https://www.qwnull.com,https://www.qwmkv.com,https://www.qwfilm.com,https://www.qnmp4.com,https://www.qnnull.com,https://www.qnhot.com\"}"
+   "api": "csp_MacWeb",
+   "ext": "{\"host\": \"https://www.66dpw.vip\", \"detail\": \"/voddetail/{id}.html\", \"search\": \"/vodsearch/{wd}----------{pg}---.html\", \"cat\": \"/vodtype/{tid}.html\"}"
   },
   {
-   "key": "csp_PanWebShare_2",
-   "name": "❤玩偶｜4K",
+   "key": "csp_Maccms",
+   "name": "三五┃电影",
    "type": 3,
-   "api": "csp_PanWebShare",
-   "ext": "{\"site\": [\"https://woog.nxog.eu.org\", \"https://woog.nxog.fun\", \"https://ogkk.nxog.de5.net\"]}"
-  },
-  {
-   "key": "csp_XBPQ",
-   "name": "🧿布卡｜影视",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "{\"副标题\": \"专属\", \"请求头\": \"User-Agent$MOBILE_UA\", \"编码\": \"UTF-8\", \"分类url\": \"https://m.ycblcw.com/;;!H\"}",
-   "searchable": 0,
-   "quickSearch": 0
+   "api": "csp_Maccms",
+   "ext": "{\"host\": \"https://wu5mv.com\", \"detail\": \"/voddetail/{id}.html\", \"search\": \"/vodsearch/{wd}----------{pg}---.html\", \"cat\": \"/vodtype/{tid}.html\"}"
   }
  ],
- "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"
+ "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-28"
 }

@@ -1,108 +1,68 @@
 {
- "spider": "https://jijietvbox.lol/jietvbox/spider.jar",
+ "spider": "https://ttt62ch.github.io/tvbox-hub/assets/59854dd7049cc5fa.jar",
  "sites": [
   {
-   "key": "csp_HDmoli",
-   "name": "茉莉 • 4K",
+   "key": "csp_PanCms",
+   "name": "💖┃至臻┃4K💖",
    "type": 3,
-   "api": "csp_HDmoli",
-   "ext": "{\"site\": [\"https://www.hdmoli.me\", \"https://www.hdmoli.org\"]}"
-  },
-  {
-   "key": "csp_PanWebShare",
-   "name": "闪电 • 4K",
-   "type": 3,
-   "api": "csp_PanWebShare",
-   "ext": "{\"site\": [\"http://oo.sduc.site\", \"http://sd.sduc.site\"]}"
-  },
-  {
-   "key": "csp_XBPQ",
-   "name": "飞快影视",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://clun.top/js/s/飞快.json",
-   "searchable": 0,
+   "api": "csp_PanCms",
+   "ext": "{\"site\":[\"http://118.89.172.248:22776\"],\"name\":\"网盘CMS\"}",
    "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_2",
-   "name": "熊猫影视",
+   "key": "csp_HjZhenCai",
+   "name": "💖┃花卷┃4K💖",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://clun.top/js/s/熊猫.json",
-   "searchable": 0,
+   "api": "csp_HjZhenCai",
+   "ext": "{\"site\":\"https://www.hjzhencai.top,https://www.huanjuanwp.shop,https://www.aihuajuan.top\"}"
+  },
+  {
+   "key": "csp_PanCms_2",
+   "name": "💖┃木偶┃4K💖",
+   "type": 3,
+   "api": "csp_PanCms",
+   "ext": "{\"site\":[\"https://www.muoua.top\",\"https://666.666291.xyz\",\"https://333.333291.xyz\",\"https://www.muou.asia\"],\"name\":\"网盘CMS\"}",
    "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_3",
-   "name": "秀儿影院",
+   "key": "csp_PanCms_3",
+   "name": "💖┃多多┃4K💖",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://clun.top/js/s/秀儿.json",
-   "searchable": 0,
+   "api": "csp_PanCms",
+   "ext": "{\"site\":[\"https://tv.yydsys.top\",\"https://tv.yydsys.cc\",\"https://tv.214521.xyz\"],\"name\":\"网盘CMS\"}",
    "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_4",
-   "name": "毒舌影视",
+   "key": "csp_PanCms_4",
+   "name": "💖┃快映┃4K💖",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://clun.top/js/s/毒舌.json",
-   "searchable": 0,
+   "api": "csp_PanCms",
+   "ext": "{\"site\":[\"http://38.76.197.172:12521\"],\"name\":\"网盘CMS\"}",
    "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_5",
-   "name": "喝茶影视",
+   "key": "csp_PanCms_5",
+   "name": "💖┃虎斑┃4K💖",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://clun.top/js/s/喝茶.json",
-   "searchable": 0,
+   "api": "csp_PanCms",
+   "ext": "{\"site\":[\"http://38.76.197.172:16969\"],\"name\":\"网盘CMS\"}",
    "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_6",
-   "name": "布卡影视",
+   "key": "csp_Star2",
+   "name": "💖┃剧透┃4K💖",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://clun.top/js/s/布卡.json",
-   "searchable": 0,
+   "api": "csp_Star2",
+   "ext": "{\"site\":[\"https://1.star2.cn\"],\"name\":\"剧透社\"}",
    "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_7",
-   "name": "一帆影视",
+   "key": "csp_YunDuo",
+   "name": "🍂┃大鹅┃1080P",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://clun.top/js/s/一帆.json",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_XBPQ_8",
-   "name": "欧乐影视",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://clun.top/js/s/欧乐.json",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_XBPQ_9",
-   "name": "狐狸君",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://clun.top/js/s/狐狸君.json",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "csp_XBPQ_10",
-   "name": "去看动漫",
-   "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://www.yingm.cc/dm/json/去看吧.json"
+   "api": "csp_YunDuo",
+   "ext": "{\"host\": \"https://323433ssdfd.top\", \"block\": [\"PO蓝光\", \"CO4K\", \"ZJ4k\", \"NB蓝光\"]}"
   }
  ],
- "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"
+ "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-28"
 }

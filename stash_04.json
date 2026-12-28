@@ -1,75 +1,62 @@
 {
- "spider": "https://ncstatic-file.clewm.net/rsrc/2026/1224/23/1fe47d7844b64189bbf88ccaf3cc2254.png",
+ "spider": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/HeChengChaXiu.jar",
  "sites": [
   {
-   "key": "csp_PanWebShare",
-   "name": "仅限测试用",
-   "type": 3,
-   "api": "csp_PanWebShare",
-   "ext": "{\"site\": [\"https://ogkk.nxog.eu.org\"]}"
-  },
-  {
-   "key": "csp_PanWebShare_2",
-   "name": "谨防上当受骗",
-   "type": 3,
-   "api": "csp_PanWebShare",
-   "ext": "{\"site\": [\"https://woog.nxog.eu.org\"]}"
-  },
-  {
-   "key": "csp_PanWebShare_3",
-   "name": "❤八零｜4K弹幕",
-   "type": 3,
-   "api": "csp_PanWebShare",
-   "ext": "{\"site\": [\"https://ogkk.nxog.eu.org\", \"https://ogk0.nxog.eu.org\", \"https://ogkk.nxog.fun\", \"https://ogkk.430520.xyz\", \"https://ogwo.nxog.eu.org\"]}"
-  },
-  {
-   "key": "csp_PanWebShare_4",
-   "name": "❤玩偶｜4K",
-   "type": 3,
-   "api": "csp_PanWebShare",
-   "ext": "{\"site\": [\"https://ogwo.nxog.eu.org\", \"https://ogk0.nxog.eu.org\", \"https://woog.nxog.fun\"]}"
-  },
-  {
    "key": "csp_XBPQ",
-   "name": "🧿养生｜知识",
+   "name": "😁无极影院",
    "type": 3,
    "api": "csp_XBPQ",
-   "ext": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox2@main/XBPQ/养生堂.json",
-   "searchable": 0,
-   "quickSearch": 0
+   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/无极影院.json"
   },
   {
    "key": "csp_XBPQ_2",
-   "name": "🧿韩剧｜影视",
+   "name": "🤩美剧天堂",
    "type": 3,
    "api": "csp_XBPQ",
-   "ext": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox2@main/json/韩剧看看.json",
-   "searchable": 0,
-   "quickSearch": 0
+   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/美剧天堂.json"
   },
   {
    "key": "csp_XBPQ_3",
-   "name": "🧿片吧｜影视",
+   "name": "😘兄弟影视 ",
    "type": 3,
    "api": "csp_XBPQ",
-   "ext": "{\"数组\": \"class=\\\"stui-vodlist__box&&</div>\", \"副标题\": \"class=\\\"pic-text text-right\\\">&&</span>\", \"线路数组\": \"class=\\\"stui-vodlist__head&&</h4>[排序:红牛]\", \"线路标题\": \"\\\">&&</span>\", \"播放数组\": \"class=\\\"stui-content__playlist clearfix&&</ul>\", \"搜索url\": \"https://www.pbpb.tv/index.php/ajax/suggest?mid=1&wd={wd}\", \"搜索模式\": \"0\", \"搜索链接前缀\": \"https://www.pbpb.tv/html/\", \"搜索链接后缀\": \".html\", \"简介\": \"style=\\\"display:none;\\\">&&</span>\", \"播放列表\": \"<li&&</li>\", \"播放标题\": \"html\\\">&&</a>\", \"免嗅\": \"1\", \"分类\": \"电影$1#电视剧$2#动漫$3#综艺$4\", \"分类url\": \"https://www.pbpb.tv/class/{cateId}-{area}-{by}-{全部}-{lang}----{catePg}---{year}.html\", \"筛选\": \"1\"}"
+   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/兄弟影视.json"
   },
   {
    "key": "csp_XBPQ_4",
-   "name": "🤣哆啦┃新番社",
+   "name": "🤨八戒影院",
    "type": 3,
    "api": "csp_XBPQ",
-   "ext": "https://cdn.jsdmirror.com/gh/ouhaibo1980/tvbox2@main/json/DLXFS.json",
-   "searchable": 0,
-   "quickSearch": 0
+   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/八戒影院.json"
   },
   {
-   "key": "csp_PanWebShare_5",
-   "name": "❤玩偶｜4K",
+   "key": "csp_XBPQ_5",
+   "name": "😚影渣渣 ",
    "type": 3,
-   "api": "csp_PanWebShare",
-   "ext": "{\"site\": [\"https://woog.nxog.eu.org\", \"https://ogkk.nxog.eu.org\", \"https://woog.nxog.fun\"]}"
+   "api": "csp_XBPQ",
+   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/影渣渣.json"
+  },
+  {
+   "key": "csp_XBPQ_6",
+   "name": "😮奇优影视",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/奇优影视.json"
+  },
+  {
+   "key": "csp_XBPQ_7",
+   "name": "😵音范丝",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/音范丝.json"
+  },
+  {
+   "key": "csp_XBPQ_8",
+   "name": "😐影视大全",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/影视大全.json"
   }
  ],
- "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-27"
+ "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-28"
 }
