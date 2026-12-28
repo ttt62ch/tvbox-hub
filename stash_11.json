@@ -1,33 +1,28 @@
 {
- "spider": "https://ttt62ch.github.io/tvbox-hub/assets/8a21559775ba9aa8.jar",
+ "spider": "https://bitbucket.org/guot55/ygbh/raw/main/pro/jar/vox.jar",
  "sites": [
   {
-   "key": "csp_XBiubiu",
-   "name": "🔷LIBVIO(XB)",
+   "key": "csp_Leijing",
+   "name": "🐳雷鲸┃网盘",
    "type": 3,
-   "api": "csp_XBiubiu",
-   "ext": "http://home.jundie.top:81/TVBox/MaooXB/LIBVIO.json"
+   "api": "csp_Leijing",
+   "ext": "{\"sites\": \"https://www.leijing.xyz,https://www.leijing1.com,https://leijing.xyz,https://leijing1.com\", \"proxy\": \"noproxy\", \"classes\": \"https://bitbucket.org/guot55/ygbh/raw/main/pro/json/leijing.json\"}"
   },
   {
-   "key": "csp_XBiubiu_2",
-   "name": "⭐️大米星球(XB)",
+   "key": "csp_Wobg",
+   "name": "🤪欧歌┃网盘",
    "type": 3,
-   "api": "csp_XBiubiu",
-   "ext": "http://home.jundie.top:81/TVBox/MaooXB/dmxq.json"
+   "api": "csp_Wobg",
+   "ext": "{\"sites\": \"https://woog.nxog.eu.org\", \"proxy\": \"noproxy\"}",
+   "quickSearch": 0
   },
   {
-   "key": "csp_XBiubiu_3",
-   "name": "📮哔嘀影视(XB)",
+   "key": "csp_AppGet",
+   "name": "🐷囧囧｜次元",
    "type": 3,
-   "api": "csp_XBiubiu",
-   "ext": "http://home.jundie.top:81/TVBox/MaooXB/bdys.json"
-  },
-  {
-   "key": "csp_XPathMacFilter",
-   "name": "🐯虎牙(XPF)",
-   "type": 3,
-   "api": "csp_XPathMacFilter",
-   "ext": "http://home.jundie.top:81/TVBox/MaooXP/huya2.json"
+   "api": "csp_AppGet",
+   "ext": "{\"host\": \"http://ys.xiaos12.cn\", \"datakey\": \"chfgjfrhhf628vw1\"}",
+   "quickSearch": 0
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-28"

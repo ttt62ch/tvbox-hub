@@ -1,26 +1,28 @@
 {
- "spider": "https://gh-proxy.com/https:/raw.githubusercontent.com/HeChengChaXiu/tvbox/main/hccx/HeChengChaXiu.jar",
+ "spider": "https://play.iptv365.org/潇洒/spider.jar",
  "sites": [
   {
-   "key": "csp_XPathAli",
-   "name": "🅱️玩偶哥哥|T追剧",
+   "key": "csp_AppQi",
+   "name": "热剧丨APP",
    "type": 3,
-   "api": "csp_XPathAli",
-   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/HeChengChaXiu/tvbox/main/hccx/玩偶哥哥.json"
+   "api": "csp_AppQi",
+   "ext": "{\"url\": \"https://www.rebovod.com\", \"dataKey\": \"8191A7F47B37882F\", \"dataIv\": \"8191A7F47B37882F\"}",
+   "searchable": 0
   },
   {
-   "key": "csp_XBPQ",
-   "name": "🅱️奇优影视|T追剧",
+   "key": "csp_PanWebShare",
+   "name": "快映｜4K",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/HeChengChaXiu/tvbox/main/hccx/奇优影视.json"
+   "api": "csp_PanWebShare",
+   "ext": "{\"site\": [\"http://xsayang.fun:12512\"]}"
   },
   {
-   "key": "csp_XBPQ_2",
-   "name": "🅱️热播之家|T追剧",
+   "key": "csp_AppGet",
+   "name": "米饭｜动漫",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://gh-proxy.com/https:/raw.githubusercontent.com/HeChengChaXiu/tvbox/main/hccx/热播之家.json"
+   "api": "csp_AppGet",
+   "ext": "{\"url\": \"https://get.mymifun.com\", \"dataKey\": \"GETMIFUNGEIMIFUN\", \"dataIv\": \"GETMIFUNGEIMIFUN\"}",
+   "searchable": 0
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-28"

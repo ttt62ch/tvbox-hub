@@ -1,32 +1,26 @@
 {
- "spider": "https://ttt62ch.github.io/tvbox-hub/assets/edf3229dc786131c.jar",
+ "spider": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/HeChengChaXiu.jar",
  "sites": [
   {
-   "key": "csp_WoggCAT",
-   "name": "玩偶|4k网盘",
+   "key": "csp_XBPQ",
+   "name": "😍快看影视 ",
    "type": 3,
-   "api": "csp_WoggCAT",
-   "ext": "{\"site\": \"https://woggpan.888484.xyz/\"}",
-   "searchable": 0,
-   "quickSearch": 0
+   "api": "csp_XBPQ",
+   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/快看影视.json"
   },
   {
-   "key": "csp_MoggCAT",
-   "name": "八零|4k网盘",
+   "key": "csp_XBPQ_2",
+   "name": "😚影渣渣 ",
    "type": 3,
-   "api": "csp_MoggCAT",
-   "ext": "{\"site\": \"http://woog.nxog.eu.org/\"}",
-   "searchable": 0,
-   "quickSearch": 0
+   "api": "csp_XBPQ",
+   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/影渣渣.json"
   },
   {
-   "key": "csp_HBXinShiXunCAT",
-   "name": "文才|软件",
+   "key": "csp_XBPQ_3",
+   "name": "😐影视大全",
    "type": 3,
-   "api": "csp_HBXinShiXunCAT",
-   "ext": "{\"name\":\"文才\",\"host\":\"https://www.sizhengxt.com\"}",
-   "searchable": 0,
-   "quickSearch": 0
+   "api": "csp_XBPQ",
+   "ext": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/影视大全.json"
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-28"

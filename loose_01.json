@@ -1390,13 +1390,6 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_api.yyzy-tv.vip",
-   "name": "优质 | 采集",
-   "type": 1,
-   "api": "https://api.yyzy-tv.vip/inc/apijson.php",
-   "quickSearch": 0
-  },
-  {
    "key": "cms_clun.top_12",
    "name": "[92ms|https://clun.top/fun.json] 黄豆短剧[py]",
    "type": 3,
@@ -1468,6 +1461,14 @@
    "name": "💝分享咕噜",
    "type": 3,
    "api": "https://gh-proxy.org/https://raw.githubusercontent.com/maoystv/6/main/PY/分享咕噜.py",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_mpimg.cn_6",
+   "name": "看剧AI",
+   "type": 3,
+   "api": "https://mpimg.cn/down.php/f05fb3db58ed6eeb41e2e850f4b09115.py",
    "searchable": 0,
    "quickSearch": 0
   }

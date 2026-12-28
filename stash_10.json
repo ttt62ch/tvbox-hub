@@ -1,33 +1,32 @@
 {
- "spider": "https://jihulab.com/z-blog/xh2/raw/main/lib/HeChengChaXiu.jar",
+ "spider": "https://ttt62ch.github.io/tvbox-hub/assets/edf3229dc786131c.jar",
  "sites": [
   {
-   "key": "csp_XBPQ",
-   "name": "影视⑭",
+   "key": "csp_WoggCAT",
+   "name": "玩偶|4k网盘",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://jihulab.com/z-blog/xh2/raw/main/lib/奇优影视.json"
+   "api": "csp_WoggCAT",
+   "ext": "{\"site\": \"https://woggpan.888484.xyz/\"}",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
-   "key": "csp_XPathAli",
-   "name": "🅱️玩偶哥哥|T追剧",
+   "key": "csp_MoggCAT",
+   "name": "八零|4k网盘",
    "type": 3,
-   "api": "csp_XPathAli",
-   "ext": "https://jihulab.com/z-blog/xh2/raw/main/lib/玩偶哥哥.json"
+   "api": "csp_MoggCAT",
+   "ext": "{\"site\": \"http://woog.nxog.eu.org/\"}",
+   "searchable": 0,
+   "quickSearch": 0
   },
   {
-   "key": "csp_XBPQ_2",
-   "name": "🅱️热播之家|T追剧",
+   "key": "csp_HBXinShiXunCAT",
+   "name": "文才|软件",
    "type": 3,
-   "api": "csp_XBPQ",
-   "ext": "https://jihulab.com/z-blog/xh2/raw/main/lib/热播之家.json"
-  },
-  {
-   "key": "csp_XPath",
-   "name": "🅱️音范磁力|T追剧",
-   "type": 3,
-   "api": "csp_XPath",
-   "ext": "https://jihulab.com/z-blog/xh2/raw/main/lib/音范磁力.json"
+   "api": "csp_HBXinShiXunCAT",
+   "ext": "{\"name\":\"文才\",\"host\":\"https://www.sizhengxt.com\"}",
+   "searchable": 0,
+   "quickSearch": 0
   }
  ],
  "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 2026-12-28"

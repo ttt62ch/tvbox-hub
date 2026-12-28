@@ -1,14 +1,6 @@
 {
  "sites": [
   {
-   "key": "cms_mpimg.cn",
-   "name": "看剧AI",
-   "type": 3,
-   "api": "https://mpimg.cn/down.php/f05fb3db58ed6eeb41e2e850f4b09115.py",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
    "key": "cms_fastlink.cokey.xyz",
    "name": "💝分享木兮",
    "type": 3,
@@ -249,7 +241,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_mpimg.cn_2",
+   "key": "cms_mpimg.cn",
    "name": "小鹿",
    "type": 3,
    "api": "https://mpimg.cn/down.php/2c4900efe3f58cf239fdbbf28f787f59.py",
@@ -257,7 +249,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_mpimg.cn_3",
+   "key": "cms_mpimg.cn_2",
    "name": "爱影视",
    "type": 3,
    "api": "https://mpimg.cn/down.php/efe726ad69c79898714773fc6ab499af.py",
@@ -273,14 +265,14 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_mpimg.cn_4",
+   "key": "cms_mpimg.cn_3",
    "name": "全看影院",
    "type": 3,
    "api": "https://mpimg.cn/down.php/dd661a252935cd30df6aa185e23d4488.py",
    "quickSearch": 0
   },
   {
-   "key": "cms_mpimg.cn_5",
+   "key": "cms_mpimg.cn_4",
    "name": "山楂影视",
    "type": 3,
    "api": "https://mpimg.cn/down.php/e02034214f0705bfe1e5f4d936f0925f.py",
@@ -304,7 +296,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_mpimg.cn_6",
+   "key": "cms_mpimg.cn_5",
    "name": "橘汁",
    "type": 3,
    "api": "https://mpimg.cn/down.php/9a77fbfdf66962bb95202e05bc5d551f.py",
@@ -320,14 +312,14 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_mpimg.cn_7",
+   "key": "cms_mpimg.cn_6",
    "name": "咕噜",
    "type": 3,
    "api": "https://mpimg.cn/down.php/2542f809bfd6602273ad747965ce77f9.py",
    "quickSearch": 0
   },
   {
-   "key": "cms_mpimg.cn_8",
+   "key": "cms_mpimg.cn_7",
    "name": "青麦",
    "type": 3,
    "api": "https://mpimg.cn/down.php/ae21421b9e2ae3f513f4518db5ca030c.py",
@@ -335,7 +327,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_mpimg.cn_9",
+   "key": "cms_mpimg.cn_8",
    "name": "动漫",
    "type": 3,
    "api": "https://mpimg.cn/down.php/37a8852cebefc099a91b65fcccb5a375.py"
@@ -349,7 +341,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_mpimg.cn_10",
+   "key": "cms_mpimg.cn_9",
    "name": "巴卜",
    "type": 3,
    "api": "https://mpimg.cn/down.php/6f7f933b02ae7a30553c474642e92347.py",
@@ -381,7 +373,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_mpimg.cn_11",
+   "key": "cms_mpimg.cn_10",
    "name": "丨央视丨",
    "type": 3,
    "api": "https://mpimg.cn/down.php/a01436462aacba707ad6b678fe42cfa1.py"
@@ -658,6 +650,13 @@
    "type": 3,
    "api": "http://150.158.52.248/tgyg/py/九合一版.py",
    "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_api.yyzy-tv.vip",
+   "name": "优质 | 采集",
+   "type": 1,
+   "api": "https://api.yyzy-tv.vip/inc/apijson.php",
    "quickSearch": 0
   },
   {
