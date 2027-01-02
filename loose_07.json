@@ -1,126 +1,126 @@
 {
  "sites": [
   {
-   "key": "cms_gh-proxy.org",
-   "name": "📺哔哩｜点播",
-   "type": 3,
-   "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/哔哩直播.py"
-  },
-  {
    "key": "cms_chigua.eu.org",
    "name": "🌇｜哔哩｜直播",
    "type": 3,
    "api": "https://chigua.eu.org/py/哔哩直播.py"
   },
   {
-   "key": "cms_gh-proxy.org_2",
+   "key": "cms_gh-proxy.org",
    "name": "红果[py]",
    "type": 3,
    "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/hongguo.py"
   },
   {
-   "key": "cms_gh-proxy.org_3",
+   "key": "cms_gh-proxy.org_2",
    "name": "片库[py]",
    "type": 3,
    "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/pianku4k.py"
   },
   {
-   "key": "cms_gh-proxy.org_4",
+   "key": "cms_gh-proxy.org_3",
    "name": "奇优影视[py]",
    "type": 3,
    "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/qiyoudy.py"
   },
   {
-   "key": "cms_gh-proxy.org_5",
+   "key": "cms_gh-proxy.org_4",
    "name": "高清点播",
    "type": 3,
    "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/323eba3848f29250c407a014113c784a.py"
   },
   {
-   "key": "cms_gh-proxy.org_6",
+   "key": "cms_gh-proxy.org_5",
    "name": "Acfun",
    "type": 3,
    "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/Acfun.py"
   },
   {
-   "key": "cms_gh-proxy.org_7",
+   "key": "cms_gh-proxy.org_6",
    "name": "哔哩4K",
    "type": 3,
    "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/哔哩影视.py"
   },
   {
-   "key": "cms_gh-proxy.org_8",
+   "key": "cms_gh-proxy.org_7",
    "name": "我的哔哩",
    "type": 3,
    "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/我的哔哩影视.py"
   },
   {
-   "key": "cms_gh-proxy.org_9",
+   "key": "cms_gh-proxy.org_8",
    "name": "丨央视丨",
    "type": 3,
    "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/2dfd46b7b542f1f4ac34e0af4ec5549b.py"
   },
   {
-   "key": "cms_gh-proxy.org_10",
+   "key": "cms_gh-proxy.org_9",
    "name": "七猫｜短剧",
    "type": 3,
    "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/fd932d46caef0995cb0b6936f0413946.py"
   },
   {
-   "key": "cms_gh-proxy.org_11",
+   "key": "cms_gh-proxy.org_10",
    "name": "央视｜云聚",
    "type": 3,
    "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/央库云.py"
   },
   {
-   "key": "cms_gh-proxy.org_12",
+   "key": "cms_gh-proxy.org_11",
    "name": "😢饭团┃PY",
    "type": 3,
    "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/饭团影视.py"
   },
   {
-   "key": "cms_gh-proxy.org_13",
+   "key": "cms_gh-proxy.org_12",
    "name": "🥇央视丨影视",
    "type": 3,
    "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/央视.py"
   },
   {
-   "key": "cms_gh-proxy.org_14",
+   "key": "cms_gh-proxy.org_13",
    "name": "🏠短剧┃搜1",
    "type": 3,
    "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/7e246e896fa4cf52866921b818d7e8cb.py"
   },
   {
-   "key": "cms_gh-proxy.org_15",
+   "key": "cms_gh-proxy.org_14",
    "name": "🎬七猫┃短剧",
    "type": 3,
    "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/qmdj.py"
   },
   {
-   "key": "cms_gh-proxy.org_16",
+   "key": "cms_gh-proxy.org_15",
    "name": "❤小哩｜4K测试",
    "type": 3,
    "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/bl.py"
   },
   {
-   "key": "cms_gh-proxy.org_17",
+   "key": "cms_gh-proxy.org_16",
    "name": "📺央视大全[🍵]",
    "type": 3,
    "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/apiv4169央视大全.py"
   },
   {
-   "key": "cms_gh-proxy.org_18",
+   "key": "cms_gh-proxy.org_17",
    "name": "🙈桦树|[少儿]",
    "type": 3,
    "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/hudie/lib/apiv4519桦树.py"
   },
   {
-   "key": "cms_gh-proxy.org_19",
+   "key": "cms_gh-proxy.org_18",
    "name": "少妇喝了[py]",
    "type": 3,
    "api": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/huangju/ext/shaofu36.py",
    "searchable": 0,
    "quickSearch": 0
+  },
+  {
+   "key": "cms_gh-proxy.com",
+   "name": "☀央视🔹大全",
+   "type": 3,
+   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/vcloudc/tvbox/main/tw/py/央库云.py"
   }
  ],
  "notice": "自建仓 · Python 爬虫站 · 第 4/5 片"

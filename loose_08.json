@@ -2,37 +2,31 @@
  "sites": [
   {
    "key": "cms_gh-proxy.com",
-   "name": "☀央视🔹大全",
-   "type": 3,
-   "api": "https://gh-proxy.com/https:/raw.githubusercontent.com/vcloudc/tvbox/main/tw/py/央库云.py"
-  },
-  {
-   "key": "cms_gh-proxy.com_2",
    "name": "💝分享米诺",
    "type": 3,
    "api": "https://gh-proxy.com/https://raw.githubusercontent.com/maoystv/6/main/PY/山楂.py",
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.com_3",
+   "key": "cms_gh-proxy.com_2",
    "name": "💝分享看AI",
    "type": 3,
    "api": "https://gh-proxy.com/https://raw.githubusercontent.com/maoystv/6/main/PY/看剧ai1.py"
   },
   {
-   "key": "cms_gh-proxy.com_4",
+   "key": "cms_gh-proxy.com_3",
    "name": "💝分享华界",
    "type": 3,
    "api": "https://gh-proxy.com/https://raw.githubusercontent.com/maoystv/6/main/PY/华视界.py"
   },
   {
-   "key": "cms_gh-proxy.com_5",
+   "key": "cms_gh-proxy.com_4",
    "name": "💝分享秒看",
    "type": 3,
    "api": "https://gh-proxy.com/https://raw.githubusercontent.com/maoystv/6/main/PY/MiaoKan4K.py"
   },
   {
-   "key": "cms_gh-proxy.com_6",
+   "key": "cms_gh-proxy.com_5",
    "name": "💝分享厂长",
    "type": 3,
    "api": "https://gh-proxy.com/https://raw.githubusercontent.com/maoystv/6/main/PY/厂长影视.py",
@@ -40,7 +34,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.com_7",
+   "key": "cms_gh-proxy.com_6",
    "name": "💝分享洛雪",
    "type": 3,
    "api": "https://gh-proxy.com/https://raw.githubusercontent.com/maoystv/6/main/PY/落雪.py",
@@ -48,7 +42,7 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.com_8",
+   "key": "cms_gh-proxy.com_7",
    "name": "💝分享奇艺",
    "type": 3,
    "api": "https://gh-proxy.com/https://raw.githubusercontent.com/maoystv/6/main/PY/爱奇艺.py",
@@ -56,10 +50,18 @@
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.com_9",
+   "key": "cms_gh-proxy.com_8",
    "name": "💝分享优酷",
    "type": 3,
    "api": "https://gh-proxy.com/https://raw.githubusercontent.com/maoystv/6/main/PY/优酷视频.py",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_150.158.52.248",
+   "name": "九合一版.py",
+   "type": 3,
+   "api": "http://150.158.52.248/tgyg/py/九合一版.py",
    "searchable": 0,
    "quickSearch": 0
   }

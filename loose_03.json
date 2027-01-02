@@ -1,7 +1,61 @@
 {
  "sites": [
   {
+   "key": "cms_bitbucket.org",
+   "name": "💋努努┃影院",
+   "type": 3,
+   "api": "https://bitbucket.org/guot55/ygbh/raw/main/pro/js/drpy2.min.js",
+   "ext": "https://bitbucket.org/guot55/ygbh/raw/main/pro/js/努努影院.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_bitbucket.org_2",
+   "name": "👰人人┃电影",
+   "type": 3,
+   "api": "https://bitbucket.org/guot55/ygbh/raw/main/pro/js/drpy2.min.js",
+   "ext": "https://bitbucket.org/guot55/ygbh/raw/main/pro/js/人人电影.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_raw.giteeusercontent.com",
+   "name": "👑官方奇艺",
+   "type": 3,
+   "api": "https://raw.giteeusercontent.com/zhel-yong/doudou-movies--tv/raw/master/%E5%BD%B1%E8%A7%86%C2%B7%C2%B7%C2%B7%C2%B7js/%E5%AE%98%E6%96%B9%E7%BB%9F%E4%B8%80js.js",
+   "ext": "https://raw.giteeusercontent.com/zhel-yong/doudou-movies--tv/raw/master/%E5%BD%B1%E8%A7%86%C2%B7%C2%B7%C2%B7%C2%B7js/%E5%A5%87%E8%89%BA.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_raw.githubusercontent.co",
+   "name": "豆瓣[js]",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/dr_py/libs/drpy2.min.js",
+   "ext": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/dr_py/js/drpy.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_raw.githubusercontent.co_2",
+   "name": "奇珍异兽[js]",
+   "type": 3,
+   "api": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/dr_py/libs/drpy2.min.js",
+   "ext": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/dr_py/js/%E5%A5%87%E7%8F%8D%E5%BC%82%E5%85%BD.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
    "key": "cms_wget.la",
+   "name": "🔥白虾整合🔥",
+   "type": 3,
+   "api": "https://wget.la/https://raw.githubusercontent.com/yw88075/tvbox/main/dr/lib/drpy2.min.js",
+   "ext": "https://wget.la/https://raw.githubusercontent.com/yw88075/tvbox/main/dr/js/360%E5%BD%B1%E8%A7%86.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_wget.la_2",
    "name": "🔥官源 | 爱奇艺🔥",
    "type": 3,
    "api": "https://wget.la/https://raw.githubusercontent.com/yw88075/tvbox/main/dr/lib/drpy2.min.js",
@@ -33,60 +87,6 @@
    "type": 3,
    "api": "https://jihulab.com/kgsp/tv/raw/box/drpy.min.js",
    "ext": "https://jihulab.com/kgsp/tv/raw/box/奇艺视频.js"
-  },
-  {
-   "key": "cms_120.46.39.251",
-   "name": "晚霞|网站",
-   "type": 3,
-   "api": "http://120.46.39.251/tvbox/tvboxqq/小虎斑/api/drpy2.min.js",
-   "ext": "http://120.46.39.251/tvbox/tvboxqq/小虎斑/js/奇奇.js",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_cnb.cool",
-   "name": "晚霞|自定",
-   "type": 3,
-   "api": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/huban/api/18.js",
-   "ext": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/huban/ext/21.js",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_cnb.cool_2",
-   "name": "🐬[追剧]爱奇艺 海豚影视接口完全免费，请勿上当受骗",
-   "type": 3,
-   "api": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/haitun/ext/3E7E0C8A023B624CEC6BDCC200F06F02.js",
-   "ext": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/haitun/ext/20251023002031-6064033c16.js",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_play.iptv365.org",
-   "name": "豆瓣[js]",
-   "type": 3,
-   "api": "https://play.iptv365.org/香雅情/api/drpy2.min.js",
-   "ext": "https://play.iptv365.org/香雅情/js/drpy.js",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_play.iptv365.org_2",
-   "name": "奇珍异兽[js]",
-   "type": 3,
-   "api": "https://play.iptv365.org/香雅情/api/drpy2.min.js",
-   "ext": "https://play.iptv365.org/香雅情/js/奇珍异兽.js",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_play.iptv365.org_3",
-   "name": "《爱在🔹心意》",
-   "type": 3,
-   "api": "https://play.iptv365.org/天微/api/drpy2.min.js",
-   "ext": "https://play.iptv365.org/天微/js/爱在弹幕.js",
-   "searchable": 0,
-   "quickSearch": 0
   },
   {
    "key": "cms_aly2.tuchuangyun.top",

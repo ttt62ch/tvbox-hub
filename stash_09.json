@@ -1,0 +1,31 @@
+{
+ "sites": [
+  {
+   "key": "csp_XBPQ",
+   "name": "🏵┃韩剧┃高清",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "https://raw.liucn.cc/box/libs/hccx/hanjulao.json"
+  },
+  {
+   "key": "csp_CCTV",
+   "name": "📺央视｜大全",
+   "type": 3,
+   "api": "csp_CCTV",
+   "ext": "https://raw.liucn.cc/box/libs/hccx/央视大全.json",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "csp_XBPQ_2",
+   "name": "📱┃网红┃美女",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "https://raw.liucn.cc/box/libs/hccx/短视频聚合.json",
+   "searchable": 0,
+   "quickSearch": 0
+  }
+ ],
+ "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 第 1/1 片",
+ "spider": "https://raw.liucn.cc/box/libs/jar/HCCX.jar"
+}

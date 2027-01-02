@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29 05:41:09",
+ "generated_at": "2026-12-29 21:20:11",
  "files": [
   {
    "file": "main.json",
@@ -21,27 +21,27 @@
   },
   {
    "file": "stash_02.json",
-   "name": "网盘搜索(5站)",
+   "name": "网盘搜索(4站)",
+   "sites": 4,
+   "jar": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/pangmao/jar/aidaox-20260911-111534.jar"
+  },
+  {
+   "file": "stash_03.json",
+   "name": "网盘搜索-2(5站)",
    "sites": 5,
    "jar": "https://ttt62ch.github.io/tvbox-hub/assets/59854dd7049cc5fa.jar"
   },
   {
-   "file": "stash_03.json",
-   "name": "网盘搜索-2(3站)",
-   "sites": 3,
-   "jar": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/pangmao/jar/aidaox-20260911-111534.jar"
-  },
-  {
    "file": "stash_04.json",
-   "name": "规则采集(4站)",
-   "sites": 4,
-   "jar": "https://gh-proxy.com/https:/raw.githubusercontent.com/xmbjm/svip/refs/heads/main/svip.jar"
-  },
-  {
-   "file": "stash_05.json",
    "name": "网盘4K-2(4站)",
    "sites": 4,
    "jar": "https://cnb.cool/dodgezhang/tvbox/-/git/raw/main/vox/jar/vox.jar"
+  },
+  {
+   "file": "stash_05.json",
+   "name": "规则采集(4站)",
+   "sites": 4,
+   "jar": "https://jiekou.netlify.app/svip.jar"
   },
   {
    "file": "stash_06.json",
@@ -54,6 +54,24 @@
    "name": "网页规则(3站)",
    "sites": 3,
    "jar": "https://raw.giteeusercontent.com/KYSY1/dyy/raw/master/BH1116.jar"
+  },
+  {
+   "file": "stash_08.json",
+   "name": "网页规则-2(3站)",
+   "sites": 3,
+   "jar": "https://jihulab.com/z-blog/xh2/raw/main/lib/HeChengChaXiu.jar"
+  },
+  {
+   "file": "stash_09.json",
+   "name": "规则采集-2(3站)",
+   "sites": 3,
+   "jar": "https://raw.liucn.cc/box/libs/jar/HCCX.jar"
+  },
+  {
+   "file": "stash_10.json",
+   "name": "网页规则-3(3站)",
+   "sites": 3,
+   "jar": "https://raw.liucn.cc/box/fty.jar"
   },
   {
    "file": "loose_02.json",
@@ -98,7 +116,7 @@
    "jar": ""
   }
  ],
- "total_sites": 183,
+ "total_sites": 193,
  "shard": 20,
  "full": false,
  "public_base": "https://ttt62ch.github.io/tvbox-hub",

@@ -1,0 +1,29 @@
+{
+ "sites": [
+  {
+   "key": "csp_XPathAli",
+   "name": "🅱️玩偶哥哥|T追剧",
+   "type": 3,
+   "api": "csp_XPathAli",
+   "ext": "https://jihulab.com/z-blog/xh2/raw/main/lib/玩偶哥哥.json"
+  },
+  {
+   "key": "csp_XPath",
+   "name": "🅱️音范磁力|T追剧",
+   "type": 3,
+   "api": "csp_XPath",
+   "ext": "https://jihulab.com/z-blog/xh2/raw/main/lib/音范磁力.json"
+  },
+  {
+   "key": "csp_CCTV",
+   "name": "📺央视｜大全",
+   "type": 3,
+   "api": "csp_CCTV",
+   "ext": "https://jihulab.com/z-blog/xh2/raw/main/lib/央视大全.json",
+   "searchable": 0,
+   "quickSearch": 0
+  }
+ ],
+ "notice": "自建仓 · 载体验证通过（jar可下载+类存在） · 第 1/1 片",
+ "spider": "https://jihulab.com/z-blog/xh2/raw/main/lib/HeChengChaXiu.jar"
+}
