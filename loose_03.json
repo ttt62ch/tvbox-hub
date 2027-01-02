@@ -1,6 +1,15 @@
 {
  "sites": [
   {
+   "key": "cms_play.iptv365.org",
+   "name": "《爱在🔹心意》",
+   "type": 3,
+   "api": "https://play.iptv365.org/天微/api/drpy2.min.js",
+   "ext": "https://play.iptv365.org/天微/js/爱在弹幕.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
    "key": "cms_bitbucket.org",
    "name": "💋努努┃影院",
    "type": 3,
@@ -96,7 +105,77 @@
    "ext": "https://aly2.tuchuangyun.top/autoupload/3wmba/other/tv/tigers/lib/奇奇.js",
    "searchable": 0,
    "quickSearch": 0
+  },
+  {
+   "key": "cms_raw.liucn.cc",
+   "name": "🐟┃斗鱼┃直播",
+   "type": 3,
+   "api": "https://raw.liucn.cc/box/libs/js/drpy2.min.js",
+   "ext": "https://raw.liucn.cc/box/libs/js/斗鱼直播.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_raw.liucn.cc_2",
+   "name": "🏭️┃厂长┃Js",
+   "type": 3,
+   "api": "https://raw.liucn.cc/box/libs/js/drpy2.min.js",
+   "ext": "https://raw.liucn.cc/box/libs/js/czspp.js"
+  },
+  {
+   "key": "cms_raw.liucn.cc_3",
+   "name": "🥝┃爱奇异(官)",
+   "type": 3,
+   "api": "https://raw.liucn.cc/box/libs/js/drpy2.min.js",
+   "ext": "https://raw.liucn.cc/box/libs/js/iqiyi.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_raw.liucn.cc_4",
+   "name": "🥔┃优酷(官)",
+   "type": 3,
+   "api": "https://raw.liucn.cc/box/libs/js/drpy2.min.js",
+   "ext": "https://raw.liucn.cc/box/libs/js/youku.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_raw.liucn.cc_5",
+   "name": "🐧┃腾讯(官)",
+   "type": 3,
+   "api": "https://raw.liucn.cc/box/libs/js/drpy2.min.js",
+   "ext": "https://raw.liucn.cc/box/libs/js/qq.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_raw.liucn.cc_6",
+   "name": "🥭┃芒果(官)",
+   "type": 3,
+   "api": "https://raw.liucn.cc/box/libs/js/drpy2.min.js",
+   "ext": "https://raw.liucn.cc/box/libs/js/mgtv.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_raw.liucn.cc_7",
+   "name": "📺┃360(官) ",
+   "type": 3,
+   "api": "https://raw.liucn.cc/box/libs/js/drpy2.min.js",
+   "ext": "https://raw.liucn.cc/box/libs/js/360.js",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_raw.liucn.cc_8",
+   "name": "🦍┃奇珍┃异兽",
+   "type": 3,
+   "api": "https://raw.liucn.cc/box/libs/js/drpy2.min.js",
+   "ext": "https://raw.liucn.cc/box/libs/js/奇珍异兽.js",
+   "searchable": 0,
+   "quickSearch": 0
   }
  ],
- "notice": "自建仓 · JS 规则站 · 第 2/2 片"
+ "notice": "自建仓 · JS 规则站 · 第 2/3 片"
 }

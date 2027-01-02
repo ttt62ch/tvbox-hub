@@ -1,6 +1,13 @@
 {
  "sites": [
   {
+   "key": "cms_api.guangsuapi.com",
+   "name": "❤光速资源",
+   "type": 1,
+   "api": "https://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8/",
+   "quickSearch": 0
+  },
+  {
    "key": "cms_qp.69mini.com",
    "name": "💝分享迷你",
    "type": 1,
@@ -60,7 +67,7 @@
    "api": "http://cmsyun2.qijiyun.vip/api.php/provide/vod/"
   },
   {
-   "key": "cms_api.guangsuapi.com",
+   "key": "cms_api.guangsuapi.com_2",
    "name": "光速资源",
    "type": 1,
    "api": "https://api.guangsuapi.com/api.php/provide/vod/at/json"

@@ -28,6 +28,12 @@
    "api": "https://subocj.com/api.php/provide/vod/"
   },
   {
+   "key": "cms_hhzyapi.com",
+   "name": "豪华｜采集",
+   "type": 1,
+   "api": "https://hhzyapi.com/api.php/provide/vod/"
+  },
+  {
    "key": "cms_bfzy2.tv",
    "name": "暴风┃镜像",
    "type": 1,
@@ -121,13 +127,6 @@
    "name": "影视 • 量子[直连]",
    "type": 1,
    "api": "https://lzzyapi.com/api.php/provide/vod/?ac=list",
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_api.guangsuapi.com_3",
-   "name": "❤光速资源",
-   "type": 1,
-   "api": "https://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8/",
    "quickSearch": 0
   }
  ],

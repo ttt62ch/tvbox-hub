@@ -1,0 +1,97 @@
+{
+ "sites": [
+  {
+   "key": "csp_XBPQ",
+   "name": "🐼┃豆瓣┃预告",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "{\"首页\": \"正在热映\", \"图片代理\": \"\", \"分类url\": \"https://movie.douban.com/{cateId}/;;aRC\", \"分类\": \"即将上映$cinema/later#正在热映$cinema/nowplaying\", \"数组\": \"class=\\\"item mod &&</ul>||正在热映--class=\\\"list-item&&</ul>\", \"图片\": \"src=\\\"&&\\\"\", \"标题\": \"\\\"intro\\\">&&</a>\", \"链接\": \"href=\\\"&&\\\"\", \"副标题\": \"data-score=\\\"&&\\\"+class=\\\"release-date\\\">&&</li>\", \"播放数组\": \"<li class=\\\"video&&</li>\", \"播放列表\": \"<a&&</a>\", \"播放标题\": \"alt=\\\"&&\\\"\", \"播放链接\": \"https://m.douban.com+href=\\\"&&\\\"\"}",
+   "searchable": 0,
+   "quickSearch": 0,
+   "jar": "https://jihulab.com/jyqhkd1/kai/-/raw/main/PandaQ240225.jar"
+  },
+  {
+   "key": "csp_XBPQ_2",
+   "name": "去看动漫",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "https://www.yingm.cc/dm/json/去看吧.json",
+   "jar": "https://jihulab.com/clear1/yingmi/-/raw/main/jar/fan.jar"
+  },
+  {
+   "key": "csp_XBPQ_3",
+   "name": "去看动漫",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "http://xhztv.top/dc/%E5%8A%A8%E6%BC%AB%E9%A2%91%E9%81%93/lib/去看吧.json",
+   "jar": "https://ttt62ch.github.io/tvbox-hub/assets/88c55af008dbd934.jar"
+  },
+  {
+   "key": "csp_XBPQ_4",
+   "name": "🔥美剧天堂🔥",
+   "type": 3,
+   "api": "csp_XBPQ",
+   "ext": "https://wget.la/https://raw.githubusercontent.com/yw88075/tvbox/main/XBPQ/%E7%BE%8E%E5%89%A7%E5%A4%A9%E5%A0%82.json",
+   "jar": "https://wget.la/https://raw.githubusercontent.com/yw88075/tvbox/main/HeChengChaXiu.jar"
+  },
+  {
+   "key": "csp_WoGGGuard",
+   "name": "👽玩偶哥哥┃4K弹幕",
+   "type": 3,
+   "api": "csp_WoGGGuard",
+   "ext": "{\"Cloud-drive\": \"tvfan/Cloud-drive.txt\"}",
+   "jar": "https://oss4liview.moji.com/thd_file/2026/01/15/6def70dc641374d1db3aefb74eee762c.jpg"
+  },
+  {
+   "key": "csp_FirstAidGuard",
+   "name": "🚑急救┃教学",
+   "type": 3,
+   "api": "csp_FirstAidGuard",
+   "searchable": 0,
+   "quickSearch": 0,
+   "jar": "https://oss4liview.moji.com/thd_file/2026/01/15/6def70dc641374d1db3aefb74eee762c.jpg"
+  },
+  {
+   "key": "csp_ProxySpider",
+   "name": "红果",
+   "type": 3,
+   "api": "csp_ProxySpider",
+   "ext": "{\"class\": \"Hgtv\"}",
+   "jar": "https://clun.top/jar/pro.jar"
+  },
+  {
+   "key": "csp_WoGGGuard_2",
+   "name": "👽玩偶哥哥┃4K弹幕",
+   "type": 3,
+   "api": "csp_WoGGGuard",
+   "ext": "{\"Cloud-drive\": \"tvfan/Cloud-drive.txt\", \"from\": \"4k|auto\"}",
+   "jar": "https://play.iptv365.org/饭太硬/spider.jar"
+  },
+  {
+   "key": "csp_KungFu404",
+   "name": "🔥┃设置Token",
+   "type": 3,
+   "api": "csp_KungFu404",
+   "ext": "http://127.0.0.1:9978/file/tvfan/token.txt",
+   "searchable": 0,
+   "quickSearch": 0,
+   "jar": "https://raw.liucn.cc/box/libs/jar/Token.jar"
+  },
+  {
+   "key": "cms_taopianapi.com",
+   "name": "❤淘片资源",
+   "type": 1,
+   "api": "https://taopianapi.com/cjapi/mc/vod/json.html",
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_api.yyzy-tv.vip",
+   "name": "优质 | 采集",
+   "type": 1,
+   "api": "https://api.yyzy-tv.vip/inc/apijson.php",
+   "quickSearch": 0
+  }
+ ],
+ "notice": "自建仓 · 小型载体合并（jar站自带jar，其余为直连站） · 第 2/2 片",
+ "spider": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/jar/xyq.jar"
+}

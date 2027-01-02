@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29 21:20:11",
+ "generated_at": "2027-01-02 09:03:19",
  "files": [
   {
    "file": "main.json",
@@ -9,8 +9,8 @@
   },
   {
    "file": "loose_01.json",
-   "name": "主仓·采集直连02(10站)",
-   "sites": 10,
+   "name": "主仓·采集直连02(11站)",
+   "sites": 11,
    "jar": ""
   },
   {
@@ -81,42 +81,60 @@
   },
   {
    "file": "loose_03.json",
-   "name": "JS规则仓02(11站)",
-   "sites": 11,
+   "name": "JS规则仓02(20站)",
+   "sites": 20,
    "jar": ""
   },
   {
    "file": "loose_04.json",
+   "name": "JS规则仓03(14站)",
+   "sites": 14,
+   "jar": ""
+  },
+  {
+   "file": "loose_05.json",
    "name": "Python爬虫仓01(20站)",
    "sites": 20,
    "jar": ""
   },
   {
-   "file": "loose_05.json",
+   "file": "loose_06.json",
    "name": "Python爬虫仓02(20站)",
    "sites": 20,
    "jar": ""
   },
   {
-   "file": "loose_06.json",
+   "file": "loose_07.json",
    "name": "Python爬虫仓03(20站)",
    "sites": 20,
    "jar": ""
   },
   {
-   "file": "loose_07.json",
+   "file": "loose_08.json",
    "name": "Python爬虫仓04(20站)",
    "sites": 20,
    "jar": ""
   },
   {
-   "file": "loose_08.json",
+   "file": "loose_09.json",
    "name": "Python爬虫仓05(9站)",
    "sites": 9,
    "jar": ""
+  },
+  {
+   "file": "stash_11.json",
+   "name": "杂项仓01(20站)",
+   "sites": 20,
+   "jar": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/jar/xyq.jar"
+  },
+  {
+   "file": "stash_12.json",
+   "name": "杂项仓02(11站)",
+   "sites": 11,
+   "jar": "https://gh-proxy.org/https:/raw.githubusercontent.com/DodgeZhang/tvbox/refs/heads/main/yuanwang/jar/xyq.jar"
   }
  ],
- "total_sites": 193,
+ "total_sites": 248,
  "shard": 20,
  "full": false,
  "public_base": "https://ttt62ch.github.io/tvbox-hub",

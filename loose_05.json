@@ -1,160 +1,151 @@
 {
  "sites": [
   {
-   "key": "cms_gh.zrfme.com",
-   "name": "💝分享秒看",
+   "key": "cms_clun.top",
+   "name": "直播[py]",
    "type": 3,
-   "api": "https://gh.zrfme.com/https:/raw.githubusercontent.com/maoystv/6/main/PY/MiaoKan4K.py"
-  },
-  {
-   "key": "cms_gh-proxy.org",
-   "name": "💝分享咕噜",
-   "type": 3,
-   "api": "https://gh-proxy.org/https://raw.githubusercontent.com/maoystv/6/main/PY/分享咕噜.py",
+   "api": "https://clun.top/py/yangshipin.py",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "cms_gh.zrfme.com_2",
-   "name": "💝分享半日",
+   "key": "cms_clun.top_2",
+   "name": "红果[py]",
    "type": 3,
-   "api": "https://gh.zrfme.com/https:/raw.githubusercontent.com/maoystv/6/main/PY/app99.py",
-   "ext": "{\"host\": \"http://103.217.190.91:19987/app/bn\", \"appkey\": \"24d625a8a29b4700a1a294c6f3b29e2c\", \"versionName\": \"3.5.8\", \"name\": \"半日闲\", \"package\": \"com.yf.lelian\", \"buildNumber\": \"2001\", \"buildSignature\": \"A40DA80A59D170CAA950CF15C18C454D47A39B26989D8B640ECD745BA71BF5DC\"}",
+   "api": "https://clun.top/py/hongguo.py",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "cms_gh.zrfme.com_3",
-   "name": "💝分享厂长",
+   "key": "cms_clun.top_3",
+   "name": "片库[py]",
    "type": 3,
-   "api": "https://gh.zrfme.com/https:/raw.githubusercontent.com/maoystv/6/main/PY/厂长影视.py",
+   "api": "https://clun.top/py/pianku4k.py",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "cms_gh.zrfme.com_4",
-   "name": "💝分享视讯",
+   "key": "cms_clun.top_4",
+   "name": "布布追剧[py]",
    "type": 3,
-   "api": "https://gh.zrfme.com/https:/raw.githubusercontent.com/maoystv/6/main/PY/分享者新视讯.py"
-  },
-  {
-   "key": "cms_gh.zrfme.com_5",
-   "name": "💝分享洛雪",
-   "type": 3,
-   "api": "https://gh.zrfme.com/https:/raw.githubusercontent.com/maoystv/6/main/PY/落雪.py",
+   "api": "https://clun.top/py/bubuzhuiju.py",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "cms_gh-proxy.org_2",
-   "name": "💖分享酷我",
+   "key": "cms_clun.top_5",
+   "name": "奇优影视[py]",
    "type": 3,
-   "api": "https://gh-proxy.org/https://raw.githubusercontent.com/maoystv/6/main/PY/酷我音乐.py",
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_gh.zrfme.com_6",
-   "name": "💝分享奇艺",
-   "type": 3,
-   "api": "https://gh.zrfme.com/https:/raw.githubusercontent.com/maoystv/6/main/PY/爱奇艺.py",
+   "api": "https://clun.top/py/qiyoudy.py",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "cms_gh.zrfme.com_7",
-   "name": "💝分享优酷",
+   "key": "cms_clun.top_6",
+   "name": "金牌影院[py]",
    "type": 3,
-   "api": "https://gh.zrfme.com/https:/raw.githubusercontent.com/maoystv/6/main/PY/优酷视频.py",
+   "api": "https://clun.top/py/goldmedal.py",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "cms_meow.668yun.top",
-   "name": "Emby",
+   "key": "cms_clun.top_7",
+   "name": "樱花｜动漫",
    "type": 3,
-   "api": "https://meow.668yun.top/api/s/l43GNls2iZsvr6em51X5xr66DTRrhdZJ/Emby4K.py",
+   "api": "https://clun.top/py/yinhuaone.py",
+   "searchable": 0,
+   "quickSearch": 0
+  },
+  {
+   "key": "cms_fastlink.cokey.xyz",
+   "name": "Acfun",
+   "type": 3,
+   "api": "https://fastlink.cokey.xyz/f/XB4Oik/Acfun.py",
    "searchable": 0,
    "quickSearch": 0
   },
   {
    "key": "cms_mpimg.cn",
-   "name": "爱影视",
+   "name": "七猫｜短剧",
    "type": 3,
-   "api": "https://mpimg.cn/down.php/efe726ad69c79898714773fc6ab499af.py",
+   "api": "https://mpimg.cn/down.php/fd932d46caef0995cb0b6936f0413946.py"
+  },
+  {
+   "key": "cms_gh.zrfme.com",
+   "name": "💝分享糖豆",
+   "type": 3,
+   "api": "https://gh.zrfme.com/https:/raw.githubusercontent.com/maoystv/6/main/PY/分享者糖豆.py"
+  },
+  {
+   "key": "cms_gh-proxy.org",
+   "name": "💝分享苹果",
+   "type": 3,
+   "api": "https://gh-proxy.org/https://raw.githubusercontent.com/maoystv/6/main/PY/分享者小苹果.py",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "cms_meow.668yun.top_2",
-   "name": "红果",
+   "key": "cms_gh.zrfme.com_2",
+   "name": "💝分享星河",
    "type": 3,
-   "api": "https://meow.668yun.top/api/s/75EKQrnPG4inVvDlqfph3ygaFWsZdMv5/红果.py",
-   "searchable": 0,
+   "api": "https://gh.zrfme.com/https:/raw.githubusercontent.com/maoystv/6/main/PY/幕启星河.py",
    "quickSearch": 0
   },
   {
    "key": "cms_mpimg.cn_2",
-   "name": "山楂影视",
+   "name": "大师兄",
    "type": 3,
-   "api": "https://mpimg.cn/down.php/e02034214f0705bfe1e5f4d936f0925f.py",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_meow.668yun.top_3",
-   "name": "西瓜",
-   "type": 3,
-   "api": "https://meow.668yun.top/api/s/Kp2S08TE7dpIwYVKnJWyFPfdioM6FVTw/西瓜官方（有部分 4k）.py",
-   "searchable": 0,
-   "quickSearch": 0
-  },
-  {
-   "key": "cms_meow.668yun.top_4",
-   "name": "移动",
-   "type": 3,
-   "api": "https://meow.668yun.top/api/s/OWI0MAGzodWnJqBlFEC9C1nJ2g1MmOr9/移动4k.py",
+   "api": "https://mpimg.cn/down.php/9f46cd2d278e847a096e1543fb81329b.py",
    "searchable": 0,
    "quickSearch": 0
   },
   {
    "key": "cms_mpimg.cn_3",
-   "name": "橘汁",
+   "name": "盘库",
    "type": 3,
-   "api": "https://mpimg.cn/down.php/9a77fbfdf66962bb95202e05bc5d551f.py",
+   "api": "https://mpimg.cn/down.php/42c2170121ea4d0ce07e0d3dfc4d09d6.py",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "cms_pan.vron.cn",
-   "name": "高清点播",
+   "key": "cms_gh-proxy.org_2",
+   "name": "💝分享奇优",
    "type": 3,
-   "api": "https://pan.vron.cn/down.php/323eba3848f29250c407a014113c784a.py",
+   "api": "https://gh-proxy.org/https://raw.githubusercontent.com/cluntop/cluntop.github.io/main/py/qiyoudy.py",
    "searchable": 0,
    "quickSearch": 0
   },
   {
-   "key": "cms_mpimg.cn_4",
-   "name": "咕噜",
+   "key": "cms_gh-proxy.org_3",
+   "name": "💝分享懂片",
    "type": 3,
-   "api": "https://mpimg.cn/down.php/2542f809bfd6602273ad747965ce77f9.py",
+   "api": "https://gh-proxy.org/raw.githubusercontent.com/qist/tvbox/master/py/懂片帝.py"
+  },
+  {
+   "key": "cms_gh-proxy.org_4",
+   "name": "💝分享IKan",
+   "type": 3,
+   "api": "https://gh-proxy.org/raw.githubusercontent.com/qist/tvbox/master/py/ikanpp.py"
+  },
+  {
+   "key": "cms_gh.zrfme.com_3",
+   "name": "💝分享米诺",
+   "type": 3,
+   "api": "https://gh.zrfme.com/https:/raw.githubusercontent.com/maoystv/6/main/PY/山楂.py",
    "quickSearch": 0
   },
   {
-   "key": "cms_mpimg.cn_5",
-   "name": "巴卜",
+   "key": "cms_gh.zrfme.com_4",
+   "name": "💝分享看AI",
    "type": 3,
-   "api": "https://mpimg.cn/down.php/6f7f933b02ae7a30553c474642e92347.py",
-   "searchable": 0,
-   "quickSearch": 0
+   "api": "https://gh.zrfme.com/https:/raw.githubusercontent.com/maoystv/6/main/PY/看剧ai1.py"
   },
   {
-   "key": "cms_meow.668yun.top_5",
-   "name": "哔哩4K",
+   "key": "cms_gh.zrfme.com_5",
+   "name": "💝分享华界",
    "type": 3,
-   "api": "https://meow.668yun.top/api/s/unDwdM3nZBachMqnrGmG3bQDcvsubkpb/哔哩影视.py",
-   "searchable": 0,
-   "quickSearch": 0
+   "api": "https://gh.zrfme.com/https:/raw.githubusercontent.com/maoystv/6/main/PY/华视界.py"
   }
  ],
- "notice": "自建仓 · Python 爬虫站 · 第 2/5 片"
+ "notice": "自建仓 · Python 爬虫站 · 第 1/5 片"
 }
